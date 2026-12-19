@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Annals of Mathematics, Second Series, Volume 14, Princeton, 1912. -->
+<!-- Catalog record: books/annals-of-mathematics-1912-v14.yml.  Scan: internet-archive sim_annals-of-mathematics_1912-1913_14. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-annals-of-mathematics-1912-v14">
+        <title>Annals of Mathematics, Second Series, Volume 14</title>
+
+        <frontmatter>
+            <bibinfo>
+
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+
+        </frontmatter>
+
+        <!-- Original: Three-dimensional Chains and the Associated Collineations in Space, printed pages 1-13 -->
+        <xi:include href="entries/macgregor-1912.ptx"/>
+        <!-- Original: Determination of the Constants in Euler's Problem Concerning the Minimum Area Between a Curve and its Evolute, printed pages 14-26 -->
+        <xi:include href="entries/miles-1912.ptx"/>
+        <!-- Original: Theorems on Reducible Quantics, printed pages 27-41 -->
+        <xi:include href="entries/glenn-1912.ptx"/>
+        <!-- Original: A Determinant Formula for the Number of Ways of Coloring a Map, printed pages 42-46 -->
+        <xi:include href="entries/birkhoff-1912.ptx"/>
+        <!-- Original: Two Theorems on Conics, printed pages 47-50 -->
+        <xi:include href="entries/lefschetz-1912.ptx"/>
+        <!-- Original: A New Type of Solution of Laplace's Equation, printed pages 51-56 -->
+        <xi:include href="entries/bateman-1912.ptx"/>
+        <!-- Original: Involutoric Circular Transformations as a Particular Case of the Steinerian Transformation and their Invariant Nets of Cubics, printed pages 57-71 -->
+        <xi:include href="entries/emch-1912.ptx"/>
+        <!-- Original: On Analytic Functions of Constant Modulus on a Given Contour, printed pages 72-80 -->
+        <xi:include href="entries/gronwall-1912.ptx"/>
+        <!-- Original: Necessary and Sufficient Conditions for the Interchange of Limit and Summation in the Case of Sequences of Infinite Series of a Certain Type, printed pages 81-83 -->
+        <xi:include href="entries/hildebrandt-1912.ptx"/>
+        <!-- Original: A Simple Proof of a Fundamental Theorem in the Theory of Integral Equations, printed pages 84-85 -->
+        <xi:include href="entries/bocher-1912.ptx"/>
+        <!-- Original: An Application of Modular Equations in Analysis Situs, printed pages 86-94 -->
+        <xi:include href="entries/veblen-1912.ptx"/>
+        <!-- Original: Groups which Contain an Abelian Subgroup of Prime Index, printed pages 95-100 -->
+        <xi:include href="entries/miller-1913.ptx"/>
+        <!-- Original: On Infinite Systems of Linear Integral Equations, printed pages 101-118 -->
+        <xi:include href="entries/brand-1913.ptx"/>
+        <!-- Original: The Method of Monodromie with Applications to Three Parameter Quartic Equations, printed pages 119-136 -->
+        <xi:include href="entries/baker-1913.ptx"/>
+        <!-- Original: Note on the Existence of a Minimum of $\int_{x_0y_0}^{x_1y_1} Pdx + Qdy$, printed pages 137-138 -->
+        <xi:include href="entries/swift-1913.ptx"/>
+        <!-- Original: Continuant Expressions for $\sqrt{a^2+b}$ and $(\sqrt{a^2+b}+a)^n$, printed pages 139-142 -->
+        <xi:include href="entries/rice-1913.ptx"/>
+        <!-- Original: On the Uniformization of Algebraic Functions, printed pages 143-162 -->
+        <xi:include href="entries/osgood-1913.ptx"/>
+        <!-- Original: Manifolds of N Dimensions, printed pages 163-178 -->
+        <xi:include href="entries/veblen-1913.ptx"/>
+        <!-- Original: Systems of Plane Curves whose Intrinsic Equations are Analogous to the Intrinsic Equation of an Isothermal System, printed pages 179-185 -->
+        <xi:include href="entries/reddick-1913.ptx"/>
+        <!-- Original: The Probability of the Arithmetic Mean Compared with that of Certain Other Functions of the Measurements, printed pages 186-198 -->
+        <xi:include href="entries/dodd-1913.ptx"/>
+        <!-- Original: Cusp and Undulation Invariants of Rational Curves, printed pages 199-210 -->
+        <xi:include href="entries/rowe-1913.ptx"/>
+
+    </book>
+</pretext>
