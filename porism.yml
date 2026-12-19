@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: annals-of-mathematics-1912-v14
+scan: {provider: internet-archive, provider_id: "sim_annals-of-mathematics_1912-1913_14", sha256: 94694c26c31a54606d6eda72a8766a13d5d63ba7619e958699d322799c461745}
