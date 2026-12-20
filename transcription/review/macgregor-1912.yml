@@ -1,0 +1,105 @@
+entry: macgregor-1912
+decisions:
+  - pdf_page: 3
+    where: "Heading \"Introduction.\" below the byline"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no title on a chapter's introduction; the printed heading is already recorded in the XML comment before it."
+  - pdf_page: 3
+    where: "Footnotes * (Segre) and † (Newson) on PDF 3; footnote * (Young, (B)) on PDF 4"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Memorie della R. Accademia…, Kansas University Quarterly and Transactions of the AMS are printed in roman (only Annals of Mathematics is italic); removed <pubtitle> from the three."
+  - pdf_page: 4
+    where: "§ 1, run-in head \"Definitions.\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Conventions (Theorem numbers): printed unnumbered Definition(s). blocks are titled paragraphs; changed <definition> to <paragraphs> titled \"Definitions\" (xml:id kept)."
+  - pdf_page: 4
+    where: "Fundamental Properties I–XI (PDF 4–6) marked up as <proposition> with Roman-numeral titles"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The print labels them only \"I.\"–\"XI.\"; proposition blocks will add an automatic label and number besides the Roman title. The conventions do not say how Roman-numbered properties should be marked up. Someone must decide for the whole book whether such blocks stay propositions (if so, how the automatic number is hidden) or become titled paragraphs. Left as is; the xrefs to properties I, III, VIII, IX depend on the choice."
+  - pdf_page: 5
+    where: "Property VIII, proof: \"These two equations…\" after the display"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The text continues flush left after the display; joined it to the paragraph holding the md, as the conventions say."
+  - pdf_page: 5
+    where: "Run-in head \"Definition.\" after the proof of VIII"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Changed <definition> to <paragraphs> titled \"Definition\", as the conventions say (xml:id kept)."
+  - pdf_page: 6
+    where: "§ 2, second theorem of frequent application, \"since point and planar chain are dual notions.\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The roman justification is already recorded in an XML comment, the same treatment as the roman \"(B)\" in later theorems. PreTeXt has no way to switch the face inside a statement, and the clause belongs to the printed sentence."
+  - pdf_page: 6
+    where: "§ 2, run-in \"Type […].—\" heads made into subsections"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt has no run-in division heading. Each run-in head is recorded in an XML comment, and the conventions do not rule this out. Using divisions keeps the Type xrefs working."
+  - pdf_page: 7
+    where: "Type [1, 1, 1, 1]h, \"(A, p. 42)\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This cites a page of Young's external paper (A), and there is no target for it in this entry. The conventions ask for an xref only for \"§ N\" references within the same article."
+  - pdf_page: 8
+    where: "Type [1, 1, 1, 1]e, \"a pair of conjugates lines\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "This is the printed text. Added the <!-- As printed --> comment the conventions require."
+  - pdf_page: 11
+    where: "Type [3, 1], \"by the principal of duality\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "This is the printed text. Added the As-printed comment."
+  - pdf_page: 12
+    where: "Type [4], proof, \"The intersection of P'' and P'Q'\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The scan shows P'' with no l. Kept as printed and added the As-printed comment."
+  - pdf_page: 12
+    where: "Run-in head \"Type [(1, 1, 1) 1].\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The scan shows no comma after \"(1, 1, 1)\". Added an As-printed comment after the title."
+  - pdf_page: 13
+    where: "Paragraph \"The results for the remaining types…\" inside the elation subsubsection"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The print has no division boundary here, and PreTeXt does not allow a bare paragraph between subsections. The existing XML comment explains where the remaining types sit."
+  - pdf_page: 14
+    where: "Type [(1, 1), (1, 1)], \"pointwise invarient\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "This is the printed text. Added the As-printed comment."
+  - pdf_page: 14
+    where: "Type [(1, 1), (1, 1)], theorem, \"Type [(1, 1), (1, 1]\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The scan shows the closing parenthesis missing. Kept as printed and added the As-printed comment."
+  - pdf_page: 15
+    where: "Closing tally, \"[2, 2] [(1, 1), 1, 1],\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The scan shows no comma between the two types. Added the As-printed comment."
+summary: "Fixed three journal names wrongly set in italics, two Definition heads now made titled paragraphs, a paragraph split after a display, and missing As-printed comments for seven misprints that were already faithfully kept. Rejected five structural or markup requests that PreTeXt or the conventions settle. Left one book-wide question: how to mark up the Roman-numbered properties I–XI."

@@ -1,7 +1,1124 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="macgregor-1912" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Three-dimensional Chains and the Associated Collineations in Space</title>
-    <p>
-        Not yet transcribed (printed pages 1-13).
-    </p>
+    <author>Hazel Hope MacGregor</author>
+
+    <!-- page 1 (PDF 3) -->
+    <!-- Original: unnumbered heading "Introduction." (PreTeXt allows no title on a chapter's introduction) -->
+    <introduction xml:id="macgregor-1912-introduction">
+        <p>
+            Analytically the classification of the collineations in a linear space of
+            any number of dimensions into types according to their invariant figures
+            is equivalent to the classification of the linear homogeneous transformations
+            in this space. The problem is thus intimately connected with the theory
+            of elementary divisors of Weierstrass and on this analytic basis the classification
+            for a space of <m>n</m>-dimensions has been made by Segré.<!-- Original: footnote * --><fn xml:id="macgregor-1912-fn-segre">C. Segre, Memorie della R. Accademia delle Scienze di Torino. 1885.</fn>
+        </p>
+        <p>
+            In this work the coefficients of the transformation are supposed to be
+            any complex numbers, and two collineations are regarded as equivalent
+            if, and only if, one can be transformed into the other by a collineation with
+            complex coefficients. From this point of view is obtained the well-known
+            classification of nonsingular projective transformations on a line, in a
+            plane, and in space; namely, two types on a line, five types in a plane,
+            and thirteen types in space. This classification has also been made synthetically
+            by Professor H. B. Newson.<!-- Original: footnote † --><fn xml:id="macgregor-1912-fn-newson">H. B. Newson, <articletitle>Types of Projective Transformation in the Plane and in Space.</articletitle> Kansas University Quarterly, vol. VI, pages 64<ndash/>69.</fn>
+        </p>
+        <p>
+            If, however, the coefficients in the collineation are restricted to be real
+            numbers and if two such collineations are regarded as equivalent if, and
+            only if, one can be transformed into the other by a transformation with
+            real coefficients, the number of types is increased. Thus in the one-dimensional
+            case we have the three well-known types usually designated
+            by the terms hyperbolic, elliptic, and parabolic. Here, furthermore, arises
+            the important additional problem as to the conditions under which a collineation
+            with complex coefficients can be transformed into one with real
+            coefficients. In the one-dimensional case again, these conditions are well
+            known, it being necessary and sufficient that the projective transformation
+            on the complex variable leave a circle in the Argand plane of the complex
+            variable invariant.
+        </p>
+        <p>
+            In a recent paper<!-- Original: footnote ‡ --><fn xml:id="macgregor-1912-fn-young-a">J. W. Young, <articletitle>The Geometry of Chains on a Complex Line.</articletitle> <pubtitle>Annals of Mathematics</pubtitle>, Second Series, vol. 11, October, 1909, pp. 33<ndash/>48. This paper will be referred to as (A).</fn>
+            Professor J. W. Young has considered these problems
+            for the one-dimensional case from the point of view of Projective Geometry,
+            <!-- page 2 (PDF 4) -->
+            the notion of a linear chain being fundamental. In a subsequent paper<!-- Original: footnote * --><fn xml:id="macgregor-1912-fn-young-b">J. W. Young, <articletitle>Two-Dimensional Chains and the Associated Collineations in a Complex Plane.</articletitle> Transactions of the American Mathematical Society, vol. XI, 1910, pp. 280<ndash/>293. Referred to as (B).</fn>
+            by making use of the idea of the two-dimensional chain Professor Young
+            considers these problems for the collineations of the plane. He finds in
+            all six different types of collineations in a plane which leave two-dimensional
+            chains invariant and which may therefore be represented with real coefficients.
+        </p>
+        <p>
+            It is my purpose in this paper to apply this principle of classification to
+            the nonsingular collineations in a complex space of three dimensions. To
+            do this it will be necessary to introduce the <em>spatial</em>, or <em>three-dimensional</em>
+            chain; the latter may be described as any class of points, lines, and planes
+            in space which may be obtained from the class of real points, lines, and
+            planes by a projective collineation. After defining a three-chain synthetically
+            and observing some of its fundamental properties
+            (<xref ref="macgregor-1912-section-definitions" text="custom">§ 1</xref>) I give
+            (<xref ref="macgregor-1912-section-classification" text="custom">§ 2</xref>) the
+            classification of the collineations in space which leave three-dimensional
+            chains invariant and derive the necessary and sufficient conditions that a
+            collineation be of this type. Any such collineation may be represented
+            with real coefficients.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="macgregor-1912-section-definitions">
+        <title>Definitions and Fundamental Properties of Three-Dimensional Chains</title>
+
+        <introduction>
+            <p>
+                The definitions and fundamental properties of linear and planar chains
+                are assumed known. All points, lines, and planes considered are in the
+                same complex three-dimensional space.
+            </p>
+
+            <!-- Original: unnumbered run-in head "Definitions.", page 2 -->
+            <!-- PreTeXt allows no <paragraphs> in an introduction, so the run-in head is the paragraph's opening words. -->
+                <p xml:id="macgregor-1912-definition-three-chain">
+                    <em>Definitions.</em>
+                    A point is said to be <em>linearly related</em> to two planar chains
+                    <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> on distinct planes and having a linear chain <m>\mathfrak{C}</m> in common,
+                    provided it is the intersection of two lines each of which joins a point of
+                    <m>\mathfrak{C}_1^2</m> to a distinct point of <m>\mathfrak{C}_2^2</m>. A line (plane) is said to be <em>linearly related</em>
+                    to <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> if it contains two distinct (three non-collinear) points which
+                    are linearly related to <m>\mathfrak{C}_1^2</m>, <m>\mathfrak{C}_2^2</m>. The set of all points, lines, and planes
+                    linearly related to <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> is called the <em>three-dimensional chain</em>, or more
+                    briefly, the <em>three-chain</em> defined by <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m>. This definition is equivalent
+                    to the analytic definition suggested in <xref ref="macgregor-1912-introduction" text="custom">the introduction</xref>.
+                </p>
+        </introduction>
+
+        <!-- Original: unnumbered heading "Fundamental Properties of Three-Chains." -->
+        <subsection xml:id="macgregor-1912-subsection-fundamental-properties">
+            <title>Fundamental Properties of Three-Chains</title>
+
+            <!-- Original: Property I -->
+            <proposition xml:id="macgregor-1912-property-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Through any five points, no four of which are coplanar, passes one and
+                        only one three-chain.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                This follows at once from the fact that by the Fundamental Theorem
+                of Projectivity a projective collineation in space is uniquely determined
+                <!-- page 3 (PDF 5) -->
+                by five pairs, <m>AA'</m>, <m>BB'</m>, etc., of homologous points, no four of either of the
+                sets <m>AB\,.\,.\,.</m> or <m>A'B'\,.\,.\,.</m> being coplanar.
+            </p>
+
+            <!-- Original: Property II -->
+            <proposition xml:id="macgregor-1912-property-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Any class of points, lines, and planes, in space projective with a
+                        three-chain is a three-chain.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                The next five properties are among what may be termed the <em>internal
+                properties</em> of a three-chain. They follow at once from the well-known properties
+                of the real three-space.
+            </p>
+
+            <!-- Original: Property III -->
+            <proposition xml:id="macgregor-1912-property-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Any two coplanar lines of a three-chain meet in a point of the three-chain.
+                    </p>
+                </statement>
+            </proposition>
+
+            <!-- Original: Property IV -->
+            <proposition xml:id="macgregor-1912-property-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        Any line of a three-chain meets any plane (not containing the line)
+                        of the three-chain in a point of the three-chain.
+                    </p>
+                </statement>
+            </proposition>
+
+            <!-- Original: Property V -->
+            <proposition xml:id="macgregor-1912-property-5">
+                <title>V</title>
+                <statement>
+                    <p>
+                        Any two distinct planes of a three-chain meet in a line of the three-chain.
+                    </p>
+                </statement>
+            </proposition>
+
+            <!-- Original: Property VI -->
+            <proposition xml:id="macgregor-1912-property-6">
+                <title>VI</title>
+                <statement>
+                    <p>
+                        Any line of a three-chain has the points of a linear chain in common
+                        with the three-chain, and only these.
+                    </p>
+                </statement>
+            </proposition>
+
+            <!-- Original: Property VII -->
+            <proposition xml:id="macgregor-1912-property-7">
+                <title>VII</title>
+                <statement>
+                    <p>
+                        A plane of a three-chain has the points and lines of a planar chain in
+                        common with the three-chain, and only these.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                The following properties may be termed <em>external properties</em> of a three-chain.
+            </p>
+
+            <!-- Original: Property VIII -->
+            <proposition xml:id="macgregor-1912-property-8">
+                <title>VIII</title>
+                <statement>
+                    <p>
+                        Any three-chain is met by a plane not of the three-chain in a linear
+                        chain.
+                    </p>
+                </statement>
+                <proof>
+                    <p>
+                        Let <m>ax_1 + bx_2 + cx_3 + dx_4 = 0</m> be any plane in the complex
+                        space, where <m>a = a' + ia''</m>, <m>b = b' + ib''</m>, and so on, the <m>a'</m>, <m>a''</m>, <m>b'</m>, <m>b''</m>, <m>.\,.\,.</m>
+                        being real numbers. Then if <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m>, are the coördinates of a point
+                        of the real space we have
+                        <md>
+                            <mrow>a'x_1 + b'x_2 + c'x_3 + d'x_4 = 0,</mrow>
+                            <mrow>a''x_1 + b''x_2 + c''x_3 + d''x_4 = 0.</mrow>
+                        </md>
+                        These two equations have real coefficients and represent real planes; their
+                        intersection is a real line. But <m>ax_1 + bx_2 + cx_3 + dx_4 = 0</m> is the equation
+                        of a plane passing through the intersection of these two planes. Hence
+                        every plane contains a real line and so by projection every plane has a
+                        linear chain in common with any three-chain.
+                    </p>
+                </proof>
+            </proposition>
+
+            <!-- Original: unnumbered run-in head "Definition.", page 3 -->
+            <paragraphs xml:id="macgregor-1912-definition-conjugate">
+                <title>Definition</title>
+                <p>
+                    Two points are said to be <em>conjugate</em> to each other with
+                    respect to a given three-chain if they are the points into which a pair of
+                    conjugate imaginary points are transformed when the real three-chain is
+                    transformed into the given three-chain. Any point of a three-chain is
+                    <em>conjugate</em> with itself. The given three-chain is said to be <em>about</em> the points.
+                    Two lines are said to be <em>conjugate</em> with respect to a given three-chain if
+                    they are so related that every point on the one is the conjugate of some
+                    point on the other, in which case the three-chain is said to be <em>about</em> the two
+                    lines. Two projectivities on conjugate lines are said to be <em>conjugate</em> with
+                    <!-- page 4 (PDF 6) -->
+                    respect to the three-chain if they are so related that any two conjugate
+                    points are homologous with two conjugate points.
+                </p>
+            </paragraphs>
+
+            <!-- Original: Property IX -->
+            <proposition xml:id="macgregor-1912-property-9">
+                <title>IX</title>
+                <statement>
+                    <p>
+                        Any line joining two points conjugate to each other with respect to
+                        a given three-chain is a line of the three-chain.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                It is sufficient to recall that any line joining two conjugate imaginary
+                points of real space is a real line, as the theorem then follows at once.
+            </p>
+
+            <!-- Original: Property X -->
+            <proposition xml:id="macgregor-1912-property-10">
+                <title>X</title>
+                <statement>
+                    <p>
+                        A line joining any two points is conjugate with respect to a three-chain
+                        to a line joining the points conjugate to the two given points.
+                    </p>
+                </statement>
+            </proposition>
+
+            <!-- Original: Property XI -->
+            <proposition xml:id="macgregor-1912-property-11">
+                <title>XI</title>
+                <statement>
+                    <p>
+                        Through any point not in a given three-chain there is one and only
+                        one line of the three-chain.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                If there were more than one, the point would be a point of the three-chain,
+                and there is one, since the line joining a point to its conjugate point
+                with respect to the three-chain is a line of the three-chain.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="macgregor-1912-section-classification">
+        <title>A Classification of the Collineations in Space with Reference to their Invariant Three-Chains</title>
+
+        <introduction>
+            <p>
+                In this classification of the collineations in space with reference to their
+                invariant three-chains, I shall show first, under what geometric conditions
+                each type of collineation, based on a classification according to the invariant
+                figure, will leave a three-chain invariant,<mdash/>thus subdividing the type;
+                then I shall show what restrictions must be placed on the three-chain in
+                order that it remain invariant under this subtype.
+            </p>
+            <p>
+                Two theorems of frequent application are the following:
+            </p>
+            <!-- Original: unnumbered theorem, page 4 -->
+            <theorem xml:id="macgregor-1912-theorem-invariant-plane">
+                <statement>
+                    <p>
+                        If a point <m>P</m> of an invariant three-chain of a collineation is not on an
+                        invariant line, any invariant plane through <m>P</m> is a plane of the three-chain.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Let <m>P</m> be transformed by the collineation into <m>P'</m> and <m>P'</m> into <m>P''</m>. The
+                points <m>P</m>, <m>P'</m>, <m>P''</m> are not collinear but are the points of an invariant three-chain,
+                and in an invariant plane, and so determine it as a plane of the
+                three-chain.
+            </p>
+            <!-- Original: unnumbered theorem, page 4; the clause from "since" is set in roman -->
+            <theorem xml:id="macgregor-1912-theorem-invariant-point">
+                <statement>
+                    <p>
+                        If an invariant three-chain contains an invariant point, it contains an
+                        invariant planar chain, since point and planar chain are dual notions.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In the following, the results and terminology of papers (A) and (B)
+                cited in <xref ref="macgregor-1912-introduction" text="custom">the introduction</xref> are assumed known.
+            </p>
+        </introduction>
+
+        <!-- Original: run-in head "Type [1, 1, 1, 1]." -->
+        <subsection xml:id="macgregor-1912-type-1111">
+            <title>Type [1, 1, 1, 1]</title>
+            <p>
+                The invariant figure of Type [1, 1, 1, 1] consists
+                of the vertices, edges, and faces of a tetrahedron. The two-dimensional
+                transformation in each invariant plane leaves a triangle invariant. The
+                one-dimensional transformation on each invariant line leaves two elements
+                invariant. Analytically this collineation is characterized by the fact that
+                its characteristic equation has four distinct roots. If we assume the invariant
+                three-chain to be the real three-chain, the coefficients of the characteristic
+                equation are all real numbers and we have three cases to consider
+                <!-- page 5 (PDF 7) -->
+                according as the roots of the characteristic equation are all real, two real
+                and two imaginary, or all imaginary. So any invariant three-chain contains
+                four, two, or no double points of the collineation.
+            </p>
+        </subsection>
+
+        <!-- Original: run-in head "Type [1, 1, 1, 1]h." -->
+        <subsection xml:id="macgregor-1912-type-1111-h">
+            <title>Type [1, 1, 1, 1]h</title>
+            <p>
+                Suppose the invariant three-chain to contain the
+                four double points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>. Then the projectivities on the <em>six</em> invariant
+                lines are all hyperbolic. For the invariant line <m>AB</m> containing two points of
+                the three-chain contains an invariant linear chain of the three-chain through
+                <m>A</m> and <m>B</m> (A, p. 42) and similarly for <m>BC</m>, <m>CA</m>, <m>AD</m>, <m>BD</m>, and <m>CD</m>. The
+                invariant three-chain contains an invariant planar chain on each of the
+                invariant planes, since it contains three invariant points on each such plane.
+            </p>
+            <!-- Original: unnumbered theorem, page 5; the final "(B)" is set in roman -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation of Type [1, 1, 1, 1]
+                        leave invariant a three-chain containing <m>A</m>, <m>B</m>, <m>C</m>, and <m>D</m>, is that the two-dimensional
+                        transformations in two of the invariant planes be hyperbolic of Type
+                        [1, 1, 1] (B).
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                That it is sufficient follows from the fact that two invariant planar chains
+                determine the three-chain as invariant.
+            </p>
+            <!-- Original: unnumbered theorem, page 5; "(I)* (cf. Theorem II (B))" is set in roman -->
+            <theorem>
+                <statement>
+                    <p>
+                        Through any point in space, not in an invariant plane, there is under this
+                        type of collineation one and only one invariant three-chain
+                        (<xref ref="macgregor-1912-property-1" text="custom">I</xref>)<!-- Original: footnote * --><fn xml:id="macgregor-1912-fn-roman-numerals">Roman numerals in ( ) refer to the fundamental properties in <xref ref="macgregor-1912-section-definitions" text="custom">§ 1</xref>.</fn>
+                        (cf. Theorem II (B)).
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: run-in head "Type [1, 1, 1, 1]h-e." -->
+        <subsection xml:id="macgregor-1912-type-1111-he">
+            <title>Type [1, 1, 1, 1]h-e</title>
+            <p>
+                If the invariant three-chain contains only two of the
+                double points of the collineation, <m>B</m> and <m>C</m>, then it contains an invariant
+                linear chain containing <m>B</m> and <m>C</m>, so the projectivity on <m>BC</m> is hyperbolic (A).
+                The points <m>A</m> and <m>D</m> are then conjugate with respect to the invariant three-chain,
+                and the line <m>AD</m> joining them must be a line of the three-chain
+                (<xref ref="macgregor-1912-property-9" text="custom">IX</xref>), so that <m>AD</m> contains an invariant linear chain of the invariant three-chain
+                which does not contain the double points <m>A</m> and <m>D</m>. Therefore the
+                projectivity on <m>AD</m> is elliptic (A).
+            </p>
+            <p>
+                The invariant three-chain contains invariant planar chains on <m>BAD</m> and
+                on <m>CAD</m>, since each contains a point and line of the invariant three-chain.
+            </p>
+            <!-- Original: unnumbered theorem, page 5; the final "(B)" is set in roman -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation of Type [1, 1, 1, 1]
+                        leave invariant a three-chain containing <m>B</m> and <m>C</m>, but not containing <m>A</m> and <m>D</m>,
+                        is that the two-dimensional transformations in <m>ADB</m> and <m>ADC</m> be elliptic of
+                        Type [1, 1, 1] (B).
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                It is sufficient since two invariant planar chains determine an invariant
+                three-chain.
+            </p>
+            <!-- Original: unnumbered theorem, page 5 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Through any point <m>P</m> in space not in an invariant plane there is under a
+                        collineation of this type one, and only one, invariant three-chain containing
+                        <m>B</m> and <m>C</m>, and about <m>A</m> and <m>D</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Let <m>BP</m> meet <m>ADC</m> in a point <m>B'</m> and let <m>CB'</m> meet <m>AD</m> in <m>B''</m>. <m>C</m>, <m>B'</m>, <m>B''</m>
+                determine a unique planar chain about <m>A</m>, <m>D</m>, which is invariant. A similar
+                <!-- page 6 (PDF 8) -->
+                invariant planar chain is determined in <m>BAD</m>. These two planar chains
+                determine uniquely the invariant three-chain.
+            </p>
+        </subsection>
+
+        <!-- Original: run-in head "Type [1, 1, 1, 1]e." -->
+        <subsection xml:id="macgregor-1912-type-1111-e">
+            <title>Type [1, 1, 1, 1]e</title>
+            <p>
+                Here the invariant three-chain contains none of
+                the double points of the collineation. <m>A</m>, <m>D</m> and <m>B</m>, <m>C</m> are two pairs of points
+                conjugate with respect to the invariant three-chain and the projectivities
+                on <m>AD</m> and <m>BC</m> are elliptic. But this condition alone is not sufficient to
+                characterize the collineation. To do this it is necessary to consider the
+                projectivities on a pair of conjugates lines<!-- As printed: "conjugates lines" -->, such as <m>AB</m> and <m>CD</m>. Let <m>P</m>
+                be any point of the invariant three-chain not on an invariant plane. Pass
+                a plane through <m>P</m> and <m>CD</m> meeting <m>AB</m> in <m>X</m>, and a plane through <m>P</m> and
+                <m>AB</m> meeting <m>CD</m> in <m>Y</m>. These two planes, being conjugate with respect
+                to the three-chain, meet in a line of the three-chain, so <m>X</m> and <m>Y</m> are conjugate
+                with respect to the three-chain. Now if <m>P</m> is transformed into <m>P'</m> and <m>X</m>
+                into <m>X'</m>, then <m>Y</m> is transformed into <m>Y'</m>, the conjugate of <m>X'</m>.
+            </p>
+            <!-- Original: unnumbered theorem, page 6 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation of Type [1, 1, 1, 1]
+                        leave invariant a three-chain <m>\mathfrak{C}^3</m> about the points <m>A</m>, <m>D</m> and about the points
+                        <m>B</m>, <m>C</m> is that the projectivities on <m>AD</m> and <m>BC</m> be elliptic and the projectivities
+                        on <m>AB</m> and <m>CD</m> be conjugate with respect to <m>\mathfrak{C}^3</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                That this is a sufficient condition may be seen as follows. Let <m>P</m> be
+                any point not on an invariant plane. Draw the line through <m>P</m> meeting
+                <m>BC</m> and <m>AD</m>. These points of intersection will determine linear chains
+                about <m>B</m>, <m>C</m> and about <m>A</m>, <m>D</m> and the two linear chains and <m>P</m> determine a
+                three-chain. This three-chain <m>\mathfrak{C}^3</m> is invariant under the collineation, for
+                <m>P</m> is on a line joining a point <m>S</m> of <m>\mathfrak{C}^3</m> on <m>AD</m> to a point <m>T</m> of <m>\mathfrak{C}^3</m> on <m>BC</m> and also
+                on a line joining a point <m>X</m> of <m>AB</m> to the conjugate of <m>X</m> with respect to <m>\mathfrak{C}^3</m>
+                on <m>CD</m>. The collineation will put <m>S</m> and <m>T</m> into the points <m>S'</m> and <m>T'</m> of <m>\mathfrak{C}^3</m>,
+                and it will put <m>X</m> into <m>X'</m> and <m>Y</m> into <m>Y'</m>, the conjugate of <m>X'</m> with respect
+                to <m>\mathfrak{C}^3</m>. <m>X'Y'</m> and <m>S'T'</m> are lines of <m>\mathfrak{C}^3</m>, so their intersection is a point of
+                <m>\mathfrak{C}^3</m>, and therefore <m>\mathfrak{C}^3</m> is invariant.
+            </p>
+            <!-- Original: unnumbered theorem, page 6 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Through any point of space not on an invariant plane there is one and only
+                        one invariant three-chain of this type.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Let <m>O</m> be any point besides <m>P</m>, not on an invariant plane, and let <m>\pi_1</m>
+                be the projectivity leaving <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> invariant and putting <m>P</m> into <m>O</m>,
+                and let <m>\pi</m> be the original collineation. Now <m>\pi_1\pi\pi_1^{-1} = \pi</m>, since the two
+                projectivities have the same invariant points. But <m>\pi_1\pi\pi_1^{-1}</m> leaves the three-chain
+                through <m>O</m> invariant; therefore <m>\pi</m> leaves it invariant. That there is
+                only one such three-chain follows readily from the proof of the last theorem.
+            </p>
+            <p>
+                If a collineation of Type [1, 1, 1, 1] leaves a three-chain invariant which
+                contains the four invariant points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, the collineation may conveniently
+                be designated as <em>hyperbolic of Type [1, 1, 1, 1]</em>, or <em>Type [1, 1, 1, 1]h</em>;
+                if it contains only two of the invariant points, as <em>hyperbolic-elliptic of Type
+                <!-- page 7 (PDF 9) -->
+                [1, 1, 1, 1]</em>, or <em>Type [1, 1, 1, 1]h-e</em>; and if it contains no invariant points as
+                <em>elliptic of Type [1, 1, 1, 1]</em>, or <em>Type [1, 1, 1, 1]e</em>.<!-- Original: footnote * --><fn xml:id="macgregor-1912-fn-not-exclusive">It should perhaps be noted that these types are not mutually exclusive. They overlap
+                when one or more of the projectivities on invariant lines are involutoric.</fn>
+            </p>
+        </subsection>
+
+        <!-- Original: run-in head "Type [2, 1, 1]." -->
+        <subsection xml:id="macgregor-1912-type-211">
+            <title>Type [2, 1, 1]</title>
+            <p>
+                The invariant figure defining a collineation of Type
+                [2, 1, 1] consists of three noncollinear points <m>A</m>, <m>B</m>, <m>C</m>; four lines, the sides
+                of the triangle <m>ABC</m>, and a line <m>l</m>, through <m>A</m> and not in the plane <m>ABC</m>;
+                and three invariant planes determined by <m>l</m>, <m>AB</m>, and <m>AC</m>.
+            </p>
+            <p>
+                If the invariant three-chain is the three-chain of real points it must contain
+                either one or three of the invariant points of the collineation. The
+                characteristic equation has real coefficients and so at least one real root.
+                By the principle of duality it must contain either one or three of the invariant
+                planes through <m>A</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: run-in head "Type [2, 1, 1]h." -->
+        <subsection xml:id="macgregor-1912-type-211-h">
+            <title>Type [2, 1, 1]h</title>
+            <p>
+                If an invariant three-chain contains the three double
+                points of the collineation the projectivities on <m>AB</m>, <m>AC</m>, and <m>BC</m> are hyperbolic
+                and on <m>l</m> parabolic. Conversely, if the projectivities on <m>AB</m>, <m>AC</m>, and
+                <m>BC</m> are hyperbolic any three-chain containing <m>A</m>, <m>B</m>, <m>C</m>, and an invariant
+                linear chain on <m>l</m> is invariant, being determined by an invariant planar
+                chain on <m>ABC</m> and an invariant linear chain on <m>l</m>.
+            </p>
+            <!-- Original: unnumbered theorem, page 7 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Through any point <m>P</m>, not in an invariant plane, there passes one and only
+                        one three-chain invariant under a collineation of this type.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Pass a plane through <m>P</m> and <m>BC</m>. It cuts <m>l</m> in a point, thus determining
+                an invariant linear chain on <m>l</m>. Pass a plane through <m>P</m> and <m>l</m>. It cuts <m>BC</m>
+                in a point which determines an invariant linear chain on <m>BC</m>. These two
+                linear chains with <m>P</m> determine a three-chain <m>\mathfrak{C}^3</m> which is invariant. To
+                prove this draw a line through <m>P</m> and a point of the linear chain on <m>l</m>. It
+                will cut the plane <m>ABC</m> in a point of <m>\mathfrak{C}^3</m>, which with <m>A</m> and the linear chain
+                on <m>BC</m> determines an invariant planar chain on <m>ABC</m>. The invariant linear
+                chain on <m>l</m> and the invariant planar chain on <m>ABC</m> determine the invariant
+                three-chain.
+            </p>
+            <!-- Original: unnumbered theorem, page 7 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation leave invariant
+                        a three-chain containing <m>A</m>, <m>B</m>, <m>C</m> is that the two-dimensional projectivity in
+                        the plane <m>ABC</m> be hyperbolic of Type [1, 1, 1].
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                A collineation satisfying the conditions of this theorem may be designated
+                as hyperbolic of Type [2, 1, 1].
+            </p>
+            <!-- Original: unnumbered theorem, page 7 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a three-chain be invariant under
+                        a collineation of Type [2, 1, 1]h is that it contain <m>A</m>, <m>B</m>, <m>C</m> and an invariant
+                        linear chain on <m>l</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: run-in head "Type [2, 1, 1]e." -->
+        <subsection xml:id="macgregor-1912-type-211-e">
+            <title>Type [2, 1, 1]e</title>
+            <p>
+                The invariant three-chain contains only one of the
+                double points of the collineation, namely <m>A</m>, corresponding to the double
+                root of the characteristic equation.
+            </p>
+            <!-- page 8 (PDF 10) -->
+            <!-- Original: unnumbered theorem, page 8 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Any invariant three-chain containing <m>A</m>, but not <m>B</m> and <m>C</m>, contains an
+                        invariant planar chain on the plane <m>ABC</m> and an invariant linear chain on <m>l</m>,
+                        each containing <m>A</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Since <m>B</m> and <m>C</m> are conjugate with respect to the invariant three-chain <m>\mathfrak{C}^3</m>,
+                <m>BC</m> is a line of <m>\mathfrak{C}^3</m> and this line with <m>A</m> determines an invariant planar
+                chain of <m>\mathfrak{C}^3</m> in the plane <m>ABC</m>. So the projectivity in <m>ABC</m> is elliptic of
+                Type [1, 1, 1] (B). <m>\mathfrak{C}^3</m> also has an invariant linear chain on <m>l</m>, for the
+                plane <m>ABl</m> has at least a linear chain in common with any three-chain
+                (<xref ref="macgregor-1912-property-8" text="custom">VIII</xref>). Assume that it has a linear chain in common with <m>\mathfrak{C}^3</m>, not on <m>l</m>
+                or <m>AB</m> (the latter is clearly impossible), but on some other line <m>l'</m>. This line
+                is transformed into another line <m>l''</m> which will also have a linear chain in
+                common with <m>\mathfrak{C}^3</m> and <m>ABl</m>. Both <m>\mathfrak{C}^3</m> and the plane <m>ABl</m> are invariant under
+                the collineation and these two linear chains determine a planar chain on
+                <m>ABl</m> and therefore <m>\mathfrak{C}^3</m> contains an invariant planar chain on <m>ABl</m>, which is
+                impossible. Therefore <m>\mathfrak{C}^3</m> must contain a linear chain on <m>l</m>, and since the
+                projectivity on <m>l</m> is parabolic, this chain contains <m>A</m>. Therefore
+            </p>
+            <!-- Original: unnumbered theorem, page 8 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation of Type [2, 1, 1]
+                        leave invariant a three-chain containing only one of the double points is that
+                        the collineation in the plane <m>ABC</m> be elliptic of Type [1, 1, 1].
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                We will designate this collineation as <em>elliptic of Type [2, 1, 1]</em> or <em>Type
+                [2, 1, 1]e</em>.
+            </p>
+            <!-- Original: unnumbered theorem, page 8 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Through any point <m>P</m> in space, not in an invariant plane, passes one and
+                        only one invariant three-chain of this type.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The proof is similar to that for the corresponding theorem under
+                <xref ref="macgregor-1912-type-211-h" text="custom">Type [2, 1, 1]h</xref>.
+            </p>
+            <!-- Original: unnumbered theorem, page 8 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a three-chain be invariant under
+                        a collineation of Type [2, 1, 1]e is that it contain a planar chain containing
+                        <m>A</m> and about <m>B</m> and <m>C</m>, and an invariant linear chain on <m>l</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: run-in head "Type [2, 2]." -->
+        <subsection xml:id="macgregor-1912-type-22">
+            <title>Type [2, 2]</title>
+            <p>
+                The invariant figure of this collineation consists of two
+                points, <m>A</m>, <m>B</m>, two planes, <m>ABl</m> and <m>ABm</m>, and three non-coplanar lines, <m>AB</m>,
+                <m>l</m>, <m>m</m>, of which <m>l</m> contains <m>A</m> and <m>m</m> contains <m>B</m>. The two-dimensional transformations
+                in <m>ABl</m> and <m>ABm</m> are both of the second type (B). The one-dimensional
+                transformations are parabolic on <m>l</m> and <m>m</m> and of the first type
+                on <m>AB</m> (A). The characteristic equation has two double roots, so that we
+                have two cases to consider. Either the invariant three-chain contains the
+                two double points, <m>A</m> and <m>B</m>, or else <m>A</m> and <m>B</m> are conjugate with respect
+                to the invariant three-chain.
+            </p>
+        </subsection>
+
+        <!-- Original: run-in head "Type [2, 2]h." -->
+        <subsection xml:id="macgregor-1912-type-22-h">
+            <title>Type [2, 2]h</title>
+            <p>
+                If the invariant three-chain contains <m>A</m> and <m>B</m>, it contains
+                two invariant planar chains.
+            </p>
+            <!-- Original: unnumbered theorem, page 8 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation of Type [2, 2]
+                        leave a three-chain through <m>A</m> and <m>B</m> invariant is that the projectivity on <m>AB</m>
+                        be hyperbolic.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 9 (PDF 11) -->
+            <p>
+                A collineation satisfying this condition we will call <em>hyperbolic of Type
+                [2, 2]</em> or <em>Type [2, 2]h</em>.
+            </p>
+            <!-- Original: unnumbered theorem, page 9 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a three-chain be invariant under
+                        a collineation of Type [2, 2]h is that it contain an invariant linear chain on <m>l</m>
+                        and <m>m</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                If a three-chain contains these two linear chains it has an invariant
+                planar chain on both <m>ABl</m> and <m>ABm</m>. These two invariant planar chains
+                intersect in an invariant linear chain on <m>AB</m> and determine an invariant
+                three-chain. That it is a necessary condition follows from the fact that an
+                invariant three-chain containing <m>A</m> and <m>B</m> must contain two invariant planar
+                chains.
+            </p>
+            <!-- Original: unnumbered theorem, page 9 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Through any point <m>P</m> in space, not in one of the invariant planes, there
+                        passes one and only one of these invariant three-chains.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Let <m>P'</m> be the point into which <m>P</m> is transformed. Then <m>PP'A</m> cuts <m>m</m>
+                in a point of the three-chain determining the invariant linear chain on <m>m</m>,
+                and <m>PP'B</m> cuts <m>l</m> in a point determining the invariant chain on <m>l</m>. If we
+                pass a plane through <m>PP'</m> and a point of the chain on <m>l</m>, it will cut <m>AB</m> in a
+                point of the three-chain and so determine the linear chain on <m>AB</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: run-in head "Type [2, 2]e." -->
+        <subsection xml:id="macgregor-1912-type-22-e">
+            <title>Type [2, 2]e</title>
+            <p>
+                If the invariant three-chain does not contain <m>A</m> and <m>B</m>,
+                it contains no invariant planar chain and no invariant linear chains on <m>l</m>
+                and <m>m</m>.
+            </p>
+            <!-- Original: unnumbered theorem, page 9 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation of Type [2, 2]
+                        leave invariant a three-chain <m>\mathfrak{C}^3</m> not containing the double points, <m>A</m> and <m>B</m>,
+                        is that the projectivity on <m>AB</m> be elliptic and the projectivities on the two double
+                        lines <m>l</m> and <m>m</m> be conjugate with respect to <m>\mathfrak{C}^3</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                A collineation satisfying the above conditions we will call <em>elliptic of Type
+                [2, 2]</em> or <em>Type [2, 2]e</em>.
+            </p>
+            <!-- Original: unnumbered theorem, page 9 -->
+            <theorem>
+                <statement>
+                    <p>
+                        There is one and only one invariant three-chain through every point not on
+                        a double plane.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                These theorems may be proved as the similar theorems concerning the
+                elliptic collineations of <xref ref="macgregor-1912-type-1111-e" text="custom">Type [1, 1, 1, 1]</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: run-in head "Type [3, 1]." -->
+        <subsection xml:id="macgregor-1912-type-31">
+            <title>Type [3, 1]</title>
+            <p>
+                In this collineation we have two invariant points <m>A</m> and
+                <m>B</m>, two invariant lines <m>AB</m> and <m>l</m>, passing through <m>A</m>, and two invariant
+                planes, <m>\beta</m> determined by <m>AB</m> and <m>l</m> and <m>\alpha</m> containing <m>l</m>. The two-dimensional
+                projectivity in the plane <m>\beta</m> is of the second type and that in <m>\alpha</m> of the third
+                type. Three of the roots of the characteristic equation coincide so that all
+                the roots are real. Any invariant three-chain therefore contains <m>A</m> and <m>B</m>,
+                and by the principal<!-- As printed: "principal" for "principle" --> of duality a planar chain on <m>\alpha</m>, and one on <m>\beta</m>.
+            </p>
+            <!-- Original: unnumbered theorem, page 9 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that there be an invariant three-chain
+                        under a collineation of Type [3, 1] is that the projectivity on <m>AB</m> be hyperbolic.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: unnumbered theorem, page 9 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Through any point <m>P</m>, not in <m>\alpha</m> or <m>\beta</m>, there is under this collineation one and
+                        only one invariant three-chain.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- page 10 (PDF 12) -->
+        <!-- Original: run-in head "Type [4]." -->
+        <subsection xml:id="macgregor-1912-type-4">
+            <title>Type [4]</title>
+            <p>
+                The collineation of this type has as its invariant figure
+                a single invariant point <m>A</m> in a single invariant plane <m>\alpha</m>, and a single invariant
+                line <m>l</m> in the invariant plane and through the invariant point. The two-dimensional
+                transformation in the invariant plane is of the third type, and
+                the one-dimensional transformation along the invariant line is parabolic.
+                Any invariant three-chain contains <m>A</m>, since the roots of the characteristic
+                equation all coincide, and, by the principle of duality, an invariant planar
+                chain on <m>\alpha</m>.
+            </p>
+            <!-- Original: unnumbered theorem, page 10 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Every collineation of Type [4] leaves invariant every three-chain containing
+                        an invariant planar chain on <m>\alpha</m>, and a pair of homologous points not in <m>\alpha</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Let <m>P</m> and <m>P'</m> be a pair of homologous points not on <m>\alpha</m>; <m>PP'</m> cuts <m>\alpha</m> in a
+                point <m>Q</m> not on <m>l</m>. Let <m>Q</m> be transformed into <m>Q'</m>. <m>QQ'</m> cuts <m>l</m> in a point <m>S</m>,
+                and <m>S</m> is transformed into <m>S'</m>. Let <m>\mathfrak{C}^3</m> be the three-chain defined by the
+                planar chain <m>\lvert QQ'S'A\rvert</m> and <m>PP'</m>. <m>\mathfrak{C}^3</m> is invariant. For <m>\lvert QQ'S'A\rvert</m> is
+                invariant (B). Now <m>PP' = PQ</m> is transformed into <m>P'Q'</m>. The linear
+                chain of planes on <m>l</m> in <m>\mathfrak{C}^3</m> is invariant, since it contains <m>\alpha</m> and a pair of
+                homologous planes. Hence the plane <m>lP'</m> is transformed into <m>lP''</m>, a plane
+                of <m>\mathfrak{C}^3</m>. The intersection of <m>P''</m><!-- As printed: "P''" where the plane lP'' seems meant --> and <m>P'Q'</m> is the point <m>P''</m> into which <m>P'</m> is
+                transformed and is a point of <m>\mathfrak{C}^3</m>. Therefore <m>\mathfrak{C}^3</m> is invariant and it is the
+                only invariant three-chain through <m>P</m>, since every such three-chain must
+                contain <m>P'</m>, <m>Q</m>, <m>Q'</m> and therefore the planar chain on <m>\alpha</m>. This is sufficient
+                to determine the three-chain.
+            </p>
+        </subsection>
+
+        <!-- Original: unnumbered heading "Perspective Collineations in Space." -->
+        <subsection xml:id="macgregor-1912-subsection-perspective">
+            <title>Perspective Collineations in Space</title>
+
+            <introduction>
+                <p>
+                    A perspective collineation is determined by a plane of invariant points <m>\alpha</m>,
+                    a center <m>A</m> which is invariant, and a pair of homologous points. There are
+                    two types of perspective collineations, one called <q>the homology in space,</q>
+                    where <m>A</m> is not in <m>\alpha</m>, and the other called <q>the elation in space,</q> where <m>A</m> is
+                    in <m>\alpha</m>.
+                </p>
+            </introduction>
+
+            <!-- Original: run-in head "Type [(1, 1, 1) 1]." -->
+            <subsubsection xml:id="macgregor-1912-type-111-1">
+                <title>Type [(1, 1, 1) 1]</title><!-- As printed: no comma after "(1, 1, 1)"; the reference on page 11 has "[(1, 1, 1), 1]" -->
+                <p>
+                    In the case of the homology the one-dimensional
+                    transformations on the invariant lines through <m>A</m> and in the invariant
+                    pencils of rays and planes whose vertices and axes are in <m>\alpha</m> are all of the
+                    first type, leaving two elements invariant.
+                </p>
+                <!-- Original: unnumbered theorem, page 10 -->
+                <theorem>
+                    <statement>
+                        <p>
+                            Every invariant three-chain must contain <m>A</m> and a planar chain on <m>\alpha</m>.
+                        </p>
+                    </statement>
+                </theorem>
+                <p>
+                    Let <m>\mathfrak{C}^3</m> be any invariant three-chain. Let <m>RR'</m>, <m>PP'</m>, <m>QQ'</m> be any three
+                    pairs of homologous points of <m>\mathfrak{C}^3</m> which are not all coplanar. Every pair of
+                    homologous points is collinear with <m>A</m>; therefore <m>A</m> is a point of <m>\mathfrak{C}^3</m>
+                    (<xref ref="macgregor-1912-property-3" text="custom">III</xref>).
+                    The dual argument proves that <m>\mathfrak{C}^3</m> contains a planar chain on <m>\alpha</m>.
+                </p>
+                <!-- Original: unnumbered theorem, page 10 -->
+                <theorem>
+                    <statement>
+                        <p>
+                            A homology leaves invariant a three-chain if and only if the projectivity on a
+                            line through the center is hyperbolic.
+                        </p>
+                    </statement>
+                </theorem>
+                <p>
+                    Let <m>\mathfrak{C}^2</m> be any planar chain on <m>\alpha</m> and <m>B</m> be a point of <m>\mathfrak{C}^2</m>. Let <m>P</m> be any
+                    <!-- page 11 (PDF 13) -->
+                    point of the line <m>BA</m>, except <m>B</m> and <m>A</m>, and let the three-chain defined by <m>\mathfrak{C}^2</m>,
+                    <m>A</m> and <m>P</m> be denoted by <m>\mathfrak{C}^3</m>. Then <m>\mathfrak{C}^3</m> is invariant, if and only if the projectivity
+                    on <m>AP</m> is hyperbolic. For then <m>\lvert APB\rvert</m> would be invariant and <m>P'</m>,
+                    the point into which <m>P</m> is transformed, would be in <m>\mathfrak{C}^3</m>. Since <m>\mathfrak{C}^3</m> is determined
+                    by <m>\mathfrak{C}^2</m>, <m>A</m> and <m>P</m>, this proves also that <m>\mathfrak{C}^3</m> is invariant.
+                </p>
+            </subsubsection>
+
+            <!-- Original: run-in head "Type [(2, 1, 1)]." -->
+            <subsubsection xml:id="macgregor-1912-type-211-elation">
+                <title>Type [(2, 1, 1)]</title>
+                <p>
+                    In the case of the elations the one-dimensional transformations
+                    along all invariant lines through <m>A</m> and in all the invariant pencils
+                    of lines and planes whose vertices and axes are in <m>\alpha</m> are parabolic.
+                </p>
+                <p>
+                    By methods similar to those used under
+                    <xref ref="macgregor-1912-type-111-1" text="custom">Type [(1, 1, 1), 1]</xref> it is easily
+                    proved that
+                </p>
+                <!-- Original: unnumbered theorem, page 11 -->
+                <theorem>
+                    <statement>
+                        <p>
+                            The necessary and sufficient condition that a three-chain be invariant under
+                            a space elation is that it contain <m>A</m>, a planar chain on <m>\alpha</m>, and an invariant
+                            linear chain on a line through <m>A</m> not in <m>\alpha</m>. Every collineation of this type
+                            without restriction leaves a three-chain invariant.
+                        </p>
+                    </statement>
+                </theorem>
+                <p>
+                    The results for the remaining types can readily be obtained by the
+                    methods used hitherto. It seems desirable, therefore, to omit all proofs
+                    in the sequel.
+                </p>
+            </subsubsection>
+        </subsection>
+
+        <!-- The remaining types are not perspective collineations; they are subsections of § 2, not of "Perspective Collineations in Space" (the print has no heading to mark the end of that part). -->
+        <!-- Original: run-in head "Type [(1, 1), 1, 1]." -->
+        <subsection xml:id="macgregor-1912-type-11-1-1">
+            <title>Type [(1, 1), 1, 1]</title>
+            <p>
+                The invariant figure of this type consists of all
+                the points on a line <m>AD</m>, and two points, <m>B</m> and <m>C</m>, such that <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>,
+                are not coplanar. The two-dimensional projectivities in the planes <m>BAD</m>
+                and <m>CAD</m> are homologies, while those in the other invariant planes are of
+                the first type.
+            </p>
+        </subsection>
+
+        <!-- Original: run-in head "Types [(1, 1), 1, 1]h and [(1, 1), 1, 1]e." -->
+        <subsection xml:id="macgregor-1912-type-11-1-1-h-e">
+            <title>Types [(1, 1), 1, 1]h and [(1, 1), 1, 1]e</title>
+            <!-- Original: unnumbered theorem, page 11, run in after the head -->
+            <theorem>
+                <statement>
+                    <p>
+                        If an invariant three-chain <m>\mathfrak{C}^3</m>
+                        contains <m>B</m> and <m>C</m>, the two-dimensional projectivity in any plane through <m>BC</m>
+                        and a point of <m>\mathfrak{C}^3</m> not on <m>BC</m> must be hyperbolic of Type [1, 1, 1]; if <m>\mathfrak{C}^3</m> does
+                        not contain <m>B</m> and <m>C</m>, the two-dimensional projectivity in <m>BPC</m> must be elliptic
+                        of Type [1, 1, 1].
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                If the invariant three-chain contains <m>B</m> and <m>C</m> the collineation may be
+                called <em>hyperbolic of Type [(1, 1), 1, 1]</em>; if it does not contain these points it
+                may be called <em>elliptic of Type [(1, 1), 1, 1]</em>.
+            </p>
+            <!-- Original: unnumbered theorem, page 11 -->
+            <theorem>
+                <statement>
+                    <p>
+                        Any three-chain containing a linear chain through <m>B</m> and <m>C</m>, or about <m>B</m>
+                        and <m>C</m>, and a linear chain on the line <m>AD</m> is invariant.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: run-in head "Type [2, (1, 1)]." -->
+        <subsection xml:id="macgregor-1912-type-2-11">
+            <title>Type [2, (1, 1)]</title>
+            <p>
+                The invariant figure of this collineation consists of
+                all the points on a line <m>BC</m> and a point <m>A</m>, not on <m>BC</m>, and a line <m>l</m> through
+                <m>A</m> not meeting <m>BC</m>. The two-dimensional transformation in the plane <m>ABC</m>
+                is a homology and that in any invariant planes containing <m>l</m> is of Type [2, 1].
+            </p>
+            <!-- Original: unnumbered theorem, page 11 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation of Type [2, (1, 1)]
+                        leave a three-chain invariant is that the collineation in the plane <m>ABC</m> be
+                        hyperbolic. The necessary and sufficient condition that a three-chain be
+                        invariant under this collineation is that it contain a planar chain on <m>ABC</m>,
+                        containing <m>A</m> and the line <m>BC</m>, and an invariant linear chain on <m>l</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- page 12 (PDF 14) -->
+        <!-- Original: run-in head "Type [(1, 1), (1, 1)]." -->
+        <subsection xml:id="macgregor-1912-type-11-11">
+            <title>Type [(1, 1), (1, 1)]</title>
+            <p>
+                This type is determined by an invariant figure
+                consisting of all the points on two nonintersecting lines, <m>l</m> and <m>m</m>, and of
+                all lines and planes thereby determined. The one-dimensional transformations
+                along the invariant lines are all of the first type, and the two-dimensional
+                transformations in all the invariant planes are homologies.
+                It can easily be proved that the projectivity on any invariant line which
+                is not pointwise invarient<!-- As printed: "invarient" -->, is projective with the projectivity on any other
+                such line. So if the projectivity on one such invariant line is hyperbolic
+                (elliptic) then the projectivity on every other such line is hyperbolic
+                (elliptic).
+            </p>
+            <!-- Original: unnumbered theorem, page 12 -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a collineation of Type [(1, 1), (1, 1]<!-- As printed: closing parenthesis missing -->
+                        leave invariant a three-chain containing an invariant point is that the projectivity
+                        on an invariant line, not <m>l</m> or <m>m</m>, be hyperbolic, and that it leave invariant
+                        a three-chain not containing an invariant point, is that the projectivity
+                        on an invariant line, not <m>l</m> or <m>m</m>, be elliptic.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Such a collineation we will call <em>hyperbolic of Type [(1, 1), (1, 1)]</em> if it
+                contains an invariant point, otherwise we will call it <em>elliptic of Type [(1, 1),
+                (1, 1)]</em>.
+            </p>
+            <!-- Original: unnumbered theorem, page 12; "(elliptic)" and "(about)" are set in roman -->
+            <theorem>
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that a three-chain be invariant under
+                        the hyperbolic (elliptic) collineation of Type [(1, 1), (1, 1)] is that it contain a
+                        linear chain through (about) the double points on each of two invariant lines,
+                        not <m>l</m> or <m>m</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: run-in head "Type [(2, 1), 1]." -->
+        <subsection xml:id="macgregor-1912-type-21-1">
+            <title>Type [(2, 1), 1]</title>
+            <p>
+                In this type all the points on a line <m>AC</m>, and a point <m>B</m>,
+                not on <m>AC</m>, are invariant, and all the lines through <m>A</m> and lying in a plane
+                <m>\pi</m>, containing <m>AC</m> but not <m>B</m>, are invariant. The two-dimensional transformation
+                in the plane <m>\alpha</m>, determined by <m>B</m> and <m>AC</m>, is a homology; that in <m>\pi</m>
+                is an elation, and that in every plane through <m>AB</m>, except <m>\alpha</m>, is of the second
+                type.
+            </p>
+            <!-- Original: unnumbered theorem, page 12 -->
+            <theorem>
+                <statement>
+                    <p>
+                        A collineation of this type leaves a three-chain invariant, provided only the
+                        homology on <m>\alpha</m> is hyperbolic and the necessary and sufficient condition on the
+                        three-chain that it remain invariant is that it contain <m>A</m>, <m>B</m>, and an invariant
+                        planar chain on <m>\pi</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: run-in head "Type [(2, 2)]." -->
+        <subsection xml:id="macgregor-1912-type-22-perspective">
+            <title>Type [(2, 2)]</title>
+            <p>
+                In this type all the points on a line <m>AC</m> and all the planes
+                of the pencil having this line as an axis are invariant. In each invariant
+                plane all the lines through some point of the axis will be invariant and no
+                two of these centers coincide. The two-dimensional projectivities in the
+                invariant planes are all elations.
+            </p>
+            <!-- Original: unnumbered theorem, page 12 -->
+            <theorem>
+                <statement>
+                    <p>
+                        This type, without any restriction, leaves a three-chain invariant and the
+                        necessary and sufficient condition that a three-chain remain invariant is that
+                        it contain an invariant linear chain on each of two non-coplanar invariant lines.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: run-in head "Type [(3, 1)]." -->
+        <subsection xml:id="macgregor-1912-type-31-perspective">
+            <title>Type [(3, 1)]</title>
+            <p>
+                In this type the invariant figure consists of all the points
+                <!-- page 13 (PDF 15) -->
+                on a line <m>AB</m>, all the planes on an axis <m>l</m> through <m>A</m>, and all the lines through
+                <m>A</m> in the plane <m>\beta</m>, determined by <m>AB</m> and <m>l</m>. The two-dimensional transformation
+                in the plane <m>\beta</m> is an elation and that in all the other invariant
+                planes is of the third type.
+            </p>
+            <!-- Original: unnumbered theorem, page 13 -->
+            <theorem>
+                <statement>
+                    <p>
+                        There is no restriction on the collineation in order that it leave a three-chain
+                        invariant. The necessary and sufficient condition that a three-chain be invariant
+                        is that it contain an invariant linear chain on <m>l</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <conclusion>
+            <p>
+                We have thus seen that the collineations in space that leave a three-chain
+                invariant may be classified into nineteen subtypes under the thirteen
+                general types. These nineteen subtypes are distributed as follows: three
+                of Type [1, 1, 1, 1]; two of each of the Types [2, 1, 1], [2, 2] [(1, 1), 1, 1],<!-- As printed: no comma after "[2, 2]" -->
+                and [(1, 1), (1, 1)]; and one of each of the other eight Types.
+            </p>
+            <!-- Original: small capitals "University of Kansas," on one line, "June, 1911." indented on the next -->
+            <p>
+                University of Kansas, June, 1911.
+            </p>
+        </conclusion>
+    </section>
 </chapter>
