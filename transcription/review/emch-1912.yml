@@ -1,0 +1,129 @@
+entry: emch-1912
+decisions:
+  - pdf_page: 59
+    where: "Title asterisk footnote, moved to 'It is well known'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The scan puts the asterisk on the title, as codex says. A footnote cannot go in a PreTeXt title, so the footnote was moved to the first words and an Original comment records the move. Nothing to change."
+  - pdf_page: 60
+    where: "§ 1, display (4), sign of the right-hand side"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '=' with no minus. Condition (2) calls for '= −', so this is a misprint, kept as printed. Added an As printed comment."
+  - pdf_page: 60
+    where: "Equation and section numbering (automatic, with chapter prefix)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The local numbers (1)–(26) and §§ 1–5 match the print in order. Whether a chapter prefix is added is book-wide publication configuration, outside this entry file."
+  - pdf_page: 62
+    where: "Triangle relation △MY₁Z ∾ △XY₁Y (every \\sim in the entry)"
+    reviewers: [codex, checks]
+    severity: minor
+    verdict: question
+    note: "At 150 dpi the sign looks like a tilde with recurved ends (∾, \\backsim-like), not a plain ~. I could not zoom (shell commands were denied in this session), and conventions.md names no similarity sign. Left as \\sim. A person must decide on the zoomed glyph whether the book writes it \\sim or another macro (e.g. \\backsim), and add the rule book-wide if needed."
+  - pdf_page: 62
+    where: "§ 2, display for x′, y′, denominator of y′ (c₁x₁)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'c₁x₁ − c₂y + d₁', a misprint for c₁x, kept as printed. Added an As printed comment."
+  - pdf_page: 62
+    where: "Coefficient lists 'α₁, α₂, b₁, −a₁, −a₂, −b₂' and 'c₁, c₂, d₂'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The transcription matches the page: same minus signs, and d₂ only. Neither is clearly a misprint (the minus signs may be deliberate; the list may simply omit d₁), so I added no As printed comment. A person must decide whether these count as misprints that need comments."
+  - pdf_page: 63
+    where: "Fig. 1 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The print sets Fig. 1 inside a paragraph, between the display and 'results.'. A PreTeXt figure cannot go inside a p, and conventions join the paragraph across the display. So the figure sits at the nearest block boundary, and an Original comment records where it was printed."
+  - pdf_page: 63
+    where: "Figure captions/numbering FIG. 1–5 versus shared automatic counter"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The print numbers the figures 1–5 on their own sequence. In PreTeXt the figures share the block counter with the unheaded italic statements encoded as theorem, so the built labels may not read Fig. 1–5. This is numbering configuration for the whole book, or a choice about how unheaded statements are encoded. A person must check the build and decide."
+  - pdf_page: 64
+    where: "§ 2, 'the transformation as represented by (14)'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '(14)', and the sense calls for (10). Kept as printed, with an As printed comment beside the xref."
+  - pdf_page: 65
+    where: "Fig. 2 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The print sets Fig. 2 mid-paragraph. It cannot go inside a PreTeXt p, so it follows the paragraph, and an Original comment records the printed page."
+  - pdf_page: 66
+    where: "§ 3, coefficient array, row 3, first entry 'δ = d₂ = −a₂'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints a δ with no subscript, a misprint for δ₁, kept as printed. Added an As printed comment."
+  - pdf_page: 66
+    where: "Display (18), numerator of t"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints a stray comma inside the numerator, 'a₂c₁ − a₁c₂,'. Kept, and added an As printed comment."
+  - pdf_page: 67
+    where: "Footnote, Darboux title"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page prints the title roman in quotation marks, with the comma inside. Conventions say quoted titles in references are articletitle, with the comma inside, so q/pubtitle became articletitle."
+  - pdf_page: 67
+    where: "Footnote, Study title opening quotation mark"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints an opening quotation mark with no mate. Kept as <lq/>, and added an As printed comment."
+  - pdf_page: 67
+    where: "The word 'Geometrie'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    note: "The footnote prints the German title 'Vorlesungen über ausgewählte Gegenstände der Geometrie'. 'Geometrie' is correct German, not OCR damage."
+  - pdf_page: 68
+    where: "§ 4, 'real asymptoteis determined'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'asymptoteis', run together. Kept, and added an As printed comment."
+  - pdf_page: 68
+    where: "'on a ray through P is concyclic'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints an upright roman P here (elsewhere it is italic). Kept as plain text, which reproduces the upright letter, and added an As printed comment."
+  - pdf_page: 70
+    where: "'and its inverse in the real asymptote m'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'in', and the sense calls for 'is'. Kept, and added an As printed comment."
+  - pdf_page: 72
+    where: "Fig. 5 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The print sets Fig. 5 mid-paragraph on PDF 72. It cannot go inside a PreTeXt p, so it follows the paragraph, and an Original comment gives the exact printed position."
+  - pdf_page: 73
+    where: "'as stated at the beginning' (unlinked)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page prints only words, with no number or § to link. Conventions call for xref only for printed § references, so the plain text is faithful."
+  - pdf_page: 73
+    where: "Closing line 'University of Illinois.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page prints it in small capitals. Per conventions, added an XML comment recording them."
+summary: "The transcription matched the scan throughout. The fixes are As printed comments for the misprints kept on pages 60–70, articletitle for Darboux's quoted title, and the small-capitals comment on the closing line. Three questions remain: the glyph for the similarity sign (\\sim or ∾), whether the coefficient lists on PDF 62 count as misprints, and the figure numbering in the book build."

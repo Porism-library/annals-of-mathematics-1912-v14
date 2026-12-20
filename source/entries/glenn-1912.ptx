@@ -1,7 +1,912 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="glenn-1912" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Theorems on Reducible Quantics</title>
-    <p>
-        Not yet transcribed (printed pages 27-41).
-    </p>
+    <author>O. E. Glenn</author>
+
+    <!-- page 27 (PDF 29) -->
+    <!-- Original: § 1 -->
+    <section xml:id="glenn-1912-section-introduction">
+        <title>Introduction</title>
+
+        <p>
+            The content of <xref ref="glenn-1912-section-generalization" text="custom">§ 2</xref> of the following series of theorems comprises a
+            generalization of the Gauss-Eisenstein<!-- Original: footnote * (page 27) --><fn xml:id="glenn-1912-fn-1">Gauss, <pubtitle>Disquisitiones Arithmeticæ</pubtitle>, § 42. Eisenstein: <articletitle>Ueber die Irreductibilität u. s. w.
+            der Lemniscatengleichung.</articletitle> <pubtitle>Journal für Mathem.</pubtitle>, Vol. 39, p. 160.
+            Königsberger, <articletitle>Ueber den Eisenstein'schen Satz von Irreductibilität algebraischer Gleichungen.</articletitle>
+            <pubtitle>Journal für Mathem.</pubtitle>, Vol. 115, p. 53. See also Netto, <pubtitle>Vorlesungen ueber Algebra</pubtitle>,
+            Vol. 1, p. 51.
+            Kronecker, <articletitle>Grundzüge einer arithmetischen Theorie der algebraischen Grössen.</articletitle> <pubtitle>Journal
+            für Mathem.</pubtitle>, Vol. 92 (1882).</fn> theorem on the arithmetical condition
+            for the irreducibility of a binary form in the absolute field, and some new
+            results growing out of the principle of this generalization. We can state
+            this theorem as follows:
+        </p>
+
+        <!-- Original: unnumbered italic statement, the Gauss-Eisenstein theorem, page 27.  A plain
+             paragraph (italic not kept), so that it takes no number from the block counter and the
+             printed Theorems 1-8 build with their own numbers. -->
+        <p xml:id="glenn-1912-theorem-gauss-eisenstein">
+            A necessary condition that the binary form with integral coefficients,
+            <md>
+                f(x_1, x_2) = c_0x_1^m + c_1x_1^{m-1}x_2 + \cdots + c_mx_2^m,
+            </md>
+            all of whose coefficients except <m>c_0</m> are divisible by a prime <m>q</m>, should be reducible
+            in the absolute field <m>R(1)</m> is that
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="glenn-1912-equation-1">
+                c_m \equiv 0 \ (\mathrm{mod}\ q^2).
+            </md>
+        </p>
+
+        <p>
+            The extension of this theorem to the case of <m>p</m>-ary forms given in <xref ref="glenn-1912-section-generalization" text="custom">§ 2</xref>
+            is more or less direct as to the method, but the results seem of interest in
+            themselves aside from later applications, for the criteria for reducibility
+            become sharper as <m>p</m> increases. This is simply due to the fact that the
+            number of necessary conditions corresponding to <xref ref="glenn-1912-equation-1"/> is, in the general case,
+            an increasing function of <m>p</m>.
+        </p>
+        <p>
+            In <xref ref="glenn-1912-section-resolution" text="custom">§ 3</xref> we give, with certain amplifications, a new analytical theory of
+            the linear factorability of a <m>p</m>-ary form. Perhaps the most unique feature
+            of this theory is its complete generality with reference to multiple factors,
+            and the cases where pairs of factors, though not multiple, are nevertheless
+            not term-wise distinct. None of the theories published heretofore are
+            general in this regard. This development leads to the important theorem
+            that if a linearly factorable <m>p</m>-ary form has its leading binary form linearly
+            reducible in a given field the <m>p</m>-ary form is reducible in the same field
+            [<xref ref="glenn-1912-theorem-4" text="custom">Th. 4</xref>, <xref ref="glenn-1912-theorem-5" text="custom">5</xref>].
+        </p>
+        <p>
+            In <xref ref="glenn-1912-section-further-conditions" text="custom">§ 4</xref> some of the results of the previous sections are combined.
+        </p>
+    </section>
+
+    <!-- page 28 (PDF 30) -->
+    <!-- Original: § 2 -->
+    <section xml:id="glenn-1912-section-generalization">
+        <title>Generalization of Eisenstein's theorem, etc.</title>
+
+        <p>
+            Let us represent the general <m>p</m>-ary form <m>f</m> with integral coefficients,
+            of order <m>N = m + n</m>, by means of the following notation:
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="glenn-1912-equation-2">
+                f_{pN} = \sum_{j_1, \ldots, j_p = 0}^{N} c_{j_1j_2\ldots j_p}x_1^{j_1}x_2^{j_2} \cdots x_p^{j_p} \quad (j_1 + j_2 + \cdots + j_p = N;\ m \geqq n),
+            </md>
+            no numerical factors being involved with the <m>c</m>'s. Assume that <m>f_{pN}</m> is
+            reducible in the absolute field, so that for some set of values <m>(m, n)</m> we will
+            have a relation of the form
+            <md>
+                <mrow>f_{pN} \amp = \biggl(\sum_{k_1, \ldots, k_p = 0}^{m} a_{k_1k_2\ldots k_p}x_1^{k_1}x_2^{k_2} \cdots x_p^{k_p}\biggr)\biggl(\sum_{l_1, \ldots, l_p = 0}^{n} b_{l_1l_2\ldots l_p}x_1^{l_1}x_2^{l_2} \cdots x_p^{l_p}\biggr)</mrow>
+                <mrow>\amp \qquad (k_1 + k_2 + \cdots + k_p = m;\ l_1 + l_2 + \cdots + l_p = n),</mrow>
+            </md>
+            where the <m>a</m>'s and <m>b</m>'s are all integers.<!-- Original: footnote * (page 28) --><fn xml:id="glenn-1912-fn-2">If a <m>p</m>-ary form with integral coefficients is reducible in the absolute field into two factors,
+            it is reducible into two factors having integral coefficients. Cf. Gauss: Loc cit., and the proof
+            of <xref ref="glenn-1912-theorem-1"/> below. The details of the proof of this lemma are omitted for brevity.</fn> Then
+            <!-- Original: (3) -->
+            <md number="yes" xml:id="glenn-1912-equation-3">
+                c_{j_1j_2\ldots j_p} = \sum_{\substack{\kappa = 0, \ldots, m\\ \lambda = 0, \ldots, n}} a_{\kappa_1\kappa_2\ldots\kappa_p}b_{\lambda_1\lambda_2\ldots\lambda_p},
+            </md>
+            where
+            <!-- Original: (4) -->
+            <md number="yes" xml:id="glenn-1912-equation-4">
+                \sum_r \kappa_r = m,\ \sum_r \lambda_r = n,\ \sum_r j_r = \sum_r \kappa_r + \sum_r \lambda_r,\ j_r = \kappa_r + \lambda_r \quad (r = 1, 2, \cdots, p).
+            </md>
+        </p>
+        <p>
+            It is necessary to call particular attention to certain features of this
+            notation, as the proofs of a number of theorems depend upon arithmetical
+            properties of the bilinear expressions <xref ref="glenn-1912-equation-3"/>. We note first that these
+            bilinear expressions can be written down immediately as soon as <m>m</m> and
+            <m>n</m> are known. For the subscripts of the <m>c</m>'s, i. e., the sets of numbers
+            <m>(j_1, j_2, \cdots, j_p)</m> are the partitions of <m>N</m> into <m>p</m> parts, repetitions being permitted,
+            each part having the range <m>0, 1, \cdots, m + n</m> inclusive. Having
+            thus written the complete set of <m>c</m>'s we obtain the value of any one, as
+            <m>c_{j_1j_2\ldots j_p}</m>, in terms of the <m>a</m>'s and <m>b</m>'s in the following manner: write all the
+            partitions of <m>j_r</m> <m>(r = 1, 2, \cdots, p)</m> into two parts <m>(\kappa_r, \lambda_r)</m>, <m>\kappa_r</m> having the range
+            <m>0, 1, \cdots, m</m> inclusive, and <m>\lambda_r</m> the range <m>0, 1, \cdots, n</m> inclusive. This gives
+            all the double sets <m>[(\kappa_1, \kappa_2, \cdots, \kappa_p), (\lambda_1, \lambda_2, \cdots, \lambda_p)]</m> which satisfy <xref ref="glenn-1912-equation-4"/>,
+            and hence all of the terms of the summation on the right hand side of <xref ref="glenn-1912-equation-3"/>.
+        </p>
+        <p>
+            Secondly, with reference to two sets of <m>p</m> numbers <m>(\kappa_1, \kappa_2, \cdots, \kappa_p)</m>,
+            <m>(\lambda_1, \lambda_2, \cdots, \lambda_p)</m>, we say that the sets occur in <em>normal order</em> if the set first
+            to show, when read from right to left, a number greater than the number
+            in the corresponding position in the other set occurs farthest to the right.
+        </p>
+        <p>
+            In all that follows we may (and do) assume that the terms of each bilinear
+            expression <xref ref="glenn-1912-equation-3"/> have been arranged so that the subscripts of the <m>b</m>'s are in
+            <!-- page 29 (PDF 31) -->
+            normal order.<!-- Original: footnote * (page 29) --><fn xml:id="glenn-1912-fn-3">The <m>b</m>'s would then be precisely in the order in which they would occur as the coefficients
+            of a <m>p</m>-ary <m>n</m>-ic arranged according to <m>x_1</m> as leading letter, <m>x_2</m> as the letter next in order, etc.</fn> Then, by virtue of <xref ref="glenn-1912-equation-4"/>, the subscripts of the <m>a</m>'s occur in
+            the exact reverse of the normal order. For convenience we also assume
+            that the <m>c</m>'s are arranged in a vertical column with subscripts arranged in
+            normal order, the upper end of the column corresponding to the left hand
+            end of a normal arrangement. There are <m>p</m> bilinear expressions which consist
+            of a single term. These are
+            <!-- Original: (5) -->
+            <md number="yes" xml:id="glenn-1912-equation-5">
+                c_{\zerorun{p-j}m+n\zerorun{j-1}} = a_{\zerorun{p-j}m\zerorun{j-1}}b_{\zerorun{p-j}n\zerorun{j-1}} \quad (j = p, p - 1, \cdots, 2, 1)
+            </md>
+            In the above normal arrangement of the <m>c</m>'s the first of the <m>c</m>'s <xref ref="glenn-1912-equation-5"/> <m>(j = p)</m>
+            is the first in the column and the last <m>(j = 1)</m> is the last in the column.
+        </p>
+        <p>
+            Consider now a prime number <m>q</m> which divides <m>c_{00\cdots0m+n}</m>. It will divide
+            a group of the <m>c</m>'s <xref ref="glenn-1912-equation-5"/> and fail to divide the rest. By a suitable re-adjustment
+            of the notation of <m>x_1, \cdots, x_p</m>, we can bring those not divisible by <m>q</m>
+            to the top of the column, that is, secure a normal arrangement of the <m>c</m>'s
+            such that
+            <!-- Original: (6) -->
+            <md number="yes" xml:id="glenn-1912-equation-6">
+                \begin{aligned}
+                \amp c_{\zerorun{p-j}m+n\zerorun{j-1}} \equiv 0 \ (\mathrm{mod}\ q) \quad (j = 1, 2, \cdots, \mu, \cdots, \mu + \nu)\\
+                \amp c_{\zerorun{p-j}m+n\zerorun{j-1}} \not\equiv 0 \ (\mathrm{mod}\ q) \quad (j = \mu + \nu + 1, \mu + \nu + 2, \cdots, p),
+                \end{aligned}
+            </md>
+            namely
+            <!-- Original: (7) -->
+            <md number="yes" xml:id="glenn-1912-equation-7">
+                \begin{aligned}
+                \amp c_{m+n00\ldots0} = a_{m00\ldots0}b_{n00\ldots0},\\
+                \amp c_{m+n-110\ldots0} = a_{m-110\ldots0}b_{n00\ldots0} + a_{m00\ldots0}b_{n-110\ldots0},\\
+                \amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\\
+                \amp c_{\zerorun{p-\mu-\nu-1}m+n\zerorun{\mu+\nu}} = a_{\zerorun{p-\mu-\nu-1}m\zerorun{\mu+\nu}}b_{\zerorun{p-\mu-\nu-1}n\zerorun{\mu+\nu}},\\
+                \amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\\
+                \amp c_{j_1j_2\ldots j_p} = \cdots\\
+                \amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\\
+                \amp c_{\zerorun{p-i-1}1m+n-1\zerorun{i-1}} = a_{\zerorun{p-i}m\zerorun{i-1}}b_{\zerorun{p-i-1}1n-1\zerorun{i-1}} + a_{\zerorun{p-i-1}1m-1\zerorun{i-1}}b_{\zerorun{p-i}n\zerorun{i-1}},\\
+                \amp c_{\zerorun{p-i}m+n\zerorun{i-1}} = a_{\zerorun{p-i}m\zerorun{i-1}}b_{\zerorun{p-i}n\zerorun{i-1}},\\
+                \amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\\
+                \amp c_{\zerorun{p-\mu}m+n\zerorun{\mu-1}} = a_{\zerorun{p-\mu}m\zerorun{\mu-1}}b_{\zerorun{p-\mu}n\zerorun{\mu-1}},\\
+                \amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\\
+                \amp c_{00\ldots0m+n} = a_{00\ldots0m}b_{00\ldots0n}.
+                \end{aligned}
+            </md>
+        </p>
+
+        <!-- page 30 (PDF 32) -->
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="glenn-1912-theorem-1">
+            <statement>
+                <p>
+                    A set of necessary conditions that a form <m>f</m>, all of whose coefficients
+                    within the interval
+                    <md>
+                        I = \{c_{\zerorun{p-\mu}m+n\zerorun{\mu-1}}, \cdots, {}^*c_{\zerorun{p-\mu-\nu-1}m+n\zerorun{\mu+\nu}}\}
+                    </md><!-- Original: footnote * (page 30); its mark follows the closing brace of the display --><fn xml:id="glenn-1912-fn-4">By this notation we indicate that the starred number is not included in the interval. It
+                    only shows the upper limit of the interval.</fn>
+                    are divisible by a prime <m>q</m> should be reducible in the absolute field is given by
+                    <md>
+                        c_{\zerorun{p-i}m+n\zerorun{i-1}} \equiv 0 \ (\mathrm{mod}\ q^2) \quad (i = \mu, \mu + 1, \cdots, \mu + \nu).
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In proof assume [1] that, for a particular <m>i</m> of the set <m>\mu, \cdots, \mu + \nu</m>
+            <md>
+                c_{\zerorun{p-i}m+n\zerorun{i-1}} \not\equiv 0 \ (\mathrm{mod}\ q^2).
+            </md>
+            Then one of the numbers
+            <md>
+                a_{\zerorun{p-i}m\zerorun{i-1}}, \quad b_{\zerorun{p-i}n\zerorun{i-1}},
+            </md>
+            say [2] the latter, is incongruent to zero modulo <m>q</m>. There is one and only
+            one bilinear expression <m>(c_{j_1j_2\ldots j_p})</m> which contains the term
+            <md>
+                a_{\zerorun{p-\mu-\nu-1}m\zerorun{\mu+\nu}}b_{\zerorun{p-i}n\zerorun{i-1}} (= t).
+            </md>
+            Since the <m>c</m>'s and <m>b</m>'s are arranged in normal order <m>t</m> is the last term in <m>c_{j_1\ldots j_p}</m>.
+            By assumption [2] the
+            <md>
+                c_{\zerorun{p-i-1}1m+n-1\zerorun{i-1}}
+            </md>
+            in <xref ref="glenn-1912-equation-7"/> gives at once from the hypothesis of he theorem<!-- As printed: "he theorem" for "the theorem" -->
+            <md>
+                a_{\zerorun{p-i-1}1m-1\zerorun{i-1}} \equiv \ (\mathrm{mod}\ q).
+            </md><!-- As printed: nothing between the congruence sign and "(mod q)"; 0 is meant -->
+            By examining in turn the consecutive <m>c</m>'s from
+            <md>
+                c_{\zerorun{p-i}m+n\zerorun{i-1}}
+            </md>
+            upward to <m>c_{j_1j_2\ldots j_p}</m> we prove in the same manner that all the <m>a</m>'s occurring in
+            <m>t</m>, except
+            <md>
+                a_{\zerorun{p-\mu-\nu-1}m\zerorun{\mu+\nu}},
+            </md>
+            are divisible by <m>q</m>. Hence, since the <m>c_{j_1j_2\ldots j_p}</m> is in <m>I</m>, we have
+            <md>
+                a_{\zerorun{p-\mu-\nu-1}m\zerorun{\mu+\nu}} \equiv 0 \ (\mathrm{mod}\ q),
+            </md>
+            <!-- page 31 (PDF 33) -->
+            contrary to the hypothesis of the theorem. Hence
+            <md>
+                c_{\zerorun{p-i}m+n\zerorun{i-1}} \equiv 0 \ (\mathrm{mod}\ q^2)
+            </md>
+            or else the form <m>f</m> is irreducible.
+        </p>
+
+        <!-- Original: Corollary 1 (statement set in roman type).  A titled paragraphs, as for the
+             volume's other numbered corollaries, so that the printed theorem numbers survive. -->
+        <paragraphs xml:id="glenn-1912-corollary-1">
+            <title>Corollary 1</title>
+            <p>
+                If <m>p = 2</m> all of the coefficients of the form after the first
+                are included in <m>I</m>, and we have Eisenstein's theorem (<xref ref="glenn-1912-section-introduction" text="custom">§ 1</xref>).
+            </p>
+        </paragraphs>
+
+        <!-- Original: Corollary 2 (statement set in roman type); a titled paragraphs, as Corollary 1 -->
+        <paragraphs xml:id="glenn-1912-corollary-2">
+            <title>Corollary 2</title>
+            <p>
+                If
+                <md>
+                    c_{\zerorun{p-i}m+n\zerorun{i-1}} \not\equiv 0 \ (\mathrm{mod}\ q^3),
+                </md>
+                then
+                <md>
+                    a_{\zerorun{p-i}m\zerorun{i-1}} = q\alpha^0_{\zerorun{p-i}m\zerorun{i-1}}, \quad b_{\zerorun{p-i}n\zerorun{i-1}} = q\beta^0_{\zerorun{p-i}n\zerorun{i-1}}.
+                </md><!-- Original: footnote * (page 31); its mark follows the period of the display --><fn xml:id="glenn-1912-fn-5">By a zero superscript we indicate that a number is prime to <m>q</m>.</fn>
+            </p>
+        </paragraphs>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="glenn-1912-theorem-2">
+            <statement>
+                <p>
+                    If the <m>\tau</m><!-- Original: footnote † (page 31) --><fn xml:id="glenn-1912-fn-6">We shall refer to an interval containing <m>\tau</m> elements as being of extent <m>\tau</m>.</fn> consecutive coefficients forming the sub-interval of <m>I</m>
+                    <md>
+                        i_1 = [c_{\zerorun{p-\mu}m+n\zerorun{\mu-1}} = q^2\gamma^0_{\zerorun{p-\mu}m+n\zerorun{\mu-1}}, c_{\zerorun{p-\mu-1}1m+n-1\zerorun{\mu-1}}, \cdots]
+                    </md>
+                    are divisible by <m>q^2</m> and the remaining coefficients within the interval <m>I</m> are divisible
+                    by <m>q</m> to the first power; and if the order <m>N = m + n</m> of <m>f</m> satisfies the condition
+                    <!-- Original: (8) -->
+                    <md number="yes" xml:id="glenn-1912-equation-8">
+                        \binom{\frac{1}{2}N + p - \mu - 1}{p - \mu} + \binom{\frac{1}{2}N + p - \mu - 2}{p - \mu - 1} + \cdots + \binom{\frac{1}{2}N + p - \mu - \nu - 1}{p - \mu - \nu} \geqq \tau,
+                    </md>
+                    then the order <m>n</m> of a possible factor of <m>f</m> must satisfy the condition
+                    <!-- Original: (9) -->
+                    <md number="yes" xml:id="glenn-1912-equation-9">
+                        \binom{n + p - \mu - 1}{p - \mu} + \binom{n + p - \mu - 2}{p - \mu - 1} + \cdots + \binom{n + p - \mu - \nu - 1}{p - \mu - \nu} \geqq \tau.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Since
+            <md>
+                a_{\zerorun{p-\mu}m\zerorun{\mu-1}} \quad \text{and} \quad b_{\zerorun{p-\mu}n\zerorun{\mu-1}}
+            </md>
+            are, by <xref ref="glenn-1912-corollary-2" text="custom">Corollary 2</xref>, both divisible by <m>q</m> we can assume (that which will
+            always be true for <m>\sigma = 1</m> at least) that the like is true for all of the <m>\sigma</m> consecutive
+            <m>a</m> numbers forming the interval
+            <md>
+                J = \{a_{\zerorun{p-\mu}m\zerorun{\mu-1}} = q\alpha^0_{\zerorun{p-\mu}m\zerorun{\mu-1}}, a_{\zerorun{p-\mu-1}1m-1\zerorun{\mu-1}}, \cdots\} \qquad (\sigma \lt \tau),
+            </md>
+            and of all of the <m>\sigma</m> consecutive <m>b</m> numbers forming the interval
+            <md>
+                K = \{b_{\zerorun{p-\mu}n\zerorun{\mu-1}} = q\beta^0_{\zerorun{p-\mu}n\zerorun{\mu-1}}, b_{\zerorun{p-\mu-1}1n-1\zerorun{\mu-1}}, \cdots\}.
+            </md>
+            <!-- page 32 (PDF 34) -->
+            Then the <m>\sigma</m> consecutive <m>c</m> numbers forming the sub-interval of <m>I</m>
+            <md>
+                i_2 = \{c_{\zerorun{p-\mu}m+n\zerorun{\mu-1}}, c_{\zerorun{p-\mu-1}1m+n-1\zerorun{\mu-1}}, \cdots\}
+            </md>
+            have all their terms individually divisible by <m>q^2</m>, while the <m>\sigma + 1</m>th <m>c</m>, say
+            for brevity <m>c_{(\sigma+1)}</m>, has the <m>\sigma + 1</m>th <m>a</m>, say <m>a_{(\sigma+1)}</m>, for a factor of its last term
+            and the <m>\sigma + 1</m>th <m>b</m>, say <m>b_{(\sigma+1)}</m>, as a factor of its first term. Moreover since
+            the <m>b</m>'s are in normal order and the <m>a</m>'s in the reverse order, these end terms
+            are divisible each by <m>q</m> only, whereas the intermediate terms are all divisible
+            by <m>q^2</m>. Thus we have after depressing the modulus by the factor <m>q</m>
+            <md>
+                a_{(\sigma+1)}\beta^0 + \alpha^0b_{(\sigma+1)} \equiv 0 \ (\mathrm{mod}\ q).
+            </md>
+            Now there is a number <m>c</m> <em>within</em> the interval <m>I</m> which contains the term
+            <m>a_{(\sigma+1)}b_{(\sigma+1)}</m>. Obviously also every other term of this <m>c</m> is divisible by <m>q</m>,
+            so that we have
+            <md>
+                a_{(\sigma+1)}b_{(\sigma+1)} \equiv 0 \ (\mathrm{mod}\ q).
+            </md>
+            Hence
+            <md>
+                a_{(\sigma+1)} \equiv b_{(\sigma+1)} \equiv 0 \ (\mathrm{mod}\ q).
+            </md>
+            By repeating this argument we can increase the extent of the intervals <m>J</m>,
+            <m>K</m>, <m>i_2</m> until the extent of each is <m>\tau</m>, provided <m>b_{(\tau)}</m> falls within the interval formed
+            by consecutive <m>b</m>'s
+            <md>
+                L = \{b_{\zerorun{p-\mu}n\zerorun{\mu-1}}, \cdots, {}^*b_{\zerorun{p-\mu-\nu-1}n\zerorun{\mu+\nu}}\}.
+            </md>
+            If <m>b_{(\tau)}</m> does not we will, on the other hand, be led to the contradiction of
+            hypothesis <xref ref="glenn-1912-equation-6"/>
+            <md>
+                b_{\zerorun{p-\mu-\nu-1}n\zerorun{\mu+\nu}} \equiv 0 \ (\mathrm{mod}\ q).
+            </md>
+            Hence it is necessary that <m>b_{(\tau)}</m> be contained in <m>L</m>. But the extent of <m>L</m>
+            equals the left hand member of <xref ref="glenn-1912-equation-9"/>, and therefore the order <m>n</m> of a possible
+            factor of <m>f</m> must satisfy <xref ref="glenn-1912-equation-9"/>.
+        </p>
+        <p>
+            The maximum value of <m>n</m> is <m>\frac{1}{2}N</m>. Hence if <xref ref="glenn-1912-equation-8"/> is assumed, factors of <m>f</m>
+            are possible having orders ranging from the minimum <m>n</m> satisfying <xref ref="glenn-1912-equation-9"/>
+            up to <m>\frac{1}{2}N</m>. This completes the proof.
+        </p>
+
+        <!-- Original: Corollary 3 (statement set in italic, not kept); a titled paragraphs, as Corollary 1 -->
+        <paragraphs xml:id="glenn-1912-corollary-3">
+            <title>Corollary 3</title>
+            <p>
+                If <m>N</m> is odd and
+                <md>
+                    \tau \gt \binom{\frac{1}{2}(N - 1) + p - \mu - 1}{p - \mu} + \cdots + \binom{\frac{1}{2}(N - 1) + p - \mu - \nu - 1}{p - \mu - \nu},
+                </md>
+                then the form <m>f</m> is irreducible. If <m>N</m> is even and
+                <md>
+                    \tau \geqq \binom{\frac{1}{2}N + p - \mu - 1}{p - \mu} + \cdots + \binom{\frac{1}{2}N + p - \mu - \nu - 1}{p - \mu - \nu},
+                </md>
+                <!-- page 33 (PDF 35) -->
+                then <m>f</m> is irreducible unless it presents the one possible exceptional case of a form
+                of even order <m>N</m> equal to the product of two forms of the same order <m>\frac{1}{2}N</m>.
+            </p>
+        </paragraphs>
+
+        <p>
+            In a particular case, say <m>N = 4</m>, <m>p = 4</m>, this corollary specifies an
+            extensive class of irreducible forms, as in the following table:
+        </p>
+        <!-- Original: unnumbered, untitled table, page 33 -->
+        <tabular halign="center">
+            <row>
+                <cell><m>\mu</m></cell>
+                <cell><m>\nu</m></cell>
+                <cell><line>Value <m>\tau</m>; <m>f</m> irreducible unless <m>=</m> product</line><line>of two quaternary quadratics</line></cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell>0</cell>
+                <cell><m>\tau \geqq 2</m></cell>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>0</cell>
+                <cell><m>\tau \geqq 3</m></cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>0</cell>
+                <cell><m>\tau \geqq 4</m></cell>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>1</cell>
+                <cell><m>\tau \geqq 5</m></cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell><m>\tau \geqq 7</m></cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>2</cell>
+                <cell><m>\tau \geqq 9</m></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="glenn-1912-section-resolution">
+        <title>On the resolution of <m>p</m>-ary forms. Field of reducibility</title>
+
+        <p>
+            If we take the product of <m>r</m> binary forms in as many non-homogeneous
+            variables, viz.
+            <md>
+                x_i^{\nu_i} + a_1^{(i)}x_i^{\nu_i-1} + a_2^{(i)}x_i^{\nu_i-2} + \cdots + a_{\nu_i}^{(i)} \quad (i = 1, 2, \cdots, r),
+            </md>
+            and express the result in the form <m>\sum\limits_{j=0}^{\nu_1+\nu_2+\cdots+\nu_r} \varphi_j</m>, where <m>\varphi_j</m> embraces all of the
+            terms of the product of order
+            <md>
+                = \nu_1 + \nu_2 + \cdots + \nu_r - j,
+            </md>
+            we get
+            <!-- Original: (10) -->
+            <md number="yes" xml:id="glenn-1912-equation-10">
+                \begin{aligned}
+                \amp \prod_{k=1}^{r} x_k^{\nu_k} + \biggl(a_1^{(i)}\prod_{k=1}^{r} x_kx_i^{-1} + \textit{terms in } x_i\biggr)\prod_{k=1}^{r} x_k^{\nu_k-1}\\
+                \amp + \biggl(a_2^{(i)}\prod_{k=1}^{r} x_k^2x_i^{-2} + \textit{terms in } x_i\biggr)\prod_{k=1}^{r} x_k^{\nu_k-2} + \cdots\\
+                \amp + \biggl(a_{\nu_i}^{(i)}\prod_{k=1}^{r} x_k^{\nu_i}x_i^{-\nu_i} + \textit{terms in } x_i\biggr)\prod_{k=1}^{r} x_k^{\nu_k-\nu_i} + \varphi_{\nu_i+1} + \cdots + \varphi_{\nu_1+\nu_2+\cdots+\nu_r}.
+                \end{aligned}
+            </md>
+        </p>
+        <p>
+            In case <m>\nu_i</m> is not one of the least of the orders <m>\nu</m>, negative exponents will
+            occur on the outside of some of the latter parentheses in this formula.
+            When they do occur the corresponding <m>x</m>'s with their negative exponents
+            are to be multiplied into the terms in the parenthesis. If negative exponents
+            still remain within the parenthesis when a general <m>f_{r+1m}</m> is arranged
+            according to this formula the terms containing them are to be deleted. The
+            leading terms will never be deleted by this process, however.
+        </p>
+        <p>
+            From
+            <md>
+                \varphi_j = \biggl(a_j^{(i)}\prod_{k=1}^{r} x_k^jx_i^{-j} + \textit{terms in } x_i\biggr)\prod_{k=1}^{r} x_k^{\nu_k-j}
+            </md>
+            <!-- page 34 (PDF 36) -->
+            we get at once by differentiation
+            <!-- Original: (11) -->
+            <md number="yes" xml:id="glenn-1912-equation-11">
+                \left\{\frac{\partial^{\nu_i-j}\varphi_j}{\partial x_i^{\nu_i-j}} \biggm/ \frac{\partial^{\nu_i}\varphi_0}{\partial x_i^{\nu_i}}\right\}_{x_i=0} = \frac{(\nu_i - j)!}{\nu_i!}a_j^{(i)}, \quad \left(\begin{array}{l} j = 0, 1, \cdots, \nu_i\\ i = 1, 2, \cdots, r\end{array}\right).
+            </md>
+            Accordingly we have
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="glenn-1912-theorem-3">
+            <statement>
+                <p>
+                    Being given an <m>r + 1</m>-ary form <m>f</m> known to be the product of <m>r</m>
+                    polynomials, the single variable in each one of which is one of the <m>r</m> distinct
+                    nonhomogeneous variables of the form, we can obtain the coefficients of these
+                    polynomials and therefore the polynomial factors of the form <m>f</m> themselves by
+                    differentiation according to formula <xref ref="glenn-1912-equation-11"/>. The linear factors of <m>f</m> are then obtained
+                    by factorization of the constituent polynomials.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let us now write the general ternary form <m>f_{3m}</m> under the notation
+            <md>
+                f_{3m} = x_2^m\varphi_{0\,x_1/x_2} + x_2^{m-1}\varphi_{1\,x_1/x_2}x_3 + x_2^{m-2}\varphi_{2\,x_1/x_2}x_3^2 + \cdots + \varphi_{m\,x_1/x_2}x_3^m,
+            </md>
+            where
+            <!-- Original: (12) -->
+            <md number="yes" xml:id="glenn-1912-equation-12">
+                \begin{aligned}
+                x_2^{m-r}\varphi_{r\,x_1/x_2} \equiv C_{m-r,0,r}x_1^{m-r} + C_{m-r-1,1,r}x_1^{m-r-1}x_2 + C_{m-r-2,2,r}x_1^{m-r-2}x_2^2 \amp \\
+                + \cdots + C_{0m-rr}x_2^{m-r} \amp .
+                \end{aligned}
+            </md>
+            Assume that it is linearly factorable. Then the <m>(x_1, x_2)</m> terms of its factors
+            will be furnished by the linear factors of the binary form <m>x_2^m\varphi_{0\,x_1/x_2}</m>. Let
+            the factors of the latter be assumed to be known and let them be
+            <md>
+                x_1 + r_ix_2 \qquad (i = 1, 2, \cdots, t)(c_{m00} = 1)
+            </md><!-- Original: footnote * (page 34); its mark follows the display --><fn xml:id="glenn-1912-fn-7">This implies that the term <m>x_1^m</m> certainly occurs. It may be necessary to transform <m>f_{3m}</m>
+            linearly to secure this.</fn>
+            where <m>x_1 + r_ix_2</m> is of multiplicity <m>\alpha_i</m>, and <m>\alpha_1 + \alpha_2 + \cdots + \alpha_t = m</m>.
+        </p>
+
+        <!-- Original: Corollary 4 (statement set in italic, not kept); a titled paragraphs, as Corollary 1 -->
+        <paragraphs xml:id="glenn-1912-corollary-4">
+            <title>Corollary 4</title>
+            <p>
+                The ternary form <m>f_{3m}</m> can be factored into factors of the respective
+                orders <m>\alpha_1, \alpha_2, \cdots, \alpha_t</m>, which are rational and integral in the coefficients
+                of the form <m>f_{3m}</m> itself on the one hand, and in the quantities <m>r_i</m> on the other,
+                linear in the coefficients; according to the formula,<!-- Original: footnote † (page 34) --><fn xml:id="glenn-1912-fn-8">A constant factor has been neglected on the left to secure symmetry. See proof of corollary
+                below.</fn>
+                <!-- Original: (13) -->
+                <md number="yes" xml:id="glenn-1912-equation-13">
+                    \begin{aligned}
+                    f_{3m} = \prod_{i=1}^{t}\biggl[\frac{\partial^{\alpha_i}\varphi_{0-r_i}}{\partial r_i^{\alpha_i}}x^{\alpha_i} - \alpha_i\frac{\partial^{\alpha_i-1}\varphi_{1-r_i}}{\partial r_i^{\alpha_i-1}}x^{\alpha_i-1}y_i + \alpha_i(\alpha_i - 1)\frac{\partial^{\alpha_i-2}\varphi_{2-r_i}}{\partial r_i^{\alpha_i-2}}x^{\alpha_i-2}y_i^2 - \cdots \amp \\
+                    + (-1)^{\alpha_i}\alpha_i!\,\varphi_{\alpha_i-r_i}y_i^{\alpha_i}\biggr], \quad x_1 + r_ix_2/x_3 = \frac{x}{y_i} \quad (i = 1, 2, \cdots, t) \amp .
+                    \end{aligned}
+                </md>
+            </p>
+        </paragraphs>
+
+        <p>
+            To prove this we observe that if we multiply together the members of
+            the group of <m>\alpha_i</m> assumed factors of <m>f_{3m}</m>
+            <md>
+                x_1 + r_ix_2 + s_{ij}x_3 \qquad (j = 1, 2, \cdots, \alpha_i),
+            </md>
+            <!-- page 35 (PDF 37) -->
+            and in the result set
+            <md>
+                x_1 + r_ix_2/x_3 = x/y_i \qquad (i = 1, 2, \cdots, t),
+            </md>
+            we get <m>t</m> binary forms
+            <md>
+                x^{\alpha_i} + a_1^{(i)}x^{\alpha_i-1}y_i + \cdots + a_{\alpha_i}^{(i)}y_i^{\alpha_i} \quad (i = 1, 2, \cdots, t).
+            </md>
+            Hence <m>f_{3m}</m> is the product of <m>t</m> binary forms and is a case of <m>f</m> in <xref ref="glenn-1912-theorem-3"/>.
+            Hence <xref ref="glenn-1912-corollary-4" text="custom">corollary 4</xref> follows directly from <xref ref="glenn-1912-equation-11"/> when we put <m>\nu_i = \alpha_i</m>, <m>x_i = x/y_i</m>,
+            <m>\varphi_j = \varphi_{j\,x_1/x_2}</m>, <m>r = t</m>, and notice that when <m>x_i = x/y_i = 0</m>, then <m>x_1/x_2 = -r_i</m>.
+        </p>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="glenn-1912-theorem-4">
+            <statement>
+                <p>
+                    If the leading binary form <m>\varphi_{0\,x_1/x_2}</m> of a completely reducible
+                    ternary form is completely<!-- Original: footnote * (page 35) --><fn xml:id="glenn-1912-fn-9">We shall call a form <em>completely reducible</em> in a field when it is resolvable into linear factors in
+                    that field.</fn> reducible in a given field the corresponding ternary
+                    form <m>f_{3m}</m> is reducible in the same field. It is necessarily completely reducible
+                    if the factors of <m>\varphi_{0\,x_1/x_2}</m> are all distinct. It may or may not be completely reducible
+                    in this field if some factors of <m>\varphi_{0\,x_1/x_2}</m> are multiple.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The terms of the general <m>p</m>-ary form <m>f_{pm}</m> [see <xref ref="glenn-1912-equation-2"/>] can be arranged into
+            the following scheme:
+            <md>
+                <mrow>f_{pm} \amp = x_2^m\varphi_{0\,x_1/x_2}</mrow>
+                <mrow>\amp \qquad + x_2^{m-1}x_3\varphi_{1\,x_1/x_2}^{(1)} + x_2^{m-2}x_3^2\varphi_{2\,x_1/x_2}^{(1)} + \cdots + x_3^m\varphi_{m\,x_1/x_2}^{(1)}</mrow>
+                <mrow>\amp \qquad + x_2^{m-1}x_4\varphi_{1\,x_1/x_2}^{(2)} + x_2^{m-2}x_4^2\varphi_{2\,x_1/x_2}^{(2)} + \cdots + x_4^m\varphi_{m\,x_1/x_2}^{(2)}</mrow>
+                <mrow>\amp \qquad \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots</mrow>
+                <mrow>\amp \qquad + x_2^{m-1}x_p\varphi_{1\,x_1/x_2}^{(p-2)} + x_2^{m-2}x_p^2\varphi_{2\,x_1/x_2}^{(p-2)} + \cdots + x_p^m\varphi_{m\,x_1/x_2}^{(p-2)}</mrow>
+                <mrow>\amp \qquad + \Psi_{pm},</mrow>
+            </md>
+            where the typical ternary form
+            <!-- Original: (14) -->
+            <md number="yes" xml:id="glenn-1912-equation-14">
+                \begin{aligned}
+                X^{(j)} = x_2^m\varphi_{0\,x_1/x_2} + x_2^{m-1}x_{j+2}\varphi_{1\,x_1/x_2}^{(j)} \amp \\
+                + x_2^{m-2}x_{j+2}^2\varphi_{2\,x_1/x_2}^{(j)} + \cdots + x_{j+2}^m\varphi_{m\,x_1/x_2}^{(j)} \amp
+                \end{aligned}
+            </md>
+            is given by a notation analogous to <xref ref="glenn-1912-equation-12"/>, viz.,
+            <md>
+                <mrow>x_2^{m-k}\varphi_{k\,x_1/x_2}^{(j)} = C_{m-k\,0\zerorun{j-1}k\zerorun{p-j-2}}x_1^{m-k} + C_{m-k-1\,1\zerorun{j-1}k\zerorun{p-j-2}}x_1^{m-k-1}x_2 + \cdots \amp </mrow>
+                <mrow>+ C_{m-k-h\,h\zerorun{j-1}k\zerorun{p-j-2}}x_1^{m-k-h}x_2^h + \cdots + C_{0\,m-k\zerorun{j-1}k\zerorun{p-j-2}}x_2^{m-k}. \amp </mrow>
+            </md>
+            Of course <m>\Psi_{pm}</m> is simply the aggregate of all terms of <m>f_{pm}</m> which are not included
+            in the ternary summands <m>X^{(j)}</m>.
+        </p>
+        <p>
+            Assume that the factors of <m>x_2^m\varphi_{0\,x_1/x_2}</m> are <m>x_1 + r_ix_2</m>, as above, where
+            <m>i = 1, 2, \cdots, t</m>. Then the typical form <m>X^{(j)}</m> can be resolved by formula
+            <xref ref="glenn-1912-equation-13"/>, and becomes after an unimportant numerical factor is neglected on
+            <!-- page 36 (PDF 38) -->
+            the left
+            <!-- Original: (15) -->
+            <md number="yes" xml:id="glenn-1912-equation-15">
+                \begin{aligned}
+                X^{(j)} = \prod_{i=1}^{t}\biggl[\frac{\partial^{\alpha_i}\varphi_{0-r_i}}{\partial r_i^{\alpha_i}}x^{\alpha_i} - \alpha_i\frac{\partial^{\alpha_i-1}\varphi_{1-r_i}^{(j)}}{\partial r_i^{\alpha_i-1}}x^{\alpha_i-1}y_i + \cdots + (-1)^{\alpha_i}\alpha_i!\,\varphi_{\alpha_i-r_i}^{(j)}y_i^{\alpha_i}\biggr] \amp \\
+                (x_1 + r_ix_2/x_{j+2} = x/y_i) \amp .
+                \end{aligned}
+            </md>
+            By resolving into linear factors the binary forms which constitute the
+            rational factors of this form <m>X^{(j)}</m> we get the coefficients <m>r_{ij+2k}</m> of the linear
+            factors
+            <md>
+                x_1 + r_ix_2 + r_{ij+2k}x_{j+2} \qquad \left(\begin{array}{l} i = 1, 2, \cdots, t\\ k = 1, 2, \cdots, \alpha_i\end{array}\right)
+            </md>
+            of <m>X^{(j)}</m>, and therefore the linear factors
+            <md>
+                x_1 + r_ix_2 + r_{i3k}x_3 + r_{i4k}x_4 + \cdots + r_{ipk}x_p \quad \left(\begin{array}{l} i = 1, 2, \cdots, t\\ k = 1, 2, \cdots, \alpha_i\end{array}\right)
+            </md>
+            of the form <m>f_{pm}</m> itself. Thus
+        </p>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="glenn-1912-theorem-5">
+            <statement>
+                <p>
+                    The complete resolution of a <m>p</m>-ary form <m>f_{pm}</m> which is linearly
+                    factorable is accomplished by factoring the binary forms which constitute the
+                    rational factors of <m>X^{(j)}</m> in <xref ref="glenn-1912-equation-15"/> <m>(j = 1, 2, \cdots, p - 2)</m>, viz.,
+                    <!-- Original: (16) -->
+                    <md number="yes" xml:id="glenn-1912-equation-16">
+                        \begin{aligned}
+                        \frac{\partial^{\alpha_i}\varphi_{0-r_i}}{\partial r_i^{\alpha_i}}x^{\alpha_i} - \alpha_i\frac{\partial^{\alpha_i-1}\varphi_{1-r_i}^{(j)}}{\partial r_i^{\alpha_i-1}}x^{\alpha_i-1}y_i + \cdots + (-1)^{\alpha_i}\alpha_i!\varphi_{\alpha_i-r_i}^{(j)}y_i^{\alpha_i} \amp \\
+                        (i = 1, 2, \cdots, t) \amp .
+                        \end{aligned}
+                    </md>
+                    One obtains the field of complete reducibility of <m>f_{pm}</m> by adjoining the <m>(p-2)t+1</m>
+                    respective fields of <m>\varphi_{0\,x_1/x_2}</m> and the forms <xref ref="glenn-1912-equation-16"/>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="glenn-1912-section-further-conditions">
+        <title>Further necessary conditions for reducibility in the field <m>R(1)</m></title>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="glenn-1912-theorem-6">
+            <statement>
+                <p>
+                    Let <m>f_{3m}</m> be a completely reducible ternary form having integral
+                    coefficients, and let the factors of <m>\varphi_{0\,x_1/x_2}</m> be <m>x_1 + r_ix_2</m> <m>(i = 1, 2, \cdots, t)</m>, where
+                    <m>x_1 + r_ix_2</m> is of multiplicity <m>\alpha_i</m>, and <m>r_i</m> belongs to the field <m>R(1)</m>. Then if for some
+                    prime <m>q</m> and some value of <m>i</m>
+                    <md>
+                        <!-- Original: (17) -->
+                        <mrow number="yes" xml:id="glenn-1912-equation-17">\frac{1}{\alpha_i!}\frac{\partial^{\alpha_i}\varphi_{0-r_i}}{\partial r_i^{\alpha_i}} \not\equiv 0 \ (\mathrm{mod}\ q),</mrow>
+                        <!-- Original: (18) -->
+                        <mrow number="yes" xml:id="glenn-1912-equation-18">\frac{1}{(\alpha_i - k)!}\frac{\partial^{\alpha_i-k}\varphi_{k-r_i}}{\partial r_i^{\alpha_i-k}} \equiv 0 \ (\mathrm{mod}\ q) \qquad (k = 1, 2, \cdots, \alpha_i),</mrow>
+                    </md>
+                    a necessary condition that <m>f_{3m}</m> be reducible in the absolute field further than is
+                    indicated by formula <xref ref="glenn-1912-equation-13"/> and <xref ref="glenn-1912-theorem-4"/> is that
+                    <!-- Original: (19) -->
+                    <md number="yes" xml:id="glenn-1912-equation-19">
+                        \varphi_{\alpha_i-r_i} \equiv 0 \ (\mathrm{mod}\ q^2).
+                    </md>
+                    A set of <m>t</m> necessary conditions that <m>f_{3m}</m> be completely reducible in the absolute
+                    field is given by <xref ref="glenn-1912-equation-19"/> when <m>i = 1, 2, \cdots, t</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 37 (PDF 39) -->
+        <p>
+            Referring to the typical factor in <xref ref="glenn-1912-equation-13"/>,
+            <!-- Original: (20) -->
+            <md number="yes" xml:id="glenn-1912-equation-20">
+                \begin{aligned}
+                \amp \frac{\partial^{\alpha_i}\varphi_{0-r_i}}{\partial r_i^{\alpha_i}}x^{\alpha_i} - \alpha_i\frac{\partial^{\alpha_i-1}\varphi_{1-r_i}}{\partial r_i^{\alpha_i-1}}x^{\alpha_i-1}y + \cdots\\
+                \amp \qquad + (-1)^k\alpha_i(\alpha_i - 1) \cdots (\alpha_i - k + 1)\frac{\partial^{\alpha_i-k}\varphi_{k-r_i}}{\partial r_i^{\alpha_i-k}}x^{\alpha_i-k}y_i^k + \cdots\\
+                \amp \qquad + (-1)^{\alpha_i}\alpha_i!\,\varphi_{\alpha_i-r_i}y_i^{\alpha_i},
+                \end{aligned}
+            </md><!-- As printed: the second term of (20) has bare y, where the other terms have y_i -->
+            we see that every term of this binary form will always be divisible by <m>\alpha_i!</m>.
+            For, the coefficients in <m>\partial^{\alpha_i-k}\varphi_{k-r_i}/\partial r_i^{\alpha_i-k}</m> that result from differentiation are,
+            when detached,
+            <!-- Original: (21) -->
+            <md number="yes" xml:id="glenn-1912-equation-21">
+                \begin{aligned}
+                [(m - k)(m - k - 1) \cdots (m - \alpha_i + 1), \cdots, (a_i - k + 2) \cdots 4.3, \amp \\
+                (\alpha_i - k + 1) \cdots 3.2, (\alpha_i - k) \cdots 2.1] \amp .
+                \end{aligned}
+            </md><!-- As printed: "(a_i - k + 2)" with italic a, for alpha_i -->
+            All of these numbers are divisible by <m>(\alpha_i - k)!</m>, each being the product of
+            <m>\alpha_i - k</m> consecutive integers. Hence the general term in <xref ref="glenn-1912-equation-20"/> is divisible
+            by <m>\alpha_i!</m>; and this is true for <m>k = 0, 1, \cdots, \alpha_i</m>, which proves the statement.
+            Thus the left hand members of <xref ref="glenn-1912-equation-17"/>, <xref ref="glenn-1912-equation-18"/> are integers. Removing the factor
+            <m>\alpha_i!</m> from the binary form <xref ref="glenn-1912-equation-20"/>, <xref ref="glenn-1912-theorem-6"/> follows directly from Eisenstein's
+            theorem (<xref ref="glenn-1912-section-introduction" text="custom">§ 1</xref>).
+        </p>
+        <p>
+            We now consider two special cases of <xref ref="glenn-1912-theorem-6"/>:
+            <!-- Original: (22) -->
+            <md number="yes" xml:id="glenn-1912-equation-22">
+                \begin{aligned}
+                x_1^3 + 5x_1^2x_2 + 8x_1x_2^2 + 4x_2^3 + 5x_1^2x_3 + 15x_1x_2x_3 + 10x_2^2x_3 \amp \\
+                + (5\beta - \beta^2)x_1x_3^2 + (5\beta - \beta^2)x_2x_3^2 \amp ,
+                \end{aligned}
+            </md>
+            <!-- Original: (23) -->
+            <md number="yes" xml:id="glenn-1912-equation-23">
+                \begin{aligned}
+                \amp x_1^4 + 6x_1^3x_2 + 13x_1^2x_2^2 + 12x_1x_2^3 + 4x_2^4\\
+                \amp \quad + x_1^3x_3 - x_1^2x_2x_3 - 10x_1x_2^2x_3 - 8x_2^3x_3\\
+                \amp \quad - 15x_1^2x_3^2 - 48x_1x_2x_3^2 - 27x_2^2x_3^2\\
+                \amp \quad - 9x_1x_3^3 + 27x_2x_3^3\\
+                \amp \quad + 54x_3^4.
+                \end{aligned}
+            </md>
+            In <xref ref="glenn-1912-equation-22"/> <m>\varphi_{0\,x_1/x_2}</m> has a double root <m>r</m> but no triple root; in <xref ref="glenn-1912-equation-23"/> <m>\varphi_{0\,x_1/x_2}</m> has two
+            pairs of double roots <m>r_i</m> <m>(i = 1, 2)</m>. The forms corresponding to <xref ref="glenn-1912-equation-20"/>
+            are, after the adventitious factor <m>2!</m> is removed,
+            <!-- Original: (24) -->
+            <md number="yes" xml:id="glenn-1912-equation-24">
+                (-3r + 5)x^2 - (10r - 15)xy - [(5\beta - \beta^2)r - (5\beta - \beta^2)]y^2,
+            </md>
+            <!-- Original: (25) -->
+            <md number="yes" xml:id="glenn-1912-equation-25">
+                \begin{aligned}
+                (6r_i^2 - 18r_i + 13)x^2 + (3r_i^2 + 2r_i - 10)xy_i \amp \\
+                - (15r_i^2 - 48r_i + 27)y_i^2 \quad (i = 1, 2) \amp .
+                \end{aligned}
+            </md>
+        </p>
+
+        <!-- page 38 (PDF 40) -->
+        <p>
+            In <xref ref="glenn-1912-equation-24"/> <m>r = 2</m>, and if we take <m>q = 5</m> the conditions of <xref ref="glenn-1912-theorem-6"/> will
+            be satisfied provided <m>\beta^2 - 5\beta \equiv 0 \ (\mathrm{mod}\ 5)</m>. This makes <m>\beta</m> a multiple of
+            5 and <m>\beta^2 - 5\beta \equiv 0 \ (\mathrm{mod}\ 5^2)</m>, so that the necessary condition expressed by
+            the theorem is satisfied by <em>both terms</em> of <m>(5\beta - \beta^2)r - (5\beta - \beta^2)</m> becoming
+            divisible by <m>q^2</m>. We note in passing that the roots of <xref ref="glenn-1912-equation-24"/> are <m>-\beta</m>, <m>-5 + \beta</m>,
+            the factored form of <xref ref="glenn-1912-equation-22"/> being
+            <md>
+                (x_1 + 2x_2 + \beta x_3)[x_1 + 2x_2 + (5 - \beta)x_3](x_1 + x_2).
+            </md>
+            In <xref ref="glenn-1912-equation-25"/>, taking <m>q = 3</m>, each term of
+            <md>
+                \varphi_{2-r_i} \equiv -15r_i^2 + 48r_i - 27
+            </md>
+            is divisible by <m>q</m> but all are not divisible by <m>q^2</m>. Hence, if the necessary
+            condition <m>q^{-1}\varphi_{2-r_i} \equiv 0 \ (\mathrm{mod}\ q)</m> is satisfied, it must be satisfied, not termwise
+            as in <xref ref="glenn-1912-equation-24"/>, but <em>as a congruence in <m>r_i</m></em>. When it is solved as a congruence it
+            determines the multiple root <m>r_i</m> of <m>\varphi_{0-r_i} = 0</m>. Solving the quadratic congruence
+            <!-- Original: (26) -->
+            <md number="yes" xml:id="glenn-1912-equation-26">
+                5r_i^2 - 16r_i + 9 \equiv 0 \ (\mathrm{mod}\ 3)
+            </md>
+            we get in reality the two roots 2, 0; but only <m>r_1 = 2</m> can be considered, for
+            this is the only one of the two which is a double root of <m>\varphi_{0-r_i} = 0</m>. With
+            <m>r_1 = 2</m>, all of the conditions of the theorem are satisfied. The other double
+            root of <m>\varphi_{0-r_i} = 0</m> is <m>r_2 = 1</m>. The reason it does not appear as a root of <xref ref="glenn-1912-equation-26"/>
+            is that with <m>r_2 = 1</m>
+            <md>
+                3r_2^2 + 2r_2 - 10 \not\equiv 0 \ (\mathrm{mod}\ 3),
+            </md>
+            and then the hypotheses of the <xref ref="glenn-1912-theorem-6"/> are not all satisfied. We note
+            that <xref ref="glenn-1912-equation-23"/> is really completely reducible in the absolute field. The roots of
+            <xref ref="glenn-1912-equation-25"/> are <m>-3</m>, <m>-3</m> when <m>r_i = 2</m>; and 2, 3, when <m>r_i = 1</m>. The factored form
+            is thus, by <xref ref="glenn-1912-corollary-4" text="custom">corollary (4)</xref>,
+            <md>
+                (x_1 + 2x_2 + 3x_3)(x_1 + 2x_2 + 3x_3)(x_1 + x_2 - 2x_3)(x_1 + x_2 - 3x_3).
+            </md>
+        </p>
+        <p>
+            In the case of an <m>f_{3m}</m> completely reducible in field <m>R(1)</m> and belonging to
+            the case of <xref ref="glenn-1912-theorem-6"/>, we now see that when <m>\varphi_{0\,x_1/x_2}</m> has multiple roots <m>r_i</m>
+            the necessary condition
+            <md>
+                \varphi_{\alpha_i-r_i} \equiv 0 \ (\mathrm{mod}\ q^2)
+            </md>
+            may be satisfied by every coefficient of <m>\varphi_{\alpha_i-r_i}</m> being divisible by <m>q^2</m>, or it may
+            be satisfied as a congruence of order <m>m - \alpha_i</m> in <m>r_i</m>. We refer to the former
+            case as being satisfied singularly, and in the latter case say the congruence
+            is satisfied non-singularly. We have
+        </p>
+
+        <!-- page 39 (PDF 41) -->
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="glenn-1912-theorem-7">
+            <statement>
+                <p>
+                    If the necessary condition <m>\varphi_{\alpha_i-r_i} \equiv 0 \ (\mathrm{mod}\ q^2)</m> is satisfied
+                    non-singularly the solution of this congruence determines some, and it may be
+                    all, of the multiple roots of the equation <m>\varphi_{0-r_i} = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="glenn-1912-theorem-8">
+            <statement>
+                <p>
+                    If in a completely reducible ternary form <m>f_{3m}</m> of even order
+                    <m>m = 2n</m>, <m>\varphi_{0\,x_1/x_2}</m> has exactly <m>n</m> double roots <m>r_i</m> belonging to the absolute field, and
+                    if conditions <xref ref="glenn-1912-equation-28"/><!-- As printed: "conditions (28)" before displays (27) and (28); "(27), (28)" seems meant -->
+                    <md>
+                        <!-- Original: (27) -->
+                        <mrow number="yes" xml:id="glenn-1912-equation-27">\frac{1}{2!}\frac{\partial^2\varphi_{0-r_i}}{\partial r_i^2} \not\equiv 0 \ (\mathrm{mod}\ q) \qquad (q \textit{ any odd prime}),</mrow>
+                        <!-- Original: (28) -->
+                        <mrow number="yes" xml:id="glenn-1912-equation-28">\frac{1}{(2 - \kappa)!}\frac{\partial^{2-\kappa}\varphi_{\kappa-r_i}}{\partial r_i^{2-\kappa}} \equiv 0 \ (\mathrm{mod}\ q) \qquad (\kappa = 1, 2).</mrow>
+                    </md>
+                    are both satisfied singularly, then a necessary condition that <m>f_{3m}</m> be completely
+                    reducible in the absolute field is that the congruence condition
+                    <md>
+                        \varphi_{2-r_i} \equiv 0 \ (\mathrm{mod}\ q^2)
+                    </md>
+                    be satisfied singularly.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In the product
+            <md>
+                <mrow>f_{3m} \amp = \prod_{i=1}^{m}(x_1 + r_ix_2 + s_ix_3)</mrow>
+                <mrow>\amp = x_1^m + \Sigma r_1x_1^{m-1}x_2 + \Sigma r_1r_2x_1^{m-2}x_2^2 + \cdots</mrow>
+                <mrow>\amp \qquad + \Sigma s_1x_1^{m-1}x_3 + \Sigma s_1r_2x_1^{m-2}x_2x_3 + \Sigma s_1r_2r_3x_1^{m-3}x_2^2x_3 + \cdots</mrow>
+                <mrow>\amp \qquad + \Sigma s_1s_2x_1^{m-2}x_3^2 + \Sigma s_1s_2r_3x_1^{m-3}x_2x_3^2 + \Sigma s_1s_2r_3r_4x_1^{m-4}x_2^2x_3^2 + \cdots</mrow>
+                <mrow>\amp \qquad + \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots</mrow>
+                <mrow>\amp = x_2^m\varphi_{0\,x_1/x_2} + x_2^{m-1}x_3\varphi_{1\,x_1/x_2} + x_2^{m-2}x_3^2\varphi_{2\,x_1/x_2} + \cdots</mrow>
+            </md>
+            we have
+            <md>
+                r_{2\mu-1} = r_{2\mu} = \xi_\mu \qquad (\mu = 1, 2, \cdots, n).
+            </md>
+            Hence condition <xref ref="glenn-1912-equation-27"/> may be written
+            <!-- Original: (29) -->
+            <md number="yes" xml:id="glenn-1912-equation-29">
+                (\xi_j - \xi_1)^2(\xi_j - \xi_2)^2 \cdots (\xi_j - \xi_{j-1})^2(\xi_j - \xi_{j+1})^2 \cdots (\xi_j - \xi_n)^2 \not\equiv 0 \ (\mathrm{mod}\ q)
+            </md>
+            where <m>r_i = \xi_j</m>.
+        </p>
+        <p>
+            Now we can write<!-- Original: footnote * (page 39) --><fn xml:id="glenn-1912-fn-10">This summation must be <em>defined</em> for <m>k = 0</m>, and 1. We of course let it stand for the first
+            and second terms of <m>x_2^{m-1}x_3\varphi_1x_1/x_2</m> respectively when <m>k = 0, 1</m>, i. e., <m>\tau_{\mu0} = 1</m>, etc.</fn>
+            <md>
+                <mrow>x_2^{m-1}x_3\varphi_{1\,x_1/x_2} \amp = \sum_{k=0}^{m-1}\sum_{\mu=1}^{n}\{s_{2\mu-1}[r_{2\mu}\Sigma r_1r_2 \cdots r_{2\mu-2}r_{2\mu+1} \cdots r_{k+1}</mrow>
+                <mrow>\amp \qquad + \Sigma r_1r_2 \cdots r_{2\mu-2}r_{2\mu+1} \cdots r_{k+2}] + s_{2\mu}[r_{2\mu-1}\Sigma r_1r_2 \cdots r_{2\mu-2}r_{2\mu+1} \cdots r_{k+1}</mrow>
+                <mrow>\amp \qquad + \Sigma r_1r_2 \cdots r_{2\mu-2}r_{2\mu+1} \cdots r_{k+2}]\}x_1^{m-k-1}x_2^kx_3.</mrow>
+            </md>
+            <!-- page 40 (PDF 42) -->
+            Evidently, since <m>r_{2\mu-1} = r_{2\mu}</m> the coefficients of <m>s_{2\mu-1}</m>, <m>s_{2\mu}</m> are equal in each
+            term of <xref ref="glenn-1912-equation-28"/>, <m>k = 1</m><!-- As printed: "k = 1", though (28) is written with kappa -->. Let these be <m>\tau_{\mu k}</m> <m>(k = 0, 1, 2, \cdots, m - 2)</m>, and we have
+            <!-- Original: (30) -->
+            <md number="yes" xml:id="glenn-1912-equation-30">
+                \begin{aligned}
+                \tau_{1k}(s_1 + s_2) + \tau_{2k}(s_3 + s_4) + \tau_{3k}(s_5 + s_6) + \cdots + \tau_{\mu k}(s_{2\mu-1} + s_{2\mu}) \amp \\
+                + \cdots + \tau_{nk}(s_{m-1} + s_m) = \nu_kq \amp .
+                \end{aligned}
+            </md>
+            Solving a properly selected<!-- Original: footnote * (page 40) --><fn xml:id="glenn-1912-fn-11">If <m>q</m> happens to be a prime which divides some of the numerical factors of the coefficients
+            in <xref ref="glenn-1912-equation-28"/>, <m>k = 1</m><!-- As printed: "k = 1", though (28) is written with kappa -->, obtained by differentiation, the <m>\tau_{ik}</m> <m>(i = 1, 2, \cdots, n)</m> in such a coefficient are all
+            divisible by <m>q</m> and the corresponding equation <xref ref="glenn-1912-equation-30"/> must be avoided in selecting <m>n</m> linear equations.
+            Evidently the number of numbers <m>1, 2, 3, \cdots, m - 2, m - 1</m>
+            divisible by <m>q</m> will be a maximum, when <m>q = 3</m> and <m>m - 1 \equiv 0 \ (\mathrm{mod}\ 3)</m>. This maximum is
+            <m>\frac{1}{3}(m - 1)</m>. The least number of admissible equations <xref ref="glenn-1912-equation-30"/>, from which the <m>n = \frac{1}{2}m</m> must be
+            selected is thus <m>\frac{2}{3}(m - 1)</m>, and <m>\frac{2}{3}(m - 1) \geqq \frac{1}{2}m</m> when <m>m \geqq 4</m>. Thus we always have <m>n</m> equations to
+            solve for the <m>(s_{2\mu-1} + s_{2\mu})</m>. It is interesting to note that the case <m>m = 2</m>, to which the analysis
+            above does not apply is not an exception to the theorem; which then reduces to Eisenstein's
+            theorem for a quadratic equation.</fn> set of <m>n</m> of these linear equations we get
+            <md>
+                s_{2\mu-1} + s_{2\mu} = \lambda_\mu q \qquad (\mu = 1, 2, \cdots, n),
+            </md>
+            where <m>\lambda_\mu</m> is an integer if <m>f_{3m}</m> is completely reducible in the field <m>R(1)</m>. Hence
+            we have
+            <!-- Original: (31) -->
+            <md number="yes" xml:id="glenn-1912-equation-31">
+                s_{2\mu-1} \equiv -\sigma_\mu, \quad s_{2\mu} \equiv \sigma_\mu \ (\mathrm{mod}\ q).
+            </md>
+        </p>
+        <p>
+            Using <xref ref="glenn-1912-equation-31"/> in connection with the coefficients of <m>x_2^{m-2}x_3^2\varphi_{2\,x_1/x_2}</m> successively
+            we obtain
+            <md>
+                <mrow>\sigma_1^2 + \sigma_2^2 + \sigma_3^2 + \cdots + \sigma_n^2 \amp \equiv 0 \ (\mathrm{mod}\ q)</mrow>
+                <mrow>\xi_1\sigma_1^2 + \xi_2\sigma_2^2 + \xi_3\sigma_3^2 + \cdots + \xi_n\sigma_n^2 \amp \equiv 0 \ (\mathrm{mod}\ q)</mrow>
+                <mrow>\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots \amp \ldots\ldots\ldots\ldots,</mrow>
+            </md>
+            and by induction
+            <!-- Original: (32) -->
+            <md number="yes" xml:id="glenn-1912-equation-32">
+                \begin{aligned}
+                \xi_1^k\sigma_1^2 + \xi_2^k\sigma_2^2 + \xi_3^k\sigma_3^2 + \cdots + \xi_n^k\sigma_n^2 \equiv 0 \ (\mathrm{mod}\ q) \amp \\
+                (k = 0, 1, 2, \cdots, n - 1, \cdots) \amp .
+                \end{aligned}
+            </md>
+            By <xref ref="glenn-1912-equation-29"/> none of the <m>\xi_j</m> are congruent to each other. Hence the determinant
+            of the congruences
+            <!-- Original: (33) -->
+            <md number="yes" xml:id="glenn-1912-equation-33">
+                \left.\begin{aligned}
+                \amp \sigma_1^2 + \sigma_2^2 + \sigma_3^2 + \cdots + \sigma_n^2 \equiv 0\\
+                \amp \xi_1\sigma_1^2 + \xi_2\sigma_2^2 + \xi_3\sigma_3^2 + \cdots + \xi_n\sigma_n^2 \equiv 0\\
+                \amp \xi_1^2\sigma_1^2 + \xi_2^2\sigma_2^2 + \xi_3^2\sigma_3^2 + \cdots + \xi_n^2\sigma_n^2 \equiv 0\\
+                \amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\\
+                \amp \xi_1^{n-1}\sigma_1^2 + \xi_2^{n-1}\sigma_2^2 + \xi_3^{n-1}\sigma_3^2 + \cdots + \xi_n^{n-1}\sigma_n^2 \equiv 0
+                \end{aligned}\right\} (\mathrm{mod}\ q)
+            </md>
+            <!-- page 41 (PDF 43) -->
+            is incongruent to zero, so that we have at once
+            <md>
+                \sigma_1 \equiv \sigma_2 \equiv \sigma_3 \equiv \cdots \equiv \sigma_n \equiv 0 \ (\mathrm{mod}\ q).
+            </md>
+            Thus every <m>s_i</m> is divisible by <m>q</m>, and every coefficient of <m>\varphi_{2-r_i}</m> by <m>q^2</m>, which was
+            to be proved.
+        </p>
+
+        <!-- Original: Corollary 5 (statement set in italic, not kept); a titled paragraphs, as Corollary 1 -->
+        <paragraphs xml:id="glenn-1912-corollary-5">
+            <title>Corollary 5</title>
+            <p>
+                Further necessary conditions are that the congruences
+                <md>
+                    \varphi_{\nu-r_i} \equiv 0 \ (\mathrm{mod}\ q^\nu) \qquad (\nu = 3, 4, \cdots, m)
+                </md>
+                be all satisfied singularly.
+            </p>
+        </paragraphs>
+
+        <p>
+            A theorem analogous to <xref ref="glenn-1912-theorem-8"/> holds when <m>f_{3m}</m> is of odd order
+            <m>m = 2n + 1</m> and <m>\varphi_{0-r}</m> has one simple root and <m>n</m> double roots.
+        </p>
+        <!-- Original: place line, set in small capitals, at the end of the article -->
+        <p>
+            Philadelphia, Pa.
+        </p>
+    </section>
 </chapter>

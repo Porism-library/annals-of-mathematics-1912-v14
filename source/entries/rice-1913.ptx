@@ -1,7 +1,203 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="rice-1913" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Continuant Expressions for $\sqrt{a^2+b}$ and $(\sqrt{a^2+b}+a)^n$</title>
+    <title>Continuant Expressions for <m>\sqrt{a^2+b}</m> and <m>(\sqrt{a^2+b}+a)^n</m></title>
+    <shorttitle>Continuant Expressions</shorttitle>
+    <author>L. H. Rice</author>
+
+    <!-- page 139 (PDF 141) -->
     <p>
-        Not yet transcribed (printed pages 139-142).
+        The line of reasoning employed in a paper by Muir<!-- Original: footnote * --><fn xml:id="rice-1913-fn-muir">Muir, Thos., <articletitle>Note on a theorem regarding a series of convergents to the roots of a number,</articletitle>
+        <pubtitle>Proc. Roy. Soc. Edin.</pubtitle>, vol. XIX, p. 15.</fn> is applicable to a
+        more general expression than that with which his paper was concerned.
+    </p>
+    <p>
+        We shall first show that <em>if the positive integral powers of</em> <m>\sqrt{a^2+b}+a</m>
+        <em>be taken, and the expansion of each be separated into two parts, rational and
+        irrational, then the ratio of the rational portion to the coefficient of</em> <m>\sqrt{a^2+b}</m>
+        <em>approaches as a limit</em> <m>\sqrt{a^2+b}</m> <em>or</em> <m>-\sqrt{a^2+b}</m><em>, as the index of the power
+        approaches infinity, according as</em> <m>a</m> <em>is positive or negative.</em>
+    </p>
+    <p>
+        Manifestly,
+        <md>
+            <mrow>(\sqrt{a^2+b}+a)^n \amp = \frac{(\sqrt{a^2+b}+a)^n + (-1)^{n-1}(\sqrt{a^2+b}-a)^n}{2}</mrow>
+            <mrow>\amp \qquad + \frac{(\sqrt{a^2+b}+a)^n + (-1)^n(\sqrt{a^2+b}-a)^n}{2};</mrow>
+        </md>
+        and in this expression the first fraction always contains <m>\sqrt{a^2+b}</m> as a
+        factor, while the second fraction is always rational. Consequently we
+        write
+        <!-- Original: (1), one number for the two lines -->
+        <md number="yes" xml:id="rice-1913-equation-expansion">
+            \begin{aligned}
+            (\sqrt{a^2+b}+a)^n \amp = \frac{(\sqrt{a^2+b}+a)^n + (-1)^{n-1}(\sqrt{a^2+b}-a)^n}{2\sqrt{a^2+b}}\sqrt{a^2+b}\\
+            \amp \qquad + \frac{(\sqrt{a^2+b}+a)^n + (-1)^n(\sqrt{a^2+b}-a)^n}{2},
+            \end{aligned}
+        </md>
+        thereby separating the expansion as specified. The <m>n</m>th convergent,
+        <md>
+            \frac{(\sqrt{a^2+b}+a)^n + (-1)^n(\sqrt{a^2+b}-a)^n}{(\sqrt{a^2+b}+a)^n + (-1)^{n-1}(\sqrt{a^2+b}-a)^n}\sqrt{a^2+b},
+        </md>
+        may be put into either of the forms
+        <!-- page 140 (PDF 142) -->
+        <md>
+            \frac{1+(-1)^n\left(\dfrac{\sqrt{a^2+b}-a}{\sqrt{a^2+b}+a}\right)^n}{1+(-1)^{n-1}\left(\dfrac{\sqrt{a^2+b}-a}{\sqrt{a^2+b}+a}\right)^n}\sqrt{a^2+b},
+            \qquad
+            \frac{\left(\dfrac{\sqrt{a^2+b}+a}{\sqrt{a^2+b}-a}\right)^n+(-1)^n}{\left(\dfrac{\sqrt{a^2+b}+a}{\sqrt{a^2+b}-a}\right)^n+(-1)^{n-1}}\sqrt{a^2+b}.
+        </md>
+        If <m>a</m> is positive, the first form shows that the limit is <m>\sqrt{a^2+b}</m>; if <m>a</m> is negative,
+        the second form shows that the limit is <m>-\sqrt{a^2+b}</m>.
+    </p>
+    <p>
+        Ramus,<!-- Original: footnote * --><fn xml:id="rice-1913-fn-ramus">Ramus, C., <articletitle>Determinanternes Anvendelse til at bestemme hoven<!-- As printed: "hoven"; the Danish title has "Loven" --> for de convergerende
+        Brōker.<!-- As printed: "Brōker", o with a bar (or fused dots); Danish has "Brøker" --></articletitle> <pubtitle>Oversigt <ellipsis/> danske Vidensk. Selsk. Forhandl. <ellipsis/> Kjøbenhavn</pubtitle>, pp. 106<ndash/>119.
+        Muir's <pubtitle>Theory of Determinants</pubtitle>, vol. II, p. 427.</fn> in 1856, obtained a result which we may express in the form
+        <md>
+            \left|\begin{matrix}
+            a \amp b \amp \amp \amp \\
+            -1 \amp a \amp b \amp \amp \\
+            \amp -1 \amp a \amp b \amp \\
+            \amp \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|_{n-1}
+            = \frac{1}{\sqrt{a^2+4b}}\left[\left(\frac{a+\sqrt{a^2+4b}}{2}\right)^n - \left(\frac{a-\sqrt{a^2+4b}}{2}\right)^n\right],
+        </md>
+        or, replacing <m>a</m> by <m>2a</m>, and making a further obvious modification,
+        <md>
+            \left|\begin{matrix}
+            2a \amp b \amp \amp \amp \\
+            -1 \amp 2a \amp b \amp \amp \\
+            \amp -1 \amp 2a \amp b \amp \\
+            \amp \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|_{n-1}
+            = \frac{(\sqrt{a^2+b}+a)^n + (-1)^{n-1}(\sqrt{a^2+b}-a)^n}{2\sqrt{a^2+b}}.
+        </md>
+    </p>
+    <p>
+        We also have, from the properties of continuants,
+        <md>
+            \left|\begin{matrix}
+            a \amp b \amp \amp \amp \\
+            -1 \amp 2a \amp b \amp \amp \\
+            \amp -1 \amp 2a \amp b \amp \\
+            \amp \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|_{n}
+            = a\left|\begin{matrix}
+            2a \amp b \amp \amp \\
+            -1 \amp 2a \amp b \amp \\
+            \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|_{n-1}
+            + b\left|\begin{matrix}
+            2a \amp b \amp \amp \\
+            -1 \amp 2a \amp b \amp \\
+            \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|_{n-2},
+        </md>
+        whence, since <m>b = (\sqrt{a^2+b}+a)(\sqrt{a^2+b}-a)</m>, the continuant on the
+        left of the last equation is equal to
+        <md>
+            <mrow>\frac{\begin{array}{r}
+            a(\sqrt{a^2+b}+a)^n+(-1)^{n-1}a(\sqrt{a^2+b}-a)^n+(\sqrt{a^2+b}-a)(\sqrt{a^2+b}+a)^n\\
+            +(-1)^{n-2}(\sqrt{a^2+b}+a)(\sqrt{a^2+b}-a)^n
+            \end{array}}{2\sqrt{a^2+b}} \amp</mrow>
+            <mrow>\amp = \frac{(\sqrt{a^2+b}+a)^n+(-1)^n(\sqrt{a^2+b}-a)^n}{2},</mrow>
+        </md>
+        <!-- page 141 (PDF 143) -->
+        which is the rational term in <xref ref="rice-1913-equation-expansion"/>. We may therefore rewrite <xref ref="rice-1913-equation-expansion"/> in the
+        forms
+        <!-- Original: (A), one label for the two lines -->
+        <md number="yes" xml:id="rice-1913-equation-continuant-power">
+            \begin{aligned}
+            (\sqrt{a^2+b}+a)^n \amp = \left|\begin{matrix}
+            2a \amp b \amp \amp \\
+            -1 \amp 2a \amp b \amp \\
+            \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|_{n-1}
+            \sqrt{a^2+b} +
+            \left|\begin{matrix}
+            a \amp b \amp \amp \amp \\
+            -1 \amp 2a \amp b \amp \amp \\
+            \amp -1 \amp 2a \amp b \amp \\
+            \amp \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|_{n}\\
+            \amp = \left|\begin{matrix}
+            1 \amp \sqrt{a^2+b} \amp \amp \amp \amp \\
+            -1 \amp a \amp b \amp \amp \amp \\
+            \amp -1 \amp 2a \amp b \amp \amp \\
+            \amp \amp -1 \amp 2a \amp b \amp \cdot \\
+            \amp \amp \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|_{n+1}.
+            \end{aligned}
+        </md>
+    </p>
+    <p>
+        We found that
+        <md>
+            \sqrt{a^2+b} = \left|\begin{matrix}
+            a \amp b \amp \amp \amp \\
+            -1 \amp 2a \amp b \amp \amp \\
+            \amp -1 \amp 2a \amp b \amp \\
+            \amp \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|
+            \div
+            \left|\begin{matrix}
+            2a \amp b \amp \amp \\
+            -1 \amp 2a \amp b \amp \\
+            \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|
+            \qquad (a \gt 0),
+        </md>
+        and
+        <md>
+            \sqrt{a^2+b} = -\left|\begin{matrix}
+            a \amp b \amp \amp \amp \\
+            -1 \amp 2a \amp b \amp \amp \\
+            \amp -1 \amp 2a \amp b \amp \\
+            \amp \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|
+            \div
+            \left|\begin{matrix}
+            2a \amp b \amp \amp \\
+            -1 \amp 2a \amp b \amp \\
+            \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|
+            \qquad (a \lt 0).
+        </md>
+    </p>
+    <p>
+        By the rule for changing the signs of the principal diagonal elements of a
+        continuant, the latter equation becomes
+        <md>
+            \sqrt{a^2+b} = \left|\begin{matrix}
+            |a| \amp b \amp \amp \amp \\
+            -1 \amp 2|a| \amp b \amp \amp \\
+            \amp -1 \amp 2|a| \amp b \amp \\
+            \amp \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|
+            \div
+            \left|\begin{matrix}
+            2|a| \amp b \amp \amp \\
+            -1 \amp 2|a| \amp b \amp \\
+            \amp \cdot \amp \cdot \amp \cdot
+            \end{matrix}\right|,
+        </md>
+        which holds for both positive and negative values of <m>a</m>. Hence we have,
+        finally,
+        <!-- Original: (B) -->
+        <md number="yes" xml:id="rice-1913-equation-continued-fraction">
+            \sqrt{a^2+b} = |a| + \frac{b}{2|a|+}\,\frac{b}{2|a|+}\,\cdots.
+        </md>
+    </p>
+    <!-- page 142 (PDF 144) -->
+    <p>
+        A part of this result will be seen to furnish a proof of the truth of an equation
+        put forth as a problem in Chrystal's <pubtitle>Algebra</pubtitle>, Part II, Exs. XXXI,
+        No. (9).
+    </p>
+    <p>
+        In the proof leading up to equation <xref ref="rice-1913-equation-continued-fraction"/> it is a necessary condition, in
+        case <m>b</m> is negative, that <m>a^2 \gt |b|</m>.
+    </p>
+    <!-- Original: the place and date, in two lines, the first in small capitals -->
+    <p>
+        Syracuse University, October 29, 1912
     </p>
 </chapter>
