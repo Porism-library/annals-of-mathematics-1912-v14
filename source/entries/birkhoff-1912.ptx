@@ -72,7 +72,8 @@
         simple or multiple coalescences, i. e., by picking out maps <m>M, M^{(\alpha_1)}, \cdots, M^{(\alpha_k)}</m>,
         each but the first being a submap of the preceding one, and the last one
         having <m>i</m> regions. It is apparent that we have <m>(i, k) = 0</m> for <m>k \gt n - i</m>,
-        and that <m>(i, n - i)</m> represents the number of ways of making <m>n - i</m> successive
+        <!-- As printed: "représents" (misprint for "represents") -->
+        and that <m>(i, n - i)</m> représents the number of ways of making <m>n - i</m> successive
         simple coalescences. By definition we take <m>(n, 0) = 1</m> and <m>(i, 0) = 0</m> for <m>i \lt n</m>.
     </p>
     <p>
