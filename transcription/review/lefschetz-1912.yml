@@ -1,0 +1,63 @@
+entry: lefschetz-1912
+decisions:
+  - pdf_page: 49
+    where: "§ 1, Poncelet footnote, 'T. 1, § 568.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The § is a division of Poncelet's Traité, another work, not of this article. The xref rule covers only a '§ N' of the same article, and there is nothing in the book to point to."
+  - pdf_page: 49
+    where: "§ 2, display 4λ(x² − yz) + (λy + z)² = 0"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoom confirms the page prints '+ (λy + z)²', and the transcription has it. Expanded, it gives 4λx² + (λy − z)², which disagrees with the next display, 4λx² − (λy − z)². Kept as printed; I added an As printed comment. Which of the two displays holds the error is not settled. A person must also add a line to notes.md, which I cannot write."
+  - pdf_page: 49
+    where: "§ 2, 'the tangent from the point a′'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints the singular 'tangent', and the transcription has it. notes.md already lists it. I added the As printed comment that conventions.md requires."
+  - pdf_page: 50
+    where: "§ 3, display S + ρΣ = 0"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints S + ρΣ, but the expansion of D puts Δ₁ = disc S on ρ³ and Δ₂ = disc Σ on the constant term, as for ρS + Σ. I checked this with Δ₁ = −¼ and Δ₂ = −4β(β² − αγ). Kept as printed with an As printed comment. A line in notes.md still needs adding."
+  - pdf_page: 51
+    where: "§ 3, second line of the display after 'We have:', '= θ₁² − αγ.'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoom confirms the page prints θ₁² with no ¼. Since θ₁ = −2β, β² = ¼θ₁², and the ¼ is needed to reach the printed relation θ₁³ − 4Δ₁θ₁θ₂ + 8Δ₂Δ₁² = 0. Kept as printed with an As printed comment. A line in notes.md still needs adding."
+  - pdf_page: 51
+    where: "§ 3, 'inscribed to Γ'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints Γ, and the transcription has it. notes.md already lists it. I added the As printed comment."
+  - pdf_page: 51
+    where: "§ 4, † footnote, Basset 'p. 111'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is a page of another book. There is no target for an xref, and no convention asks for one."
+  - pdf_page: 51
+    where: "§ 4, † footnote, Rowe 'p. 309'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is a page of the Transactions, another publication. There is no target for an xref, and no convention asks for one."
+  - pdf_page: 52
+    where: "§ 4, 'the polar of c going through B and c₁'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints a bare c with no subscript, and the transcription has it. notes.md already lists it. I added the As printed comment."
+  - pdf_page: 52
+    where: "§ 5, 'and to Bb₁ and b₁'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'Bb₁ and b₁', and the transcription has it. notes.md already lists it. I added the As printed comment."
+summary: "All ten distinct findings were checked on the scan. The text and mathematics already matched the page. Seven findings were about misprints kept as printed but missing their required <!-- As printed --> comment; those comments are now in the source. Three asked for xrefs to pages and sections of other works, and are rejected. Three of the newly noted misprints (PDF 49 sign, PDF 50 S + ρΣ, PDF 51 θ₁² for ¼θ₁²) still need lines in notes.md, which is outside the files I may write."

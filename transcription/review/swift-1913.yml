@@ -1,0 +1,27 @@
+entry: swift-1913
+decisions:
+  - pdf_page: 139
+    where: "display (1) and its two references"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The page prints (1), and the entry uses number=\"yes\" with xref, like every other entry in the volume. None uses tag=. Whether the built label shows as (1) or with a chapter prefix depends on the book's numbering level in main.ptx/docinfo, which is a decision for the whole book, not this entry. A person must decide whether equation numbers across the volume should match the printed ones (by changing the numbering level, or by tagging each equation by hand). Left unchanged."
+  - pdf_page: 139
+    where: "paragraph after (1), \"and assume that\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed: there is a small raised dot after \"assume\" in the middle of the sentence. No punctuation belongs there, so it is a stray ink or type mark, not text."
+  - pdf_page: 140
+    where: "display for W"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already ends the display with \"dx.\" (period present), as the scan shows."
+  - pdf_page: 140
+    where: "closing place line"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "PRINCETON, N. J. is set in small capitals; added the XML comment that conventions.md (Other text rules) requires."
+summary: "The transcription matches the scan. The only fix is the small-capitals comment on the closing place line. Two findings were rejected (the period is already there, and the mark after \"assume\" is stray ink). The equation-number prefix is left as a question for the whole book."

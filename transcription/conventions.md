@@ -32,7 +32,7 @@ short radical on 2026-12-20.**
 | In the original | Write | Notes | Reference |
 | --- | --- | --- | --- |
 | ε, printed lunate (like ∈ without the bar reaching through) | `\epsilon` | The only form seen.  Never `\varepsilon`, never `\in`. | [PDF 66](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n65) "ε₂ = d₂"; [PDF 112](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n111) "every positive ε"; PDF 135 |
-| φ, printed open and curly (a loop with a tail, no vertical stroke) | `\varphi` | One form throughout. | [PDF 66](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n65) "φ₂ = b₁"; PDF 76, 112, 129, 204 |
+| φ: open and curly (a loop with a tail, no upright stroke) → `\varphi`; stroked (a closed loop crossed by an upright stroke) → `\phi` | `\varphi`, `\phi` | By the printed shape (reviewer, 2026-12-20).  Both forms occur, e.g. Emch PDF 61 (stroked) and 64, 66 (curly). | [PDF 66](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n65) "φ₂ = b₁"; PDF 76, 112, 129, 204 |
 | ψ | `\psi` | | PDF 76, 112, 204 |
 | Fraktur capital, MacGregor's three-chains | `\mathfrak{C}` | Fraktur C (no middle bar, as Fraktur E would have).  Confirmed by the reviewer, 2026-12-20. | [PDF 12](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n11) "a point of ℭ³. Therefore ℭ³ is invariant" |
 
@@ -40,7 +40,7 @@ short radical on 2026-12-20.**
 
 | In the original | Write | Notes | Reference |
 | --- | --- | --- | --- |
-| double-bar ≦, ≧ | `\leqq`, `\geqq` | The form seen in the sample; no single-bar ≤ was seen.  An article that prints ≤ or ⩽ writes `\leq` or `\leqslant` by shape. | [PDF 189](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n188) "x′ ≦ x″"; [PDF 42](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n41) footnote "m ≧ 4" |
+| double-bar ≦, ≧, with the bars below or above the < > (⋜ ⋝, Miller PDF 97, 101; Gronwall PDF 78) | `\leqq`, `\geqq` | Both placements are written `\leqq`, `\geqq` (reviewer, 2026-12-20); no new macro.  An article that prints a single-bar ≤ or ⩽ writes `\leq` or `\leqslant` by shape. | [PDF 189](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n188) "x′ ≦ x″"; [PDF 42](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n41) footnote "m ≧ 4" |
 | ≠, printed as = crossed by a short upright stroke (it can look like ‡ or +) | `\neq` | Two bars, not one: a plus sign has one bar. | [PDF 150](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n149) "z ≠ 0" |
 | ≡ | `\equiv` | | PDF 42 "(mod q)", PDF 66 |
 | determinant and absolute-value bars \|abc\| | `\lvert abc\rvert` (or `\|`) | | PDF 204 |
@@ -56,3 +56,14 @@ short radical on 2026-12-20.**
 - A display of several lines with one number: a numbered `md` holding `aligned`.
 - A faint subscript that could be s or 8 on a group name (G₈): read by the context of the
   article's groups and noted; Baker PDF 133–134 is G₈ (confirmed by the reviewer).
+
+## Theorem numbers (reviewer, 2026-12-20)
+
+- **Printed unnumbered blocks** ("Definition.", "Definitions.", "Example.", "Corollary.", "Remark.", "Note." and the like, with no number) are `paragraphs` with the printed word as their `title`, not `definition`/`example`/`corollary` blocks, so they take nothing from the block counter and the printed theorem numbers survive.  A printed "Theorem 8" must build as a theorem whose number matches the print; check it after building.
+
+## Other text rules (reviewer, 2026-12-20)
+
+- **Closing place-and-date lines** ("Lincoln, Nebr., November 28, 1911."): one paragraph at the end of the article; the two-line layout and the small capitals of the place are recorded in an XML comment only.
+- **Misprints are kept as printed**, with `<!-- As printed: … -->` beside them and a line in the entry's notes ("What looks wrong in the original").
+- **Paragraphs that continue flush left after a display** are part of the paragraph before; join them.
+- **Quoted article titles** in references are `articletitle` (which prints its own quotation marks); the printed comma stays inside the element.
