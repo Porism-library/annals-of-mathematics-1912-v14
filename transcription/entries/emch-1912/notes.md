@@ -126,3 +126,16 @@ prints them with the chapter number in front (as in the other entries).
 ## Unreadable
 
 Nothing.
+
+## After the AI review (20 December)
+
+Claude and Codex each reviewed this entry. Fixes from their findings, each checked on the scan:
+
+- Fig. 3 (PDF 69), image description: T labels the straight ray through P, A and A′ (not a circle); T′ is a circle; the two Q₁ labels mark the two curved branches of the hyperbola Q₁ = 0, not lines.
+
+For the reviewer:
+
+- **φ in two forms.** PDF 61 (§ 1: display (7), the curves φ(x, y) = 0, ψ(x, y) = 0 and the Laplace footnote) prints the stroked φ (closed loop crossed by an upright stroke); PDF 64 and 66 print the open curly φ (φ₁, φ₂). The transcription follows the shape: `\phi` on PDF 61, `\varphi` on 64 and 66. The conventions file says the curly form is the only one; it needs a ruling (keep both by shape, or one form for the volume).
+- Figure numbers: figures shared their counter with the theorems (Fig. 1-5 built as 7.1, 7.3, 7.8, 7.12, 7.13). PR #12 gives figures their own counter for the whole volume.
+
+Not changed: the title's footnote sits on the first word (PreTeXt allows no footnote in a title); article titles in `articletitle` (which prints its own quotation marks); the unmatched opening quotation mark before Study's title (PDF 67) is as printed; the comma after the four identities after (10) is already there; figures sit at the nearest paragraph break to where they are printed.
