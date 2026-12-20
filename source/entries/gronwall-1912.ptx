@@ -227,7 +227,7 @@
             manner after showing that <m>|f(x)| = K</m> on the entire circumference <m>|x| = R</m>,
             but without investigating the properties of <m>f(x)</m> outside the circle. Forming
             <xref ref="gronwall-1912-eq-11"/> and <xref ref="gronwall-1912-eq-12"/> as previously, it is seen at once that <m>f_2(x)</m> has neither zeros
-            nor poles for <m>|x| \eqqlt R</m>, and that
+            nor poles for <m>|x| \leqq R</m>, and that
             <md>
                 |f_2(x)| = K \qquad \text{for} \qquad |x| = R,
             </md>
@@ -235,14 +235,14 @@
             <md>
                 \left|\frac{1}{f_2(x)}\right| = \frac{1}{K} \qquad \text{for} \qquad |x| = R.
             </md>
-            Both <m>f_2(x)</m> and <m>1/f_2(x)</m> being holomorphic for <m>|x| \eqqlt R</m>, it follows that
+            Both <m>f_2(x)</m> and <m>1/f_2(x)</m> being holomorphic for <m>|x| \leqq R</m>, it follows that
             <md>
-                <mrow>|f_2(x)| \amp \eqqlt K \qquad \text{for} \qquad |x| \eqqlt R,</mrow>
-                <mrow>\left|\frac{1}{f_2(x)}\right| \amp \eqqlt \frac{1}{K} \qquad \text{for} \qquad |x| \eqqlt R,</mrow>
+                <mrow>|f_2(x)| \amp \leqq K \qquad \text{for} \qquad |x| \leqq R,</mrow>
+                <mrow>\left|\frac{1}{f_2(x)}\right| \amp \leqq \frac{1}{K} \qquad \text{for} \qquad |x| \leqq R,</mrow>
             </md>
             so that
             <md>
-                |f_2(x)| = K \qquad \text{for} \qquad |x| \eqqlt R,
+                |f_2(x)| = K \qquad \text{for} \qquad |x| \leqq R,
             </md>
             whence it is easily seen that <m>f_2(x) = \text{const.} = Ke^{\gamma i}</m>.
         </p>
@@ -289,6 +289,7 @@
                 \end{array}
             </md>
             so that
+            <!-- As printed: (ν = 1, 2, ⋯ n), without the comma before n that the zero-limit range above has -->
             <md>
                 \lim_{\lambda=\infty} b_{\nu\lambda} = c_\nu \qquad (\nu = 1, 2, \cdots n)
             </md>
@@ -418,6 +419,7 @@
             <md>
                 y = i\frac{c_\nu - x}{c_\nu + x};
             </md>
+            <!-- As printed: x = c, without the subscript ν (c_ν is meant) -->
             then in the vicinity of <m>y = 0</m> (corresponding to <m>x = c</m>) we have
             <md>
                 \log f_2(x) = l_\nu \log\left(\frac{- 2c_\nu y}{y + i}\right) + \sum_{\lambda=1}^{\infty} \frac{B_{\nu\lambda} + iC_{\nu\lambda}}{y^\lambda} + \sum_{\lambda=0}^{\infty} (\bar{B}_{\nu\lambda} + i\bar{C}_{\nu\lambda})y^\lambda,
