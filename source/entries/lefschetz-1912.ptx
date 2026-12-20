@@ -1,7 +1,252 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="lefschetz-1912" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Two Theorems on Conics</title>
-    <p>
-        Not yet transcribed (printed pages 47-50).
-    </p>
+    <author>S. Lefschetz</author>
+
+    <!-- page 47 (PDF 49) -->
+    <!-- Original: 1. (untitled numbered article) -->
+    <section xml:id="lefschetz-1912-section-introduction">
+        <title/>
+
+        <p>
+            This paper contains two unrelated theorems on conics, of which
+            the first is virtually contained in a proposition given by Poncelet,<!-- Original: footnote * (page 47) --><fn xml:id="lefschetz-1912-fn-poncelet"><pubtitle>Traité des propriétés projectives des figures</pubtitle>, T. 1, § 568. This was pointed out to the writer
+            by E. Fabry.</fn> while
+            the second is the equivalent for conics of a well-known theorem on rational
+            quartics, and so far as we know is new under this form. To both propositions
+            we apply considerations of number of projective conditions satisfied
+            by a given configuration.
+        </p>
+    </section>
+
+    <!-- Original: 2. (untitled numbered article) -->
+    <section xml:id="lefschetz-1912-section-first-theorem">
+        <title/>
+
+        <p>
+            The first theorem is the following:
+        </p>
+        <!-- Original: unnumbered theorem, set in italics in the paragraph, page 47 -->
+        <theorem xml:id="lefschetz-1912-theorem-common-diagonal">
+            <statement>
+                <p>
+                    When two complete quadrilaterals
+                    circumscribed to a conic have a common diagonal, their vertices, not situated
+                    on the latter, are on another conic.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>OAB</m> be the triangle of reference, and
+            <md>
+                S = x^2 - yz = 0,
+            </md>
+            the equation of a conic <m>S</m> tangent to <m>OA</m> and <m>OB</m> in <m>A</m> and <m>B</m>. The two
+            tangents drawn from the point <m>a</m> <m>(0, 1, \lambda)</m> are simultaneously represented by:
+            <md>
+                4\lambda(x^2 - yz) + (\lambda y + z)^2 = 0,
+            </md>
+            which can be written:
+            <md>
+                4\lambda x^2 - (\lambda y - z)^2 = 0.
+            </md>
+            By changing <m>\lambda</m> into <m>\mu</m>, we obtain the tangents drawn from the point <m>b</m> <m>(0, 1, \mu)</m>,
+            so that
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="lefschetz-1912-equation-conic-kappa">
+                4\lambda x^2 - (\lambda y - z)^2 + \kappa[4\mu x^2 - (\mu y - z)^2] = 0
+            </md>
+            represents a conic going through the intersections of the two pairs of tangents.
+            Similarly a conic going through the points of intersection of the tangent
+            from the point <m>a'</m> <m>(0, 1, \lambda')</m> with the tangents from the point <m>b'</m> <m>(0, 1, \mu')</m>
+            will be represented by
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="lefschetz-1912-equation-conic-kappa-prime">
+                4\lambda' x^2 - (\lambda' y - z)^2 + \kappa'[4\mu' x^2 - (\mu' y - z)^2] = 0
+            </md>
+            and we must show that for proper values of <m>\kappa</m> and <m>\kappa'</m>, the equations <xref ref="lefschetz-1912-equation-conic-kappa"/> and
+            <xref ref="lefschetz-1912-equation-conic-kappa-prime"/> will represent the same curve.
+        </p>
+        <p>
+            Such values will satisfy the system:
+            <md>
+                \frac{\lambda + \kappa\mu}{\lambda' + \kappa'\mu'} = \frac{\lambda^2 + \kappa\mu^2}{\lambda'^2 + \kappa'\mu'^2} = \frac{1 + \kappa}{1 + \kappa'},
+            </md>
+            <!-- page 48 (PDF 50) -->
+            which effectively can be solved for <m>\kappa</m> and <m>\kappa'</m>. Thus we get
+            <md>
+                \kappa = - \frac{(\lambda - \lambda')(\lambda - \mu')}{(\mu - \lambda')(\mu - \mu')}
+            </md>
+            and substituting in <xref ref="lefschetz-1912-equation-conic-kappa"/> we obtain:
+            <md>
+                <mrow>2(\lambda\mu - \lambda'\mu') (2x^2 - yz) + [\lambda\mu(\lambda' + \mu') - \lambda'\mu'(\lambda + \mu)]y^2</mrow>
+                <mrow>\qquad + [(\lambda + \mu) - (\lambda' + \mu')]z^2 = 0</mrow>
+            </md>
+            as the equation of the conic <m>\Sigma</m> circumscribed to the two quadrilaterals
+            circumscribed to <m>S</m>. Now the pairs of points <m>(a, b)</m> and <m>(a', b')</m> determine
+            on <m>AB</m> an involution, the parameters of which are defined by:
+            <md>
+                <mrow>\alpha\lambda\mu + \beta(\lambda + \mu) + \gamma \amp = 0,</mrow>
+                <mrow>\alpha\lambda'\mu' + \beta(\lambda' + \mu') + \gamma \amp = 0,</mrow>
+            </md>
+            which gives for the equation of <m>\Sigma</m>:
+            <md>
+                \Sigma = 2\beta(2x^2 - yz) - \gamma y^2 - \alpha z^2 = 0,
+            </md>
+            which shows that <m>\Sigma</m> depends solely on the involution on <m>AB</m>.
+        </p>
+    </section>
+
+    <!-- Original: 3. (untitled numbered article) -->
+    <section xml:id="lefschetz-1912-section-invariant-relation">
+        <title/>
+
+        <p>
+            Let <m>C</m> and <m>D</m> be the double points of the involution just considered
+            on <m>AB</m>, they clearly determine entirely the position of <m>\Sigma</m> with respect to <m>S</m>,
+            and if <m>E</m> is one of the points of intersection of <m>OC</m> and the conic <m>S</m>, then the
+            whole system is projectively determined by the four points <m>O</m>, <m>A</m>, <m>B</m>, <m>E</m>,
+            and the cross ratio <m>(ABCD)</m>. Hence projectively there are <m>\infty^1</m> systems
+            such as that formed by <m>S</m> and <m>\Sigma</m>. Since there are projectively <m>\infty^2</m> systems
+            of two conics, there must be one relation between the invariants of the
+            system <m>(S, \Sigma)</m>. Effectively, if <m>D</m> is the discriminant of
+            <md>
+                S + \rho\Sigma = 0
+            </md>
+            we have:
+            <md>
+                <mrow>D \amp = \rho^3\Delta_1 + \theta_1\rho^2 + \theta_2\rho + \Delta_2</mrow>
+                <mrow>\amp = - [\tfrac{1}{4}\rho^3 + 2\beta\rho^2 + (5\beta^2 - \alpha\gamma)\rho + 4\beta(\beta^2 - \alpha\gamma)],</mrow>
+            </md>
+            <m>\Delta_1</m>, <m>\Delta_2</m> being the discriminants of <m>S</m> and <m>\Sigma</m>, and <m>\theta_1</m>, <m>\theta_2</m> their relative invariants.
+            Identifying we get:
+            <md>
+                <mrow>\Delta_1 \amp = - \tfrac{1}{4}, \quad \theta_1 = - 2\beta, \quad \theta_2 = - (5\beta^2 - \alpha\gamma),</mrow>
+                <mrow>\Delta_2 \amp = - 4\beta(\beta^2 - \alpha\gamma).</mrow>
+            </md>
+            As these four form a complete invariant system of two conics, and only
+            three of them contain <m>\beta</m> and <m>(\alpha\gamma)</m>, by eliminating these two parameters we
+            <!-- page 49 (PDF 51) -->
+            can obtain one and only one relation. We have:
+            <md>
+                <mrow>4\theta_2\Delta_1 = 5\beta^2 - \alpha\gamma = \tfrac{5}{4}\theta_1{}^2 - \alpha\gamma</mrow>
+                <mrow>\frac{8\Delta_2\Delta_1{}^2}{\theta_1} = \beta^2 - \alpha\gamma = \theta_1{}^2 - \alpha\gamma.</mrow>
+            </md>
+            Hence the relation desired is<!-- Original: footnote * (page 49) --><fn xml:id="lefschetz-1912-fn-invariant">The expression given is an invariant since it is homogeneous and of the 9th degree in the
+            coefficients of two general conics.</fn>
+            <md>
+                \theta_1{}^3 - 4\Delta_1\theta_1\theta_2 + 8\Delta_2\Delta_1{}^2 = 0,
+            </md>
+            expressing the condition that there exist a quadrilateral circumscribed
+            to <m>S</m> and inscribed to <m>\Gamma</m>. If we put <m>(ABCD) = \sigma</m>, then <m>\sigma = m_1/m_2</m>, <m>m_1</m>
+            and <m>m_2</m> being the roots of
+            <md>
+                - \alpha m^2 + 2\beta m + \gamma = 0.
+            </md>
+            Hence <m>\sigma</m> is given by the equation
+            <md>
+                \frac{\alpha\gamma}{4\beta^2} (\sigma + 1)^2 - \sigma = 0
+            </md>
+            and if
+            <md>
+                J = \frac{\Delta_1\Delta_2}{\theta_1\theta_2},
+            </md>
+            is the absolute invariant of the system, then
+            <md>
+                \sigma^2 + 2 \frac{(14J - 3)}{10J - 1} \sigma + 1 = 0.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 4. (untitled numbered article) -->
+    <section xml:id="lefschetz-1912-section-second-theorem">
+        <title/>
+
+        <p>
+            The second proposition can be stated thus:
+        </p>
+        <!-- Original: unnumbered proposition, set in italics in the paragraph, page 49 -->
+        <proposition xml:id="lefschetz-1912-proposition-self-polar">
+            <statement>
+                <p>
+                    If the tangents at three
+                    of the common points of a conic and a triangle go through the opposite vertices,
+                    then the triangle is self polar with respect to the conic.<!-- Original: footnote † (page 49) --><fn xml:id="lefschetz-1912-fn-quartic">Transforming quadratically with respect to the triangle we obtain this: <em>If a rational quartic
+                    has more than three flecnodes, it has necessarily three biflecnodes.</em> For proofs see: Basset, <pubtitle>Treatise
+                    on cubic and quartic curves</pubtitle>, p. 111; J. E. Rowe, <articletitle>A complete system of invariants of the rational
+                    quartic,</articletitle> <pubtitle>Transactions of the American Mathematical Society</pubtitle>, Vol. 12, p. 309.</fn>
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            There are two possible cases according as the three points are, or are
+            not on different sides.
+        </p>
+        <p>
+            <em>In the first case</em> let <m>ABC</m> be a triangle, <m>a_1</m>, <m>a_2</m>, <m>b_1</m>, <m>b_2</m>, <m>c_1</m>, <m>c_2</m> its intersections
+            with a conic <m>S</m>, the tangents at <m>a_1</m>, <m>b_1</m>, <m>c_1</m> going respectively through the
+            vertices <m>A</m>, <m>B</m>, <m>C</m>. Let <m>D</m> be the intersection of <m>Bb_1</m> and <m>Cc_1</m>, and <m>E</m> and <m>F</m>,
+            the points where <m>b_1c_1</m> meets <m>BC</m> and <m>AD</m> respectively. We have <m>(EFc_1b_1) = -1</m>
+            and hence <m>AD</m> is polar of <m>E</m> with respect to <m>S</m>. Hence the polar of <m>A</m>
+            goes through <m>E</m>, and as it goes also through <m>a_1</m>, it must be <m>Ea_1</m>, or <m>BC</m>. Similarly
+            for <m>B</m> and <m>C</m>, which proves the proposition in this case.
+        </p>
+        <p>
+            <em>In the second case</em> suppose that <m>S</m> is tangent to <m>Bb_1</m>, <m>Bb_2</m>, <m>Cc_1</m>. Then <m>B</m>
+            <!-- page 50 (PDF 52) -->
+            is pole of <m>AC</m> and therefore the polar of <m>c</m> going through <m>B</m> and <m>c_1</m> must be
+            <m>Bc_1</m> or <m>AB</m>. Since <m>C</m> and <m>B</m> are poles of the opposite sides the proposition
+            is true in this case too.
+        </p>
+    </section>
+
+    <!-- Original: 5. (untitled numbered article) -->
+    <section xml:id="lefschetz-1912-section-another-proof">
+        <title/>
+
+        <p>
+            Another proof will be given here. The system formed by a triangle
+            and an arbitrary conic depends upon three absolute invariants, for it is a
+            degenerate quintic with nine double points, and since the most general
+            curve of the fifth order depends upon 12 absolute invariants, between which
+            each new double point establishes a relation, the truth of our statement
+            follows. Otherwise also: It is easily shown that the system is projectively
+            completely defined by the three cross ratios <m>(ABc_1c_2)</m>, <m>(BCa_1a_2)</m>, <m>(CAb_1b_2)</m>.
+            That there is no relation between them is seen thus: To any four points
+            <m>a_1</m>, <m>a_2</m>, <m>b_1</m>, <m>b_2</m> taken arbitrarily on the proper sides, there corresponds a pencil
+            of conics which determines on <m>AB</m> an involution, a pair of which will be
+            defined in one of two ways by <m>(ABc_1c_2)</m>, which is thus shown to be arbitrary
+            when the other two cross-ratios are given.
+        </p>
+        <p>
+            Now if we impose upon the system the conditions that one or two of the
+            tangents to the conic from the vertices meet it on the sides, they alone
+            will do so, and the conditions are independent. For there is a conic tangent
+            to <m>Aa_1</m> in <m>a_1</m>, going through <m>B</m> and tangent to an arbitrary line at its intersection
+            with <m>AB</m>, and for this conic <m>Aa_1</m> is the only tangent from the vertices
+            meeting it on the sides. Next, among the conics tangent to <m>Aa_1</m> in <m>a_1</m>,
+            and to <m>Bb_1</m> and <m>b_1</m>, there is one tangent to <m>AB</m> at a certain point <m>K</m>, with
+            respect to which <m>b_1K</m> and <m>a_1K</m> will be the polars of <m>A</m> and <m>B</m>, and therefore
+            again <m>Aa_1</m>, and <m>Bb_1</m> are the only tangents from the vertices which will meet
+            this conic on the sides. The same is evident for conics tangent to <m>Aa_1</m>
+            and <m>Aa_2</m> in <m>a_1</m> and <m>a_2</m>, since for them <m>AB</m> and <m>AC</m> are arbitrary.
+        </p>
+        <p>
+            If now we impose upon a conic the conditions that three of the tangents
+            at the intersections with the sides of the triangle go through the opposite
+            vertices, these conditions being projective and independent, will determine
+            the cross ratios on the sides. Hence any two systems satisfying these
+            conditions for which the cross ratios are definite, will be projectively equivalent.
+            But such a system is presented by a conic and any one of its self-polar
+            triangles, into which the system considered can therefore be projected
+            <mdash/>and this proves the proposition.
+        </p>
+    </section>
+
+    <conclusion>
+        <!-- Place and date, set at the left in small capitals and roman, on two lines -->
+        <p>
+            Lincoln, Nebr., November 28, 1911.
+        </p>
+    </conclusion>
 </chapter>
