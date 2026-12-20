@@ -8,6 +8,7 @@
         <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
+            \newcommand{\zerorun}[1]{\overbrace{0\ldots0}^{#1}}
             \newcommand{\eqoverlt}{\mathrel{\overset{=}{\lt}}}
             \newcommand{\eqovergt}{\mathrel{\overset{=}{\gt}}}
         </macros>
