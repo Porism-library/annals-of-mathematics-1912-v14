@@ -1,7 +1,809 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="dodd-1913" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Probability of the Arithmetic Mean Compared with that of Certain Other Functions of the Measurements</title>
-    <p>
-        Not yet transcribed (printed pages 186-198).
-    </p>
+    <author>Edward L. Dodd</author>
+
+    <!-- page 186 (PDF 188) -->
+    <!-- Original: 1. -->
+    <section xml:id="dodd-1913-section-introduction">
+        <title>Introduction</title>
+
+        <p>
+            In his <pubtitle>Theorie der Beobachtungsfehler</pubtitle>, Czuber has exhibited many of
+            the attempts made to unite the principle of the arithmetic mean as the
+            <q>most probable value</q> with the Gaussian probability law. He<!-- Original: footnote * --><fn>Loc. cit., p. 51.</fn> quotes
+            from Bertrand<!-- Original: footnote † --><fn><pubtitle>Calcul des Probabilités</pubtitle> (1889), p. 180.</fn> who gives an example to show that this law and principle
+            are not strictly compatible. It is one object of this paper to show this
+            incompatibility by other methods,<mdash/>to exhibit functions of the measurements
+            to which the Gaussian law assigns a greater probability than it
+            assigns to the arithmetic mean.<!-- Original: footnote ‡ --><fn>Sets of axioms have been proposed to ground the principle of the arithmetic mean as the
+            <q>most probable value.</q> See Czuber, loc. cit., p. 16<ndash/>47; also Schimmack, <pubtitle>Mathematische Annalen</pubtitle>,
+            68. Band, p. 125. These axioms are, in general, of such a nature that they may be used equally
+            well to ground the principle that the arithmetic mean is the least probable value.</fn>
+        </p>
+        <p>
+            Wrapt up with the Gaussian law are several assumptions. Of these,
+            we note the following in particular.
+            <dl width="narrow">
+                <!-- Original: assumption 1. -->
+                <li xml:id="dodd-1913-assumption-1">
+                    <title>1</title>
+                    <p>
+                        A true value, <m>a</m>, exists for the unknown.<!-- Original: footnote § --><fn>This assumption and the next one presuppose that a unit of measure has been adopted.
+                        In changing from meters to centimeters, <m>a</m> would be multiplied by 100, <m>h</m> divided by 100, but <m>ha</m>
+                        would be invariant.</fn>
+                    </p>
+                </li>
+                <!-- Original: assumption 2. -->
+                <li xml:id="dodd-1913-assumption-2">
+                    <title>2</title>
+                    <p>
+                        Associated with a measurement, <m>m</m>, or with a set of <m>n</m> measurements
+                        taken under similar circumstances, there exists a positive constant, <m>h</m>,
+                        called the measure<!-- Original: footnote ‖ --><fn>Here we merely set up the <q>assumption</q> or <q>axiom</q> that <m>h</m> exists. A commonly accepted
+                        approximation for <m>h</m> is <m>\sqrt{\frac{n-1}{2\Sigma v^2}}</m>, in which <m>\Sigma v^2</m> is the sum of the squares of the residuals
+                        of the measurements; i. e., <m>v_i = M - m_i</m>, <m>M</m> being the arithmetic mean. See Czuber, <pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>,
+                        I, p. 281.</fn> of precision.
+                    </p>
+                </li>
+                <!-- Original: assumption 3. -->
+                <li xml:id="dodd-1913-assumption-3">
+                    <title>3</title>
+                    <p>
+                        An objective<!-- Original: footnote ¶ --><fn>For the view that probability is <q>purely subjective,</q> see Sigwart's <pubtitle>Logic</pubtitle>, trans. by Dendy,
+                        vol. 2, p. 224. For a distinction between objective probability and subjective probability, see
+                        Kries, <lq/><pubtitle>Die Prinzipien der Wahrscheinlichkeitsrechnung</pubtitle> (1886), p. 95. Reference is made to the
+                        distinction in the <pubtitle>Encyklopädie</pubtitle> (I, D. 1), p. 735.</fn> or physical probability may exist, when its value is
+                        unknown or but <q>approximately</q> known.
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            For example: if an urn contains just <m>n</m> balls of which <m>w</m> are white, the
+            <!-- page 187 (PDF 189) -->
+            probability of its delivering a white ball is <m>w/n</m>,<mdash/>whether anyone knows
+            what <m>n</m> and <m>w</m> are, or not. Note that <m>h</m> in <xref ref="dodd-1913-assumption-2" text="title"/>. is unknown, as well as <m>a</m> in <xref ref="dodd-1913-assumption-1" text="title"/>.
+        </p>
+        <p>
+            The Gaussian probability law then states that
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="dodd-1913-equation-gaussian-law">
+                P = \frac{h}{\sqrt{\pi}}\int_{x'}^{x''} e^{-h^2x^2}dx
+            </md>
+            is the probability that the error, <m>x = a - m</m>, will lie between <m>x'</m> and <m>x''</m>,
+            where <m>x' \leqq x''</m>. The following, also, are important assumptions underlying
+            <xref ref="dodd-1913-equation-gaussian-law"/>, or inferences from <xref ref="dodd-1913-equation-gaussian-law"/>, according to the viewpoint.
+            <dl width="narrow">
+                <!-- Original: assumption 4. -->
+                <li xml:id="dodd-1913-assumption-4">
+                    <title>4</title>
+                    <p>
+                        The probability, <m>P</m>, is a function of <m>h</m>, <m>x'</m>, and <m>x''</m>, but not of <m>a</m>.<!-- Original: footnote * --><fn>See Bertrand, loc. cit., p. 177.</fn>
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            This does not prevent the probability of the error of certain functions of
+            the measurements being functions of <m>a, h, x'</m> and <m>x''</m>.
+            <dl width="narrow">
+                <!-- Original: assumption 5. -->
+                <li xml:id="dodd-1913-assumption-5">
+                    <title>5</title>
+                    <p>
+                        <m>P</m> is never zero when <m>x'</m> is less than <m>x''</m>. Roughly speaking: <q>Any
+                        error is possible.</q>
+                    </p>
+                </li>
+                <!-- Original: assumption 6. -->
+                <li xml:id="dodd-1913-assumption-6">
+                    <title>6</title>
+                    <p>
+                        <m>P</m> is zero if <m>x'</m> equals <m>x''</m>. <q>The probability of any particular error
+                        is zero.</q>
+                    </p>
+                </li>
+                <!-- Original: assumption 7. -->
+                <li xml:id="dodd-1913-assumption-7">
+                    <title>7</title>
+                    <p>
+                        <m>P</m> is unchanged, if <m>-x'', -x'</m> replace <m>x', x''</m>. <q>The probability
+                        of a negative error is the same as that of the corresponding positive error.</q>
+                    </p>
+                </li>
+                <!-- Original: assumption 8. -->
+                <li xml:id="dodd-1913-assumption-8">
+                    <title>8</title>
+                    <p>
+                        <m>P</m> is greater for the interval <m>(-\alpha, +\alpha)</m> than for any other interval
+                        of length, <m>2\alpha</m>. <q>Zero is the most probable error.</q>
+                    </p>
+                </li>
+                <!-- Original: assumption 9. -->
+                <li xml:id="dodd-1913-assumption-9">
+                    <title>9</title>
+                    <p>
+                        <m>P</m> is unity for the interval <m>(-\infty, +\infty)</m>. Thus the probability for
+                        very large errors is very small.
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            These assumptions, in general, are mathematical refinements, or abstractions,<mdash/>somewhat
+            comparable with the conception in geometry of a
+            line with no breadth or thickness. However, it is not the object of this
+            paper to defend these assumptions or to prove the Gaussian law, but to
+            investigate its consequences.
+        </p>
+        <p>
+            From <xref ref="dodd-1913-assumption-6" text="title"/>., it follows that under the Gaussian law, there is, strictly speaking,
+            no most probable error. Each of the infinite number (see <xref ref="dodd-1913-assumption-5" text="title"/>.) of possible
+            errors has the same probability, zero.<!-- Original: footnote † --><fn>Similarly, the probability, a posteriori, that any particular real number be the true value
+            is zero,<mdash/>according to standard treatments. For example, see Poincaré, <pubtitle>Calcul des Probabilités</pubtitle>
+            (1896), p. 149. Set <m>dz = 0</m> in the numerator. There is here, then, no <q>most probable value</q>
+            for the unknown true value.</fn> For the discussion of the relative
+            magnitude of probabilities, some definition is needed. Corresponding to
+            each function, <m>f</m>, of the measurements, there is an error, <m>a - f</m>. When <m>f</m>
+            lies in the interval from <m>a - \alpha</m> to <m>a + \alpha</m>, its error lies in the interval from
+            <m>-\alpha</m> to <m>\alpha</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 187 -->
+        <definition xml:id="dodd-1913-definition-greater-probability">
+            <statement>
+                <p>
+                    The probability of <m>f_1</m> will be said to be greater than that of <m>f_2</m>,
+                    if the probability that the error of <m>f_1</m> will<!-- Original: footnote ‡ --><fn>The future tense. By <q>measurements,</q> as discussed here, will be meant contemplated
+                    measurements.</fn> lie in the interval from <m>-\alpha</m> to <m>+\alpha</m>
+                    <!-- page 188 (PDF 190) -->
+                    is greater than the probability that the error of <m>f_2</m> will lie in the same interval,
+                    for all positive values of <m>\alpha</m> less than some <m>\alpha'</m>,<mdash/>in other words, if the probability
+                    that <m>f_1</m> will differ from <m>a</m> by less than <m>\alpha</m> is greater than that <m>f_2</m> will differ
+                    from <m>a</m> by less than <m>\alpha</m>, when <m>\alpha \lt \alpha'</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Some such restriction as that imposed upon <m>\alpha</m> is needed to avoid anommalies.
+            For example: if <m>\alpha</m> is taken equal to <m>a</m>, the probability of <m>bm</m> is
+            greater than that of <m>m</m>, where <m>b</m> is any proper fraction. For <m>bm</m> will lie in
+            the interval, <m>(a - \alpha, a + \alpha) = (0, 2a)</m>, whenever <m>m</m> lies in <m>(0, 2a/b)</m>.
+            Furthermore, it is natural to make <m>\alpha</m> small; for, in general, the error of each
+            measurement will be small in comparison with <m>a</m>. But <m>\alpha</m> cannot be made
+            zero; for the probability that <m>f_1</m> or <m>f_2</m> will equal <m>a</m> is zero.<!-- Original: footnote * --><fn>Except for some trivial function, as <m>0m + a</m>.</fn> For example:
+            the probability that the average of four measurements will differ from <m>a</m> by
+            less than <m>\alpha</m>, is found by replacing <m>h</m> by <m>2h</m>, and <m>x', x''</m>, by <m>-\alpha, \alpha</m> in <xref ref="dodd-1913-equation-gaussian-law"/>.
+            This probability vanishes with <m>\alpha</m>.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="dodd-1913-section-root-mean-square">
+        <title>The Comparative Probabilities of the Arithmetic Mean of Measurements and the Square Root of the Mean of Their Squares</title>
+
+        <p>
+            Under the Gaussian law <xref ref="dodd-1913-equation-gaussian-law"/>, it follows that the probability, <m>P_\alpha</m>, that
+            the average, <m>M</m>, of two measurements will lie in the interval, <m>(a-\alpha, a+\alpha)</m>,
+            is given by
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="dodd-1913-equation-mean-of-two">
+                P_\alpha = \frac{2\sqrt{2}h}{\sqrt{\pi}}\int_0^\alpha e^{-2h^2x^2}dx = \frac{2}{\sqrt{\pi}}\int_0^{\sqrt{2}h\alpha} e^{-t^2}dt = \Theta(\sqrt{2}h\alpha).
+            </md>
+        </p>
+        <p>
+            This is not a new theorem. It may be proved as follows.<!-- Original: footnote † --><fn>The proof given here is regarded as simpler than a proof using a non-convergent <q>discontinuity
+            factor,</q> such as
+            <!-- Original: a display inside the footnote; fn allows no md, so it is set inline with \displaystyle -->
+            <m>\displaystyle\int_{-\infty}^{\infty}\cos(\kappa\theta)d\theta \quad\text{or}\quad \int_{-\infty}^{\infty} e^{\kappa\theta\sqrt{-1}}\,d\theta</m>.
+            Likewise, it may be proved that the probability that the error, <m>E</m>, of <m>M</m> will lie in <m>(0, \alpha)</m> is
+            <m>\frac{1}{2}\Theta(\sqrt{2}h\alpha)</m>. Thus the probability that <m>E</m> will lie in <m>(x', x'')</m> is given by <xref ref="dodd-1913-equation-gaussian-law"/> with <m>h</m> changed to <m>\sqrt{2}h</m>.</fn> Let the error
+            of <m>m_1</m> be <m>x</m>, and that of <m>m_2</m> be <m>y</m>. <m>P_\alpha</m> is then the probability that
+            <md>
+                -\alpha \leqq a - \frac{m_1 + m_2}{2} \leqq \alpha,
+            </md>
+            or that
+            <!-- Original: (3) -->
+            <md number="yes" xml:id="dodd-1913-equation-strip">
+                \begin{aligned}
+                \amp -2\alpha \leqq x + y \leqq 2\alpha,\\
+                \amp -2\alpha - x \leqq y \leqq 2\alpha - x.
+                \end{aligned}
+            </md>
+        </p>
+        <p>
+            The first error, <m>x</m>, may be of any magnitude; but the second, <m>y</m>, must
+            then satisfy <xref ref="dodd-1913-equation-strip"/>. Hence,
+            <md>
+                P_\alpha = \frac{h}{\sqrt{\pi}}\int_{-\infty}^{\infty} e^{-h^2x^2}dx\,\frac{h}{\sqrt{\pi}}\int_{-2\alpha-x}^{2\alpha-x} e^{-h^2y^2}dy.
+            </md>
+        </p>
+
+        <!-- page 189 (PDF 191) -->
+        <p>
+            The field of integration, <m>S</m>, is bounded by two parallel lines, and its
+            width is <m>2\sqrt{2}\alpha</m>. If the axes are rotated through 45<degree/>, the integrand is unchanged,
+            but the boundaries of the field become
+            parallel to the <m>Y</m> axis, at a distance of <m>\sqrt{2}\alpha</m> from it.
+            This gives <xref ref="dodd-1913-equation-mean-of-two"/>.
+        </p>
+
+        <!-- Original: unlabelled figure, page 189, set to the right of the text -->
+        <figure xml:id="dodd-1913-figure-strip-annulus">
+            <caption/>
+            <image source="dodd-1913-figure-1" width="40%">
+                <description>
+                    <p>
+                        Axes X and Y crossing at the origin. A strip S between two parallel lines of slope minus one
+                        passes through the origin region. An annulus A, two concentric circles centred at the point
+                        (a, a) in the first quadrant, touches the strip at the points T1 and T2 near the origin.
+                        A circle C of radius r is centred at the origin.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Now let
+            <md>
+                \sqrt{\frac{m_1^2 + m_2^2 + \cdots + m_n^2}{n}}
+            </md>
+            be called the root-mean-square of the <m>n</m> measurements.
+        </p>
+
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="dodd-1913-theorem-root-mean-square-two">
+            <statement>
+                <p>
+                    Under the Gaussian probability law, the root-mean-square
+                    of two measurements has a greater probability than their arithmetic mean,
+                    provided the product of the precision constant by the true value is greater than 2.
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                The condition mentioned is
+                <!-- Original: (4) -->
+                <md number="yes" xml:id="dodd-1913-equation-ha-condition">
+                    ha \gt 2.
+                </md>
+                Now <m>h</m> is positive, and thus <m>a</m> is also.
+            </p>
+            <p>
+                Let <m>P_\alpha'</m> be the probability that
+                <md>
+                    a - \alpha \leqq \sqrt{\frac{m_1^2 + m_2^2}{2}} \leqq a + \alpha.
+                </md>
+                The errors being <m>x</m> and <m>y</m> as before, <m>x</m> and <m>y</m> must satisfy
+                <!-- Original: (5) -->
+                <md number="yes" xml:id="dodd-1913-equation-annulus">
+                    2(a - \alpha)^2 \leqq (x - a)^2 + (y - a)^2 \leqq 2(a + \alpha)^2;
+                </md>
+                in this, <m>\alpha</m> is to be taken less than <m>a</m>. The point, <m>(x, y)</m>, is then confined to
+                an annular region, <m>A</m>, bounded by two concentric circles, with centers at
+                <m>(a, a)</m> and radii, <m>\sqrt{2}(a - \alpha)</m> and <m>\sqrt{2}(a + \alpha)</m>, respectively. The width of
+                the ring is <m>2\sqrt{2}\alpha</m>.
+                Then
+                <!-- Original: (6) -->
+                <md number="yes" xml:id="dodd-1913-equation-annulus-integral">
+                    P_\alpha' = \frac{h^2}{\pi}\int_A\int e^{-h^2(x^2+y^2)}dxdy,
+                </md>
+                whereas <m>P_\alpha</m> is a like integral taken over the strip, <m>S</m>, of the same width,
+                <m>2\sqrt{2}\alpha</m>. If the integrand is set equal to <m>z</m>, the locus is a surface of revolution
+                about the <m>Z</m> axis, and thus the integrand takes the same value for every
+                point on a circle, <m>C</m>, of radius, <m>r</m>, in the <m>XY</m> plane, centered at the origin.
+                Consider now the evaluation of <m>P_\alpha'</m> and <m>P_\alpha</m>, under a transformation to polar
+                coördinates. If
+                <md>
+                    \sqrt{2}\alpha \lt r \lt \sqrt{2}(2a - \alpha),
+                </md>
+                arcs of the circle, <m>C</m>, will be intercepted between the boundaries of <m>S</m> and
+                also of <m>A</m>; but the latter arcs will be the greater, because their chords are
+                greater,<mdash/>a straight line segment joining a point on one boundary of <m>A</m>
+                <!-- page 190 (PDF 192) -->
+                to a point on the other boundary will be greater than <m>2\sqrt{2}\alpha</m>, unless it is
+                a portion of the radius of the outer circle. Now, usually the integrand in
+                <xref ref="dodd-1913-equation-annulus-integral"/> will become inappreciable long before <m>r</m> reaches <m>2\sqrt{2}a</m>; usually, errors
+                double the true value are well-nigh impossible. The infinite portions of <m>S</m>
+                contribute next to nothing<mdash/>when <m>ha \gt 2</m><mdash/>to the integral, <m>P_\alpha</m>; whereas
+                <m>P_\alpha'</m> outstrips <m>P_\alpha</m> in the stretch from 0 to <m>2\sqrt{2}a</m>. To get a numerical relation
+                between <m>P_\alpha</m> and <m>P_\alpha'</m>, we may proceed as follows:
+            </p>
+            <p>
+                Let the axes be rotated through 45<degree/>; and set <m>R = a\sqrt{2}</m>, <m>\delta = \alpha\sqrt{2}</m>.
+                Let the intersections of <m>C</m> with the boundaries of <m>A</m> in the first quadraut
+                be <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> when
+                <!-- Original: (7) -->
+                <md number="yes" xml:id="dodd-1913-equation-r-range">
+                    \delta \lt r \lt 2R - \delta.
+                </md>
+            </p>
+            <p>
+                Find the value of <m>y_2 - y_1</m> and to it apply the inequality,
+                <md>
+                    \sqrt{c + d} - \sqrt{c - d} \gt d/\sqrt{c}, \qquad \text{if } 0 \lt d \lt c.
+                </md>
+                Then, if <m>D</m> is the length of the chord,
+                <md>
+                    <mrow>D^2 \gt \frac{4\delta^2}{1 - \dfrac{r^2 - \delta^2}{4R^2}},</mrow>
+                    <mrow>D \gt 2\delta\left[1 + \frac{r^2 - \delta^2}{8R^2}\right].</mrow>
+                </md>
+                Then if <m>\theta</m> is the angle formed by straight lines from the origin to <m>(x_1, y_1)</m>
+                and <m>(x_2, y_2)</m>, respectively,
+                <!-- Original: (8) -->
+                <md number="yes" xml:id="dodd-1913-equation-angle">
+                    \theta \gt \frac{2\delta}{r}\left[1 + \frac{r^2 - \delta^2}{8R^2}\right].
+                </md>
+            </p>
+            <p>
+                Now, if <xref ref="dodd-1913-equation-r-range"/> did not need to be satisfied, it would be found upon passing
+                to polar coördinates, and using
+                <md>
+                    \frac{2h}{\sqrt{\pi}}\int_0^\infty e^{-h^2r^2}dr = 1, \quad \frac{2h}{\sqrt{\pi}}\int_0^\infty e^{-h^2r^2}r^2dr = \frac{1}{2h^2},
+                </md>
+                that <m>P_\alpha'</m> would<mdash/>when <m>\delta</m> is small<mdash/>be greater than
+                <!-- Original: (9) -->
+                <md number="yes" xml:id="dodd-1913-equation-lower-bound">
+                    \frac{2\delta h}{\sqrt{\pi}}\left[1 + \frac{1}{32h^2a^2}\right].
+                </md>
+            </p>
+            <p>
+                But, because <xref ref="dodd-1913-equation-angle"/> was obtained from <xref ref="dodd-1913-equation-r-range"/> with <m>r \lt 2R - \delta</m>, a deduction
+                must be made from the bracket in <xref ref="dodd-1913-equation-lower-bound"/> of an amount not greater than
+                <m>3/[80(ha)^3]</m>, together with an amount which approaches zero with <m>\delta</m>,<mdash/>
+                <!-- page 191 (PDF 193) -->
+                because of the inequality, <m>\delta \lt r</m>, in <xref ref="dodd-1913-equation-r-range"/>. The upper limit mentioned for
+                the former deduction is obtained by using the inequalities,
+                <md>
+                    <mrow>\int_{2R}^\infty e^{-h^2r^2}dr = \frac{1}{h}\int_{2hR}^\infty e^{-t^2}dt \lt \frac{1}{2h^2R}\int_{2hR}^\infty e^{-t^2}tdt,</mrow>
+                    <mrow>\int_{2R}^\infty e^{-h^2r^2}r^2dr \lt \frac{1}{2R}\int_{2R}^\infty e^{-h^2r^2}r^3dr.</mrow>
+                </md>
+                But
+                <md>
+                    P_\alpha \lt \frac{2\delta h}{\sqrt{\pi}};
+                </md>
+                and hence if <m>ha \gt 2</m>, and <m>\delta</m> sufficiently small,
+                <md>
+                    P_\alpha' \gt P_\alpha + \frac{2\delta h}{\sqrt{\pi}}\left[\frac{1}{80(ha)^2}\right]. \qquad\qquad \text{Q.E.D.}
+                </md>
+            </p>
+        </proof>
+
+        <p>
+            It is not to be supposed that 2 is the critical value for <m>ha</m>. But it is
+            evident from <xref ref="dodd-1913-equation-annulus-integral"/> that, for a given <m>a</m>, it would be possible to choose an <m>h</m>
+            so small that the integrand in <xref ref="dodd-1913-equation-annulus-integral"/> would be sensibly unity throughout <m>A</m>
+            and the nearer portions of <m>S</m>. The remote portions of <m>S</m> would then make
+            <m>P_\alpha</m> greater than <m>P_\alpha'</m>.
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="dodd-1913-theorem-three-measurements">
+            <statement>
+                <p>
+                    Under the Gaussian law, the probability of the arithmetic
+                    mean of three measurements is greater than the probability of their root-mean-square.
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                In this case, the probability, <m>P_\alpha</m>, that the arithmetic mean will
+                differ from the true value by less than <m>\alpha</m>, is <m>\Theta(\sqrt{3}h\alpha)</m>. It may be found
+                as a triple integral over a region bounded by parallel planes, each at a distance,
+                <m>\sqrt{3}\alpha</m>, from the origin,<mdash/>analogous to <m>S</m> in the <xref ref="dodd-1913-figure-strip-annulus" text="custom">figure</xref>. Likewise, for three
+                measurements, <m>a</m> being positive, <m>P_\alpha'</m> is the integral over a region between two
+                concentric spheres, centered at <m>(a, a, a)</m>, and tangent to the two planes
+                bounding the new <m>S</m>. The zones of the sphere, <m>C</m>, cut off by the regions,
+                <m>S</m> and <m>A</m>, have the same altitude and thus the same area. On these zones<mdash/>for
+                fixed <m>r</m><mdash/>the integrand is a constant, and each of the two zones gives
+                the same integral. But as <m>r</m> goes from zero toward infinity, the region <m>A</m>
+                becomes exhausted, whereas <m>S</m> does not. Hence <m>P_\alpha' \lt P_\alpha</m>. But, in general,
+                their difference would be inappreciable. No condition, such as <m>a \gt 0</m>,
+                is needed in dealing with three measurements. For, in case <m>a = 0</m>, the
+                region <m>A</m> becomes a sphere lying in <m>S</m>. And if <m>a \lt 0</m>, <m>P_\alpha'</m> is zero for a small
+                <m>\alpha</m>,<mdash/>if the usual convention, giving to the radical the positive sign, is
+                adopted. But if the radical is to be made always negative, the treatment
+                is essentially that for <m>a \gt 0</m>.
+            </p>
+        </proof>
+
+        <p>
+            When <m>n</m> is very large, a certain presumption exists that the arithmetic
+            <!-- page 192 (PDF 194) -->
+            mean, <m>M</m>, has a greater probability than the root-mean-square, <m>M'</m>. For
+            if <m>M</m> is positive, and <m>v_1, v_2, \cdots</m> are the residuals, then
+            <md>
+                M' = M\left[1 + \frac{\Sigma v^2}{nM^2}\right]^{\frac{1}{2}}.
+            </md>
+            Now the arithmetic mean is subject to the Gaussian law with precision
+            constant, <m>\sqrt{n}h</m>. And it will be proved presently that the probability of
+            <m>bM</m> is less than that of <m>M</m>, when <m>b</m> is a constant greater than unity. When
+            <m>n</m> is very large, the bracket above is supposed to be sensibly a constant, and
+            it is greater than unity.
+        </p>
+        <p>
+            That the arithmetic mean, <m>M</m>, of <m>n</m> measurements,<mdash/>each subject to
+            the Gaussian law with precision, <m>h</m>,<mdash/>is subject to this law, with precision
+            <m>\sqrt{n}h</m>, may be proved as follows. The condition that the error of <m>M</m> shall
+            lie in <m>(-\alpha, \alpha)</m>, is equivalent to the condition that the sum, <m>\Sigma x</m>, of the errors
+            of the measurements shall lie in <m>(-n\alpha, n\alpha)</m>. The probability for this is
+            an <m>n</m>-fold integral taken over a region bounded by two <q>parallel planes</q>
+            in <m>n</m> dimensions. Each plane is at a <q>distance,</q> <m>\sqrt{n}\alpha</m> from the origin.
+            By an orthogonal transformation<mdash/><q>rotation</q><mdash/>the planes can be made
+            <q>perpendicular</q> to an <q>axis.</q> The following is such a transformation:
+            <md>
+                <mrow>X_1 \amp= \frac{x_1}{\sqrt{n}} + \frac{x_2}{\sqrt{n}} + \frac{x_3}{\sqrt{n}} + \cdots + \frac{x_n}{\sqrt{n}},</mrow>
+                <mrow>X_2 \amp= \frac{x_1}{\sqrt{2}} - \frac{x_2}{\sqrt{2}},</mrow>
+                <mrow>X_3 \amp= \frac{x_1}{\sqrt{2\cdot 3}} + \frac{x_2}{\sqrt{2\cdot 3}} - \frac{2x_3}{\sqrt{2\cdot 3}},</mrow>
+                <mrow>X_r \amp= \frac{x_1}{\sqrt{(r-1)r}} + \frac{x_2}{\sqrt{(r-1)r}} + \cdots + \frac{x_{r-1}}{\sqrt{(r-1)r}} - \frac{(r-1)x_r}{\sqrt{(r-1)r}},</mrow>
+            </md>
+            where <m>2 \leqq r \leqq n</m>. Then <m>X_1 = \Sigma x/\sqrt{n}</m>, and lies in <m>(-\sqrt{n}\alpha, \sqrt{n}\alpha)</m>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="dodd-1913-section-m-and-bm">
+        <title>The Comparative Probabilities of <m>m</m> and <m>bm</m>, and also of <m>M</m> and <m>bM</m></title>
+
+        <p>
+            Since the average, <m>M</m>, of <m>n</m> measurements, is subject to the Gaussian
+            probability law, with precision constant, <m>\sqrt{n}h</m>, a comparison of the
+            probabilities of <m>m</m> and <m>bm</m><mdash/>where <m>b</m> is a constant<mdash/>is likewise a comparison
+            of the probabilities of <m>M</m> and <m>bM</m>,<mdash/>with the proper change from <m>h</m> to <m>\sqrt{n}h</m>.
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="dodd-1913-theorem-bm">
+            <statement>
+                <p>
+                    Under the Gaussian law, the probability of <m>bm</m> is less than
+                    that of <m>m</m>, if <m>b</m> is a constant greater than unity; but there exist positive values of
+                    the constant <m>b</m> for which the probability of <m>bm</m> is greater than that of <m>m</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 193 (PDF 195) -->
+        <proof>
+            <p>
+                Let <m>P_\alpha</m> be the probability that <m>m</m> will differ from <m>a</m> by less than
+                <m>\alpha</m>, and let <m>P_\alpha'</m> be the probability that
+                <md>
+                    a - \alpha \leqq bm \leqq a + \alpha,
+                </md>
+                or
+                <md>
+                    <mrow>-\frac{a + \alpha}{b} \leqq -m \leqq -\frac{a - \alpha}{b},</mrow>
+                    <mrow>a - \frac{a + \alpha}{b} \leqq a - m \leqq a - \frac{a - \alpha}{b}.</mrow>
+                </md>
+                By hypothesis, this probability is
+                <!-- Original: (10) -->
+                <md number="yes" xml:id="dodd-1913-equation-bm-integral">
+                    P_\alpha' = \frac{h}{\sqrt{\pi}}\int_{x'}^{x''} e^{-h^2x^2}\,dx,
+                </md>
+                where
+                <md>
+                    x' = a - \frac{a + \alpha}{b}, \qquad x'' = a - \frac{a - \alpha}{b}.
+                </md>
+                The interval of integration is, in length, <m>2\alpha/b</m>. In the special case, where
+                <m>a = 0</m>, <m>P_\alpha' \gt P_\alpha</m> if <m>0 \lt b \lt 1</m>; but <m>P_\alpha' \lt P_\alpha</m> if <m>b \gt 1</m>. Also, in all other
+                cases,
+                <md>
+                    P_\alpha' \lt P_\alpha, \qquad \text{if } b \gt 1.
+                </md>
+                For the interval of integration for <m>P_\alpha'</m> is smaller, and is less favorably situated<mdash/>being
+                centered at <m>a - a/b</m>. Likewise, when <m>0 \lt b \lt 1</m>, the center
+                of the interval is at <m>a - a/b</m>; but the length of the interval is greater than <m>2\alpha</m>,
+                the interval for <m>P_\alpha</m>. It will now be shown that if <m>b</m> is taken sufficiently
+                close to unity<mdash/>thus bringing the center of the interval close to the origin<mdash/>the
+                advantage which <m>P_\alpha'</m> has in length of interval, outweighs the disadvantage
+                in position; i. e., <m>P_\alpha' \gt P_\alpha</m>.
+            </p>
+            <p>
+                Now the integrand is greatest when <m>x = 0</m>. Hence
+                <md>
+                    P_\alpha \lt \frac{2h\alpha}{\sqrt{\pi}}.
+                </md>
+                On the other hand, if <m>a \gt 0</m>, the integrand for <m>P_\alpha'</m> is least when <m>x = a - (a + \alpha)/b</m>.
+                Thus
+                <md>
+                    P_\alpha' \gt \frac{2\alpha}{b}\,\frac{h}{\sqrt{\pi}}e^{-h^2[a(1-b)+\alpha]^2/b^2}.
+                </md>
+                Hence <m>P_\alpha' \gt P_\alpha</m>, provided <m>b</m> and <m>\alpha</m> can be so taken that
+                <md>
+                    \frac{1}{b}e^{-h^2[a(1-b)+\alpha]^2/b^2} \gt 1,
+                </md>
+                that is,
+                <md>
+                    \frac{h^2}{b^2}[a(1 - b) + \alpha]^2 \lt \log_e\frac{1}{b}.
+                </md>
+                <!-- page 194 (PDF 196) -->
+                Take <m>\alpha \leqq a(1 - b)</m>, and let <m>1/b = 1 + y</m>. It is then to be shown that <m>y</m>
+                can be taken positive but small enough so that
+                <md>
+                    4h^2a^2y^2 \lt \log_e(1 + y).
+                </md>
+                But when <m>y</m> is sufficiently small,
+                <md>
+                    4h^2a^2y^2 \lt y - \frac{y^2}{2} \lt \log_e(1 + y). \qquad\qquad \text{Q.E.D.}
+                </md>
+            </p>
+        </proof>
+
+        <p>
+            The proof for the case, <m>a \lt 0</m>, is essentially the same.
+        </p>
+
+        <!-- Original: unnumbered Example, page 194 -->
+        <example xml:id="dodd-1913-example-meter-bar">
+            <p>
+                If the Gaussian law be assumed, and if it be admitted that
+                of two values for the unknown it is better to accept that which has the
+                greater probability, in accordance with the definition adopted in this
+                paper, then the foregoing theorem implies that if a meter bar is measured
+                in inches with the result, 39.37, it is better to accept for the length of the
+                bar some number a little less than 39.37 than to accept 39.37 itself. This
+                applies whether 39.37 is a single measurement or is the arithmetic mean of
+                a set of measurements taken under the same circumstances,<mdash/>for the arithmetic
+                mean is subject to the Gaussian law when the individual measurements
+                are thus subject.
+            </p>
+        </example>
+
+        <p>
+            But the difference of 39.37 and such a number is so small<mdash/>if the measurements
+            have been made with even a moderate degree of accuracy<mdash/>as to
+            be negligible. This may be seen as follows. With <m>\alpha</m> small, the integral
+            <xref ref="dodd-1913-equation-bm-integral"/>, as a function of <m>b</m>, has a maximum for approximately
+            <!-- Original: (11) -->
+            <md number="yes" xml:id="dodd-1913-equation-b-maximum">
+                b = 1 - \frac{1}{2h^2a^2}.
+            </md>
+            Furthermore, <m>P_\alpha' \gt P_\alpha</m> if
+            <!-- Original: (12) -->
+            <md number="yes" xml:id="dodd-1913-equation-b-range">
+                1 \gt b \gt 1 - \frac{2}{2h^2a^2 + 3},
+            </md>
+            and <m>\alpha</m> is small enough. Or, if the arithmetic mean of <m>n</m> measurements is
+            used, then in place of <xref ref="dodd-1913-equation-b-range"/>, we have
+            <!-- Original: (13) -->
+            <md number="yes" xml:id="dodd-1913-equation-b-range-n">
+                1 \gt b \gt 1 - \frac{2}{2nh^2a^2 + 3}.
+            </md>
+            But, ordinarily, <m>h^2a^2</m> is very large, and this multiplier, <m>b</m>, to be used upon
+            <m>m</m> or upon the arithmetic mean, <m>M</m>, does not differ appreciably from unity.
+            Indeed, in the case of the meter bar, it may be reasonably certain that
+            <m>a \gt 39</m>. Now the commonly accepted formula<!-- Original: footnote * --><fn>Czuber, <pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>, I, p. 270.</fn> connecting <m>h</m> with the
+            so-called <q>probable error,</q> <m>r</m>, is
+            <md>
+                hr = .476936.
+            </md>
+            <!-- page 195 (PDF 197) -->
+            To take <m>r = .01</m> signifies that we suppose it as likely that the error of a
+            measurement will be numerically less than a hundredth of an inch as that
+            it will exceed that amount. In this case, <m>h \gt 47</m>; and, hence,
+            <md>
+                h^2a^2 \gt 3{,}000{,}000.
+            </md>
+        </p>
+        <p>
+            A modification of the foregoing theorem consists in the use of a function,
+            <m>bm + c</m>, with <m>b \lt 1</m> and <m>c \gt 0</m>,<mdash/>provided <m>a \gt 0</m>. The <m>c</m> does not affect
+            the length of the interval of integration, but merely its position. With <m>b</m>
+            fixed, there exist positive values of <m>c</m> which move the interval toward the
+            origin and thus augment the probability.
+        </p>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="dodd-1913-theorem-m-plus-c">
+            <statement>
+                <p>
+                    Under the Gaussian probability law, the probability of
+                    <m>m + c</m> is less than that of <m>m</m>, for every value of the constant, <m>c</m>, not zero.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The proof of this theorem follows at once from considerations given
+            above.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="dodd-1913-section-median">
+        <title>The Probability of the Median</title>
+
+        <p>
+            By the median of <m>2\nu + 1</m> measurements is meant the middle or <m>(\nu+1)</m>th
+            measurement when they are arranged according to magnitude. If there
+            are three measurements, the first or second or third measurement made<mdash/>in
+            order of time<mdash/>may be the median. If the first is the median, the
+            measurement less than the median may be the second, or it may be the
+            third. The probability that the error of <m>m_1</m> will lie in <m>(-\alpha, \alpha)</m> is very
+            nearly <m>2h\alpha/\sqrt{\pi}</m> when <m>\alpha</m> is small; the probability that <m>m_2</m> will then be less
+            than <m>m_1</m> is nearly <m>1/2</m>; and the probability that <m>m_3</m> will then be greater than
+            <m>m_1</m> is nearly <m>1/2</m>. There being six arrangements of the <m>m</m>'s, the probability of
+            the median is nearly <m>3h\alpha/\sqrt{\pi}</m>. This is about 87 per cent of the approximate
+            probability, <m>2\sqrt{3}h\alpha/\sqrt{\pi}</m>, of the arithmetic mean. The exact probability,<mdash/>according
+            to the Gaussian law<mdash/>that the median of <m>2\nu + 1</m> measurements
+            will lie in <m>(a - \alpha, a + \alpha)</m> is
+            <!-- Original: (14) -->
+            <md number="yes" xml:id="dodd-1913-equation-median">
+                P_\alpha' = \frac{(2\nu + 1)!}{4^\nu(\nu!)^2}\,\frac{h}{\sqrt{\pi}}\int_{-\alpha}^{\alpha}[1 - \Theta^2(hx)]^\nu e^{-h^2x^2}dx.
+            </md>
+            In this expression, <m>\Theta</m> and thus its square become negligible when, for any
+            given <m>\nu</m>, <m>\alpha</m> is made sufficiently small.
+        </p>
+        <p>
+            By Stirling's formula,<!-- Original: footnote * --><fn>See, for example, Broggi, <pubtitle>Traité des Assurances sur la Vie</pubtitle> (1907), p. 54.</fn>
+            <md>
+                1\cdot 2\cdot 3\cdots\nu = \nu! = \sqrt{2\pi\nu}\,\nu^\nu e^{-\nu+\theta/12\nu}, \qquad 0 \lt \theta \lt 1.
+            </md>
+            Hence, if <m>P_\alpha</m> is the probability that the arithmetic mean will lie in
+            <m>(a - \alpha, a + \alpha)</m>,
+            <!-- page 196 (PDF 198) -->
+            <md>
+                \frac{P_\alpha'}{P_\alpha} = \sqrt{\frac{2\nu + 1}{\pi\nu}}\,e^{\theta/24\nu - \theta'/6\nu}(1 + \epsilon),
+            </md>
+            where <m>\lim_{\alpha=0}\epsilon = 0</m>, <m>0 \lt \theta \lt 1</m>, <m>0 \lt \theta' \lt 1</m>.
+        </p>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="dodd-1913-theorem-median">
+            <statement>
+                <p>
+                    The probability of the median of an odd number, <m>2\nu + 1</m>,
+                    of measurements is less than that of their arithmetic mean<mdash/>under the Gaussian
+                    law<mdash/>and if <m>\nu</m> is made sufficiently large, and then <m>\alpha</m> taken small enough, the
+                    ratio of <m>P_\alpha'</m> to <m>P_\alpha</m> can be made as near <m>\sqrt{2}/\sqrt{\pi} = .7979</m> as we please.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Thus, with a large number of measurements, the probability of the
+            median falls about 20 per cent short<!-- Original: footnote * --><fn>This does not necessarily discredit the use of the median in economic, biological or other
+            investigations. Only Gaussian distributions are being considered in this article.</fn> of that of the arithmetic mean.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="dodd-1913-section-geometric-mean">
+        <title>The Probability of the Geometric Mean</title>
+
+        <p>
+            By the geometric mean of two positive measurements, <m>m_1</m> and <m>m_2</m>,
+            will be meant <m>+\sqrt{m_1m_2}</m>; but the negative radical will be taken if both are
+            negative; and the mean will not be regarded as defined, if they have unlike
+            signs. Likewise, for <m>n</m> measurements, the geometric mean will be regarded
+            as positive, if all measurements are positive; negative, if all measurements
+            are negative; otherwise, undefined.
+        </p>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="dodd-1913-theorem-geometric-mean">
+            <statement>
+                <p>
+                    The probability of the geometric mean is less than that of
+                    the arithmetic mean, under the Gaussian law.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This can be proved for the three cases: <m>a \gt 0</m>, <m>a = 0</m>, <m>a \lt 0</m>. In the
+            case of two measurements, when <m>a \gt 0</m>, the field of integration for the
+            geometric mean is bounded by two equilateral hyperbolas, tangent to the
+            boundaries of <m>S</m><mdash/>see <xref ref="dodd-1913-figure-strip-annulus" text="custom">figure</xref><mdash/>at <m>T_1</m> and <m>T_2</m>; and extending out the second
+            quadrant, and down the fourth quadrant, asymptotic to the lines, <m>y = a</m>,
+            and <m>x = a</m>. The segment, <m>T_1T_2</m>, is the only straight line segment with
+            slope, unity, joining the two hyperbolas, and having a length as great as
+            <m>2\sqrt{2}\alpha</m>. If the axes are rotated through 45<degree/>, and then integration is performed
+            first with respect to <m>x</m>; the integral with <m>y</m> fixed and not zero<mdash/>will
+            be less for the geometric mean than for the arithmetic mean. In <m>n</m> dimensions,
+            the proof is facilitated, by translating to <m>(a, a \cdots a)</m> as a new
+            origin, using the <q>surfaces</q> upon which the points have positive co-ordinates,
+            and showing that if <m>(x_1, x_2, \cdots x_n)</m> lies on one surface,
+            <m>(x_1 + 2\alpha, x_2 + 2\alpha, \cdots x_n + 2\alpha)</m> falls <q>outside</q> the region bounded by
+            the two surfaces.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="dodd-1913-section-weighted-mean">
+        <title>The Probability of the Weighted Mean</title>
+
+        <p>
+            By a weighted mean of <m>n</m> measurements is meant,
+            <!-- page 197 (PDF 199) -->
+            <md>
+                p_1m_1 + p_2m_2 + \cdots + p_nm_n,
+            </md>
+            where the <m>p</m>'s are given constants such that
+            <md>
+                p_1 + p_2 + \cdots + p_n = 1.
+            </md>
+        </p>
+
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="dodd-1913-theorem-weighted-mean">
+            <statement>
+                <p>
+                    If <m>n</m> measurements are subject to the Gaussian law, with
+                    precision constants, <m>h_1, h_2, \cdots h_n</m>, respectively, then any weighted mean is also
+                    subject to the Gaussian law,<!-- Original: footnote * --><fn>Cf. Czuber, <pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>, I, p. 260.</fn> with precision constant, <m>H</m>, where
+                    <md>
+                        \frac{1}{H^2} = \Sigma\left(\frac{p}{h}\right)^2.
+                    </md>
+                    This <m>H</m> takes its greatest value when
+                    <md>
+                        p_1 = \frac{h_1^2}{\Sigma h^2}, \quad p_2 = \frac{h_2^2}{\Sigma h^2}, \quad \cdots, \quad p_n = \frac{h_n^2}{\Sigma h^2};
+                    </md>
+                    and in this case,
+                    <md>
+                        H^2 = \Sigma h^2;
+                    </md>
+                    and the probability of this weighted mean is greater than that of any other
+                    weighted mean.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The proof of this theorem<!-- Original: footnote † --><fn>For a generalization of this theorem, see: Dodd, <q>The Least Square Method grounded
+            with the aid of an Orthogonal Transformation,</q> <pubtitle>Jahresbericht der Deutschen Mathematiker-Vereinigung</pubtitle>,
+            21. Band (1912), p. 177.</fn> involves the use of an orthogonal transformation
+            which can be set up with zero coefficients in the same places as in the
+            orthogonal transformation indicated for the arithmetic mean. Now <m>H</m>
+            has a maximum when <m>\Sigma(p/h)^2</m> has a minimum. The case, <m>p_n = 0</m>, can be
+            considered separately. Otherwise,
+            <md>
+                p_n = 1 - p_1 - p_2 - \cdots - p_{n-1}
+            </md>
+            can be inserted, and the minimum located by setting the first partial derivatives
+            equal to zero. For this point, an actual minimum and least value
+            will occur; since
+            <md>
+                \Delta\Sigma\left(\frac{p}{h}\right)^2 = \sum_1^{n-1}\left(\frac{\Delta p}{h}\right)^2 + \frac{1}{h_n^2}\left(\sum_1^{n-1}\Delta p\right)^2.
+            </md>
+        </p>
+        <p>
+            It should be noted that this weighted mean has not been proved to be
+            the <q>most probable value.</q> In fact, since this weighted mean, <m>W</m>, is
+            subject to the Gaussian law, there are constants, <m>b</m>, a little less than unity,<mdash/>as
+            has been proved in <xref ref="dodd-1913-theorem-bm"/><mdash/>such that <m>bW</m> has a greater probability
+            than <m>W</m>.
+        </p>
+
+        <!-- page 198 (PDF 200) -->
+        <!-- Original: unnumbered Corollary, page 198 -->
+        <corollary xml:id="dodd-1913-corollary-arithmetic-mean">
+            <statement>
+                <p>
+                    The probability of the arithmetic mean of <m>n</m> measurements
+                    with the same precision, <m>h</m>, is greater than the probability of any other linear
+                    homogeneous function of the measurements with constant coefficients whose
+                    sum is unity.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For, in the first place, the arithmetic mean is the weighted mean for
+            which each weight is <m>1/n</m>. This weight, <m>1/n</m>, is the most favorable weight
+            for each measurement, when all the <m>h</m>'s are equal. The general formula,
+            <md>
+                H^2 = \Sigma h^2,
+            </md>
+            becomes in this case,
+            <md>
+                H^2 = nh^2
+            </md>
+            as found before.
+        </p>
+    </section>
 </chapter>
