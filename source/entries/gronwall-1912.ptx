@@ -118,7 +118,7 @@
         </p>
         <p>
             Hence we may apply the principle of analytic continuation given by
-            H. A. Schwarz,<!-- Original: footnote * --><fn>H. A. Schwarz, <q>Über einige Abbildungsaufgaben,</q> <pubtitle>Journ. f. Math.</pubtitle>, 70 (1869), 105<ndash/>120.
+            H. A. Schwarz,<!-- Original: footnote * --><fn>H. A. Schwarz, <articletitle>Über einige Abbildungsaufgaben,</articletitle> <pubtitle>Journ. f. Math.</pubtitle>, 70 (1869), 105<ndash/>120.
             See p. 107 of this paper or G. Darboux, <pubtitle>Théorie des Surfaces</pubtitle>, vol. I (1887), 174<ndash/>176.</fn> and find that <m>\varphi</m> and <m>\psi</m> are uniform in the entire <m>y</m>-plane,
             having for essential singularities the points <m>d_1</m>, <m>\cdots</m>, <m>d_n</m> and their conjugate
             points <m>d_1^0</m>, <m>\cdots</m>, <m>d_n^0</m>, and both assuming conjugate values for conjugate values
@@ -170,8 +170,6 @@
             <md number="yes" xml:id="gronwall-1912-eq-10">
                 \left|\frac{x - a}{x - a'}\right| = \frac{|a|}{R}.
             </md>
-        </p>
-        <p>
             From what we have shown for the <m>y</m>-plane it then follows that <m>f(x)</m> exists
             and is uniform in the entire <m>x</m>-plane; that two reciprocal points <m>c_\nu</m> and <m>c_\nu'</m>
             are both, or neither, essential singularities of <m>f(x)</m>, and that <m>x = a</m> being a
@@ -221,9 +219,7 @@
             <md number="yes" xml:id="gronwall-1912-eq-13">
                 f(x) = Ke^{\gamma i} \prod_{\nu=1}^{m} \frac{R(x - a_\nu)}{a_\nu(x - a_\nu')} \cdot \prod_{\nu=1}^{n} \frac{b_\nu(x - b_\nu')}{R(x - b_\nu)}.
             </md>
-        </p>
-        <p>
-            This result is known<!-- Original: footnote * --><fn>See, for instance, O. Blumenthal, <q>Sur le mode de croissance des fonctions entières,</q> <pubtitle>Bull.
+            This result is known<!-- Original: footnote * --><fn>See, for instance, O. Blumenthal, <articletitle>Sur le mode de croissance des fonctions entières,</articletitle> <pubtitle>Bull.
             Soc. Math. de France</pubtitle>, 35 (1907), 213<ndash/>232, where it is obtained on pp. 214<ndash/>215 by the aid of
             harmonic functions.</fn> in the particular case where it is supposed from the
             beginning that <m>f(x)</m> has a constant modulus on the entire circumference
@@ -299,8 +295,6 @@
             <!-- The original's footnote mark * stands at the end of the display above; PreTeXt allows no footnote in mathematics. -->
             <!-- Original: footnote * --><fn>In the case where <m>c_\nu</m> is not a limit point of poles or zeros, the corresponding primary factors
             should be suppressed in equations <xref ref="gronwall-1912-eq-15"/> to <xref ref="gronwall-1912-eq-17"/>.</fn>
-        </p>
-        <p>
             We now form the primary factor
             <!-- Original: (15); the number is not printed beside the display, but the text cites it as (15) -->
             <md number="yes" xml:id="gronwall-1912-eq-15">
@@ -340,12 +334,10 @@
             <md xml:id="gronwall-1912-eq-16b">
                 |E(x; 0, \infty; c_\nu, c_\nu')| = 1 \qquad \text{for} \qquad |x| = R.
             </md>
-        </p>
-        <p>
-            It is shown in the classical way,<!-- Original: footnote * --><fn>See, for instance, K. Weierstrass, <q>Zur Theorie der eindeutigen analytischen Funktionen,</q>
+            It is shown in the classical way,<!-- Original: footnote * --><fn>See, for instance, K. Weierstrass, <articletitle>Zur Theorie der eindeutigen analytischen Funktionen,</articletitle>
             <pubtitle>Abhandl. d. Ak. d. Wiss. Berlin</pubtitle>, 1876, 11<ndash/>60, or <pubtitle>Abhandlungen aus der Funktionenlehre</pubtitle>, 1<ndash/>52,
-            or <pubtitle>Math. Werke</pubtitle>, II, 77<ndash/>124; G. Mittag-Leffler, <q>Sur la représentation analytique des fonctions
-            monogènes uniformes d'une variable indépendante,</q> <pubtitle>Acta Math.</pubtitle>, 4 (1884), 1<ndash/>79.</fn> that by conveniently determining <m>n_\lambda</m>
+            or <pubtitle>Math. Werke</pubtitle>, II, 77<ndash/>124; G. Mittag-Leffler, <articletitle>Sur la représentation analytique des fonctions
+            monogènes uniformes d'une variable indépendante,</articletitle> <pubtitle>Acta Math.</pubtitle>, 4 (1884), 1<ndash/>79.</fn> that by conveniently determining <m>n_\lambda</m>
             (for instance, <m>n_\lambda = \lambda</m>), the infinite product
             <md>
                 \prod_{\lambda=1}^{\infty} E(x; a_{\nu\lambda}, a_{\nu\lambda}'; c_\nu, c_\nu')
@@ -422,8 +414,6 @@
             <md number="yes" xml:id="gronwall-1912-eq-25">
                 f_2(x) = (x - c_\nu)^{l_\nu} e^{G_\nu\left(\frac{1}{x - c_\nu}\right) + P_{\nu1}(x - c_\nu)} \qquad (\nu = m + 1, \cdots, n).
             </md>
-        </p>
-        <p>
             Now make the conformal representation
             <md>
                 y = i\frac{c_\nu - x}{c_\nu + x};
@@ -452,9 +442,7 @@
             <md number="yes" xml:id="gronwall-1912-eq-27">
                 |\varphi_\nu(x)| = 1 \quad \text{for} \quad |x| = R.
             </md>
-        </p>
         <!-- page 80 (PDF 82) -->
-        <p>
             Now writing
             <!-- Original: (28) -->
             <md number="yes" xml:id="gronwall-1912-eq-28">
@@ -466,8 +454,6 @@
             <md number="yes" xml:id="gronwall-1912-eq-29">
                 f_3(x) = Ke^{\gamma i}.
             </md>
-        </p>
-        <p>
             We have thus solved the proposed problem, and it is evident that the method
             used may be extended to the case where the essential singularities of <m>f(x)</m>
             inside or on <m>|x| = R</m>, instead of being finite in number, form a point-set

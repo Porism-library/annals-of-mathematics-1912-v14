@@ -86,3 +86,50 @@ Nothing unreadable.
   recorded in the comment.
 - The sign "double bar over <" (Gronwall PDF 78): `\eqqlt`.
 - Footnote on an article title: hung on the first words of the article.
+
+## After the AI review (20 December)
+
+Two reviews (Claude, Codex) of PR 13. Every finding was checked on the scan before any change.
+
+### Fixes
+
+- Footnotes on PDF 76 (Schwarz), PDF 78 (Blumenthal), PDF 80 (Weierstrass, Mittag-Leffler):
+  the four quoted article titles are now `<articletitle>` instead of `<q>`, with the printed
+  comma kept inside the element (volume rule; not raised by the reviewers). Checked on the scan.
+- Paragraphs that continue flush left after a display are joined to the paragraph before
+  (volume rule; not raised by the reviewers). Line starts measured on the scan against each
+  page's left margin: "From what we have shown" (PDF 77), "This result is known" (PDF 78),
+  "We now form the primary factor" (PDF 79), "It is shown in the classical way" (PDF 80),
+  "Now make the conformal representation" (PDF 81), "Now writing" (PDF 82, page top),
+  "We have thus solved" (PDF 82). Checked on the scan. No `xml:id` was on any of these
+  paragraphs. The indented ones ("Furthermore", PDF 78; "For |x| = R", PDF 79; "Let c₁",
+  PDF 80) stay separate paragraphs.
+
+### Points for the reviewer
+
+- PDF 78, the sign printed as a double bar *above* "<" (Claude review, low confidence):
+  confirmed at 8x zoom; the macro `\eqqlt` reproduces the printed shape. Keep the macro or
+  switch to `\leqq` (meaning ≦)? Not changed; the volume conventions do not cover this form.
+- PDF 80, "Now make" (before (17)) is printed flush left, but the line before it ends in
+  text ("|x| = R."), not a display. The join rule does not cover this, so it stays a new
+  paragraph; it may be a missing indent in the print.
+- φ: only the open curly form was seen (`\varphi` throughout); no mix.
+
+### Not changed
+
+- Title footnote hung on the first words of § 1 (Codex, PDF 74): confirmed the * follows
+  "CONTOUR." in print; PreTeXt allows no fn in a title.
+- Section numbers with a chapter prefix (Codex, PDF 74): volume-wide numbering question.
+- Equation numbers and xref text with a chapter prefix (Codex, PDF 74 on): volume-wide
+  numbering question.
+- "See p. 107 of this paper" (Codex, PDF 76) and "pp. 214–215" (Codex, PDF 78): page
+  references inside other works; plain text, not xrefs.
+- Footnote after the display "(ν = 1, 2, ⋯ n)" (Codex, PDF 79): confirmed the * stands at
+  the end of that display; the fn already follows the `md` directly, the nearest PreTeXt
+  allows (no fn in mathematics). False alarm.
+- (15) on PDF 79 and (18) on PDF 80 numbered though no number is printed (Codex): confirmed
+  blank margins on the scan; they are cited as (15) and (18), so they stay numbered (see
+  Judgments 2). Numbering question, volume-wide.
+- Lettered labels (15a), (16a), (15b) (PDF 79), (16b) (PDF 80), (21a) (PDF 81) kept only
+  in comments (Codex): confirmed printed on the scan; PreTeXt's shared counter cannot letter a
+  number (see Judgments 1). Numbering question, volume-wide.
