@@ -1,7 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="swift-1913" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Note on the Existence of a Minimum of $\int_{x_0y_0}^{x_1y_1} Pdx + Qdy$</title>
+    <title>Note on the Existence of a Minimum of <m>\int_{x_0y_0}^{x_1y_1} Pdx + Qdy</m></title>
+    <shorttitle>Note on the Existence of a Minimum</shorttitle>
+    <author>Elijah Swift</author>
+
+    <!-- page 137 (PDF 139) -->
     <p>
-        Not yet transcribed (printed pages 137-138).
+        In attempting to apply the principles of calculus of variations to the
+        integral
+        <md>
+            J = \int_{x_0y_0}^{x_1y_1} \bigl( P(xy) + y'Q(xy) \bigr) dx,
+        </md>
+        Euler's differential equation degenerates into the finite equation
+        <!-- Original: (1) -->
+        <md number="yes" xml:id="swift-1913-eq-1">
+            \frac{\partial P}{\partial y} = \frac{\partial Q}{\partial x}.
+        </md>
+    </p>
+    <p>
+        This case is usually dismissed with the remark that if <xref ref="swift-1913-eq-1"/> is an identity
+        the integral is independent of the path, while if it is not an identity the
+        given points <m>(x_0y_0)</m>, <m>(x_1y_1)</m> will not lie on the curve defined by it. It is the
+        purpose of this note to find the conditions for a minimum (maximum) in
+        the case that the end points actually lie on this curve. Call the curve
+        defined by <xref ref="swift-1913-eq-1"/>, <m>C</m>, and assume that all the second partial derivatives of
+        <m>P</m> and <m>Q</m> exist and are continuous in a neighborhood of <m>C</m>, to use Bolza's
+        notation, that <m>P</m> and <m>Q</m> are of class <m>C''</m> in this neighborhood.
+    </p>
+    <p>
+        If we form the second variation of <m>J</m> taken along <m>C</m> and apply to it
+        Legendre's transformation, we obtain it in the form
+        <md>
+            \delta^2 J = \frac{\epsilon^2}{2} \int_{x_0}^{x_1} \eta^2 \left\{ \frac{\partial (P_y - Q_x)}{\partial y} \right\} dx;
+        </md>
+        so that evidently it is necessary for a minimum that
+        <md>
+            \frac{\partial (P_y - Q_x)}{\partial y} \geqq 0
+        </md>
+        along <m>C</m>.
+    </p>
+    <p>
+        If the stronger condition is satisfied, <m>C</m> has no tangent parallel to the <m>Y</m>-axis
+        in the interval under consideration, and the function <m>P_y - Q_x</m>, which
+        vanishes along the curve <m>C</m>, is negative below and positive above it. I shall
+        assume that this latter is the case. Then <m>C</m> actually makes <m>J</m> a minimum.
+    </p>
+    <p>
+        To prove this we have merely to draw any other curve <m>\bar{C}</m> connecting
+        0 and 1 and lying in the neighborhood of <m>C</m>. For convenience assume it
+        lies entirely above <m>C</m>. The extension to other cases is immediate. Consider
+        the line integral <m>\int (P + y'Q) dx</m> taken along the contour formed by the
+        <!-- page 138 (PDF 140) -->
+        curves <m>C</m> and <m>\bar{C}</m> in positive sense. By Green's theorem, which applies
+        under the above assumptions,
+        <md>
+            \int_{C, \bar{C}} (P + y'Q) dx = \int\!\!\int \left( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \right) dx dy,
+        </md>
+        where the latter integral is to be taken over the area bounded by <m>C</m> and <m>\bar{C}</m>.
+        But this latter integral is negative since <m>\dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y}</m> is negative above <m>C</m> according
+        to our assumptions. Then <m>J_C - J_{\bar{C}} \lt 0</m> or <m>J_C \lt J_{\bar{C}}</m>, which we
+        wished to prove.
+    </p>
+    <p>
+        For example,<fn xml:id="swift-1913-fn-1">Smith and Longley, <pubtitle>Theoretical Mechanics</pubtitle>, p. 112, Ex. 4.</fn>
+        the work done by a force whose components are <m>F_x = ky^2</m>,
+        <m>F_y = kxy</m>, is
+        <md>
+            W = k \int_{x_0y_0}^{x_1y_1} \{ y^2 + xyy' \} dx.
+        </md>
+        Here
+        <md>
+            \frac{\partial P}{\partial y} - \frac{\partial Q}{\partial x} = y, \qquad \frac{\partial}{\partial y} (P_y - Q_x) = 1 \gt 0.
+        </md>
+    </p>
+    <p>
+        Hence the above force will do the least work on a particle describing a path
+        from <m>(a, 0)</m> to <m>(b, 0)</m>, <m>b \gt a</m>, if the particle moves along the <m>X</m>-axis.
+    </p>
+    <!-- Closing place line: "Princeton, N. J." is printed in small capitals on its own line. -->
+    <p>
+        Princeton, N. J.
     </p>
 </chapter>
