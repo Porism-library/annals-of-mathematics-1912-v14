@@ -1,7 +1,1022 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="veblen-1913" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Manifolds of N Dimensions</title>
-    <p>
-        Not yet transcribed (printed pages 163-178).
-    </p>
+    <!-- The title is printed "MANIFOLDS OF N DIMENSIONS.*" with N italic; its footnote is hung on the first words of § 1. -->
+    <title>Manifolds of <m>N</m> Dimensions</title>
+    <shorttitle>Manifolds of N Dimensions</shorttitle>
+    <author>O. Veblen</author>
+    <author>J. W. Alexander, II</author>
+
+    <!-- page 163 (PDF 165) -->
+    <!-- Original: unnumbered heading "Introduction." -->
+    <section xml:id="veblen-1913-section-introduction">
+        <title>Introduction</title>
+
+        <!-- Original: § 1 -->
+        <paragraphs xml:id="veblen-1913-art-1">
+            <title>1</title>
+            <p>
+                A complete classification<!-- Original: footnote * on the title of the article -->
+                <fn>Read before American Mathematical Society, February 22, 1913.</fn>
+                of manifolds from the point of view of
+                analysis situs still remains to be made, althought<!-- As printed: "althought" --> Betti<!-- Original: footnote † --><fn><pubtitle>Annali di Matematica</pubtitle> (2), vol. 4 (1871), p. 140.</fn> and Riemann<!-- Original: footnote ‡ --><fn><pubtitle>Werke</pubtitle>, 2d edition, p. 474.</fn>
+                have shown that with every <m>n</m>-dimensional manifold there may be associated
+                a set of constants
+                <md>
+                    B_1, \quad B_2, \quad B_3, \quad \cdots, \quad B_{n-1}
+                </md>
+                which are obtained by generalizing the notion of the connectivity of a
+                surface.
+            </p>
+            <p>
+                Poincaré has proved<!-- Original: footnote § --><fn><pubtitle>Journal de l'Ecole Polytechnique</pubtitle>, vol. 1 (1895), p. 1; <pubtitle>Rendiconti del Circolo Matematico di Palermo</pubtitle>, vol. 13 (1899), p. 285; <pubtitle>Proceedings of London Math. Society</pubtitle>, vol. 32 (1900), p. 277.</fn> that any manifold <m>M_n</m> may be completely characterized
+                from a topological point of view by means of certain suitably chosen
+                matrices, and has shown how to derive from these matrices a set of positive
+                integers<!-- Original: footnote || --><fn>A definition of these constants is given in <xref ref="veblen-1913-art-14" text="custom">§ 14</xref> below together with a proof of formulas <xref ref="veblen-1913-eq-2" text="custom">(2)</xref> and <xref ref="veblen-1913-eq-3" text="custom">(3)</xref>.</fn>
+                <md>
+                    P_1, \quad P_2, \quad P_3, \quad \cdots, \quad P_{n-1}
+                </md>
+                which are invariants of <m>M_n</m>. These numbers have been called by him the
+                <q>Betti numbers</q> on account of to<!-- As printed: "on account of to their" --> their close resemblance to the numbers
+                <m>B_i</m> of Betti and Riemann. Poincaré has also used the matrices in deriving
+                his <em>coefficients of torsion</em> as well as in discussing the <em>fundamental group</em> of
+                a manifold. The numbers <m>P_i</m> determined by a given <em>two-sided</em> manifold
+                satisfy two relations, a theorem of duality
+                <!-- Original: (1) -->
+                <md number="yes" xml:id="veblen-1913-eq-1">
+                    P_i = P_{n-i}
+                </md>
+                and the generalized Euler theorem
+                <!-- Original: (2) -->
+                <md number="yes" xml:id="veblen-1913-eq-2">
+                    \sum_0^n (-1)^i \alpha_i = 1 + (-1)^n + \sum_1^{n-1} (-1)^i (P_i - 1),
+                </md>
+                where the <m>\alpha</m>'s have the meaning defined in <xref ref="veblen-1913-art-4" text="custom">§ 4</xref> below. The numbers <m>P_i</m>
+                associated with a one-sided manifold satisfy the relation
+                <!-- page 164 (PDF 166) -->
+                <!-- Original: (3) -->
+                <md number="yes" xml:id="veblen-1913-eq-3">
+                    \sum_0^n (-1)^i \alpha_i = 1 + \sum_1^{n-1} (-1)^i (P_i - 1)
+                </md>
+                and do not satisfy the duality theorem.<!-- As printed: a footnote mark * follows "theorem." here, but the page has only one footnote *, which belongs to the mark after "modulo 2." below; the stray mark is not reproduced. -->
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 2 -->
+        <paragraphs xml:id="veblen-1913-art-2">
+            <title>2</title>
+            <p>
+                In this paper, we attempt to establish some of the fundamental
+                definitions and theorems as simply and rigorously as possible, so as to
+                furnish an introduction to the memoirs of Poincaré. At the same time,
+                we propose to show that a manifold may be described by means of certain
+                systems of linear equations reduced modulo 2.<!-- Original: footnote * --><fn>These equations are generalizations of those employed by O. Veblen in <xref ref="veblen-1912" text="custom">pp. 86<ndash/>94</xref> of this volume of the <pubtitle>Annals</pubtitle>. The connection of the operation of reducing modulo 2 with the definition of a manifold seems first to have been noted by H. Tietze, <pubtitle>Monatshefte für Mathematik und Physik</pubtitle>, vol. 19 (1908), p. 49. Tietze defines a set of constants <m>Q_i</m> analogous to the <m>R</m>'s but which do not satisfy either a duality or an Euler theorem. They are intended for a different purpose from ours.</fn> These equations lead us
+                to a set of space constants
+                <md>
+                    R_1, \quad R_2, \quad R_3, \quad \cdots, \quad R_{n-1}
+                </md>
+                which closely resemble the numbers <m>P</m> of Poincaré, both with respect to
+                the geometric interpretation which may be given to them and in that they
+                satisfy a duality theorem
+                <!-- Original: (4) -->
+                <md number="yes" xml:id="veblen-1913-eq-4">
+                    R_i = R_{n-i}
+                </md>
+                and a generalized Euler theorem
+                <!-- Original: (5) -->
+                <md number="yes" xml:id="veblen-1913-eq-5">
+                    \sum_0^n (-1)^i \alpha_i = 1 + (-1)^n + \sum_1^{n-1} (-1)^i (R_i - 1).
+                </md>
+                These relations hold good whether the manifold is one- or two-sided.
+            </p>
+            <p>
+                The numbers <m>R_i</m> are connected with the numbers <m>P_i</m> by a formula (<xref ref="veblen-1913-art-15" text="custom">§ 15</xref>)
+                which involves the coefficients of torsion. They therefore do not supply
+                us with any new invariants of a manifold. They seem to us, however,
+                to deserve attention because they are connected in a fundamental way with
+                the definition of a manifold and because of the generality and simplicity of
+                the relations <xref ref="veblen-1913-eq-3" text="custom">(3)</xref> and <xref ref="veblen-1913-eq-4" text="custom">(4)</xref>.
+            </p>
+            <p>
+                In <xref ref="veblen-1913-art-17" text="custom">§§ 17</xref>, <xref ref="veblen-1913-art-18" text="custom">18</xref>, we show how a manifold may be described in a simple
+                manner by means of a single matrix.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading "The Cell and the Complex." -->
+    <section xml:id="veblen-1913-section-cell-complex">
+        <title>The Cell and the Complex</title>
+
+        <!-- Original: § 3 -->
+        <paragraphs xml:id="veblen-1913-art-3">
+            <title>3</title>
+            <p>
+                An <em><m>n</m>-dimensional simplex</em> will be defined as that one among the
+                regions into which <m>n</m>-space is subdivided by <m>n + 1</m> linearly independent
+                <m>(n - 1)</m>-spaces which does not contain a point at infinity. Thus, the
+                interior of a triangle in a plane is a two-dimensional simplex, and the linear
+                segment joining two points is a one-dimensional simplex.
+            </p>
+            <!-- page 165 (PDF 167) -->
+            <p>
+                Now let <m>[P]</m> be a set of objects (e. g., points or lines,<mdash/>we shall always
+                refer to these objects as points) such that there exists a one-to-one reciprocal
+                correspondence between <m>[P]</m> and the points interior to and on the boundary
+                of an <m>n</m>-dimensional simplex. Then the points of <m>[P]</m> which correspond
+                to the interior of the simplex are said to constitute an <em><m>n</m>-dimensional cell</em>
+                <m>E_n</m>, and those which correspond to the boundary of the simplex are said to
+                constitute the <em>boundary of the cell</em>.
+            </p>
+            <p>
+                We define the order relations among the points of <m>E_n</m> and its boundary
+                in terms of the order relations among the images of these points on the
+                simplex and its boundary. Moreover, when we say that a cell <m>a</m> is on the
+                boundary of another cell <m>b</m>, we always mean to imply that the correspondence
+                between the points of <m>a</m> and those of the simplex defining <m>a</m> is continuous
+                with respect to the order relations among the points of <m>b</m> and its boundary.
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 4 -->
+        <paragraphs xml:id="veblen-1913-art-4">
+            <title>4</title>
+            <p>
+                Now consider a set <m>C_n</m> of cells consisting of
+                <md>
+                    \begin{array}{lllllll}
+                    \alpha_0 \amp \text{0-cells (points)} \amp x_1^0, \amp x_2^0, \amp x_3^0, \amp \cdots, \amp x_{\alpha_0}^0 \\
+                    \alpha_1 \amp \text{1-cells (arcs of curve)} \amp x_1^1, \amp x_2^1, \amp x_3^1, \amp \cdots, \amp x_{\alpha_1}^1 \\
+                    \alpha_2 \amp \text{2-cells} \amp x_1^2, \amp x_2^2, \amp x_3^2, \amp \cdots, \amp x_{\alpha_2}^2 \\
+                    \cdot\ \ \cdot \amp \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                    \alpha_i \amp i\text{-cells} \amp x_1^i, \amp x_2^i, \amp x_3^i, \amp \cdots, \amp x_{\alpha_i}^i \\
+                    \cdot\ \ \cdot \amp \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                    \alpha_n \amp n\text{-cells} \amp x_1^n, \amp x_2^n, \amp x_3^n, \amp \cdots, \amp x_{\alpha_n}^n
+                    \end{array}
+                </md>
+                The set <m>C_n</m> will be called a <em>complex</em> provided the following conditions are
+                satisfied:
+                <ol marker="(1)">
+                    <li>
+                        The boundary of every <m>i</m>-cell <m>(i \gt 0)</m> is made up entirely of cells
+                        <m>x_k^j</m> of dimensionalities less than <m>i</m>.
+                    </li>
+                    <li>
+                        Every <m>i</m>-cell <m>(i \lt n)</m> is on the boundary of some <m>(i + 1)</m>-cell <m>x_k^{i+1}</m>.
+                    </li>
+                </ol>
+            </p>
+            <p>
+                For example, the figure which is obtained when a projective 3-space is
+                divided up into cells by means of a tetrahedron is a complex of a simple
+                type. It is made up of four points, twelve 1-cells, sixteen 2-cells, and eight
+                3-cells. Thus, <m>\alpha_0 = 4</m>, <m>\alpha_1 = 12</m>, <m>\alpha_2 = 16</m>, and <m>\alpha_3 = 8</m>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading "Description of a Complex By Means of Matrices." -->
+    <section xml:id="veblen-1913-section-matrices">
+        <title>Description of a Complex By Means of Matrices</title>
+
+        <!-- Original: § 5 -->
+        <paragraphs xml:id="veblen-1913-art-5">
+            <title>5</title>
+            <p>
+                The structure of any <m>n</m>-dimensional complex <m>C_n</m> may be completely
+                described by means of <m>n</m> suitably chosen tables or matrices <m>X_{0, 1}</m>, <m>X_{1, 2}</m>,
+                <m>X_{2, 3}</m>, <m>\cdots</m>, <m>X_{n-1, n}</m>. The matrix <m>X_{i-1, i}</m> is an array of <m>\alpha_i</m> columns and <m>\alpha_{i-1}</m>
+                rows, each column being associated with a distinct <m>i</m>-cell, and each row
+                being associated with a distinct <m>(i - 1)</m>-cell of the complex <m>C_n</m>. In the
+                <m>j</m>th row and <m>k</m>th column, there appears a number <m>\eta_{jk}^i</m> which is equal to
+                <!-- page 166 (PDF 168) -->
+                unity if the cells which correspond to the <m>j</m>th row and <m>k</m>th column respectively
+                are adjacent, but otherwise equal to zero.<!-- Original: footnote * --><fn>The relation between these matrices and the matrices of Poincaré (<pubtitle>Lond. Math. Soc. Proc.</pubtitle>, vol. 32, p. 280) is that <m>\eta_{jk}^i = \lvert \epsilon_{kj}^i \rvert</m>. Clearly, the sign of <m>\eta_{jk}^i</m> is not relevant to the <em>definition</em> of a manifold.</fn>
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 6 -->
+        <paragraphs xml:id="veblen-1913-art-6">
+            <title>6</title>
+            <p>
+                On page 87<!-- XREF: page 87 (PDF 89), veblen-1912, the matrices of the tetrahedron --> of this volume of the <pubtitle>Annals</pubtitle> are given the matrices
+                which describe the surface of a tetrahedron. We give below the matrices
+                for the real projective plane when subdivided into triangles by means of
+                three straight lines.
+            </p>
+            <!-- The two matrices stand at the left of the page, the diagram at the right, side by side. -->
+            <p>
+                <md>
+                    <mrow>
+                        \begin{array}{ccccccc}
+                        \amp x_1^1 \amp x_2^1 \amp x_3^1 \amp x_4^1 \amp x_5^1 \amp x_6^1 \\
+                        x_1^0 \amp 0 \amp 1 \amp 1 \amp 0 \amp 1 \amp 1 \\
+                        x_2^0 \amp 1 \amp 0 \amp 1 \amp 1 \amp 0 \amp 1 \\
+                        x_3^0 \amp 1 \amp 1 \amp 0 \amp 1 \amp 1 \amp 0
+                        \end{array}
+                    </mrow>
+                    <mrow>
+                        \begin{array}{ccccc}
+                        \amp x_1^2 \amp x_2^2 \amp x_3^2 \amp x_4^2 \\
+                        x_1^1 \amp 1 \amp 0 \amp 0 \amp 1 \\
+                        x_2^1 \amp 1 \amp 1 \amp 0 \amp 0 \\
+                        x_3^1 \amp 1 \amp 0 \amp 1 \amp 0 \\
+                        x_4^1 \amp 0 \amp 1 \amp 1 \amp 0 \\
+                        x_5^1 \amp 0 \amp 0 \amp 1 \amp 1 \\
+                        x_6^1 \amp 0 \amp 1 \amp 0 \amp 1
+                        \end{array}
+                    </mrow>
+                </md>
+            </p>
+            <!-- Original: unlabelled, uncaptioned diagram beside the matrices, PDF 168 -->
+            <figure xml:id="veblen-1913-figure-projective-plane">
+                <caption/>
+                <image source="veblen-1913-figure-1" width="45%">
+                    <description><p>
+                        The real projective plane divided by three straight lines into four
+                        triangles. Two lines cross at the top at the vertex x sub 1 superscript 0;
+                        a horizontal line meets them at the vertices x sub 2 superscript 0 (left)
+                        and x sub 3 superscript 0 (right). The edges are labelled x sub 1 to x sub 6
+                        superscript 1: x sub 1 is the bottom side of the central triangle, x sub 2
+                        and x sub 3 its right and left sides, x sub 4 the two outer pieces of the
+                        horizontal line, x sub 5 and x sub 6 the outer pieces of the slanting lines,
+                        each label appearing at both ends of its piece. The regions are labelled
+                        x sub 1 to x sub 4 superscript 2: x sub 1 the central triangle, x sub 4 the
+                        regions above the top vertex and below the horizontal line, x sub 2 and
+                        x sub 3 the regions to the right and left, each appearing on both sides
+                        of the picture.
+                    </p></description>
+                </image>
+            </figure>
+            <p>
+                To describe the complex which we mentioned at the end of <xref ref="veblen-1913-art-4" text="custom">§ 4</xref> will
+                require three matrices. The first will have four rows and twelve columns;
+                the second, twelve rows and sixteen columns; and the third, sixteen rows
+                and eight columns.
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 7 -->
+        <paragraphs xml:id="veblen-1913-art-7">
+            <title>7</title>
+            <p>
+                A complex <m>C_n</m> is said to be <em>closed</em> if every one of its <m>(n - 1)</m>-cells is
+                upon the boundary of an even number of <m>n</m>-cells; otherwise, it is said to be
+                <em>open</em> or <em>bounded</em>, and its boundary is said to consist of those <m>(n - 1)</m>-cells
+                (together with their boundaries) upon which an odd number of <m>n</m>-cells abut.
+            </p>
+            <p>
+                If a closed complex <m>C_n</m> contains no closed <m>n</m>-dimensional sub-complex,
+                it is called an <em><m>n</m>-dimensional circuit</em>. A 1-circuit, according to this definition,
+                is a simple curve composed of a chain of arcs.
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 8 -->
+        <paragraphs xml:id="veblen-1913-art-8">
+            <title>8</title>
+            <p>
+                Let us remark in passing that Poincaré sometimes permits the
+                boundary of an <m>i</m>-cell to touch itself along one or more cells of lower
+                dimensionalities. When a complex contains cells of this more general type,
+                it cannot always be completely characterized by means of the matrices
+                <m>X_{0, 1}</m>, <m>X_{1, 2}</m>, <m>X_{2, 3}</m>, <m>\cdots</m>, <m>X_{n-1, n}</m>.<!-- Original: footnote † --><fn>The same may be said about the matrices of Poincaré.</fn> The description may be made somewhat
+                <!-- page 167 (PDF 169) -->
+                more precise if, in constructing the matrices, we make use of integers other
+                than 1 whenever we wish to indicate that an <m>i</m>-cell appears more than once
+                upon the boundary of an <m>(i + 1)</m>-cell, but a simple example will show
+                that ambiguity may arise even in this case.
+            </p>
+            <p>
+                Take two triangles <m>ABC</m> and <m>A'B'C'</m> and deform them in such a way that
+                the six vertices <m>ABCA'B'C'</m> coincide. A complex <m>C_2</m> may then be obtained
+                if the arcs <m>AB</m>, <m>BC</m>, and <m>CA</m> be deformed into coincidence with the arcs
+                <m>A'B'</m>, <m>B'C'</m>, and <m>C'A'</m> respectively. If however we deform the arcs <m>AB</m>,
+                <m>BC</m>, and <m>CA</m> into coincidence with <m>B'C'</m>, <m>A'B'</m>, and <m>C'A'</m> respectively, we
+                obtain a different complex <m>\bar{C}_2</m> which determines the same matrices as <m>C_2</m>.
+                We may verify that <m>C_2</m> and <m>\bar{C}_2</m> are distinct by observing that the neighborhood
+                of the vertex of <m>C_2</m> has three sheets, whereas the neighborhood of the
+                vertex of <m>\bar{C}_2</m> has two.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading "Manifolds." -->
+    <section xml:id="veblen-1913-section-manifolds">
+        <title>Manifolds</title>
+
+        <!-- Original: § 9 -->
+        <paragraphs xml:id="veblen-1913-art-9">
+            <title>9</title>
+            <p>
+                The totality of points in the various cells of a complex <m>C_n</m> constitutes
+                an ordered set <m>[P]</m>. This set will be called a <em>manifold <m>M_n</m></em> if and only if it
+                has the following three properties.
+                <ol marker="1.">
+                    <li>
+                        That every point <m>P</m> is interior to some <m>n</m>-cell of <m>[P]</m>.<!-- Original: footnote * --><fn>When we say that <m>a</m> is a cell of <m>[P]</m>, we always imply that the correspondence between <m>a</m> and the simplex which defines <m>a</m> is continuous with respect to the order relations among the points of <m>[P]</m> (cf. <xref ref="veblen-1913-art-3" text="custom">§ 3</xref>).</fn> (This condition
+                        is obviously satisfied by all the points interior to the <m>n</m>-cells of <m>C_n</m>, but
+                        would not in general be satisfied by the points on their boundaries.)
+                    </li>
+                    <li>
+                        That if two <m>n</m>-cells <m>E_n^1</m> and <m>E_n^2</m> of <m>[P]</m> have a point in common, there
+                        exists an <m>n</m>-cell contained within each of the cells <m>E_n^1</m> and <m>E_n^2</m>.
+                    </li>
+                    <li>
+                        That if <m>P</m> and <m>P'</m> be any two points of <m>C_n</m>, there always exists a
+                        chain of overlapping <m>n</m>-cells connecting an <m>n</m>-cell about <m>P</m> to an <m>n</m>-cell
+                        about <m>P'</m>.
+                    </li>
+                </ol>
+            </p>
+            <p>
+                In reading these conditions, it should be remembered that a cell, by
+                definition, contains no point of its own boundary. The conditions imply
+                that every <m>(n - 1)</m>-cell <m>x_i^{n-1}</m> of a manifold is on two and only two <m>n</m>-cells,
+                that every <m>x_i^{n-2}</m> is on a set of <m>x_j^n</m>'s and <m>x_k^{n-1}</m>'s which are related like a set
+                of points and arcs making up a circle, that every <m>x_i^{n-3}</m> is on a set of <m>x_j^n</m>'s,
+                <m>x_k^{n-1}</m>'s, and <m>x_l^{n-}</m><!-- UNREADABLE: PDF page 169, the figure after "n −" in the superscript of x_l is broken in the print; only a dot shows (the sense suggests 2) -->'s which are related like the points, arcs, and spherical
+                regions forming the surface of a sphere, and so on. Among the possibilities
+                which are excluded are surfaces such as the complete cone, because of the
+                singularity at the apex, and complexes such as the one obtained by partitioning
+                the surface of an anchor ring into cells, selecting a point <m>P</m> not
+                on the 3-space of the anchor ring and erecting upon each cell of the anchor
+                ring as base a pyramid with <m>P</m> as apex.<!-- Original: footnote † --><fn><pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, III, <em>A</em>, <em>B</em>, 3 (Dehn and Heegard), p. 183.</fn>
+            </p>
+        </paragraphs>
+
+        <!-- page 168 (PDF 170) -->
+        <!-- Original: § 10 -->
+        <paragraphs xml:id="veblen-1913-art-10">
+            <title>10</title>
+            <p>
+                It is evident that many complexes give rise to the same or equivalent
+                manifolds, for every manifold may be partitioned into cells in an indefinitely
+                large number of ways. Hence the problem arises to determine certain
+                invariants which characterize the matrices of all complexes associated with
+                the same manifold.
+            </p>
+            <p>
+                The problem has been completely solved for the case <m>n = 2</m>, for it has
+                been found that a manifold <m>M_2</m> is completely determined when we know
+                whether it is one or two-sided<!-- Original: footnote * --><fn>The distinction between one- and two-sidedness will be made in <xref ref="veblen-1913-art-13" text="custom">§ 13</xref>.</fn> and what is the value of the expression
+                <m>\alpha_0 - \alpha_1 + \alpha_2</m>. For the cases where <m>n</m> is greater than 2, however, no
+                complete set of invariants has yet been discovered.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading "The Generalized Euler Formula and the Constants R." -->
+    <section xml:id="veblen-1913-section-euler-formula">
+        <title>The Generalized Euler Formula and the Constants <m>R</m></title>
+
+        <!-- Original: § 11 -->
+        <paragraphs xml:id="veblen-1913-art-11">
+            <title>11</title>
+            <p>
+                Let us regard the symbols <m>x_i^j</m> associated with the various rows and
+                columns of the matrices as variables which may take on the values 0 and 1,
+                and which are combined by reducing modulo 2. Then corresponding to
+                every <m>j</m>th row of the matrix <m>X_{i-1, i}</m> we shall write an equation of the form
+                <!-- Original: display labelled "(X_{i-1, i})" at the left; the label is written in the display -->
+                <md>
+                    (X_{i-1, i}) \qquad\qquad \sum_{k=1}^{\alpha_i} \eta_{jk}^i x_k^i = 0 \qquad\qquad j = 1, 2, 3, \cdots \alpha_{i-1},
+                </md><!-- Original: footnote †, its mark at the end of the display --><fn>These equations have been explained in a simple case on <xref ref="veblen-1912" text="custom">pp. 86<ndash/>94</xref> of this volume of the <pubtitle>Annals</pubtitle>.</fn>
+                where we recall that <m>\eta_{jk}^i</m> is the number which appears in the <m>j</m>th row and
+                <m>k</m>th column of the matrix <m>X_{i-1, i}</m>, and where <m>x_1^i</m>, <m>x_2^i</m>, <m>x_3^i</m>, <m>\cdots</m>, <m>x_{\alpha_i}^i</m> are the variables
+                which correspond to the various columns of <m>X_{i-1, i}</m>. In this manner,
+                a modular equation is associated with every <m>(i - 1)</m>-cell of <m>C_n</m>, the right-hand
+                member of which is zero and the left-hand member of which consists
+                of the sum of the symbols <m>x_k^i</m> corresponding to the <m>i</m>-cells which abut upon
+                the <m>(i - 1)</m>-cell in question. (The coefficients of the remaining <m>i</m>-cells are
+                all zero.)
+            </p>
+            <p>
+                Now, a solution of the system of equations <m>(X_{i-1, i})</m> marks every <m>i</m>-cell
+                of <m>C_n</m> with a number 0 or 1. Moreover, since no equation of the set is
+                satisfied unless an even number or none of its variables take on the value 1,
+                we see that among the <m>i</m>-cells which abut upon any given <m>(i - 1)</m>-cell of
+                the complex, an even number or none will always be marked with a 1.
+                In other words, every solution of <m>(X_{i-1, i})</m> defines an <m>i</m>-circuit or a system of
+                <m>i</m>-circuits; and, conversely, every <m>i</m>-circuit or system of <m>i</m>-circuits defines a
+                solution of <m>(X_{i-1, i})</m>. In particular, every column of the matrix <m>X_{i, i+1}</m>
+                defines a solution of the system <m>(X_{i-1, i})</m>, for it marks with a 1 all of the
+                <m>i</m>-cells upon the boundary of one of the <m>(i + 1)</m>-cells. The converse is
+                obviously not true, since there are in general many circuits which are not
+                the boundaries of cells of <m>C_n</m>.
+            </p>
+            <!-- page 169 (PDF 171) -->
+            <p>
+                If two solutions <m>s_1</m> and <m>s_2</m> be added, their sum is a solution <m>s_3</m> which is
+                linearly dependent upon <m>s_1</m> and <m>s_2</m>. Geometrically, <m>s_3</m> will be represented
+                by the set of circuits which one obtains by superimposing the circuits <m>s_1</m>
+                upon the circuits <m>s_2</m> and leaving off the <m>i</m>-cells which are common to the
+                two systems. Thus, if the boundaries of a set of <m>(i + 1)</m>-cells be added
+                according to the above rule, the resulting system of <m>i</m>-circuits will be the
+                boundary of one or more <m>(i + 1)</m>-complexes (<xref ref="veblen-1913-art-7" text="custom">§ 7</xref>) consisting of the <m>(i + 1)</m>-cells
+                in question. Conversely, the boundaries of one or more open <m>(i + 1)</m>-complexes
+                can always be expressed as a sum of the boundaries of the
+                <m>(i + 1)</m>-cells which make up the <m>(i + 1)</m>-complexes.
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 12 -->
+        <paragraphs xml:id="veblen-1913-art-12">
+            <title>12</title>
+            <p>
+                We shall denote the maximum number of linearly independent
+                solutions of <m>(X_{i-1, i})</m> by <m>\sigma_{i-1, i}</m>. Then the total number of solutions will be
+                <m>2^{\sigma_{i-1, i}}</m>, since every solution of <m>(X_{i-1, i})</m> is of the form
+                <md>
+                    \sum_{j=1}^{\sigma_{i-1, i}} \lambda_j c_j \qquad\qquad (\lambda = 0, 1)
+                </md>
+                where <m>c_1</m>, <m>c_2</m>, <m>c_3</m>, <m>\cdots</m>, <m>c_{\sigma_{i-1, i}}</m> are a complete set of linearly independent
+                solutions.
+            </p>
+            <p>
+                Now by a well-known theorem which is true for modular as well as for
+                ordinary linear equations,
+                <md>
+                    \sigma_{i-1, i} = \alpha_i - \rho_{i-1, i}
+                </md>
+                where <m>\rho_{i-1, i}</m> is the order of the non-vanishing determinant of highest order
+                in the matrix <m>X_{i-1, i}</m> (i. e., the rank of <m>X_{i-1, i}</m>), and <m>\alpha_i</m> is defined as in <xref ref="veblen-1913-art-4" text="custom">§ 4</xref>.
+                The count may also be made in another way. For we have seen that every
+                column of the matrix <m>X_{i, i+1}</m> yields a solution of the equations <m>(X_{i-1, i})</m>,
+                and since the rank of <m>X_{i, i+1}</m> is <m>\rho_{i, i+1}</m>, the number of linearly independent
+                solutions of this type must also be <m>\rho_{i, i+1}</m>. Combinations of these solutions
+                give the boundaries of open <m>(i + 1)</m>-complexes, as we have seen. In
+                general, there will also exist non-bounding <m>i</m>-circuits which cannot be
+                expressed linearly in terms of the boundaries of cells. Let <m>(R_i - 1)</m> <em>be
+                the number of <m>i</m>-circuits which must be added to the bounding <m>i</m>-circuits before
+                we can obtain a complete set of linearly independent solutions</em>. Then
+                <md>
+                    \sigma_{i-1, i} = \rho_{i, i+1} + (R_i - 1),
+                </md>
+                and, equating the two values for <m>\sigma_{i-1, i}</m>,
+                <md>
+                    \alpha_i - \rho_{i-1, i} = \rho_{i, i+1} + (R_i - 1).
+                </md>
+            </p>
+            <p>
+                The value of <m>\rho_{0, 1}</m> may be determined directly by special considerations.
+                For the number 1 will appear just twice in every column of the matrix
+                <m>X_{0, 1}</m> since every arc has two end points. Consequently, if we add together
+                all the equations <m>(X_{0, 1})</m>, their sum must be identically zero, modulo 2;
+                <!-- page 170 (PDF 172) -->
+                or in other words, the last column must be equal to the sum of the first
+                <m>\alpha_0 - 1</m> columns, and <m>\rho_{0, 1}</m> cannot be greater than <m>\alpha_0 - 1</m>. Nor is <m>\rho_{0, 1}</m> less than
+                <m>\alpha_0 - 1</m>. For if it were, the sum of some subset <m>(X'_{0, 1})</m> of the equations would
+                vanish identically, and we could subdivide the vertices of <m>C_n</m> into two classes,
+                the first being made up of the vertices corresponding to the equations <m>(X'_{0, 1})</m>
+                and the second, of the remaining ones. And there would be no arc <m>x_i^1</m>
+                joining a vertex of the first class to one of the second class, otherwise the
+                symbol <m>x_i^1</m> would appear once and only once in the equations <m>(X'_{0, 1})</m>, and
+                the sum of these equations could not vanish identically. Thus, if <m>\rho_{0, 1}</m>
+                were less than <m>\alpha_0 - 1</m>, the manifold would not be connected, contrary to
+                definition.
+            </p>
+            <p>
+                Thus, we have that
+                <md>
+                    \alpha_0 - 1 = \rho_{0, 1}.
+                </md>
+            </p>
+            <p>
+                Arguing in a similar way, we show that the rank <m>\rho_{n-1, n}</m> of the matrix
+                <m>X_{n-1, n}</m> is <m>\alpha_n - 1</m>. For in every row, there are two 1's since two and only
+                two <m>n</m>-cells abut upon the same <m>(n - 1)</m>-cell. Consequently, the sum of
+                all the columns vanishes identically, proving that <m>\rho_{n-1, n}</m> is not greater
+                than <m>\alpha_n - 1</m>. But the sum of a smaller number of columns than <m>\alpha_n - 1</m> cannot
+                vanish identically, otherwise these columns would define a set of <m>n</m>-cells
+                having no <m>(n - 1)</m>-cell in common with the remaining ones, which would
+                again mean that <m>C_n</m> was not connected.
+            </p>
+            <p>
+                Hence,
+                <md>
+                    \alpha_n - \rho_{n-1, n} = 1.
+                </md>
+            </p>
+            <p>
+                In all, we have the following relations:
+                <!-- Original: (6), one number for the whole system -->
+                <md number="yes" xml:id="veblen-1913-eq-6">
+                    \begin{aligned}
+                    \alpha_0 - 1 \amp = \rho_{0, 1}, \\
+                    \alpha_1 - \rho_{0, 1} \amp = \rho_{1, 2} + (R_1 - 1), \\
+                    \alpha_2 - \rho_{1, 2} \amp = \rho_{2, 3} + (R_2 - 1), \\
+                    \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot \amp \quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot \\
+                    \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot \amp \quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot \\
+                    \alpha_{n-2} - \rho_{n-3, n-2} \amp = \rho_{n-2, n-3} + (R_{n-2} - 1), \\
+                    \alpha_{n-1} - \rho_{n-2, n-1} \amp = \rho_{n-1, n} + (R_{n-1} - 1), \\
+                    \alpha_n - \rho_{n-1, n} \amp = 1.
+                    \end{aligned}
+                </md>
+                <!-- As printed: "\rho_{n-2, n-3}" in the line for \alpha_{n-2} (the pattern of the other lines would give \rho_{n-2, n-1}) -->
+            </p>
+            <p>
+                Multiplying these equations alternately by <m>+ 1</m> and <m>- 1</m> and adding,
+                the <m>\rho</m>'s disappear and we obtain the relation
+                <!-- Original: (5), the tag of § 2 printed again; the label is written in the display -->
+                <md>
+                    (5) \qquad\qquad \sum_0^n (-1)^i \alpha_i = 1 + (-1)^n + \sum_1^{n-1} (-1)^i (R_i - 1),
+                </md>
+                which is the same as <xref ref="veblen-1913-eq-5" text="custom">(5)</xref>, <xref ref="veblen-1913-art-1" text="custom">§ 1</xref>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 171 (PDF 173) -->
+    <!-- Original: unnumbered heading "The Notion of Sense." -->
+    <section xml:id="veblen-1913-section-sense">
+        <title>The Notion of Sense</title>
+
+        <!-- Original: § 13 -->
+        <paragraphs xml:id="veblen-1913-art-13">
+            <title>13</title>
+            <p>
+                Let us make the convention that every arc of the complex <m>C_n</m>
+                shall be positively related to one of its end-points and negatively related
+                to the other. We can then assign to every arc one of two <q>senses</q> according
+                as we say that it is positively related to one or the other of its
+                end-points.<!-- Original: footnote * --><fn>The connection of this statement with the intuitive notion of sense is obvious.</fn> The sensed arc <m>x_i^1</m> will be denoted by the symbol <m>\pm a_i^1</m><!-- As printed: "\pm a_i^1", an italic a, not x -->, the
+                positive sign being associated with one determination of sense, the negative
+                sign with the other.
+            </p>
+            <p>
+                The way in which we choose to assign the senses to the various arcs of
+                <m>C_n</m> may be indicated by modifying the matrix <m>X_{0, 1}</m>. Leaving the symbol
+                0 unchanged wherever it occurs, we shall replace the symbol 1 by the symbol
+                <m>- 1</m> whenever the arc and point to which it corresponds are negatively
+                related. If the arc and point are positively related, we shall leave the 1
+                unchanged.
+            </p>
+            <p>
+                In every column of the new matrix <m>A_{0, 1}</m> which we thus obtain, the
+                numbers 1 and <m>- 1</m> each appear once. The sign of one of the 1's in each
+                of the columns may be selected arbitrarily, after which, the sign of the other
+                will be determined. Every choice corresponds to a different way of giving
+                senses to the arcs.
+            </p>
+            <p>
+                We shall say that two arcs which abut upon the same point <m>P</m> have the
+                same sense if one is positively and the other negatively related to <m>P</m>, and
+                that they have opposite senses if they are similarly related to <m>P</m>. Then
+                it is easy to see that from any one-dimensional circuit, there may be derived
+                two sensed circuits, where in a sensed circuit, every arc has the same sense
+                as each of the two arcs upon which it abuts. For as soon as we assign a
+                sense to one of the arcs, the senses of all the other arcs are uniquely determined.
+                Either of two senses may thus be assigned to the boundary of a
+                two-cell.
+            </p>
+            <p>
+                To assign sense to a 2-cell <m>x_i^2</m>, we may make the convention that <m>x_i^2</m> is
+                positively related to its boundary <m>c</m> taken in one sense and negatively
+                related to its boundary <m>- c</m> taken in the opposite sense. <m>x_i^2</m> will then be
+                said to be positively related to the cells of <m>c</m> and negatively related to the
+                cells of <m>- c</m>. To give the opposite sense to <m>x_i^2</m>, we say that it shall be positively
+                related to <m>- c</m>.
+            </p>
+            <p>
+                If we replace 1 by <m>- 1</m> in the matrix <m>X_{1, 2}</m> whenever we wish to indicate
+                that a 2-cell and an adjacent 1-cell are negatively related, we shall obtain
+                a matrix <m>A_{1, 2}</m> in which the senses of the 2-cell are indicated. If the sense
+                of any 1-cell be changed, so must be the signs of all the 1's in the corresponding
+                row of <m>A_{1, 2}</m>, while if the sign of a 2-cell be changed, so must be
+                the signs of the 1's in the corresponding column.
+            </p>
+            <!-- page 172 (PDF 174) -->
+            <p>
+                Now if we make the convention that two adjacent 2-cells have the
+                same or opposite senses according as they are oppositely or similarly related
+                to a common arc, we cannot conclude as we could in the linear case that
+                two sensed 2-circuits can always be derived from an unsensed circuit <m>c_2</m>.
+                When we can, <m>c_2</m> is said to be <em>two-sided</em>; when we cannot, <m>c_2</m> is said to be
+                <em>one-sided</em>. The boundary of a 3-cell is two-sided; the projective plane,
+                one-sided, as may be verified by an examination of the matrices in
+                <xref ref="veblen-1913-art-6" text="custom">§ 6</xref>.
+            </p>
+            <p>
+                Finally, we may assign senses to the 3-cells, 4-cells, <m>\cdots</m>, <m>n</m>-cells of <m>C_n</m>
+                just as we did to the 2-cells, and can obtain a set of matrices <m>A_{0, 1}</m>, <m>A_{1, 2}</m>,
+                <m>A_{2, 3}</m>, <m>A_{3, 4}</m>, <m>\cdots</m>, <m>A_{n-1, n}</m> which not only define the complex <m>C_n</m> but also the
+                sense of every cell of <m>C_n</m> (except the 0-cells or points, which are not assigned
+                senses).
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 14 -->
+        <paragraphs xml:id="veblen-1913-art-14">
+            <title>14</title>
+            <p>
+                Now, let us consider a set of ordinary <em>non-modular</em> linear equations
+                <!-- Original: display labelled "(A_{i-1, i})" at the left; the label is written in the display -->
+                <md>
+                    (A_{i-1, i}) \qquad\qquad \sum_{k=1}^{\alpha_i} \epsilon_{jk}^i x_k^i = 0 \qquad\qquad j = 1, 2, 3, \cdots, \alpha_{i-1},
+                </md>
+                which can be derived from the matrix <m>A_{i-1, i}</m> just as the equations <m>(X_{i-1, i})</m>
+                were derived from the matrix <m>X_{i-1, i}</m>.
+            </p>
+            <p>
+                Then every solution of the system <m>(A_{i-1, i})</m> in integers will correspond to
+                a sensed <m>i</m>-circuit or system of <m>i</m>-circuits, provided that we make the convention
+                that in a circuit the same cell may appear and be counted more
+                than once. Moreover, every solution of <m>(A_{i-1, i})</m> is linearly dependent
+                upon a set of integer solutions, and hence we may say that the number of
+                linearly independent sensed (and therefore two-sided) circuits is equal to
+                the number of linearly independent solutions of <m>(A_{i-1, i})</m>.
+            </p>
+            <p>
+                The operation of combining sensed circuits which corresponds to adding
+                solutions of the above equations is not the same as the operation of combining
+                unsensed ones which we previously considered. For if two sensed
+                circuits having a common cell are added, the coincident cells do not annul
+                one another unless they have opposite senses.
+            </p>
+            <p>
+                Now, by the theorem on linear equations which we used when working
+                with the modular equations, if <m>\mu_{i-1, i}</m> be the number of linearly independent
+                solutions of the system <m>(A_{i-1, i})</m>, then
+                <md>
+                    \mu_{i-1, i} = \alpha_i - \nu_{i-1, i}
+                </md>
+                where <m>\nu_{i-1, i}</m> is the rank of the matrix <m>A_{i-1, i}</m>. Furthermore, since the
+                boundary of every <m>(i + 1)</m>-cell taken in a definite sense is an <m>i</m>-circuit, the
+                columns of the matrix <m>A_{i, i+1}</m> must define solutions of the system <m>(A_{i-1, i})</m>.
+                And since the rank of <m>A_{i, i+1}</m> is <m>\nu_{i, i+1}</m>, the number of linearly independent
+                solutions of this sort is <m>\nu_{i, i+1}</m>. <em>Let <m>(P_i - 1)</m> be the number of sensed <m>i</m>-circuits
+                <!-- page 173 (PDF 175) -->
+                which must be added to the bounding <m>i</m>-circuits before we can obtain a complete
+                set of linearly independent solutions</em>. Then the relation
+                <md>
+                    \mu_{i-1, i} = \nu_{i, i+1} + (P_i - 1)
+                </md>
+                must also hold. Equating the two values of <m>\mu_{i-1, i}</m> we have
+                <md>
+                    \alpha_i - \nu_{i-1, i} = \nu_{i, i+1} + (P_i - 1).
+                </md>
+            </p>
+            <p>
+                The values of <m>\nu_{0, 1}</m> and <m>\nu_{n-1, n}</m> may be calculated directly by special
+                considerations analogous to those used in determining <m>\rho_{0, 1}</m> and <m>\rho_{n-1, n}</m> in connection
+                with the modular equations. The sum of all the equations <m>(A_{0, 1})</m>
+                vanishes identically, whereas if a linear combination of less than all vanished,
+                the vertices could be divided into sets corresponding to disconnected
+                portions of <m>C_n</m>. Hence,
+                <md>
+                    \alpha_0 - 1 = \nu_{0, 1}.
+                </md>
+            </p>
+            <p>
+                Furthermore, no linear combination of less than all the columns of the
+                last matrix <m>A_{n-1, n}</m> can vanish; otherwise, the <m>n</m>-cells defined by such columns
+                would not be connected with the rest of the manifold by any <m>(n - 1)</m>-cell.
+                We cannot conclude, however, that there exists a linear combination of all
+                of the columns which vanishes identically. Two cases arise according as
+                <m>C_n</m> is one- or two-sided. If <m>C_n</m> is two-sided, then senses may be so assigned
+                to the various <m>n</m>-cells that every <m>(n - 1)</m>-cell is oppositely related to the
+                two <m>n</m>-cells which abut upon it. In other words, the sum of the columns,
+                with the proper sign given to each, vanishes, and we have
+                <md>
+                    \nu_{n-1, n} = \alpha_n - 1.
+                </md>
+                For one-sided complexes no such relation exists and
+                <md>
+                    \nu_{n-1, n} = \alpha_n.
+                </md>
+                Thus, we have a criterion for one- and two-sidedness.
+            </p>
+            <p>
+                Altogether, we have the relations
+                <!-- Original: (7), one number for the whole system; "or" stands at the left margin between the last two lines, which are joined by a brace at the right -->
+                <md number="yes" xml:id="veblen-1913-eq-7">
+                    \begin{aligned}
+                    \alpha_0 - 1 \amp = \nu_{0, 1}, \\
+                    \alpha_1 - \nu_{0, 1} \amp = \nu_{1, 2} + (P_1 - 1), \\
+                    \alpha_2 - \nu_{1, 2} \amp = \nu_{2, 3} + (P_2 - 1), \\
+                    \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot \amp \quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot \\
+                    \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot \amp \quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot\quad \cdot \\
+                    \alpha_{n-1} - \nu_{n-2, n-1} \amp = \nu_{n-1, n} + (P_{n-1} - 1), \\
+                    \text{or} \qquad \left.
+                    \begin{aligned}
+                    \alpha_n - \nu_{n-1, n} \amp = 1 \\
+                    \alpha_n - \nu_{n-1, n} \amp = 0
+                    \end{aligned}
+                    \right\}. \amp
+                    \end{aligned}
+                </md>
+                From which we derive the formulas
+                <!-- page 174 (PDF 176) -->
+                <!-- Original: (2) and (3), the tags of § 1 printed again; the labels are written in the displays -->
+                <md>
+                    (2) \qquad\qquad \sum_0^n (-1)^i \alpha_i = 1 + (-1)^n + \sum_1^{n-1} (-1)^i (P_i - 1)
+                </md>
+                and
+                <md>
+                    (3) \qquad\qquad \sum_0^n (-1)^i \alpha_i = 1 + \sum_1^{n-1} (-1)^i (P_i - 1)
+                </md>
+                for two- and one-sided manifolds respectively. These are the Euler-Poincaré
+                equations, and the numbers
+                <md>
+                    P_1, \quad P_2, \quad P_3, \quad \cdots, \quad P_{n-1}
+                </md>
+                are the Betti numbers of Poincaré.<!-- Original: footnote * --><fn><pubtitle>Palermo Rendiconti</pubtitle>, vol. 13 (1899), p. 286 and p. 301.</fn>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading "Relation between the Numbers R and P." -->
+    <section xml:id="veblen-1913-section-relation-r-p">
+        <title>Relation between the Numbers <m>R</m> and <m>P</m></title>
+
+        <!-- Original: § 15 -->
+        <paragraphs xml:id="veblen-1913-art-15">
+            <title>15</title>
+            <p>
+                Let <m>X_{0, 1}</m>, <m>X_{1, 2}</m>, <m>\cdots</m>, <m>X_{n-1, n}</m> be a set of matrices of the first type
+                (<xref ref="veblen-1913-art-5" text="custom">§ 5</xref>) which describe a manifold <m>M_n</m>, and let <m>A_{0, 1}</m>, <m>A_{1, 2}</m>, <m>\cdots</m>, <m>A_{n-1, n}</m> be the
+                corresponding set of the second type (<xref ref="veblen-1913-art-13" text="custom">§ 13</xref>). Then each of the matrices
+                <m>A_{i, i+1}</m> may be reduced by means of elementary transformations <q>without
+                division</q><!-- Original: footnote † --><fn>Poincaré, <pubtitle>Lond. Math. Soc. Proc.</pubtitle>, vol. 32 (1900), p. 286.</fn> to a matrix <m>\bar{A}_{i, i+1}</m> where all the elements of <m>\bar{A}_{i, i+1}</m> which are not
+                on the main diagonal are zero and the elements of the main diagonal are the
+                invariant factors of <m>A_{i, i+1}</m>. The rank of <m>A_{i, i+1}</m> is the same as the number
+                of non-vanishing elements of <m>\bar{A}_{i, i+1}</m>. Whenever a number other than 0 or
+                1 appears in one of the reduced matrices, the absolute value of that number
+                is said to be a <em>coefficient of torsion</em> of the manifold <m>M_n</m>. The coefficients of
+                torsion are invariants of <m>M_n</m>.<!-- Original: footnote ‡ --><fn>Loc. cit., p. 286 et seq.</fn>
+            </p>
+            <p>
+                Now the rank of the matrix <m>X_{i, i+1}</m> <em>modulo 2</em> is the same as that of the
+                matrix <m>A_{i, i+1}</m> <em>modulo 2</em>, for the elements of <m>X_{i, i+1}</m> differ at most in sign
+                from the corresponding elements of <m>A_{i, i+1}</m>. Hence, the rank of <m>X_{i, i+1}</m>
+                is equal to the rank of <m>\bar{A}_{i, i+1}</m> after the elements along the diagonal of
+                <m>\bar{A}_{i, i+1}</m> have been reduced modulo 2. But the effect of this reduction is
+                to replace the even coefficients of torsion by 0's and the odd ones by 1's.
+                Hence,
+                <!-- Original: (8) -->
+                <md number="yes" xml:id="veblen-1913-eq-8">
+                    \nu_{i, i+1} - \rho_{i, i+1} = t_{i, i+1}
+                </md>
+                where <m>\nu_{i, i+1}</m> is the rank of <m>A_{i, i+1}</m>; <m>\rho_{i, i+1}</m>, the rank of <m>X_{i, i+1}</m> modulo 2; and
+                <m>t_{i, i+1}</m> the number of even coefficients of torsion of <m>A_{i, i+1}</m>.
+            </p>
+            <p>
+                But in <xref ref="veblen-1913-art-12" text="custom">§§ 12</xref> and <xref ref="veblen-1913-art-14" text="custom">14</xref> respectively, we derived the two relations
+                <!-- Original: (6) and (7), tags printed again for single lines of the systems (6) and (7); the labels are written in the displays -->
+                <md>
+                    (6) \qquad\qquad \alpha_i - \rho_{i-1, i} = \rho_{i, i+1} + (R_i - 1),
+                </md>
+                and
+                <md>
+                    (7) \qquad\qquad \alpha_i - \nu_{i-1, i} = \nu_{i, i+1} + (P_i - 1),
+                </md>
+                whence we have
+                <!-- page 175 (PDF 177) -->
+                <md>
+                    R_i - P_i = (\nu_{i-1, i} - \rho_{i-1, i}) + (\nu_{i, i+1} - \rho_{i, i+1})
+                </md>
+                or
+                <!-- Original: (9) -->
+                <md number="yes" xml:id="veblen-1913-eq-9">
+                    R_i = P_i + t_{i-1, i} + t_{i, i+1},
+                </md>
+                which gives the relation between the constants <m>R</m> and the constants <m>P</m>
+                found by Poincaré. In comparing equations <xref ref="veblen-1913-eq-2" text="custom">(2)</xref> and <xref ref="veblen-1913-eq-3" text="custom">(3)</xref> with <xref ref="veblen-1913-eq-5" text="custom">(5)</xref> by means
+                of <xref ref="veblen-1913-eq-9" text="custom">(9)</xref>, it must be remembered that <m>t_{0, 1} = 0</m> and <m>t_{n-1, n}</m> is 0 or 1 according
+                as the manifold is two- or one-sided.
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 16 -->
+        <paragraphs xml:id="veblen-1913-art-16">
+            <title>16</title>
+            <p>
+                Since Poincaré has shown that the Betti numbers and the coefficients
+                of torsion are invariants of a manifold,<!-- Original: footnote * --><fn>It must be remarked here that Poincaré assumes in proving the invariance of the <m>P</m>'s that every cell of <m>C_n</m> is made up of a finite number of analytic pieces.</fn> the invariance of the numbers
+                <m>R</m> follows at once from Equation <xref ref="veblen-1913-eq-9" text="custom">(9)</xref>. And since he has also shown that for
+                two-sided manifolds
+                <md>
+                    P_i = P_{n-i}
+                </md>
+                and
+                <md>
+                    t_{i-1, i} = t_{n-i, n-i+1},
+                </md>
+                it also follows that for two-sided manifolds,
+                <md>
+                    R_i = R_{n-i}.
+                </md>
+                That this last relation also holds for one-sided manifolds will follow as a
+                result of the discussion in <xref ref="veblen-1913-art-18" text="custom">§ 18</xref>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading "Regular Subdivision." -->
+    <section xml:id="veblen-1913-section-regular-subdivision">
+        <title>Regular Subdivision</title>
+
+        <!-- Original: § 17 -->
+        <paragraphs xml:id="veblen-1913-art-17">
+            <title>17</title>
+            <p>
+                We have seen that every manifold <m>M_n</m> may be described by means
+                of the <m>n</m> matrices associated with any complex <m>C_n</m> which defines <m>M_n</m>. We
+                shall now prove that if the cells of <m>C_n</m> be suitably subdivided, a complex <m>\bar{C}_n</m>
+                may always be obtained which is of such a simple type that it is completely
+                characterized by a single matrix. A subdivision of the required sort is
+                given below:
+            </p>
+            <p>
+                First, we introduce a new vertex upon each arc of <m>C_n</m>, thereby subdividing
+                it into two arcs, <em>no two of which are bounded by the same pair of end-points</em>.
+                For convenience, we shall call these new arcs one-dimensional <q>pyramids.</q>
+                The apexes of these <q>pyramids</q> will be the new vertices and the bases
+                will be the old vertices of <m>C_n</m>.
+            </p>
+            <p>
+                Secondly, we introduce a new vertex upon every 2-cell of <m>C_n</m> and join
+                each of these vertices by arcs to the vertices upon the boundary of the cell
+                in which it lies. The 2-cells are thus decomposed into triangular regions
+                or two-dimensional <q>pyramids</q> which are bounded by arcs or one-dimensional
+                pyramids. The new vertices are the apexes of the new pyramids, the
+                old points and arcs, their bases.
+            </p>
+            <!-- page 176 (PDF 178) -->
+            <p>
+                Thirdly, by a similar process, we subdivide the 3-cells into three-dimensional
+                pyramids bounded by one- and two-dimensional ones, and so
+                on.<!-- Original: footnote * --><fn>Cf. Poincaré, <pubtitle>Palermo Rendiconti</pubtitle>, vol. 13, p. 314.</fn>
+            </p>
+            <p>
+                After we have subdivided all of the cells of <m>C_n</m> in the above manner, we
+                shall have a complex <m>\bar{C}_n</m> of a very simple type. For, every two-cell of <m>\bar{C}_n</m>
+                is bounded by three arcs; every 3-cell, by four triangular faces; every 4-cell,
+                by five tetrahedral faces; and so on. In other words, not only will it be
+                possible to map every <m>k</m>-dimensional cell <m>E_k</m> of <m>\bar{C}_n</m> along with its boundary
+                upon the interior and boundary of a <m>k</m>-dimensional simplex <m>S_k</m>, but the mapping
+                may be made in such a way that the image of every 0-cell on the
+                boundary of <m>E_k</m> is a vertex of <m>S_k</m>; the image of every 1-cell on the boundary
+                of <m>E_k</m>, an edge of <m>S_k</m>; the image of every 2-cell on the boundary of <m>E_k</m>, a
+                face of <m>S_k</m>; and so on.
+            </p>
+            <p>
+                Let us also observe that if <m>E_i^1</m> and <m>E_i^2</m> be any two <m>i</m>-cells of <m>\bar{C}_n</m>, then the
+                vertices of <m>\bar{C}_n</m> which lie upon the boundary of <m>E_i^1</m> cannot all lie upon the
+                boundary of <m>E_i^2</m>. If <m>E_i^1</m> and <m>E_i^2</m> are arcs, the truth of this statement is obvious
+                from the construction of <m>\bar{C}_n</m>; in the higher cases, the proof may be made as
+                follows:
+            </p>
+            <p>
+                Suppose the same <m>i + 1</m> vertices appeared upon the boundaries of both
+                <m>E_i^1</m> and <m>E_i^2</m>. Then that one of the <m>i + 1</m> vertices which was the last to be
+                introduced during the subdivision of <m>C_n</m> would necessarily be the apex of
+                both the <q>pyramids</q> <m>E_i^1</m> and <m>E_i^2</m>, while the remaining <m>i</m> vertices would lie
+                upon the boundaries of the bases of <m>E_i^1</m> and <m>E_i^2</m>. Calling these bases <m>E_{i-1}^1</m>
+                and <m>E_{i-1}^2</m> respectively, we could apply the argument just made to these two
+                new cells and thereby show that there existed two <m>(i - 2)</m>-cells <m>E_{i-2}^1</m> and
+                <m>E_{i-2}^2</m> upon whose boundaries the same <m>i - 1</m> vertices of <m>\bar{C}_n</m> appeared. And
+                after <m>i - 1</m> steps of this sort, we should be led to the conclusion that two
+                arcs <m>E_1^1</m> and <m>E_1^2</m> of <m>\bar{C}_n</m> were bounded by the same pair of points.
+            </p>
+        </paragraphs>
+
+        <!-- Original: § 18 -->
+        <paragraphs xml:id="veblen-1913-art-18">
+            <title>18</title>
+            <p>
+                Now suppose we consider a simplex <m>S</m> having the same number of
+                vertices as the complex <m>\bar{C}_n</m>. Then if we denote the vertices of <m>\bar{C}_n</m> by
+                <md>
+                    x_1^0, \quad x_2^0, \quad x_3^0, \quad \cdots, \quad x_p^0
+                </md>
+                and the vertices of <m>S</m> by
+                <md>
+                    V_1, \quad V_2, \quad V_3, \quad \cdots, \quad V_p,
+                </md>
+                it is clear that to every vertex <m>x_i^0</m> of <m>\bar{C}_n</m> may be made to correspond the
+                vertex <m>V_i</m> of <m>S</m>. And in a like manner, to every one-cell <m>x_i^0 x_j^0</m> of <m>\bar{C}_n</m> may be
+                made to correspond the one-cell <m>V_i V_j</m> of <m>S</m>; to every 2-cell <m>x_i^0 x_j^0 x_k^0</m>, the 2-cell
+                <m>V_i V_j V_k</m>; and so on. Moreover, no two cells of <m>\bar{C}_n</m> are made to correspond
+                to the same cell of <m>S</m>, otherwise the boundaries of both would include the
+                same vertices of <m>C_n</m>, which we proved to be impossible.
+            </p>
+            <!-- page 177 (PDF 179) -->
+            <p>
+                We thus have the theorem that <em>every complex may be subdivided into a
+                complex <m>\bar{C}_n</m> which is equivalent to a complex <m>D_n</m> the elements of which are a
+                subset of the elements upon the boundary of a simplex of <m>p - 1</m> dimensions</em>.
+            </p>
+            <p>
+                Now a complex of the type <m>\bar{C}_n</m> may be described by means of a single
+                matrix <m>X</m> the rows and columns of which are in one-to-one correspondence
+                with the vertices and <m>n</m>-cells of <m>\bar{C}_n</m> respectively. We put 1 or 0 in the <m>i</m>th
+                row and <m>j</m>th column according as the point <m>x_i^0</m> is or is not on the <m>n</m>-cell <m>x_j^n</m>.
+                To prove that the matrix <m>X</m> describes the complex <m>\bar{C}_n</m> we need only observe
+                that every <m>k</m>-cell of <m>\bar{C}_n</m> is determined by <m>k + 1</m> vertices which lie upon the
+                boundary of the same <m>n</m>-cell of <m>\bar{C}_n</m>; while, conversely, every set of <m>k + 1</m>
+                vertices which lie upon the boundary of the same <m>n</m>-cell determines one and
+                only one <m>k</m>-cell. Consequently, <m>k + 1</m> given vertices of <m>\bar{C}_n</m> will determine a
+                <m>k</m>-cell if and only if there exists a column in the matrix <m>X</m> which contains
+                a 1 in each of the rows corresponding to the vertices in question.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: unnumbered heading "Dual Complexes." -->
+    <section xml:id="veblen-1913-section-dual-complexes">
+        <title>Dual Complexes</title>
+
+        <!-- Original: § 19 -->
+        <paragraphs xml:id="veblen-1913-art-19">
+            <title>19</title>
+            <p>
+                If <m>C_n</m> be a complex which defines a manifold <m>M_n</m>, there always exists
+                a complex <m>C'_n</m> which is dual to <m>C_n</m> and which also defines <m>M_n</m>; where two
+                complexes <m>C_n</m> and <m>C'_n</m> are said to be <em>dual</em> if the points, arcs, <m>\cdots</m>, <m>k</m>-cells, <m>\cdots</m>
+                of the one are in one-to-one correspondence with the <m>n</m>-cells, <m>(n - 1)</m>-cells,
+                <m>\cdots</m>, <m>(n - k)</m>-cells, <m>\cdots</m> respectively of the other, the correspondence being
+                such that two cells of <m>C'_n</m> abut upon one another if and only if the corresponding
+                cells of <m>C_n</m> do.
+            </p>
+            <p>
+                A simple way of showing the existence<!-- Original: footnote * --><fn>Poincaré, <pubtitle>Palermo Rendiconti</pubtitle>, vol. 13, p. 314.</fn> of <m>C'_n</m> is to observe that if a
+                regular subdivision be applied to the complex <m>C_n</m>, a complex <m>\bar{C}_n</m> is thereby
+                obtained which contains the required complex <m>C'_n</m> as a sub-complex. <m>C'_n</m> may
+                in fact be derived from <m>\bar{C}_n</m> by applying what we may term the inverse of a
+                regular subdivision.
+            </p>
+            <p>
+                For, by the definition of a manifold, the <m>n</m>-cells of <m>\bar{C}_n</m> which abut upon
+                one of the vertices <m>V_0</m> of the original complex <m>C_n</m> constitute, with the cells
+                which separate them from one another, an <m>n</m>-cell <m>E_n</m>. The inverse of a regular
+                subdivision applied to these cells will amount to replacing the vertex <m>V_0</m>
+                and the adjacent cells by the single cell <m>E_n</m>. By making a similar transformation
+                about every vertex of <m>\bar{C}_n</m> which also belongs to the original complex
+                <m>C_n</m>, we shall obtain a set of <m>n</m>-cells which are in one-to-one correspondence
+                with the vertices of <m>C_n</m> and which will serve as the <m>n</m>-cells of the dual complex
+                <m>C'_n</m>.
+            </p>
+            <p>
+                Upon the boundaries of the <m>n</m>-cells <m>E_n</m> will appear the points <m>V_1</m> which we
+                introduced in subdividing the arcs of <m>C_n</m>. We can apply the inverse of a regular
+                subdivision to the remaining cells of dimensionality <m>n - 1</m> or less which
+                <!-- page 178 (PDF 180) -->
+                cluster about each of these points <m>V_1</m>, thereby obtaining new <m>(n - 1)</m>-cells
+                which are in one-to-one correspondence with the arcs of <m>C_n</m> and will serve as
+                the <m>(n - 1)</m>-cells of <m>C'_n</m>. After the <m>(i + 1)</m>st step, there will remain upon the
+                boundaries of the <m>(n - i)</m>-cells <m>E_{n-i}</m> the points <m>V_{i+1}</m> which we introduced upon
+                the <m>(i+1)</m>-cells of <m>C_n</m> when we passed from <m>C_n</m> to <m>\bar{C}_n</m>. The inverse of a regular
+                subdivision applied to the cells of dimensionality <m>n - i - 1</m> and lower
+                which cluster about the vertices <m>V_{i+1}</m> will give the cells <m>E_{n-i-1}</m> of <m>C'_n</m>. Thus
+                we may construct a complex <m>C'_n</m> dual to <m>C_n</m>.
+            </p>
+            <p>
+                Let us denote by <m>X_{0, 1}</m>, <m>X_{1, 2}</m>, <m>X_{2, 3}</m>, <m>\cdots</m>, <m>X_{n-1, n}</m> the matrices of the
+                complex <m>C_n</m>, and by <m>X'_{0, 1}</m>, <m>X'_{1, 2}</m>, <m>X'_{2, 3}</m>, <m>\cdots</m>, <m>X'_{n-1, n}</m> the matrices of <m>C'_n</m>. Then
+                owing to the fact that there is a one-to-one correspondence between
+                the <m>i</m>-cells of <m>C_n</m> and the <m>(n - i)</m>-cells of <m>C'_n</m> and that an <m>i</m>-cell of <m>C_n</m> abuts
+                upon an <m>(i + 1)</m>-cell if and only if the corresponding <m>(n - i)</m>-cell of <m>C'_n</m>
+                abuts upon the corresponding <m>(n - i - 1)</m>-cell, it follows that the matrix
+                <m>X'_{n-i-1, n-i}</m> is the same as the matrix <m>X_{i, i+1}</m> with rows and columns interchanged,
+                and hence that the two matrices have the same rank.
+            </p>
+            <p>
+                Now, from Equations <xref ref="veblen-1913-eq-6" text="custom">(6)</xref>, <xref ref="veblen-1913-art-12" text="custom">§ 12</xref>, we have at once
+                <md>
+                    <mrow>R_i \amp = \alpha_i - \rho_{i-1, i} - \rho_{i, i+1},</mrow>
+                    <mrow>\amp = \alpha'_{n-i} - \rho'_{n-i, n-i+1} - \rho'_{n-i-1, n-i} = R'_{n-i},</mrow>
+                </md>
+                where <m>R_i</m> and <m>R'_i</m> denote the space constants of <m>C_n</m> and <m>C'_n</m> respectively.
+            </p>
+            <p>
+                But owing to the invariance of the constants of a manifold, we have
+                <md>
+                    R_{n-i} = R'_{n-i},
+                </md>
+                and hence
+                <md>
+                    R_i = R_{n-i},
+                </md>
+                which proves the duality relation for both one- and two-sided manifolds.
+            </p>
+            <p>
+                The proof which we have given above is essentially the one which
+                Poincaré uses in showing that
+                <md>
+                    P_i = P_{n-i}
+                </md>
+                for two-sided manifolds. Having proved the invariance of the coefficients
+                of torsion, it may also be used in proving the duality relation which the
+                latter also satisfy for two-sided manifolds. Similar theorems do not hold
+                for one-sided manifolds; for although a dual complex <m>C'_n</m> may always be
+                found, as was shown above, we cannot in the one-sided case so assign the
+                senses to the cells of <m>C_n</m> and <m>C'_n</m> that corresponding cells are similarly sensed.
+            </p>
+            <!-- Original: closing line "Princeton, 1913.", the place in small capitals -->
+            <p>
+                Princeton, 1913.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
