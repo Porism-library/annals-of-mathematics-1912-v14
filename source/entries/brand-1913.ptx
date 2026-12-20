@@ -30,8 +30,8 @@
             This paper is a development of a manuscript handed me by Professor
             Bôcher a year ago in which the method of proceeding for <xref ref="brand-1913-art-2" text="custom">§§ 2</xref>, <xref ref="brand-1913-art-3" text="custom">3</xref>, and the
             beginning of <xref ref="brand-1913-art-6" text="custom">§ 6</xref>, was sketched in outline. This manuscript was written
-            in June, 1910, several months before the appearance of a paper by F. Riesz<fn xml:id="brand-1913-fn-riesz"><articletitle>Systeme integrierbare Funktionen</articletitle>, <pubtitle>Mathematische Annalen</pubtitle>, 69 (1910), p. 451, p. 469.</fn>
-            in which it was mentioned how Schmidt's method,<fn xml:id="brand-1913-fn-schmidt"><articletitle>Über die Auflösung linearer Gleichungen mit unendlich vielen Unbekannten</articletitle>, <pubtitle>Rend. Circ. Matem. Palermo</pubtitle>, 25 (1908), pp. 53<ndash/>77.</fn> of which a modification
+            in June, 1910, several months before the appearance of a paper by F. Riesz<fn xml:id="brand-1913-fn-riesz"><!-- As printed: "Systeme integrierbare Funktionen" (Riesz's title is "Untersuchungen über Systeme integrierbarer Funktionen") --><articletitle>Systeme integrierbare Funktionen,</articletitle> <pubtitle>Mathematische Annalen</pubtitle>, 69 (1910), p. 451, p. 469.</fn>
+            in which it was mentioned how Schmidt's method,<fn xml:id="brand-1913-fn-schmidt"><articletitle>Über die Auflösung linearer Gleichungen mit unendlich vielen Unbekannten,</articletitle><pubtitle>Rend. Circ. Matem. Palermo</pubtitle>, 25 (1908), pp. 53<ndash/>77.</fn> of which a modification
             is used in (I), can be applied to the problem here considered. The method
             here developed has in comparison to that suggested by Riesz<fn xml:id="brand-1913-fn-riesz-method">The method actually used by Riesz in the article above cited differs from both of these and leads to different results.</fn> all the advantages
             which the treatment in (I) has over the original treatment of
@@ -55,7 +55,7 @@
             the chief characteristic of functions of the class <m>\Omega</m> is expressed in the following
             theorem: <em>The product of any two functions of the class <m>\Omega</m> is integrable;
             and every function which yields an integrable product with all the functions
-            of the class <m>\Omega</m> is itself a member of this class.</em><fn xml:id="brand-1913-fn-lebesgue-singulieres">Lebesgue, <articletitle>Sur les intégrales singulières</articletitle>, <pubtitle>Annales de la Faculté des Sciences de Toulouse</pubtitle>, 3<degree/> serie, t. I, p. 37, p. 39; F. Riesz, l. c., p. 459. Riesz proves a more general theorem than the one stated above.</fn> From this theorem it follows
+            of the class <m>\Omega</m> is itself a member of this class.</em><fn xml:id="brand-1913-fn-lebesgue-singulieres">Lebesgue, <articletitle>Sur les intégrales singulières,</articletitle><pubtitle>Annales de la Faculté des Sciences de Toulouse</pubtitle>, 3<degree/> serie, t. I, p. 37, p. 39; F. Riesz, l. c., p. 459. Riesz proves a more general theorem than the one stated above.</fn> From this theorem it follows
             that the sum of two functions of the class <m>\Omega</m> is likewise a member of this
             class; or, more generally, any linear combination of functions of the class
             <m>\Omega</m> belongs to this class.
@@ -112,6 +112,7 @@
             <!-- page 103 (PDF 105) -->
             (essentially). Multiplying equations <xref ref="brand-1913-eq-1"/> by <m>\bar{c}_1</m>, <m>\bar{c}_2</m>, <m>\cdots</m>, <m>\bar{c}_n</m> respectively and
             adding we get
+            <!-- As printed: "∫ξξ" with neither ξ barred (∫ξξ̄ intended) -->
             <md>
                 \int(\bar{c}_1\varphi_1 + \bar{c}_2\varphi_2 + \cdots + \bar{c}_n\varphi_n)\xi = \int\xi\xi = \int|\xi|^2 = 0.
             </md>
@@ -345,7 +346,7 @@
         </theorem>
 
         <p>
-            To obtain a formula for norm <m>\xi_0</m> we form <m>\int\xi_0\bar{\xi}_0</m> from <xref ref="brand-1913-eq-9"/>:<fn xml:id="brand-1913-fn-bordered">As in (I), p. 173, footnote, we may use <xref ref="brand-1913-eq-12"/> to prove the <em>theorem</em>: <em>If the Gramian of essentially linearly independent functions of the class <m>\Omega</m> is bordered by constants, which do not all vanish, so as to form a bordered Gramian of the type of that in <xref ref="brand-1913-eq-12"/>, this bordered Gramian is negative.</em></fn>
+            To obtain a formula for norm <m>\xi_0</m> we form <m>\int\xi_0\bar{\xi}_0</m> from <xref ref="brand-1913-eq-9"/>:<fn xml:id="brand-1913-fn-bordered">As in (I), p. 173, footnote, we may use <xref ref="brand-1913-eq-12"/> to prove the <sc>theorem</sc>:<em>If the Gramian of essentially linearly independent functions of the class <m>\Omega</m> is bordered by constants, which do not all vanish, so as to form a bordered Gramian of the type of that in <xref ref="brand-1913-eq-12"/>, this bordered Gramian is negative.</em></fn>
             <!-- Original: (12) -->
             <md number="yes" xml:id="brand-1913-eq-12">
                 \text{norm } \xi_0 = -\frac{\begin{vmatrix}
@@ -369,8 +370,6 @@
             <md number="yes" xml:id="brand-1913-eq-13">
                 \text{norm } \xi_0 = \int\xi_0\bar{\xi}_0 = \sum_{i=1}^n c_i^0\bar{b}_i.
             </md>
-        </p>
-        <p>
             We now inquire as to what special role the solution <m>\xi_0</m> plays in the totality
             of expressions essentially of the form <m>\Sigma_{i=1}^n c_i\bar{\varphi}_i</m>, regarded as functions of the
             <m>c</m>'s, which may vary subject to the condition
@@ -551,19 +550,18 @@
         </p>
 
         <!-- Original: Definition. -->
-        <definition xml:id="brand-1913-def-mean">
-            <statement>
+        <paragraphs xml:id="brand-1913-def-mean">
+            <title>Definition</title>
                 <p>
                     <em>The sequence of functions <m>\{\varphi_n\}</m> of the class <m>\Omega</m> is said to
                     converge in the mean to the function <m>\varphi</m> of this class if</em>
                     <md>
                         \lim_{n=\infty}\int|\varphi - \varphi_n|^2 = 0,
                     </md>
-                    <fn xml:id="brand-1913-fn-fischer">E. Fischer, <articletitle>Sur la convergence en moyenne</articletitle>, <pubtitle>Comptes Rendus</pubtitle>, May, 1907, p. 1022. For a generalization of this conception see F. Riesz, l. c., p. 464. We note also that if the sequence <m>\{\varphi_n\}</m> of the class <m>\Omega</m> fulfils this relation, <m>\varphi</m> is necessarily of the class <m>\Omega</m>. For the definition implies that <m>\varphi - \varphi_n</m> is of the class <m>\Omega</m> for sufficiently large values of <m>n</m>, and hence the sum of <m>\varphi - \varphi_n</m> and <m>\varphi_n</m> is also of this class.</fn>
+                    <fn xml:id="brand-1913-fn-fischer">E. Fischer, <articletitle>Sur la convergence en moyenne,</articletitle> <pubtitle>Comptes Rendus</pubtitle>, May, 1907, p. 1022. For a generalization of this conception see F. Riesz, l. c., p. 464. We note also that if the sequence <m>\{\varphi_n\}</m> of the class <m>\Omega</m> fulfils this relation, <m>\varphi</m> is necessarily of the class <m>\Omega</m>. For the definition implies that <m>\varphi - \varphi_n</m> is of the class <m>\Omega</m> for sufficiently large values of <m>n</m>, and hence the sum of <m>\varphi - \varphi_n</m> and <m>\varphi_n</m> is also of this class.</fn>
                     <em>and we write <m>\lim_{n=\infty} \varphi_n = \varphi</m>.</em>
                 </p>
-            </statement>
-        </definition>
+        </paragraphs>
 
         <p>
             The function <m>\varphi</m> is essentially unique; that is, if <m>\{\varphi_n\}</m> converges in the
@@ -588,6 +586,7 @@
             </md>
             Furthermore
             <!-- Original: (22) -->
+            <!-- As printed: right side "φψ" without the integral sign (∫φψ intended, cf. (23)) -->
             <md number="yes" xml:id="brand-1913-eq-22">
                 \lim_{n=\infty}\int\varphi_n\psi_n = \varphi\psi
             </md>
@@ -620,7 +619,7 @@
                     <md>
                         \int|\varphi_n - \varphi_m|^2 \lt \epsilon, \qquad m, n \gt N.
                     </md>
-                    <fn xml:id="brand-1913-fn-redundant">The apparently redundant phrase <q>to a function of the class <m>\Omega</m></q> is inserted because E. Fischer <em>defines</em> the sequence to be convergent in the mean when this relation holds and then establishes the existence of a function of the class <m>\Omega</m> to which the sequence converges in the mean. For other proofs of this theorem see Weyl, <articletitle>Über die Konvergenz von Reihen die nach Orthogonalfunktionen fortschreiten</articletitle>, <pubtitle>Mathematische Annalen</pubtitle>, 67 (1909), p. 243; Plancherel, <articletitle>Contribution à l'étude de la représentation d'une fonction arbitraire</articletitle>, etc., <pubtitle>Rend. Circ. Matem. Palermo</pubtitle>, 30 (1910), p. 292. See also F. Riesz, l. c., p. 468, where a generalization of this theorem is proved.</fn>
+                    <fn xml:id="brand-1913-fn-redundant">The apparently redundant phrase <q>to a function of the class <m>\Omega</m></q> is inserted because E. Fischer <em>defines</em> the sequence to be convergent in the mean when this relation holds and then establishes the existence of a function of the class <m>\Omega</m> to which the sequence converges in the mean. For other proofs of this theorem see Weyl, <articletitle>Über die Konvergenz von Reihen die nach Orthogonalfunktionen fortschreiten,</articletitle><pubtitle>Mathematische Annalen</pubtitle>, 67 (1909), p. 243; Plancherel, <articletitle>Contribution à l'étude de la représentation d'une fonction arbitraire,</articletitle> etc., <pubtitle>Rend. Circ. Matem. Palermo</pubtitle>, 30 (1910), p. 292. See also F. Riesz, l. c., p. 468, where a generalization of this theorem is proved.</fn>
                 </p>
             </statement>
         </theorem>
@@ -650,7 +649,7 @@
                 <p>
                     A series of mutually orthogonal functions of the class <m>\Omega</m>
                     converges in the mean to a function <m>\sigma</m> of this class when and only when the
-                    series of their norms converges.<fn xml:id="brand-1913-fn-real-part">It is easily seen that this theorem still holds if the condition of orthogonality is replaced by the less restrictive requirement that the real part of <m>\int\varphi_i\bar{\varphi}_j</m> vanish, i. e., <m>\int\varphi_i\bar{\varphi}_j + \int\varphi_i\varphi_j = 0 \quad (i \neq j)</m>.</fn>
+                    series of their norms converges.<fn xml:id="brand-1913-fn-real-part">It is easily seen that this theorem still holds if the condition of orthogonality is replaced by the less restrictive requirement that the real part of <m>\int\varphi_i\bar{\varphi}_j</m> vanish, i. e., <!-- As printed: second integral "∫φᵢφⱼ" with no bar (∫φ̄ᵢφⱼ intended) --><m>\int\varphi_i\bar{\varphi}_j + \int\varphi_i\varphi_j = 0 \quad (i \neq j)</m>.</fn>
                 </p>
             </statement>
         </theorem>
@@ -664,14 +663,13 @@
         </p>
 
         <!-- Original: Corollary. -->
-        <corollary xml:id="brand-1913-cor-9">
-            <statement>
+        <paragraphs xml:id="brand-1913-cor-9">
+            <title>Corollary</title>
                 <p>
-                    If the conditions of <xref ref="brand-1913-thm-9"/> are fulfilled, the norm of the
-                    function <m>\sigma</m> is equal to the series of the norms of the terms.
+                    <em>If the conditions of <xref ref="brand-1913-thm-9"/> are fulfilled, the norm of the
+                    function <m>\sigma</m> is equal to the series of the norms of the terms.</em>
                 </p>
-            </statement>
-        </corollary>
+        </paragraphs>
     </section>
 
     <!-- Original: 6. -->
@@ -789,15 +787,14 @@
         </p>
 
         <!-- Original: Definition. -->
-        <definition xml:id="brand-1913-def-complete">
-            <statement>
+        <paragraphs xml:id="brand-1913-def-complete">
+            <title>Definition</title>
                 <p>
                     <em>A system of functions of the class <m>\Omega</m> is termed complete
                     in the interval <m>(a, b)</m> if there exists no other function of this class, not essentially
                     zero, which is orthogonal to all the functions of the system in this interval.</em>
                 </p>
-            </statement>
-        </definition>
+        </paragraphs>
 
         <p>
             If the system <m>\{\varphi_n\}</m> is complete the equations <xref ref="brand-1913-eq-26"/> have no solution not
@@ -856,7 +853,7 @@
         <p>
             We proceed to apply the foregoing results to the problem of expanding
             an arbitrary function in terms of a preassigned system of functions by the
-            method of least squares.<fn xml:id="brand-1913-fn-gram">See Gram, Über die Entwickelung reeler Funktionen in Reihen mittelst der Methode der kleinsten Quadrate, <pubtitle>Crelle</pubtitle>, 94 (1883), pp. 41<ndash/>73. Byerly, <articletitle>Approximate Representation</articletitle>, <pubtitle>Annals of Mathematics</pubtitle>, Ser. 2, 12 (1911), pp. 128<ndash/>148.</fn>
+            method of least squares.<fn xml:id="brand-1913-fn-gram">See Gram, Über die Entwickelung reeler Funktionen in Reihen mittelst der Methode der kleinsten Quadrate, <pubtitle>Crelle</pubtitle>, 94 (1883), pp. 41<ndash/>73. Byerly, <articletitle>Approximate Representation,</articletitle><pubtitle>Annals of Mathematics</pubtitle>, Ser. 2, 12 (1911), pp. 128<ndash/>148.</fn>
         </p>
 
         <!-- Original: Theorem 12. (with a footnote on the heading, hung on the first words of the statement) -->
@@ -907,7 +904,7 @@
                 \amp \int(\bar{\theta} - \bar{\sigma}_n)\varphi_k = 0,
                 \end{aligned} \qquad (k = 1,\ 2,\ \cdots,\ n)
             </md>
-            either set of which follows from the other. Thus <m>\bar{\theta} - \sigma_n</m>, which is a linear
+            either set of which follows from the other. Thus <!-- As printed: "θ̄ − σₙ" with σ unbarred here (θ̄ − σ̄ₙ, as later in the paragraph) --><m>\bar{\theta} - \sigma_n</m>, which is a linear
             combination of <m>\bar{\theta}</m> and the <m>\bar{\varphi}</m>'s, is a solution of the homogeneous equations
             <m>\int\varphi_k\xi = 0</m> <m>(k = 1,\ 2,\ \cdots,\ n)</m>, and is therefore uniquely determined by
             formula <xref ref="brand-1913-eq-4"/> upon putting <m>\eta = \theta</m>. In view of <xref ref="brand-1913-eq-36"/> this expression for
@@ -1034,8 +1031,8 @@
         </p>
 
         <!-- Original: Definition. -->
-        <definition xml:id="brand-1913-def-biorthogonal">
-            <statement>
+        <paragraphs xml:id="brand-1913-def-biorthogonal">
+            <title>Definition</title>
                 <p>
                     <em>Two systems of functions, <m>\{\varphi_n\}</m> and <m>\{\psi_n\}</m>, of the class <m>\Omega</m>
                     are said to form a biorthogonal system <m>\{\varphi_n, \psi_n\}</m> in the interval <m>a \leqq x \leqq b</m> if</em>
@@ -1044,8 +1041,7 @@
                     </md>
                     <em>Each of the systems <m>\{\varphi_n\}</m>, <m>\{\psi_n\}</m> is called the adjoint of the other.</em>
                 </p>
-            </statement>
-        </definition>
+        </paragraphs>
 
         <!-- page 117 (PDF 119) -->
         <p>
@@ -1079,20 +1075,14 @@
             <md number="yes" xml:id="brand-1913-eq-41">
                 a_{nn}^2 + |a_{n+1,\,n}|^2 + |a_{n+2,\,n}|^2 + \cdots.
             </md>
-            Thus we have proved a theorem due to A. J. Pell:<fn xml:id="brand-1913-fn-pell"><articletitle>Biorthogonal Systems of Functions</articletitle>, <pubtitle>Transactions of the American Mathematical Society</pubtitle>, 12 (1911), p. 141.</fn>
+            Thus we have proved a theorem due to A. J. Pell:<fn xml:id="brand-1913-fn-pell"><articletitle>Biorthogonal Systems of Functions,</articletitle><pubtitle>Transactions of the American Mathematical Society</pubtitle>, 12 (1911), p. 141.</fn>
+            <!-- Original: unlabelled italic statement (Pell's theorem), run on after "Pell:" -->
+            <!-- As printed: "a system of function" (singular) -->
+            <em>A necessary and sufficient
+            condition that a system of function <m>\{\varphi_n\}</m> of the class <m>\Omega</m>, none of which are essentially
+            linearly dependent, have an adjoint system is that the series <xref ref="brand-1913-eq-41"/>
+            converge for <m>n = 1, 2, \cdots</m>.</em>
         </p>
-
-        <!-- Original: unlabelled italic statement (Pell's theorem), run on after "Pell:" -->
-        <theorem xml:id="brand-1913-thm-pell">
-            <statement>
-                <p>
-                    A necessary and sufficient
-                    condition that a system of function <m>\{\varphi_n\}</m> of the class <m>\Omega</m>, none of which are essentially
-                    linearly dependent, have an adjoint system is that the series <xref ref="brand-1913-eq-41"/>
-                    converge for <m>n = 1, 2, \cdots</m>.
-                </p>
-            </statement>
-        </theorem>
 
         <p>
             When the conditions of this theorem are fulfilled and the system <m>\{\varphi_n\}</m>
@@ -1130,27 +1120,28 @@
         </p>
 
         <!-- Original: Corollary 1. -->
-        <corollary xml:id="brand-1913-cor-15-1">
-            <statement>
+        <paragraphs xml:id="brand-1913-cor-15-1">
+            <title>Corollary 1</title>
                 <p>
-                    If the infinite Gramian of the normalized system of functions
+                    <!-- As printed: "Π|φₙ|²" without the integral sign of Theorem 15's "Π∫|φₙ|²" -->
+                    <em>If the infinite Gramian of the normalized system of functions
                     formed from <m>\{\varphi_n\}</m> does not diverge to zero the condition that <m>\Pi_{n=1}^{\infty}|\varphi_n|^2</m>
-                    diverge to zero or converge is also necessary for the convergence of <m>G(\varphi_1,\ \varphi_2,\ \cdots)</m>.
+                    diverge to zero or converge is also necessary for the convergence of <m>G(\varphi_1,\ \varphi_2,\ \cdots)</m>.</em>
                 </p>
-            </statement>
-        </corollary>
+        </paragraphs>
 
         <!-- Original: Corollary 2. -->
-        <corollary xml:id="brand-1913-cor-15-2">
-            <statement>
+        <paragraphs xml:id="brand-1913-cor-15-2">
+            <title>Corollary 2</title>
                 <p>
-                    If <m>\Pi_{n=1}^{\infty}|\varphi_n|^2 = 0</m>, then <m>G(\varphi_1,\ \varphi_2,\ \cdots) = 0</m>.
+                    <!-- As printed: "Π|φₙ|²" without the integral sign of Theorem 15's "Π∫|φₙ|²" -->
+                    <em>If <m>\Pi_{n=1}^{\infty}|\varphi_n|^2 = 0</m>, then <m>G(\varphi_1,\ \varphi_2,\ \cdots) = 0</m>.</em>
                 </p>
-            </statement>
-        </corollary>
+        </paragraphs>
     </section>
 
     <conclusion>
+        <!-- Original: "University of Cincinnati," in small capitals on one line; "March, 1912." indented on a second line. -->
         <p>
             University of Cincinnati,
             March, 1912.
