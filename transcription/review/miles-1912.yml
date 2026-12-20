@@ -1,0 +1,135 @@
+entry: miles-1912
+decisions:
+  - pdf_page: 16
+    where: "Title footnote * (Reported to the Chicago section …)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no footnote in a title; the note is hung on the first words and an XML comment records the printed *."
+  - pdf_page: 16
+    where: "Footnote signs *, †, ‡ (also PDF 20, 27)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt numbers footnotes itself; each printed sign is recorded in an XML comment beside its fn."
+  - pdf_page: 17
+    where: "Division headings § 1, § 2"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Sections take the book's division numbers; the printed § labels are kept in comments and in the custom xref text, as conventions.md prescribes."
+  - pdf_page: 17
+    where: "Equation numbers (1)–(15) and the primed (10′) … (15‴)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt generates equation numbers and cannot print primed tags; each printed number is in an <!-- Original: --> comment and every reference is an xref, so text and display agree."
+  - pdf_page: 17
+    where: "Fig. 1 image description, right-hand arrow"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoom shows the arrowhead ends the extended chord AB where it crosses the horizontal line, not the horizontal line; description corrected."
+  - pdf_page: 17
+    where: "Captions Fig. 1–5 (PDF 17, 18, 20, 23, 26)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed caption is only the label 'Fig. N.'; an empty caption with the generated label is the PreTeXt equivalent."
+  - pdf_page: 17
+    where: "§ 1, 'cycloid.' below display (3)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The second mark is smaller and fainter than a period, a speck like those at line ends on PDF 27 and after the page number; a single period is right."
+  - pdf_page: 18
+    where: "Fig. 2, position in the source"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Fig. 2 falls inside a sentence that runs on to PDF 19; PreTeXt cannot put a figure inside a p, so it follows the paragraph (as Fig. 1 does)."
+  - pdf_page: 18
+    where: "Fig. 2 image description, lowest shape (the figure element sits after the PDF 19 page comment)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The lowest shape is only the triangle T₁; the lower-right half of that square is not drawn. Description corrected (and the diagonal now said of the squares above)."
+  - pdf_page: 19
+    where: "Table A, δ = .755"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Page prints .755 (kept); added the <!-- As printed: --> comment conventions.md requires."
+  - pdf_page: 19
+    where: "Tables A–D carry generated numbers beside their lettered titles"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A PreTeXt table is always numbered; the title keeps the printed letter, which the text cites."
+  - pdf_page: 22
+    where: "Case I, first display, 'sin u sin (u + δ)'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed so (kept); added the As-printed comment."
+  - pdf_page: 22
+    where: "Case I, 'As for the limiting values of G(u)' after the first display"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The line is flush left after the display; joined to the paragraph before, per conventions.md."
+  - pdf_page: 22
+    where: "Italic statement after 'Hence,', no period before 'Then from the relation'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "No period on the page (kept); added the As-printed comment."
+  - pdf_page: 23
+    where: "'amd' and 'preceeding'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Both printed so (kept); added As-printed comments."
+  - pdf_page: 23
+    where: "'Further the relations' after the interval display below Fig. 4"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined to the paragraph 'As a special example …'."
+  - pdf_page: 24
+    where: "'Finally the formulæ for computing' after the range display"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined to the same paragraph."
+  - pdf_page: 24
+    where: "Table B, third column heading 'β₁ = α₂'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Printed so (kept); added the As-printed comment."
+  - pdf_page: 27
+    where: "'(−π/2; π/2)' before Table C"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Semicolon is on the page (kept); added the As-printed comment."
+  - pdf_page: 27
+    where: "Dots after the commas following (−π, 0) and (−π/2, −π/2)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The same speck follows 'n > 1,' at the foot of the page and the page number '25'; dirt at the right margin, not punctuation."
+  - pdf_page: 27
+    where: "'the tables D'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Plural is printed (kept); added the As-printed comment."
+  - pdf_page: 28
+    where: "Concluding statement, both mentions of region III"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "III is upright inside the italic statement; written <m>\\mathrm{III}</m> so it stays upright inside the theorem."
+summary: "The transcription matched the scan in every formula and table entry. Fixed: the missing 'As printed' comments beside the misprints kept as printed, three paragraphs that continue flush left after a display, two figure descriptions, and the upright III in the last theorem. The numbering and markup findings were rejected because PreTeXt cannot express them, and the stray dots are specks in the scan."
