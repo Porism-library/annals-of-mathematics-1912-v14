@@ -1,7 +1,443 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="reddick-1913" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Systems of Plane Curves whose Intrinsic Equations are Analogous to the Intrinsic Equation of an Isothermal System</title>
-    <p>
-        Not yet transcribed (printed pages 179-185).
-    </p>
+    <author>H. W. Reddick</author>
+
+    <!-- page 179 (PDF 181) -->
+    <introduction>
+        <p>
+            <!-- Original: footnote * on the title, moved to the first words -->If we take<fn>Presented at the meeting of the American Mathematical Society, October 26, 1912.</fn> the differential equation of a singly infinite system of plane
+            curves in the form
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="reddick-1913-equation-system">
+                y' = \tan \lambda(x, y),
+            </md>
+            the curvature <m>\kappa</m> of a curve of the system and the curvature <m>\kappa_1</m> of a curve
+            of the orthogonal system are given by the formulas:
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="reddick-1913-equation-curvatures">
+                \kappa = \lambda_x \cos \lambda + \lambda_y \sin \lambda, \quad \kappa_1 = \lambda_y \cos \lambda - \lambda_x \sin \lambda,
+            </md>
+            where the subscripts <m>x</m> and <m>y</m> denote partial differentiation.
+        </p>
+        <p>
+            Connected with this system of curves and its orthogonal system are
+            the four intrinsic quantities <m>T</m>, <m>N</m>, <m>T_1</m> and <m>N_1</m>, defined as follows:
+            <dl width="medium">
+                <li>
+                    <title><m>T = \dfrac{d\kappa}{ds} =</m></title>
+                    <p>
+                        the rate of variation of the curvature of a curve of the given
+                        system <xref ref="reddick-1913-equation-system" text="custom">(1)</xref> along the curve itself in the direction taken
+                        arbitrarily as positive.
+                    </p>
+                </li>
+                <li>
+                    <title><m>N = \dfrac{d\kappa}{dn} =</m></title>
+                    <p>
+                        the rate of variation of the curvature of a curve of the given
+                        system along a curve of the orthogonal system in the
+                        positive direction, which is taken to be the direction
+                        making an angle of <m>+ 90^\circ</m> with the positive direction
+                        of the curve of the given system.
+                    </p>
+                </li>
+                <li>
+                    <title><m>T_1 = \dfrac{d\kappa_1}{ds_1} =</m></title>
+                    <p>
+                        the rate of variation of the curvature of a curve of the
+                        orthogonal system along the curve itself in the positive
+                        direction.
+                    </p>
+                </li>
+                <li>
+                    <title><m>N_1 = \dfrac{d\kappa_1}{dn_1} =</m></title>
+                    <p>
+                        the rate of variation of the curvature of a curve of the
+                        orthogonal system along a curve of the given system in
+                        the direction making an angle of <m>+ 90^\circ</m> with the positive
+                        direction of the curve of the orthogonal system.
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            It is known that <m>T + T_1 = 0</m><!-- Original: footnote † --><fn>See Kasner, <articletitle>The Riccati Differential Equations which Represent Isothermal Systems,</articletitle> <pubtitle>Bull. Am. Math. Soc.</pubtitle>, vol. 10, p. 342.</fn> is the intrinsic equation of the important
+            <!-- page 180 (PDF 182) -->
+            isothermal system. It would seem that equations analogous, from this
+            point of view, to the intrinsic equation of an isothermal system (in particular,
+            the equation <m>T - T_1 = 0</m>) might also represent interesting systems.
+            It is the purpose of this paper to consider the twelve systems of curves whose
+            intrinsic equations are formed by equating to zero the sums and differences
+            of the four quantities <m>T</m>, <m>N</m>, <m>T_1</m> and <m>N_1</m>, taken in pairs.
+        </p>
+    </introduction>
+
+    <!-- Original: unnumbered heading -->
+    <section xml:id="reddick-1913-section-twelve-systems">
+        <title>The Equations of the Twelve Systems</title>
+
+        <p>
+            We now enumerate the twelve systems as given by their intrinsic
+            equations:
+            <!-- Original: (I)-(XII), two columns, labels at the right of each column -->
+            <md>
+                <mrow xml:id="reddick-1913-system-1">T + T_1 \amp = 0, \amp \amp \text{(I)} \amp N + T_1 \amp = 0, \amp \amp \text{(VII)}</mrow>
+                <mrow xml:id="reddick-1913-system-2">N + N_1 \amp = 0, \amp \amp \text{(II)} \amp N_1 - T \amp = 0, \amp \amp \text{(VIII)}</mrow>
+                <mrow xml:id="reddick-1913-system-3">T - T_1 \amp = 0, \amp \amp \text{(III)} \amp N_1 + T_1 \amp = 0, \amp \amp \text{(IX)}</mrow>
+                <mrow xml:id="reddick-1913-system-4">N - N_1 \amp = 0, \amp \amp \text{(IV)} \amp N_1 - T_1 \amp = 0, \amp \amp \text{(X)}</mrow>
+                <mrow xml:id="reddick-1913-system-5">N + T \amp = 0, \amp \amp \text{(V)} \amp N_1 + T \amp = 0, \amp \amp \text{(XI)}</mrow>
+                <mrow xml:id="reddick-1913-system-6">N - T \amp = 0, \amp \amp \text{(VI)} \amp N - T_1 \amp = 0. \amp \amp \text{(XII)}</mrow>
+            </md>
+        </p>
+        <p>
+            If we change <m>T</m> into <m>T_1</m> and <m>N</m> into <m>N_1</m>, equations
+            <xref ref="reddick-1913-system-1" text="custom">I</xref>, <xref ref="reddick-1913-system-2" text="custom">II</xref>, <xref ref="reddick-1913-system-3" text="custom">III</xref> and <xref ref="reddick-1913-system-4" text="custom">IV</xref> remain
+            unaltered, which shows that each of these systems has the same intrinsic
+            equation as its orthogonal system, but equations <xref ref="reddick-1913-system-5" text="custom">V</xref>, <xref ref="reddick-1913-system-6" text="custom">VI</xref>, <xref ref="reddick-1913-system-1" text="custom">VII</xref> and <xref ref="reddick-1913-system-2" text="custom">VIII</xref>
+            are changed into <xref ref="reddick-1913-system-3" text="custom">IX</xref>, <xref ref="reddick-1913-system-4" text="custom">X</xref>, <xref ref="reddick-1913-system-5" text="custom">XI</xref> and <xref ref="reddick-1913-system-6" text="custom">XII</xref> respectively. Systems <xref ref="reddick-1913-system-3" text="custom">IX</xref>, <xref ref="reddick-1913-system-4" text="custom">X</xref>, <xref ref="reddick-1913-system-5" text="custom">XI</xref>
+            and <xref ref="reddick-1913-system-6" text="custom">XII</xref> are therefore orthogonal to systems <xref ref="reddick-1913-system-5" text="custom">V</xref>, <xref ref="reddick-1913-system-6" text="custom">VI</xref>, <xref ref="reddick-1913-system-1" text="custom">VII</xref> and <xref ref="reddick-1913-system-2" text="custom">VIII</xref> respectively.
+            It will be sufficient, then, to deal with the first eight systems.
+        </p>
+        <p>
+            The values of <m>T</m>, <m>N</m>, <m>T_1</m> and <m>N_1</m> in terms of <m>\lambda</m> and its partial derivatives
+            are:
+            <!-- Original: (3), four lines with one number -->
+            <md number="yes" xml:id="reddick-1913-equation-intrinsic-quantities">
+                \begin{aligned}
+                T \amp = [\alpha -(\gamma - \delta) \tan \lambda + \beta \tan^2 \lambda] \cos^2 \lambda,\\
+                N \amp = [\delta - (\alpha - \beta) \tan \lambda + \gamma \tan^2 \lambda] \cos^2 \lambda,\\
+                T_1 \amp = [\beta + (\gamma - \delta) \tan \lambda + \alpha \tan^2 \lambda] \cos^2 \lambda,\\
+                N_1 \amp = [\gamma + (\alpha - \beta) \tan \lambda + \delta \tan^2 \lambda] \cos^2 \lambda,
+                \end{aligned}
+            </md>
+            where
+            <md>
+                <mrow>\alpha \amp = \lambda_{xx} + \lambda_x \lambda_y, \amp \gamma \amp = \lambda_x^2 - \lambda_{xy},</mrow>
+                <mrow>\beta \amp = \lambda_{yy} - \lambda_x \lambda_y, \amp \delta \amp = \lambda_y^2 + \lambda_{xy}.</mrow>
+            </md>
+        </p>
+        <p>
+            The equations of systems <xref ref="reddick-1913-system-1" text="custom">I<ndash/>VIII</xref> may then be written in the form:
+            <!-- Original: (I')-(VIII') -->
+            <md>
+                <mrow xml:id="reddick-1913-system-1-prime">\alpha + \beta = \lambda_{xx} + \lambda_{yy} \amp = 0, \amp \amp (\text{I}')</mrow>
+                <mrow xml:id="reddick-1913-system-2-prime">\gamma + \delta = \lambda_x^2 + \lambda_y^2 \amp = 0, \amp \amp (\text{II}')</mrow>
+                <mrow xml:id="reddick-1913-system-3-prime">\alpha - \beta - (\gamma - \delta) \tan 2\lambda \amp = 0, \amp \amp (\text{III}')</mrow>
+                <mrow xml:id="reddick-1913-system-4-prime">\alpha - \beta + (\gamma - \delta) \cot 2\lambda \amp = 0, \amp \amp (\text{IV}')</mrow>
+                <!-- page 181 (PDF 183) -->
+                <mrow xml:id="reddick-1913-system-5-prime">\alpha + \delta - (\alpha - \beta + \gamma - \delta) \tan \lambda + (\beta + \gamma) \tan^2 \lambda \amp = 0, \amp \amp (\text{V}')</mrow>
+                <mrow xml:id="reddick-1913-system-6-prime">\alpha - \delta + (\alpha - \beta - \gamma + \delta) \tan \lambda + (\beta - \gamma) \tan^2 \lambda \amp = 0, \amp \amp (\text{VI}')</mrow>
+                <mrow xml:id="reddick-1913-system-7-prime">\beta + \delta - (\alpha - \beta - \gamma + \delta) \tan \lambda + (\alpha + \gamma) \tan^2 \lambda \amp = 0, \amp \amp (\text{VII}')</mrow>
+                <mrow xml:id="reddick-1913-system-8-prime">\alpha - \gamma - (\alpha - \beta + \gamma - \delta) \tan \lambda + (\beta - \delta) \tan^2 \lambda \amp = 0. \amp \amp (\text{VIII}')</mrow>
+            </md>
+        </p>
+        <p>
+            The equations of systems <xref ref="reddick-1913-system-3" text="custom">IX<ndash/>XII</xref> could be written down from those
+            of <xref ref="reddick-1913-system-5-prime" text="custom">V<ndash/>VIII</xref> by changing <m>\tan \lambda</m> into <m>- \cot \lambda</m>.
+        </p>
+        <p>
+            System <xref ref="reddick-1913-system-1" text="custom">I</xref> is the familiar isothermal system. The equation <m>y' = \tan \lambda
+            (x, y)</m>, where <m>\lambda</m> is a solution of Laplace's Equation <xref ref="reddick-1913-system-1-prime" text="custom">I′</xref>, represents all isothermal
+            families of plane curves.<!-- Original: footnote * --><fn>Lie-Scheffers, <pubtitle>Differentialgleichungen</pubtitle>, p. 157.</fn>
+        </p>
+        <p>
+            System <xref ref="reddick-1913-system-2" text="custom">II</xref> is composed of all families of parallel straight lines in the
+            plane, since we have from equation <xref ref="reddick-1913-system-2-prime" text="custom">II′</xref>, <m>\lambda_x = \lambda_y = 0</m>, hence <m>\lambda = \text{const.}</m>,
+            and the equation of the system is <m>y' = \text{const.}</m>, the <m>\infty^1</m> families of parallel
+            straight lines in the plane.
+        </p>
+        <p>
+            System <xref ref="reddick-1913-system-4" text="custom">IV</xref> is the <m>45^\circ</m> isogonal system of <xref ref="reddick-1913-system-3" text="custom">III</xref>, since equation <xref ref="reddick-1913-system-4-prime" text="custom">IV′</xref> becomes
+            identical with equation <xref ref="reddick-1913-system-3-prime" text="custom">III′</xref> if <m>\lambda</m> is replaced by <m>(\pi/4) + \lambda</m>.
+        </p>
+        <p>
+            It remains to consider the five systems <xref ref="reddick-1913-system-3" text="custom">III</xref>, <xref ref="reddick-1913-system-5" text="custom">V</xref>, <xref ref="reddick-1913-system-6" text="custom">VI</xref>, <xref ref="reddick-1913-system-1" text="custom">VII</xref> and <xref ref="reddick-1913-system-2" text="custom">VIII</xref>. The
+            general solution will not be found in these cases, but in each case a family
+            of <m>\infty^3</m> curves belonging to the system will be found. This family of <m>\infty^3</m>
+            curves will be composed of <m>\infty^2</m> subfamilies of <m>\infty^1</m> curves each, such that all
+            the curves of any subfamily may be obtained from any one of them by
+            translation. That is, we shall find all systems of types <xref ref="reddick-1913-system-3" text="custom">III</xref>, <xref ref="reddick-1913-system-5" text="custom">V</xref>, <xref ref="reddick-1913-system-6" text="custom">VI</xref>, <xref ref="reddick-1913-system-1" text="custom">VII</xref> and
+            <xref ref="reddick-1913-system-2" text="custom">VIII</xref> admitting a group of translations. We shall also find in the last section
+            a characteristic geometric property of the complete system <xref ref="reddick-1913-system-3" text="custom">III</xref>.
+        </p>
+        <p>
+            We notice that <m>\lambda = \text{const.}</m> satisfies the equation of each system, hence
+            <m>y' = \text{const.}</m> is a particular solution in each case. This solution will be
+            disregarded in the following discussion.
+        </p>
+        <p>
+            We also note one obvious particular solution of equation <xref ref="reddick-1913-system-3-prime" text="custom">III′</xref>, namely
+            <m>T = T_1 = 0</m>. The equation <m>T = 0</m> represents all circles in the plane
+            (including straight lines) since a circle is the only real plane curve whose
+            curvature is constant. The equation <m>T_1 = 0</m> represents a system of curves
+            whose orthogonal curves are circles. Hence <m>T = T_1 = 0</m> represents all
+            systems of circles whose orthogonal curves are also circles. Such systems
+            are also isothermal, since <m>T = T_1 = 0</m> is a solution of equation <xref ref="reddick-1913-system-1-prime" text="custom">I′</xref>.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered heading -->
+    <section xml:id="reddick-1913-section-type-three">
+        <title>Systems of Type III Admitting a Group of Translations</title>
+
+        <p>
+            Systems admitting a group of translations will be of the form
+            <md>
+                y' = \tan \lambda(x)
+            </md>
+            <!-- page 182 (PDF 184) -->
+            if the <m>y</m>-axis is taken as the direction of translation. To obtain such systems
+            we make <m>\lambda</m> a function of <m>x</m> alone in equation <xref ref="reddick-1913-system-3-prime" text="custom">III′</xref>. This gives
+            <!-- Original: (4) -->
+            <md number="yes" xml:id="reddick-1913-equation-type-three">
+                \lambda'' - \lambda'^2 \tan 2\lambda = 0,
+            </md>
+            the primes denoting derivatives with respect to <m>x</m>. The first integral of
+            <xref ref="reddick-1913-equation-type-three" text="custom">(4)</xref> is easily found to be
+            <!-- Original: (5) -->
+            <md number="yes" xml:id="reddick-1913-equation-first-integral">
+                \lambda' \sqrt{\cos 2\lambda} = c_1.
+            </md>
+            The integration of equation <xref ref="reddick-1913-equation-first-integral" text="custom">(5)</xref> involves elliptic integrals. Writing it in
+            the form
+            <!-- Original: (6) -->
+            <md number="yes" xml:id="reddick-1913-equation-dx">
+                c_1 dx = \sqrt{1 - 2 \sin^2 \lambda}\, d\lambda,
+            </md>
+            and making the substitution <m>\sqrt{2} \sin \lambda = \sin \phi</m>, we have
+            <!-- Original: (7) -->
+            <md number="yes" xml:id="reddick-1913-equation-x-integral">
+                c_1 x = \frac{1}{\sqrt{2}} \int \frac{\cos^2 \phi d\phi}{\sqrt{1 - \frac{1}{2} \sin^2 \phi}} + c_2.
+            </md>
+        </p>
+        <p>
+            We now apply the formula
+            <!-- Original: (8) -->
+            <md number="yes" xml:id="reddick-1913-equation-elliptic-formula">
+                \int_0^{\phi} \frac{\cos^2 \phi d\phi}{\sqrt{1 - k^2 \sin^2 \phi}} = \frac{1}{k^2} [E(k, \phi) - k'^2 F(k, \phi)],
+            </md>
+            where <m>k^2 \lt 1</m>, <m>k'^2 = 1 - k^2</m> and <m>F</m> and <m>E</m> are elliptic integrals of the first
+            and second classes:
+            <md>
+                F(k, \phi) = \int_0^{\phi} \frac{d\phi}{\sqrt{1 - k^2 \sin^2 \phi}}\,; \qquad E(k, \phi) = \int_0^{\phi} \sqrt{1 - k^2 \sin^2 \phi}\, d\phi.
+            </md>
+            Writing <m>\sqrt{2} c_1 = a</m> and <m>\sqrt{2} c_2 = b</m>, equation <xref ref="reddick-1913-equation-x-integral" text="custom">(7)</xref> becomes
+            <md>
+                ax = 2E\left(\frac{1}{\sqrt{2}}, \phi\right) - F\left(\frac{1}{\sqrt{2}}, \phi\right) + b.
+            </md>
+        </p>
+        <p>
+            We obtain <m>y</m> from the relation
+            <md>
+                dy = \tan \lambda\, dx.
+            </md>
+            Hence, from <xref ref="reddick-1913-equation-dx" text="custom">(6)</xref>,
+            <md>
+                c_1 dy = \tan \lambda \sqrt{1 - 2 \sin^2 \lambda}\, d\lambda.
+            </md>
+            Making the same substitution as before, <m>\sqrt{2} \sin \lambda = \sin \phi</m>, and integrating,
+            we obtain
+            <md>
+                c_1 y = \tan^{-1} \cos \phi - \cos \phi + c_3.
+            </md>
+            Writing as before <m>\sqrt{2} c_1 = a</m>, also <m>\sqrt{2} c_3 = c</m>, this becomes
+            <md>
+                ay = \sqrt{2}(\tan^{-1} \cos \phi - \cos \phi) + c.
+            </md>
+        </p>
+        <!-- page 183 (PDF 185) -->
+        <p>
+            We have, then, the solution of the system in parametric form:<!-- Original: footnote * --><fn>An isothermal system (other than parallel straight lines) which admits a group of translations is of the form <m>y + \log \cos x = c</m>. See Kasner, loc. cit., p. 342.</fn>
+            <!-- Original: (9), two lines with one number -->
+            <md number="yes" xml:id="reddick-1913-equation-parametric-three">
+                \begin{aligned}
+                ax \amp = 2E\left(\frac{1}{\sqrt{2}}, \phi\right) - F\left(\frac{1}{\sqrt{2}}, \phi\right) + b,\\
+                ay \amp = \sqrt{2}\, (\tan^{-1} \cos \phi - \cos \phi) + c,
+                \end{aligned}
+            </md>
+            where <m>a</m>, <m>b</m> and <m>c</m> are arbitrary constants and <m>\phi</m> is the parameter. For given
+            values of <m>a</m> and <m>b</m> we have a family of <m>\infty^1</m> curves admitting a group of translations
+            along the <m>y</m>-axis. The variation of <m>a</m> and <m>b</m> gives <m>\infty^2</m> such families.
+        </p>
+        <p>
+            As all of these curves may be obtained from any one of them by a translation
+            and a homothetic transformation, there is essentially only one
+            curve, which may be obtained, for example, by letting <m>a = 1</m>, <m>b = c = 0</m>,
+            in equations <xref ref="reddick-1913-equation-parametric-three" text="custom">(9)</xref><!-- As printed: no full stop after "(9)" -->
+        </p>
+        <p>
+            The curve is symmetrical with respect to the <m>y</m>-axis and is periodic.
+            It crosses the <m>x</m>-axis at an angle of <m>45^\circ</m> and is an elongated analogue of the
+            sine curve.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered heading -->
+    <section xml:id="reddick-1913-section-types-five-six">
+        <title>Systems of Types V and VI Admitting a Group of Translations</title>
+
+        <p>
+            The substitution of <m>\lambda = \lambda(x)</m> in equations <xref ref="reddick-1913-system-5-prime" text="custom">V′</xref> and <xref ref="reddick-1913-system-6-prime" text="custom">VI′</xref> leads to the same
+            differential equation in both cases, namely
+            <!-- Original: (10) -->
+            <md number="yes" xml:id="reddick-1913-equation-types-five-six">
+                \lambda'' - \lambda'^2 \tan \lambda = 0
+            </md>
+            or
+            <!-- Original: (11) -->
+            <md number="yes" xml:id="reddick-1913-equation-circles">
+                y'''(1 + y'^2) = 3y'y''^2,
+            </md>
+            which is the differential equation of all circles in the plane. This system
+            of <m>\infty^3</m> circles is composed of <m>\infty^2</m> families of the form <m>y' = \tan \lambda(x)</m>, each
+            admitting a group of translations along the <m>y</m>-axis.
+        </p>
+        <p>
+            For any system of circles, <m>T = 0</m>, since the variation of the curvature
+            of a circle along the circle is zero. In a family of <m>\infty^1</m> circles obtained from
+            a given circle by translation, <m>N = 0</m>, since the variation of the curvature
+            of a circle of the family along an orthogonal curve is zero. The only
+            solution of either <m>N + T = 0</m> or <m>N - T = 0</m> of the form <m>y' = \tan \lambda(x)</m>
+            is the simultaneous solution for which <m>T = N = 0</m>. This represents the
+            totality of families of <m>\infty^1</m> circles obtained by translating a circle in the direction
+            of the <m>y</m>-axis.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered heading -->
+    <section xml:id="reddick-1913-section-types-seven-eight">
+        <title>Systems of Types VII and VIII Admitting a Group of Translations</title>
+
+        <p>
+            The substitution of <m>\lambda = \lambda(x)</m> in equations <xref ref="reddick-1913-system-7-prime" text="custom">VII′</xref> and <xref ref="reddick-1913-system-8-prime" text="custom">VIII′</xref> gives in both
+            cases
+            <!-- Original: (12) -->
+            <md number="yes" xml:id="reddick-1913-equation-types-seven-eight">
+                \lambda'^2 - \lambda'' + (\lambda'^2 + \lambda'') \tan \lambda = 0.
+            </md>
+            <!-- page 184 (PDF 186) -->
+            The first integral of this equation is easily found to be
+            <!-- Original: (13) -->
+            <md number="yes" xml:id="reddick-1913-equation-first-integral-seven">
+                \lambda'(\cos \lambda - \sin \lambda) = c_1.
+            </md>
+            Integrating again, we find
+            <md>
+                c_1 x = \sin \lambda + \cos \lambda + c_2.
+            </md>
+        </p>
+        <p>
+            Also, from <xref ref="reddick-1913-equation-first-integral-seven" text="custom">(13)</xref> and the relation
+            <md>
+                dy = \tan \lambda\, dx,
+            </md>
+            we find,
+            <md>
+                c_1 y = \sin \lambda - \cos \lambda - \log (\sec \lambda + \tan \lambda) + c_3.
+            </md>
+        </p>
+        <p>
+            Hence we have the equations of the system in parametric form:
+            <!-- Original: (14), two lines with one number -->
+            <md number="yes" xml:id="reddick-1913-equation-parametric-seven">
+                \begin{aligned}
+                ax \amp = \sin \lambda + \cos \lambda + b,\\
+                ay \amp = \sin \lambda - \cos \lambda - \log (\sec \lambda + \tan \lambda) + c.
+                \end{aligned}
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: unnumbered heading -->
+    <section xml:id="reddick-1913-section-characteristic-property">
+        <title>A Characteristic Geometric Property of the Complete System <m>T - T_1 = 0</m></title>
+
+        <p>
+            The vanishing of the function
+            <!-- Original: (15) -->
+            <md number="yes" xml:id="reddick-1913-equation-rate-curvature">
+                T = \frac{d\kappa}{ds} = \frac{\lambda_{xx} + \lambda_x \lambda_y - (\lambda_x^2 - \lambda_y^2 - 2\lambda_{xy})y' + (\lambda_{yy} - \lambda_x \lambda_y)y'^2}{1 + y'^2}
+            </md>
+            at any point <m>(x, y)</m> of a curve of the system
+            <!-- Original: (16) -->
+            <md number="yes" xml:id="reddick-1913-equation-given-system">
+                y' = \tan \lambda(x, y)
+            </md>
+            is the condition that the curve is hyperosculated at this point by its circle
+            of curvature, since the rate of variation of the curvature of the curve at
+            this point is the same as that of a circle, namely zero.
+        </p>
+        <p>
+            Let us now consider a system of curves <xref ref="reddick-1913-equation-given-system" text="custom">(16)</xref> and the system of <m>\infty^1</m>
+            isogonals through any point <m>(x, y)</m>. The slope of an isogonal making an
+            angle <m>\alpha</m> with a curve of the given system <xref ref="reddick-1913-equation-given-system" text="custom">(16)</xref> is
+            <!-- Original: (17) -->
+            <md number="yes" xml:id="reddick-1913-equation-isogonal-slope">
+                y' = \tan (\lambda + \alpha),
+            </md>
+            and the function <m>T</m> for this isogonal is of the same form <xref ref="reddick-1913-equation-rate-curvature" text="custom">(15)</xref> as for a curve
+            of system <xref ref="reddick-1913-equation-given-system" text="custom">(16)</xref>, where <m>y'</m> now has the value given in equation <xref ref="reddick-1913-equation-isogonal-slope" text="custom">(17)</xref>. As <m>\alpha</m>
+            varies, equation <xref ref="reddick-1913-equation-rate-curvature" text="custom">(15)</xref> gives the value of <m>T</m> at the given point for each of the
+            <m>\infty^1</m> isogonals through this point. The function <m>T</m> will vanish for two of
+            these isogonals whose directions are given by the roots of the equation
+            <!-- Original: (18) -->
+            <md number="yes" xml:id="reddick-1913-equation-quadratic">
+                \lambda_{xx} + \lambda_x \lambda_y - (\lambda_x^2 - \lambda_y^2 - 2\lambda_{xy})y' + (\lambda_{yy} - \lambda_x \lambda_y)y'^2 = 0,
+            </md>
+            regarded as a quadratic in <m>y'</m>, the coefficients being determined for the given
+            point <m>(x, y)</m>. The isogonals having these two directions are hyperosculated
+            at the given point by their circles of curvature.
+        </p>
+        <!-- page 185 (PDF 187) -->
+        <p>
+            The condition that these two directions be perpendicular is
+            <md>
+                \lambda_{xx} + \lambda_{yy} = 0, \quad \text{or} \quad T + T_1 = 0,
+            </md>
+            which is the equation of an isothermal system. This is the characteristic
+            geometric property of isothermal systems found by Kasner.<!-- Original: footnote * --><fn><pubtitle>Bull. Am. Math. Soc.</pubtitle>, vol. 14, p. 170.</fn>
+        </p>
+        <p>
+            We shall now obtain a characteristic property of the system, <m>T - T_1 = 0</m>,
+            by considering its isogonal system. We wish to find the relation between
+            the roots of equation <xref ref="reddick-1913-equation-quadratic" text="custom">(18)</xref> subject to the condition
+            <md>
+                T - T_1 = 0
+            </md>
+            or
+            <!-- Original: (19) -->
+            <md number="yes" xml:id="reddick-1913-equation-condition">
+                \lambda_{xx} - \lambda_{yy} + 2\lambda_x \lambda_y - (\lambda_x^2 - \lambda_y^2 - 2\lambda_{xy}) \tan 2\lambda = 0.
+            </md>
+            Representing the roots of equation <xref ref="reddick-1913-equation-quadratic" text="custom">(18)</xref> by <m>\tan \theta_1</m> and <m>\tan \theta_2</m>, we find
+            <md>
+                \frac{\tan \theta_1 \tan \theta_2 - 1}{\tan \theta_1 + \tan \theta_2} = \frac{\lambda_{xx} - \lambda_{yy} + 2\lambda_x \lambda_y}{\lambda_x^2 - \lambda_y^2 - 2\lambda_{xy}},
+            </md>
+            which, under condition <xref ref="reddick-1913-equation-condition" text="custom">(19)</xref>, becomes
+            <md>
+                - \cot (\theta_1 + \theta_2) = \tan 2\lambda.
+            </md>
+            Hence the directions <m>\theta_1 + \theta_2</m> and <m>2\lambda</m> are orthogonal. Also, if the directions
+            <m>\theta_1 + \theta_2</m> and <m>2\lambda</m> are orthogonal, the system is of the form <xref ref="reddick-1913-equation-condition" text="custom">(19)</xref>. We have,
+            then, a characteristic property of a system of curves of the form <m>T - T_1 = 0</m>:
+        </p>
+        <!-- Original: unnumbered italic statement, no heading -->
+        <theorem xml:id="reddick-1913-theorem-characteristic">
+            <statement>
+                <p>
+                    The family of <m>\infty^1</m> curves through a given point isogonal to a given simply
+                    infinite system, <m>y' = \tan \lambda(x, y)</m>, contains two isogonals which are hyperosculated
+                    by their circles of curvature. The directions <m>\theta_1</m> and <m>\theta_2</m> of these two isogonals
+                    are such that the direction <m>\theta_1 + \theta_2</m> is orthogonal to the direction <m>2\lambda</m>
+                    for every point of the plane when, and only when, the given system is of the
+                    form <m>T - T_1 = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: closing place and date, two lines, small capitals and roman -->
+        <p>
+            Columbia University, October, 1912.
+        </p>
+    </section>
 </chapter>
