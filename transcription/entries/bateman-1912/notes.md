@@ -61,7 +61,7 @@ No existing conventions.md was present. Standard `\nabla^2`, `\xi`, `\eta`, `\ze
 
 ### Points for the reviewer
 - PDF 53: the run-in "1." is the only division number in the article (no "2." follows anywhere on PDF 53–58). It is left as text at the start of the opening paragraph, and no section was made for a single division. The Codex review raised this; it does not look clearly wrong, so it is not changed.
-- Not raised by either review: the conventions ask for `\varphi` for φ, but this entry writes `\phi` (6 places, PDF 58). I have not changed it here; please say whether it should follow the volume rule.
+- Not raised by either review: the conventions ask for `\varphi` for φ, but this entry writes `\phi` (13 places, PDF 57-58). I have not changed it here; please say whether it should follow the volume rule.
 
 ### Not changed
 - Numbers from PreTeXt's shared counter (the unheaded theorem on PDF 54, the chapter prefix on equation numbers): being settled across the volume.
