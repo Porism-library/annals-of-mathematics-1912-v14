@@ -12,7 +12,7 @@
             is equivalent to the classification of the linear homogeneous transformations
             in this space. The problem is thus intimately connected with the theory
             of elementary divisors of Weierstrass and on this analytic basis the classification
-            for a space of <m>n</m>-dimensions has been made by Segré.<!-- Original: footnote * --><fn xml:id="macgregor-1912-fn-segre">C. Segre, <pubtitle>Memorie della R. Accademia delle Scienze di Torino</pubtitle>. 1885.</fn>
+            for a space of <m>n</m>-dimensions has been made by Segré.<!-- Original: footnote * --><fn xml:id="macgregor-1912-fn-segre">C. Segre, Memorie della R. Accademia delle Scienze di Torino. 1885.</fn>
         </p>
         <p>
             In this work the coefficients of the transformation are supposed to be
@@ -22,7 +22,7 @@
             classification of nonsingular projective transformations on a line, in a
             plane, and in space; namely, two types on a line, five types in a plane,
             and thirteen types in space. This classification has also been made synthetically
-            by Professor H. B. Newson.<!-- Original: footnote † --><fn xml:id="macgregor-1912-fn-newson">H. B. Newson, <articletitle>Types of Projective Transformation in the Plane and in Space.</articletitle> <pubtitle>Kansas University Quarterly</pubtitle>, vol. VI, pages 64<ndash/>69.</fn>
+            by Professor H. B. Newson.<!-- Original: footnote † --><fn xml:id="macgregor-1912-fn-newson">H. B. Newson, <articletitle>Types of Projective Transformation in the Plane and in Space.</articletitle> Kansas University Quarterly, vol. VI, pages 64<ndash/>69.</fn>
         </p>
         <p>
             If, however, the coefficients in the collineation are restricted to be real
@@ -43,7 +43,7 @@
             Professor J. W. Young has considered these problems
             for the one-dimensional case from the point of view of Projective Geometry,
             <!-- page 2 (PDF 4) -->
-            the notion of a linear chain being fundamental. In a subsequent paper<!-- Original: footnote * --><fn xml:id="macgregor-1912-fn-young-b">J. W. Young, <articletitle>Two-Dimensional Chains and the Associated Collineations in a Complex Plane.</articletitle> <pubtitle>Transactions of the American Mathematical Society</pubtitle>, vol. XI, 1910, pp. 280<ndash/>293. Referred to as (B).</fn>
+            the notion of a linear chain being fundamental. In a subsequent paper<!-- Original: footnote * --><fn xml:id="macgregor-1912-fn-young-b">J. W. Young, <articletitle>Two-Dimensional Chains and the Associated Collineations in a Complex Plane.</articletitle> Transactions of the American Mathematical Society, vol. XI, 1910, pp. 280<ndash/>293. Referred to as (B).</fn>
             by making use of the idea of the two-dimensional chain Professor Young
             considers these problems for the collineations of the plane. He finds in
             all six different types of collineations in a plane which leave two-dimensional
@@ -78,21 +78,20 @@
             </p>
 
             <!-- Original: unnumbered run-in head "Definitions.", page 2 -->
-            <definition xml:id="macgregor-1912-definition-three-chain">
-                <statement>
-                    <p>
-                        A point is said to be <em>linearly related</em> to two planar chains
-                        <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> on distinct planes and having a linear chain <m>\mathfrak{C}</m> in common,
-                        provided it is the intersection of two lines each of which joins a point of
-                        <m>\mathfrak{C}_1^2</m> to a distinct point of <m>\mathfrak{C}_2^2</m>. A line (plane) is said to be <em>linearly related</em>
-                        to <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> if it contains two distinct (three non-collinear) points which
-                        are linearly related to <m>\mathfrak{C}_1^2</m>, <m>\mathfrak{C}_2^2</m>. The set of all points, lines, and planes
-                        linearly related to <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> is called the <em>three-dimensional chain</em>, or more
-                        briefly, the <em>three-chain</em> defined by <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m>. This definition is equivalent
-                        to the analytic definition suggested in <xref ref="macgregor-1912-introduction" text="custom">the introduction</xref>.
-                    </p>
-                </statement>
-            </definition>
+            <paragraphs xml:id="macgregor-1912-definition-three-chain">
+                <title>Definitions</title>
+                <p>
+                    A point is said to be <em>linearly related</em> to two planar chains
+                    <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> on distinct planes and having a linear chain <m>\mathfrak{C}</m> in common,
+                    provided it is the intersection of two lines each of which joins a point of
+                    <m>\mathfrak{C}_1^2</m> to a distinct point of <m>\mathfrak{C}_2^2</m>. A line (plane) is said to be <em>linearly related</em>
+                    to <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> if it contains two distinct (three non-collinear) points which
+                    are linearly related to <m>\mathfrak{C}_1^2</m>, <m>\mathfrak{C}_2^2</m>. The set of all points, lines, and planes
+                    linearly related to <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> is called the <em>three-dimensional chain</em>, or more
+                    briefly, the <em>three-chain</em> defined by <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m>. This definition is equivalent
+                    to the analytic definition suggested in <xref ref="macgregor-1912-introduction" text="custom">the introduction</xref>.
+                </p>
+            </paragraphs>
         </introduction>
 
         <!-- Original: unnumbered heading "Fundamental Properties of Three-Chains." -->
@@ -208,8 +207,6 @@
                             <mrow>a'x_1 + b'x_2 + c'x_3 + d'x_4 = 0,</mrow>
                             <mrow>a''x_1 + b''x_2 + c''x_3 + d''x_4 = 0.</mrow>
                         </md>
-                    </p>
-                    <p>
                         These two equations have real coefficients and represent real planes; their
                         intersection is a real line. But <m>ax_1 + bx_2 + cx_3 + dx_4 = 0</m> is the equation
                         of a plane passing through the intersection of these two planes. Hence
@@ -220,24 +217,23 @@
             </proposition>
 
             <!-- Original: unnumbered run-in head "Definition.", page 3 -->
-            <definition xml:id="macgregor-1912-definition-conjugate">
-                <statement>
-                    <p>
-                        Two points are said to be <em>conjugate</em> to each other with
-                        respect to a given three-chain if they are the points into which a pair of
-                        conjugate imaginary points are transformed when the real three-chain is
-                        transformed into the given three-chain. Any point of a three-chain is
-                        <em>conjugate</em> with itself. The given three-chain is said to be <em>about</em> the points.
-                        Two lines are said to be <em>conjugate</em> with respect to a given three-chain if
-                        they are so related that every point on the one is the conjugate of some
-                        point on the other, in which case the three-chain is said to be <em>about</em> the two
-                        lines. Two projectivities on conjugate lines are said to be <em>conjugate</em> with
-                        <!-- page 4 (PDF 6) -->
-                        respect to the three-chain if they are so related that any two conjugate
-                        points are homologous with two conjugate points.
-                    </p>
-                </statement>
-            </definition>
+            <paragraphs xml:id="macgregor-1912-definition-conjugate">
+                <title>Definition</title>
+                <p>
+                    Two points are said to be <em>conjugate</em> to each other with
+                    respect to a given three-chain if they are the points into which a pair of
+                    conjugate imaginary points are transformed when the real three-chain is
+                    transformed into the given three-chain. Any point of a three-chain is
+                    <em>conjugate</em> with itself. The given three-chain is said to be <em>about</em> the points.
+                    Two lines are said to be <em>conjugate</em> with respect to a given three-chain if
+                    they are so related that every point on the one is the conjugate of some
+                    point on the other, in which case the three-chain is said to be <em>about</em> the two
+                    lines. Two projectivities on conjugate lines are said to be <em>conjugate</em> with
+                    <!-- page 4 (PDF 6) -->
+                    respect to the three-chain if they are so related that any two conjugate
+                    points are homologous with two conjugate points.
+                </p>
+            </paragraphs>
 
             <!-- Original: Property IX -->
             <proposition xml:id="macgregor-1912-property-9">
@@ -448,7 +444,7 @@
                 conjugate with respect to the invariant three-chain and the projectivities
                 on <m>AD</m> and <m>BC</m> are elliptic. But this condition alone is not sufficient to
                 characterize the collineation. To do this it is necessary to consider the
-                projectivities on a pair of conjugates lines, such as <m>AB</m> and <m>CD</m>. Let <m>P</m>
+                projectivities on a pair of conjugates lines<!-- As printed: "conjugates lines" -->, such as <m>AB</m> and <m>CD</m>. Let <m>P</m>
                 be any point of the invariant three-chain not on an invariant plane. Pass
                 a plane through <m>P</m> and <m>CD</m> meeting <m>AB</m> in <m>X</m>, and a plane through <m>P</m> and
                 <m>AB</m> meeting <m>CD</m> in <m>Y</m>. These two planes, being conjugate with respect
@@ -779,7 +775,7 @@
                 projectivity in the plane <m>\beta</m> is of the second type and that in <m>\alpha</m> of the third
                 type. Three of the roots of the characteristic equation coincide so that all
                 the roots are real. Any invariant three-chain therefore contains <m>A</m> and <m>B</m>,
-                and by the principal of duality a planar chain on <m>\alpha</m>, and one on <m>\beta</m>.
+                and by the principal<!-- As printed: "principal" for "principle" --> of duality a planar chain on <m>\alpha</m>, and one on <m>\beta</m>.
             </p>
             <!-- Original: unnumbered theorem, page 9 -->
             <theorem>
@@ -832,7 +828,7 @@
                 invariant (B). Now <m>PP' = PQ</m> is transformed into <m>P'Q'</m>. The linear
                 chain of planes on <m>l</m> in <m>\mathfrak{C}^3</m> is invariant, since it contains <m>\alpha</m> and a pair of
                 homologous planes. Hence the plane <m>lP'</m> is transformed into <m>lP''</m>, a plane
-                of <m>\mathfrak{C}^3</m>. The intersection of <m>P''</m> and <m>P'Q'</m> is the point <m>P''</m> into which <m>P'</m> is
+                of <m>\mathfrak{C}^3</m>. The intersection of <m>P''</m><!-- As printed: "P''" where the plane lP'' seems meant --> and <m>P'Q'</m> is the point <m>P''</m> into which <m>P'</m> is
                 transformed and is a point of <m>\mathfrak{C}^3</m>. Therefore <m>\mathfrak{C}^3</m> is invariant and it is the
                 only invariant three-chain through <m>P</m>, since every such three-chain must
                 contain <m>P'</m>, <m>Q</m>, <m>Q'</m> and therefore the planar chain on <m>\alpha</m>. This is sufficient
@@ -856,7 +852,7 @@
 
             <!-- Original: run-in head "Type [(1, 1, 1) 1]." -->
             <subsubsection xml:id="macgregor-1912-type-111-1">
-                <title>Type [(1, 1, 1) 1]</title>
+                <title>Type [(1, 1, 1) 1]</title><!-- As printed: no comma after "(1, 1, 1)"; the reference on page 11 has "[(1, 1, 1), 1]" -->
                 <p>
                     In the case of the homology the one-dimensional
                     transformations on the invariant lines through <m>A</m> and in the invariant
@@ -1008,7 +1004,7 @@
                 along the invariant lines are all of the first type, and the two-dimensional
                 transformations in all the invariant planes are homologies.
                 It can easily be proved that the projectivity on any invariant line which
-                is not pointwise invarient, is projective with the projectivity on any other
+                is not pointwise invarient<!-- As printed: "invarient" -->, is projective with the projectivity on any other
                 such line. So if the projectivity on one such invariant line is hyperbolic
                 (elliptic) then the projectivity on every other such line is hyperbolic
                 (elliptic).
@@ -1017,7 +1013,7 @@
             <theorem>
                 <statement>
                     <p>
-                        The necessary and sufficient condition that a collineation of Type [(1, 1), (1, 1]
+                        The necessary and sufficient condition that a collineation of Type [(1, 1), (1, 1]<!-- As printed: closing parenthesis missing -->
                         leave invariant a three-chain containing an invariant point is that the projectivity
                         on an invariant line, not <m>l</m> or <m>m</m>, be hyperbolic, and that it leave invariant
                         a three-chain not containing an invariant point, is that the projectivity
@@ -1117,7 +1113,7 @@
                 We have thus seen that the collineations in space that leave a three-chain
                 invariant may be classified into nineteen subtypes under the thirteen
                 general types. These nineteen subtypes are distributed as follows: three
-                of Type [1, 1, 1, 1]; two of each of the Types [2, 1, 1], [2, 2] [(1, 1), 1, 1],
+                of Type [1, 1, 1, 1]; two of each of the Types [2, 1, 1], [2, 2] [(1, 1), 1, 1],<!-- As printed: no comma after "[2, 2]" -->
                 and [(1, 1), (1, 1)]; and one of each of the other eight Types.
             </p>
             <!-- Original: small capitals "University of Kansas," on one line, "June, 1911." indented on the next -->
