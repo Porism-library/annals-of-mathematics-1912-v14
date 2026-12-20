@@ -33,13 +33,13 @@ Annals of Mathematics, Second Series, vol. 14, printed pp. 1–13 (PDF 3–15). 
 | Perspective Collineations in Space (centred heading) | 10 | subsection | macgregor-1912-subsection-perspective |
 | Type [(1, 1, 1) 1]. | 10 | subsubsection | macgregor-1912-type-111-1 |
 | Type [(2, 1, 1)]. | 11 | subsubsection | macgregor-1912-type-211-elation |
-| Type [(1, 1), 1, 1]. | 11 | subsubsection | macgregor-1912-type-11-1-1 |
-| Types [(1, 1), 1, 1]h and [(1, 1), 1, 1]e. | 11 | subsubsection | macgregor-1912-type-11-1-1-h-e |
-| Type [2, (1, 1)]. | 11 | subsubsection | macgregor-1912-type-2-11 |
-| Type [(1, 1), (1, 1)]. | 12 | subsubsection | macgregor-1912-type-11-11 |
-| Type [(2, 1), 1]. | 12 | subsubsection | macgregor-1912-type-21-1 |
-| Type [(2, 2)]. | 12 | subsubsection | macgregor-1912-type-22-perspective |
-| Type [(3, 1)]. | 12–13 | subsubsection | macgregor-1912-type-31-perspective |
+| Type [(1, 1), 1, 1]. | 11 | subsection | macgregor-1912-type-11-1-1 |
+| Types [(1, 1), 1, 1]h and [(1, 1), 1, 1]e. | 11 | subsection | macgregor-1912-type-11-1-1-h-e |
+| Type [2, (1, 1)]. | 11 | subsection | macgregor-1912-type-2-11 |
+| Type [(1, 1), (1, 1)]. | 12 | subsection | macgregor-1912-type-11-11 |
+| Type [(2, 1), 1]. | 12 | subsection | macgregor-1912-type-21-1 |
+| Type [(2, 2)]. | 12 | subsection | macgregor-1912-type-22-perspective |
+| Type [(3, 1)]. | 12–13 | subsection | macgregor-1912-type-31-perspective |
 | Closing summary and address | 13 | `conclusion` of § 2 | — |
 
 ## 3. Numbered and unnumbered items

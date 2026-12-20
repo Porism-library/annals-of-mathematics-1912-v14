@@ -108,3 +108,45 @@ is `\mathfrak{C}`, following the conventions file.
 - Segre symbols of collineation types ("Type [(1, 1), 1, 1]h") are written as text, not
   mathematics, with the subtype letter as plain text.
 - A planar chain written between bars, |QQ′S′A|, is `\lvert QQ'S'A\rvert`.
+
+## After the AI review (20 December)
+
+Two reviews (Claude: no findings; Codex: eleven). Every Codex finding was checked on the scan.
+
+### Fixes
+
+- PDF 13–15: the types after "The results for the remaining types …" (Type [(1, 1), 1, 1]
+  through Type [(3, 1)]) were nested under "Perspective Collineations in Space". The
+  centred heading introduces only the homology [(1, 1, 1) 1] and the elation [(2, 1, 1)];
+  the remaining types are not perspective collineations, and the print sets their run-in
+  heads exactly like the earlier Type heads of § 2. They are now subsections of § 2 after
+  the perspective subsection (ids unchanged; an XML comment records why). Checked on the scan.
+- PDF 4 and PDF 6: "suggested in the introduction" and "cited in the introduction" are now
+  `xref`s to the chapter's introduction with the printed words as text, as for "§ N".
+  Checked on the scan.
+- PDF 7 (twice), PDF 14: the upright "(B)" citations and the upright "(elliptic)", "(about)"
+  inside italic statements are now recorded in XML comments (PreTeXt has no upright markup
+  inside a statement). Checked on the scan.
+- PDF 15: the two-line, small-capital layout of the closing address is recorded in an XML
+  comment; the address stays one paragraph. Checked on the scan.
+
+### For the reviewer
+
+- The restructuring above is a reading of the hierarchy (the print has no heading that
+  closes the perspective part). Revert to the nested form if you prefer to follow the
+  print's silence literally.
+- PDF 4: the run-in head is plural, "Definitions.—" (one block defines linearly related
+  points, lines, planes and the three-chain); the untitled `definition` shows the singular
+  label. A title "Definitions" would print as "Definition 1.1.1 (Definitions)". Left as is.
+- PDF 6: in the second "theorem of frequent application" the clause "since point and planar
+  chain are dual notions" is roman (the reason, not the statement). It stays inside the
+  statement, with the XML comment already there; it could instead be moved out into a
+  following paragraph.
+
+### Not changed
+
+- PDF 3, heading "Introduction.": PreTeXt allows no title on a chapter's introduction
+  (schema: IntroductionCompanion); the heading is recorded in an XML comment.
+- PDF 6–15, run-in "Type …" heads as titled subsections: a structural choice recorded in the
+  manifest, so each type can be reached in the HTML.
+- PDF 7, "(A, p. 42)": a plain-text reference to another work, not an xref.
