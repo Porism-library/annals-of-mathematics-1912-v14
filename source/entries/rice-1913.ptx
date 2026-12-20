@@ -6,7 +6,7 @@
 
     <!-- page 139 (PDF 141) -->
     <p>
-        The line of reasoning employed in a paper by Muir<!-- Original: footnote * --><fn xml:id="rice-1913-fn-muir">Muir, Thos., <q>Note on a theorem regarding a series of convergents to the roots of a number,</q>
+        The line of reasoning employed in a paper by Muir<!-- Original: footnote * --><fn xml:id="rice-1913-fn-muir">Muir, Thos., <articletitle>Note on a theorem regarding a series of convergents to the roots of a number,</articletitle>
         <pubtitle>Proc. Roy. Soc. Edin.</pubtitle>, vol. XIX, p. 15.</fn> is applicable to a
         more general expression than that with which his paper was concerned.
     </p>
@@ -48,8 +48,8 @@
         the second form shows that the limit is <m>-\sqrt{a^2+b}</m>.
     </p>
     <p>
-        Ramus,<!-- Original: footnote * --><fn xml:id="rice-1913-fn-ramus">Ramus, C., <q>Determinanternes Anvendelse til at bestemme hoven for de convergerende
-        Brōker.</q> <pubtitle>Oversigt <ellipsis/> danske Vidensk. Selsk. Forhandl. <ellipsis/> Kjøbenhavn</pubtitle>, pp. 106<ndash/>119.
+        Ramus,<!-- Original: footnote * --><fn xml:id="rice-1913-fn-ramus">Ramus, C., <articletitle>Determinanternes Anvendelse til at bestemme hoven<!-- As printed: "hoven"; the Danish title has "Loven" --> for de convergerende
+        Brōker.<!-- As printed: "Brōker", o with a bar (or fused dots); Danish has "Brøker" --></articletitle> <pubtitle>Oversigt <ellipsis/> danske Vidensk. Selsk. Forhandl. <ellipsis/> Kjøbenhavn</pubtitle>, pp. 106<ndash/>119.
         Muir's <pubtitle>Theory of Determinants</pubtitle>, vol. II, p. 427.</fn> in 1856, obtained a result which we may express in the form
         <md>
             \left|\begin{matrix}
