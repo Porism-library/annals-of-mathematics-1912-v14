@@ -11,6 +11,7 @@
             \newcommand{\zerorun}[1]{\overbrace{0\ldots0}^{#1}}
             \newcommand{\eqoverlt}{\mathrel{\overset{=}{\lt}}}
             \newcommand{\eqovergt}{\mathrel{\overset{=}{\gt}}}
+            \newcommand{\eqqlt}{\mathrel{\overset{=}{\lt}}}
         </macros>
     </docinfo>
 
