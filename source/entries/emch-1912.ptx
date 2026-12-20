@@ -67,6 +67,7 @@
                 \frac{\dfrac{\partial R_1}{\partial x} R_3 - \dfrac{\partial R_3}{\partial x} R_1}{R_3^2} = \frac{\dfrac{\partial R_2}{\partial y} R_4 - \dfrac{\partial R_4}{\partial y} R_2}{R_4^2},
             </md>
             <!-- Original: (4) -->
+            <!-- As printed: "=" with no minus sign; condition (2) calls for "= -" -->
             <md number="yes" xml:id="emch-1912-equation-4">
                 \frac{\dfrac{\partial R_1}{\partial y} R_3 - \dfrac{\partial R_3}{\partial y} R_1}{R_3^2} = \frac{\dfrac{\partial R_2}{\partial x} R_4 - \dfrac{\partial R_4}{\partial x} R_2}{R_4^2}.
             </md>
@@ -164,6 +165,7 @@
             </md>
             Substituting these expressions in <xref ref="emch-1912-equation-8"/> and replacing <m>A_3</m> and <m>B_3</m> also by linear
             expressions the transformation assumes the form
+            <!-- As printed: "c_1x_1" in the denominator of y' (for c_1x) -->
             <md>
                 <mrow>x' \amp = \frac{(\alpha_1x + \alpha_2y + b_1)(c_1x - c_2y + d_1) + (a_1y + a_2x + b_2)(c_1y + c_2x + d_2)}{(c_1x - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2},</mrow>
                 <mrow>y' \amp = \frac{(a_1y + a_2x + b_2)(c_1x - c_2y + d_1) - (\alpha_1x + \alpha_2y + b_1)(c_1y + c_2x + d_2)}{(c_1x_1 - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2}.</mrow>
@@ -259,7 +261,7 @@
         </theorem>
 
         <p>
-            It remains to be shown that the transformation as represented by <xref ref="emch-1912-equation-14"/>
+            It remains to be shown that the transformation as represented by <xref ref="emch-1912-equation-14"/><!-- As printed: (14); the sense calls for (10) -->
             may be expressed as a transformation between complex variables. For
             this purpose we have from <xref ref="emch-1912-equation-10"/>
             <md>
@@ -371,6 +373,7 @@
             In order that this be at the same time a circular transformation, we must
             dispose of the coefficients in such a manner that <xref ref="emch-1912-equation-14"/> becomes identical
             with <xref ref="emch-1912-equation-13"/>. This is the case, if we put
+            <!-- As printed: "\delta = d_2" with no subscript (for \delta_1) -->
             <md>
                 \begin{array}{llll}
                 \alpha_1 = c_2, \qquad \amp \varphi_2 = b_1, \qquad \amp \alpha_2 = -c_1, \qquad \amp \varphi_1 = -b_2\\[1ex]
@@ -410,6 +413,7 @@
             </md>
             The real portion of this circle is the point <m>Y_1</m> with the coördinates
             <!-- Original: (18) -->
+            <!-- As printed: a comma inside the numerator of t, "a_2c_1 - a_1c_2," -->
             <md number="yes" xml:id="emch-1912-equation-18">
                 s = \frac{a_1c_1 + a_2c_2}{c_1^2 + c_2^2}, \qquad t = \frac{a_2c_1 - a_1c_2,}{c_1^2 + c_2^2},
             </md>
@@ -439,7 +443,7 @@
             with <m>Y_1</m>. The pencil of circles through <m>A_1</m> and <m>A_2</m> and its conjugate orthogonal
             pencil are invariant in the transformation. The two imaginary
             points of intersection of all circles of the conjugate pencil are identical with
-            the imaginary pair <m>A_3A_4</m> of the quadruple determined by the hyperbolas.<!-- Original: footnote * --><fn xml:id="emch-1912-fn-darboux-study">Darboux in <q><pubtitle>Sur une classe remarquable de courbes et de surfaces algébriques</pubtitle>,</q> pp. 61<ndash/>66, calls <m>A_3A_4</m> <q>points associés</q> of <m>A_1A_2</m>, and conversely.<mdash/>Study in <lq/><pubtitle>Vorlesungen über ausgewählte Gegenstände der Geometrie</pubtitle>. Erstes Heft, pp. 8<ndash/>19, calls <m>A_1A_2</m> the <q>first picture</q> (erstes Bild) of <m>A_3A_4</m>.</fn>
+            the imaginary pair <m>A_3A_4</m> of the quadruple determined by the hyperbolas.<!-- Original: footnote * --><fn xml:id="emch-1912-fn-darboux-study">Darboux in <articletitle>Sur une classe remarquable de courbes et de surfaces algébriques,</articletitle> pp. 61<ndash/>66, calls <m>A_3A_4</m> <q>points associés</q> of <m>A_1A_2</m>, and conversely.<mdash/>Study in <!-- As printed: an opening quotation mark with no closing mate --><lq/><pubtitle>Vorlesungen über ausgewählte Gegenstände der Geometrie</pubtitle>. Erstes Heft, pp. 8<ndash/>19, calls <m>A_1A_2</m> the <q>first picture</q> (erstes Bild) of <m>A_3A_4</m>.</fn>
             From the equations of these we see that any two equilateral orthogonal
             hyperbolas determine such a quadrangle. Hence, the theorem may be
             stated:
@@ -515,7 +519,7 @@
             to the cubic pass through <m>B_3</m>, <m>B_1</m>, <m>B_2</m>, i. e., they have these as points of
             tangency. As <m>B_1</m> and <m>B_2</m> are the circular points at infinity, <m>P'</m> is the real
             focus or center of the cubic. The fourth (real) tangent passes through <m>P</m>
-            as the point of tangency. The direction of the real asymptoteis determined
+            as the point of tangency. The direction of the real asymptoteis<!-- As printed: "asymptoteis", run together --> determined
             by the slope <m>y_1/x_1</m> or the ray through <m>P</m> and <m>B_3</m>. The equation of the asymptote
             is therefore <m>y = (y_1/x_1)x + k</m>, in which <m>k</m> is easily determined as
             <m>k = 2y_1/(x_1^2 + y_1^2)</m>. The asymptote cuts the cubic in the principal point
@@ -525,7 +529,7 @@
         <p>
             The properties of the inversion <m>z' = 1/z</m> lead to the following results:
             Every pair of corresponding or inverse points on the cubic, like <m>A</m> and <m>A'</m>
-            on a ray through P is concyclic with the double points <m>A_1</m> and <m>A_2</m>, <xref ref="emch-1912-figure-3"/>;
+            on a ray through P<!-- As printed: an upright roman P, not italic --> is concyclic with the double points <m>A_1</m> and <m>A_2</m>, <xref ref="emch-1912-figure-3"/>;
             in fact <m>(AA'A_1A_2) = -1</m>. The same pair of points also lies on a circle
             of the orthogonal conjugate pencil of circles. The same is true for any
             other pair of inverse points on the cubic. Hence the theorem:
@@ -617,7 +621,7 @@
             the cubic is cut in a point <m>H'</m>, so that three points of the cubic and
             on the corresponding tangent circle are now assembled at <m>B_3</m>. This circle,
             <m>M</m> with <m>B_3H'</m> as a diameter, is therefore osculating the cubic at <m>B_3</m>, and its
-            inverse in the real asymptote <m>m</m> of the cubic. The inverse <m>H</m> of <m>H'</m>,
+            inverse in<!-- As printed: "in"; the sense calls for "is" --> the real asymptote <m>m</m> of the cubic. The inverse <m>H</m> of <m>H'</m>,
             through which <m>m</m> passes is called the principal point of the cubic.
         </p>
         <p>
@@ -775,6 +779,7 @@
             Steinerian transformations and their circular specialization it is possible
             to derive all circular cubics of a plane and their properties.
         </p>
+        <!-- Original: "University of Illinois." set in small capitals on one line -->
         <p>
             University of Illinois.
         </p>
