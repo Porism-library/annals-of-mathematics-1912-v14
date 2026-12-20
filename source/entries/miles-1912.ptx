@@ -62,7 +62,7 @@
         <figure xml:id="miles-1912-figure-cycloid-arc">
             <caption/>
             <image source="miles-1912-figure-1" width="70%">
-                <description><p>An arc of a cycloid, concave upward, below a horizontal line drawn with an arrow to the right. Points A and B lie on the arc, A to the left and lower. The tangent at A runs down to the right with an arrow; the tangent at B runs up to the right with an arrow; the two tangents meet below the arc at C. The chord AB is drawn and extended. The angle alpha is marked at A between the tangent and the chord, the angle beta at B between the chord and the tangent, and the angle delta at C between the two tangents.</p></description>
+                <description><p>An arc of a cycloid, concave upward, below a horizontal line. Points A and B lie on the arc, A to the left and lower. The tangent at A runs down to the right with an arrow; the tangent at B runs up to the right with an arrow; the two tangents meet below the arc at C. The chord AB is drawn and extended to the right until it crosses the horizontal line, where it ends in an arrow. The angle alpha is marked at A between the tangent and the chord, the angle beta at B between the chord and the tangent, and the angle delta at C between the two tangents.</p></description>
             </image>
         </figure>
     </introduction>
@@ -139,7 +139,7 @@
         <figure xml:id="miles-1912-figure-uv-plane">
             <caption/>
             <image source="miles-1912-figure-2" width="40%">
-                <description><p>The uv-plane, u horizontal and v vertical. Above the u-axis, squares of side pi stacked in the strip from u = minus pi over 2 to u = pi over 2, each cut by its diagonal from lower left to upper right into two triangles. The lowest square, from v = minus pi over 2 to pi over 2, has its upper-left triangle labelled T sub 1, with corners (minus pi over 2, minus pi over 2) and (pi over 2, pi over 2) labelled; two parallel lines at 45 degrees cross it, one from a point M on the left side to a point N on the top side, with an arrow at N. The next square holds T sub 2 (upper left) and T sub 3 (lower right), with corner (pi over 2, 3 pi over 2). After a gap, a square from (minus pi over 2, (2n minus 1) pi over 2) to (pi over 2, (2n plus 1) pi over 2) holds T sub 2n (upper left) and T sub 2n plus 1 (lower right).</p></description>
+                <description><p>The uv-plane, u horizontal and v vertical. Shapes of side pi are stacked in the strip from u = minus pi over 2 to u = pi over 2. The lowest, from v = minus pi over 2 to pi over 2, is only a triangle, labelled T sub 1: the upper-left half of that square, bounded by the left side, the top side and the diagonal; the lower-right half is not drawn. Its corners (minus pi over 2, minus pi over 2) and (pi over 2, pi over 2) are labelled; two parallel lines at 45 degrees cross it, one from a point M on the left side to a point N on the top side, with an arrow at N. The next square, cut by its diagonal from lower left to upper right, holds T sub 2 (upper left) and T sub 3 (lower right), with corner (pi over 2, 3 pi over 2). After a gap, a square from (minus pi over 2, (2n minus 1) pi over 2) to (pi over 2, (2n plus 1) pi over 2) holds T sub 2n (upper left) and T sub 2n plus 1 (lower right).</p></description>
             </image>
         </figure>
         <p>
@@ -182,6 +182,7 @@
                 </row>
                 <row><cell>0.</cell><cell>0.</cell><cell>0.</cell></row>
                 <row><cell>.524</cell><cell>.348</cell><cell>.176</cell></row>
+                <!-- As printed: .755 (the other tables have .785 here) -->
                 <row><cell>.755</cell><cell>.472</cell><cell>.283</cell></row>
                 <row><cell>1.047</cell><cell>.686</cell><cell>.361</cell></row>
                 <row><cell>1.571</cell><cell>1.004</cell><cell>.567</cell></row>
@@ -312,12 +313,11 @@
                 <!-- page 20 (PDF 22) -->
                 each of its terms is positive in the given interval. The numerator, on the
                 other hand, vanishes at most once, as is seen from the formula
+                <!-- As printed: "sin u sin (u + δ)"; equation (12) has "sin δ sin (u + δ)" -->
                 <md>
                     <mrow>\sin u\sin(u + \delta) - (n\pi + \delta)\sin u \amp</mrow>
                     <mrow>\amp = (n\pi + \delta - \sin\delta\cos\delta)\cos u\left\{\frac{\sin^2\delta}{n\pi + \delta - \sin\delta\cos\delta} - \tan u\right\}.</mrow>
                 </md>
-            </p>
-            <p>
                 As for the limiting values of <m>G(u)</m> it is easily seen that the expression
                 <md>
                     G\left(-\frac{\pi}{2}\right) = \frac{n\pi + \delta - \sin\delta\cos\delta}{\sin^2\delta}
@@ -335,7 +335,7 @@
                 <statement>
                     <p>
                         for a given positive value of <m>\delta</m> the angle <m>\alpha</m> decreases continuously from a value
-                        <m>\alpha_1 (0 \lt \alpha_1 \leqq \pi/2)</m> to a value <m>\alpha_2 (-\pi/2 \leqq \alpha_2 \leqq \pi/2)</m> Then from the relation
+                        <m>\alpha_1 (0 \lt \alpha_1 \leqq \pi/2)</m> to a value <m>\alpha_2 (-\pi/2 \leqq \alpha_2 \leqq \pi/2)</m><!-- As printed: no period before "Then" --> Then from the relation
                         <m>\alpha + \beta = \delta</m> it follows that there is but one value of <m>\beta</m> corresponding to each of
                         these values of <m>\alpha</m>.
                     </p>
@@ -392,14 +392,14 @@
             </theorem>
             <p>
                 In order to see if a construction is possible when <m>\alpha</m> and <m>\beta</m>, and therefore <m>\delta</m>,
-                are given, it is only necessary to find the values of <m>\alpha_1</m> amd <m>\alpha_2</m> from the formulæ
+                are given, it is only necessary to find the values of <m>\alpha_1</m> amd<!-- As printed: "amd" --> <m>\alpha_2</m> from the formulæ
                 <xref ref="miles-1912-equation-tan-alpha-one-n"/> and <xref ref="miles-1912-equation-tan-alpha-two-n"/> and see if the given value of <m>\alpha</m> lies between these two.
             </p>
             <p>
                 Finally it should be noticed that when <m>\delta</m> is positive, any two points
                 <m>a</m> and <m>b</m> which can be joined by an arc containing no cusps can always be
                 joined by an arc containing <m>n</m> cusps, but not conversely. This conclusion
-                follows at once from the preceeding statements regarding the regions in
+                follows at once from the preceeding<!-- As printed: "preceeding" --> statements regarding the regions in
                 the <m>\alpha\beta</m>-plane.
             </p>
             <!-- Original: Fig. 4 -->
@@ -416,8 +416,6 @@
                 <md>
                     -\frac{\pi}{2} \leqq u \leqq \frac{\pi}{2}, \quad \frac{\pi}{2} \leqq v \leqq \frac{3\pi}{2}.
                 </md>
-            </p>
-            <p>
                 Further the relations <xref ref="miles-1912-equation-transformation-n"/> and <xref ref="miles-1912-equation-delta-n"/> now become
                 <!-- Original: (10′) -->
                 <md number="yes" xml:id="miles-1912-equation-transformation-one-cusp">
@@ -433,8 +431,6 @@
                 <md>
                     -\frac{\pi}{2} \leqq u \leqq \frac{\pi}{2} - \delta.
                 </md>
-            </p>
-            <p>
                 Finally the formulæ for computing <m>(\alpha_1, \beta_1)</m> and <m>(\alpha_2, \beta_2)</m> derived from <xref ref="miles-1912-equation-tan-alpha-one-n"/>
                 and <xref ref="miles-1912-equation-tan-alpha-two-n"/> for <m>n = 1</m> are
                 <md>
@@ -452,6 +448,7 @@
                     <row header="yes">
                         <cell><m>\delta</m></cell>
                         <cell><m>\alpha_1 = \beta_2</m></cell>
+                        <!-- As printed: "β₁ = α₂", where Tables A, C and D have "α₂ = β₁" -->
                         <cell><m>\beta_1 = \alpha_2</m></cell>
                     </row>
                     <row><cell>0.0</cell><cell>1.571</cell><cell><m>-1.571</m></cell></row>
@@ -603,7 +600,7 @@
             <p>
                 From the formulæ <xref ref="miles-1912-equation-tan-alpha-one-negative-one-cusp"/>, <xref ref="miles-1912-equation-tan-alpha-two-negative-one-cusp"/>, <xref ref="miles-1912-equation-symmetry-negative-one-cusp"/> the <xref ref="miles-1912-table-c" text="custom">table <m>C</m></xref> can be computed and
                 a continuous graph joining the points <m>(0, -\pi)</m>, <m>(\pi/2, -\pi/2)</m> and <m>(-\pi, 0)</m>,
-                <m>(-\pi/2; \pi/2)</m> is found<!-- Original: footnote * --><fn xml:id="miles-1912-fn-cusp-excluded">In case <m>n = 1</m> and <m>\delta = -\pi</m> the points <m>A</m> and <m>B</m> must coincide at the cusp, as is readily verified geometrically. Hence this value of <m>\delta</m> must be excluded.</fn> as shown in III, <xref ref="miles-1912-figure-regions-two-three" text="custom">Fig. 5</xref>.
+                <m>(-\pi/2; \pi/2)</m><!-- As printed: semicolon in "(−π/2; π/2)" --> is found<!-- Original: footnote * --><fn xml:id="miles-1912-fn-cusp-excluded">In case <m>n = 1</m> and <m>\delta = -\pi</m> the points <m>A</m> and <m>B</m> must coincide at the cusp, as is readily verified geometrically. Hence this value of <m>\delta</m> must be excluded.</fn> as shown in III, <xref ref="miles-1912-figure-regions-two-three" text="custom">Fig. 5</xref>.
             </p>
             <!-- Original: Table C -->
             <table xml:id="miles-1912-table-c">
@@ -628,7 +625,7 @@
             <p>
                 As an illustration of the case <m>n \gt 1</m> let <m>n</m> have the particular value <m>n = 2</m>.
                 The formulæ <xref ref="miles-1912-equation-tan-alpha-one-negative-n"/>, <xref ref="miles-1912-equation-tan-alpha-two-negative-n"/>, <xref ref="miles-1912-equation-symmetry-negative-n"/> then allow us to compute the <xref ref="miles-1912-table-d" text="custom">tables
-                <m>D</m></xref> from which follows the continuous graph joining the points <m>(-\pi/2, -\pi/2)</m>,
+                <m>D</m></xref><!-- As printed: "the tables D" (plural) for the single Table D --> from which follows the continuous graph joining the points <m>(-\pi/2, -\pi/2)</m>,
                 <m>(-\pi/2, \pi/2)</m> and <m>(-\pi/2, -\pi/2)</m>, <m>(\pi/2, -\pi/2)</m> as shown in III, <xref ref="miles-1912-figure-regions-two-three" text="custom">Fig. 5</xref>.
             </p>
             <!-- Original: Table D -->
@@ -668,14 +665,14 @@
                 <statement>
                     <p>
                         when the angles <m>\alpha</m> and <m>\beta</m> of the triangle <m>ABC</m>
-                        define for a negative <m>\delta</m> a point <m>(\alpha, \beta)</m> in the region III corresponding to the given
+                        define for a negative <m>\delta</m> a point <m>(\alpha, \beta)</m> in the region <m>\mathrm{III}</m> corresponding to the given
                         number of cusps, <m>n</m>, then there is one, and but one, pair of values <m>(u, v)</m> in the
                         region <m>T_{2n+1}</m> (<xref ref="miles-1912-figure-uv-plane" text="custom">Fig. 2</xref>) and therefore one and but one pair of points <m>A</m> and <m>B</m> in
                         the first and <m>(n + 1)</m>th arches of the cycloid for which the triangle has the
                         required angles. Hence there is one and but one cycloid arc containing <m>n</m>
                         cusps and passing through the points <m>a</m> and <m>b</m> in the directions prescribed by
                         the original problem. If for a given <m>n</m> the point <m>(\alpha, \beta)</m> lies outside its region in
-                        III no solution of the original problem exists.
+                        <m>\mathrm{III}</m> no solution of the original problem exists.
                     </p>
                 </statement>
             </theorem>
