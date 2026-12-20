@@ -69,9 +69,11 @@
     <!-- Original: (10) -->
     <md xml:id="bateman-1912-equation-10" number="yes">w = l(x - \xi) + m(y - \eta) + n(z - \zeta).</md></p>
     <p>Differentiating we find that
+    <!-- As printed: the third equation reads m + K, a misprint for n + K (cf. the coefficient of z in (10)) -->
     <md>\frac{\partial w}{\partial x} = l + K\frac{\partial\theta}{\partial x},\quad \frac{\partial w}{\partial y} = m + K\frac{\partial\theta}{\partial y},\quad \frac{\partial w}{\partial z} = m + K\frac{\partial\theta}{\partial z}</md>
     where
-    <md>K = l'(x - \xi) + m'(y - \eta) + \eta'(z - \zeta).</md>
+    <!-- As printed: the last term has \eta', a misprint for n' -->
+    <md>K =l'(x - \xi) + m'(y - \eta) + \eta'(z - \zeta).</md>
     These equations combined with <xref ref="bateman-1912-equation-4"/> and <xref ref="bateman-1912-equation-9"/> give
     <!-- Original: (11) -->
     <!-- As printed: the last denominator is \delta z, a misprint for \partial z -->
@@ -137,7 +139,7 @@
     <md>\rho = \frac{a\sinh\sigma}{\cosh\sigma - \cos\psi},\quad z = \frac{a\sin\psi}{\cosh\sigma - \cos\psi}</md>
     <!-- page 56 (PDF 58) -->
     we find that
-    <!-- As printed: a stray closing parenthesis after \cos\psi under the radical, with no opening one -->
+    <!-- As printed: a stray closing parenthesis after \cos\psi under the radical, with no opening one; the right-hand side also lacks the constant factor 1/(a\sqrt{2}) that the computation requires -->
     <md><mrow>\frac{1}{[\rho^2 + (z + ia)^2]^{\frac12}} = e^{-\frac{i\psi}{2}}\sqrt{\cosh\sigma - \cos\psi)},</mrow><mrow>\cos(\theta - \phi) = \frac{a^2 + z^2 + \rho^2}{2a\rho} = \coth\sigma,\quad e^{i(\theta - \phi)} = \tanh\frac{\sigma}{2}.</mrow></md>
     Hence the solution
     <md>\frac{e^{im\theta}}{[\rho^2 + (z + ia)^2]^{\frac12}}</md>
@@ -153,5 +155,6 @@
     may also be obtained by defining <m>\theta</m> and <m>\alpha</m> by means of the equations
     <md><mrow>[x - \xi(\theta,\alpha)]^2 + [y - \eta(\theta,\alpha)]^2 + [z - \zeta(\theta,\alpha)]^2 = 0,</mrow><mrow>\frac{\partial\xi}{\partial\alpha}(x - \xi) + \frac{\partial\eta}{\partial\alpha}(y - \eta) + \frac{\partial\zeta}{\partial\alpha}(z - \zeta) = 0.</mrow></md>
     I have not yet succeeded in finding a function <m>u</m> such that <m>uf(\theta)</m> is a solution of Laplace's equation.</p>
+    <!-- Original: two lines, "Bryn Mawr College," in small capitals, then "April, 1912." -->
     <p>Bryn Mawr College, April, 1912.</p>
 </chapter>
