@@ -43,6 +43,7 @@
             </md>
             the equation of a conic <m>S</m> tangent to <m>OA</m> and <m>OB</m> in <m>A</m> and <m>B</m>. The two
             tangents drawn from the point <m>a</m> <m>(0, 1, \lambda)</m> are simultaneously represented by:
+            <!-- As printed: "+ (\lambda y + z)^2"; expanded, this display gives 4\lambda x^2 + (\lambda y - z)^2, not the 4\lambda x^2 - (\lambda y - z)^2 of the next display -->
             <md>
                 4\lambda(x^2 - yz) + (\lambda y + z)^2 = 0,
             </md>
@@ -57,7 +58,7 @@
                 4\lambda x^2 - (\lambda y - z)^2 + \kappa[4\mu x^2 - (\mu y - z)^2] = 0
             </md>
             represents a conic going through the intersections of the two pairs of tangents.
-            Similarly a conic going through the points of intersection of the tangent
+            Similarly a conic going through the points of intersection of the tangent<!-- As printed: "the tangent" (singular), against "the tangents from the point b'" -->
             from the point <m>a'</m> <m>(0, 1, \lambda')</m> with the tangents from the point <m>b'</m> <m>(0, 1, \mu')</m>
             will be represented by
             <!-- Original: (2) -->
@@ -110,6 +111,7 @@
             such as that formed by <m>S</m> and <m>\Sigma</m>. Since there are projectively <m>\infty^2</m> systems
             of two conics, there must be one relation between the invariants of the
             system <m>(S, \Sigma)</m>. Effectively, if <m>D</m> is the discriminant of
+            <!-- As printed: "S + \rho\Sigma"; the expansion of D below puts the discriminant of S on \rho^3 and that of \Sigma on the constant term, as for \rho S + \Sigma -->
             <md>
                 S + \rho\Sigma = 0
             </md>
@@ -128,6 +130,7 @@
             three of them contain <m>\beta</m> and <m>(\alpha\gamma)</m>, by eliminating these two parameters we
             <!-- page 49 (PDF 51) -->
             can obtain one and only one relation. We have:
+            <!-- As printed: "= \theta_1{}^2 - \alpha\gamma" at the end of the second line; since \theta_1 = -2\beta, \beta^2 = \tfrac{1}{4}\theta_1{}^2 -->
             <md>
                 <mrow>4\theta_2\Delta_1 = 5\beta^2 - \alpha\gamma = \tfrac{5}{4}\theta_1{}^2 - \alpha\gamma</mrow>
                 <mrow>\frac{8\Delta_2\Delta_1{}^2}{\theta_1} = \beta^2 - \alpha\gamma = \theta_1{}^2 - \alpha\gamma.</mrow>
@@ -138,7 +141,7 @@
                 \theta_1{}^3 - 4\Delta_1\theta_1\theta_2 + 8\Delta_2\Delta_1{}^2 = 0,
             </md>
             expressing the condition that there exist a quadrilateral circumscribed
-            to <m>S</m> and inscribed to <m>\Gamma</m>. If we put <m>(ABCD) = \sigma</m>, then <m>\sigma = m_1/m_2</m>, <m>m_1</m>
+            to <m>S</m> and inscribed to <m>\Gamma</m><!-- As printed: "\Gamma"; the conic is called \Sigma everywhere else -->. If we put <m>(ABCD) = \sigma</m>, then <m>\sigma = m_1/m_2</m>, <m>m_1</m>
             and <m>m_2</m> being the roots of
             <md>
                 - \alpha m^2 + 2\beta m + \gamma = 0.
@@ -194,7 +197,7 @@
         <p>
             <em>In the second case</em> suppose that <m>S</m> is tangent to <m>Bb_1</m>, <m>Bb_2</m>, <m>Cc_1</m>. Then <m>B</m>
             <!-- page 50 (PDF 52) -->
-            is pole of <m>AC</m> and therefore the polar of <m>c</m> going through <m>B</m> and <m>c_1</m> must be
+            is pole of <m>AC</m> and therefore the polar of <m>c</m><!-- As printed: "c" with no subscript --> going through <m>B</m> and <m>c_1</m> must be
             <m>Bc_1</m> or <m>AB</m>. Since <m>C</m> and <m>B</m> are poles of the opposite sides the proposition
             is true in this case too.
         </p>
@@ -225,7 +228,7 @@
             to <m>Aa_1</m> in <m>a_1</m>, going through <m>B</m> and tangent to an arbitrary line at its intersection
             with <m>AB</m>, and for this conic <m>Aa_1</m> is the only tangent from the vertices
             meeting it on the sides. Next, among the conics tangent to <m>Aa_1</m> in <m>a_1</m>,
-            and to <m>Bb_1</m> and <m>b_1</m>, there is one tangent to <m>AB</m> at a certain point <m>K</m>, with
+            and to <m>Bb_1</m> and <m>b_1</m>,<!-- As printed: "Bb_1 and b_1"; probably "Bb_1 in b_1" was meant --> there is one tangent to <m>AB</m> at a certain point <m>K</m>, with
             respect to which <m>b_1K</m> and <m>a_1K</m> will be the polars of <m>A</m> and <m>B</m>, and therefore
             again <m>Aa_1</m>, and <m>Bb_1</m> are the only tangents from the vertices which will meet
             this conic on the sides. The same is evident for conics tangent to <m>Aa_1</m>
