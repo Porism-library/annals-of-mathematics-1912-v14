@@ -42,9 +42,8 @@ is an `xref`.
 - PDF 106, eq. (4): first row's last entry `∫φ₁η` without bar; last row has `∫φₙη̄`.
 - PDF 107, eq. (10): last row's `∫φₙη − bₙ` without bar; first row has `∫φ₁η̄ − b₁`.
 - PDF 109: `∫|Σc₁φ̄ᵢ|²` (subscript 1 on c) and `norm ξ₀ ≧ Σcb̄ᵢ` (no subscript on c).
-- PDF 110: `a_{nn} = √G_{n−1}/G_n` inline with a short radical: by the volume convention the
-  radicand is the single symbol after the sign, `\sqrt{G_{n-1}}/G_n`. The display (16) has a full
-  overlined radical over the fraction.
+- PDF 110: `a_{nn} = √(G_{n−1}/G_n)`: corrected after the AI review (see below); the overline
+  reaches over G_n.
 - PDF 112, eq. (22): right side printed `φψ` with no integral sign.
 - PDF 113, footnote *: `∫φᵢφ̄ⱼ + ∫φᵢφⱼ = 0` — second term shows no bars at 650 dpi (small type;
   a lost bar is possible).
@@ -86,3 +85,53 @@ is an `xref`.
 ## Not done
 
 No HTML/PDF build (left to worker/reviewer). No figures in this entry.
+
+## After the AI review (20 December)
+
+Findings from the Claude and Codex reviews of PR 6, each checked on the scan.
+
+### Fixed
+
+- PDF 110, inline after (16): `a_{nn} = \sqrt{G_{n-1}}/G_n` → `\sqrt{G_{n-1}/G_n}`. A thin
+  overline runs from above the subscript of G_{n−1} across the slash to the end of G_n (its
+  left end, next to the radical sign, is faded), so the radicand is the whole quotient, as
+  in (16). Checked on the scan (enhanced 12× crop).
+- PDF 111, last display: the opening bar of `|φ − φₙ|²` after ≦ is not on the page: the scan
+  is blank white between ∫ and φ even at high contrast, while the closing bar is clear. Now
+  kept as printed (`\int \varphi - \varphi_n|^2`) with an `<!-- As printed -->` comment.
+  Checked on the scan.  (The transcription had supplied it.)
+- Article titles printed in quotation marks (PDF 103 Riesz, Schmidt; PDF 104 Lebesgue;
+  PDF 111 Fischer; PDF 112 Weyl, Plancherel; PDF 116 Byerly; PDF 119 Pell): `<q>` →
+  `<articletitle>`, the comma moved outside. Checked on the scan (PDF 112, 116).
+
+### What looks wrong in the original
+
+- PDF 111, last display: missing opening absolute-value bar in `[∫ φ − φₙ|²]^½` (see above).
+
+### Points for the reviewer
+
+- PDF 111 bar: there is no ink at all where the bar belongs, but a sort that failed to print
+  and a bar that was never set look the same on a microfilm scan. Kept as printed by the
+  volume rule; please confirm, or rule that a wholly missing bar is supplied.
+- PDF 110 radical: the left half of the overline is gone in the scan; the visible part covers
+  G_n, which settles the extent.
+
+### Not changed
+
+- PDF 103 `(i = 1, 2, ⋯),`, PDF 110 `(i ≠ n),`, PDF 117 `(n = 2, 3, ⋯).` (Codex): false alarms;
+  the file already has exactly the printed punctuation (checked on the scan).
+- PDF 108 "THEOREM" in the footnote is in small capitals in running text; PreTeXt has no small
+  capitals inside `p`, so it stays `<em>theorem</em>`.
+- PDF 115 label (30)′: printed in the margin of an unnumbered display; PreTeXt md allows no
+  `\tag`, so the display stays unnumbered with its `xml:id` and the custom xref in § 9.
+- PDF 111 "5.*" and PDF 116 "Theorem 12.†": footnote mark printed after the heading/number;
+  PreTeXt allows no fn in a title, so the fn stays on the first word.
+- PDF 111 †, PDF 112 †, PDF 116 *: second paragraphs of footnotes merged (a PreTeXt fn holds no
+  paragraphs).
+- PDF 113 footnote *: the displayed relation stays inline `<m>` (no `md` in an fn).
+- PDF 104 equation numbers with a chapter prefix, PDF 111 unnumbered Definitions and Corollary
+  numbered by the shared block counter: being settled volume-wide.
+- Plain-text references (Riesz, l. c., § 1/§ 2/§ 9; (I), p. 171, p. 173, pp. 179, 180,
+  p. 182, § 5, § 7): references to other works, not xrefs.
+- PDF 112 "Sur la convergence en moyenne, l. c." and PDF 116 Gram's title: printed roman
+  without quotation marks, so left plain (an `articletitle` would add quotes).
