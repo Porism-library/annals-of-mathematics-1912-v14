@@ -72,6 +72,6 @@ functions; "BunTensocK 1m Harz" → Buntenbock im Harz; "TOW" → row.
 Claude and Codex each reviewed this entry. These are the fixes from their findings, each checked on the scan.
 
 - PDF 86–87: the subscript of the bordered determinant is a small straight phi at subscript size (an upright stroke through a closed loop), not a capital Φ, and unlike the curly φ of φ₁, …, φₙ: now `G_{\phi}` (three places).
-- PDF 87: the dateline's place is in small capitals: `<sc>Buntenbock im Harz</sc>`.
+- PDF 87: the dateline's place is printed in small capitals; PreTeXt has no small-caps element for a paragraph, so it stays plain (the comment above it records the small capitals).
 
 Not changed: the title's footnote stays on the first word (PreTeXt allows no footnote in a title); `|K|` follows the conventions file, which allows plain bars.
