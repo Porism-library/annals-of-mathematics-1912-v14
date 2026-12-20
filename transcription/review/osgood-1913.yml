@@ -1,0 +1,165 @@
+entry: osgood-1913
+decisions:
+  - pdf_page: 145
+    where: "Theorem I heading"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The page prints THEOREM I; the file has <theorem> titled 'I', so PreTeXt adds its own number as well. MacGregor uses the same markup, and the conventions only cover unnumbered blocks. Someone must make a book-wide decision on rendering Roman-numbered theorems (e.g. numbering settings in publication.ptx, or another markup). Left unchanged."
+  - pdf_page: 146
+    where: "Theorem II heading"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "Same as Theorem I: printed THEOREM II, file <theorem> titled 'II' with a generated number added. Needs the same book-wide decision. Left unchanged."
+  - pdf_page: 146
+    where: "§ 1 heading and the other section headings"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The page prints § 1 … § 11; PreTeXt numbers the sections with a chapter prefix through publication.ptx (book-wide, outside this entry). Someone must decide book-wide how section numbers render. The entry itself is correct."
+  - pdf_page: 151
+    where: "§ 4, display (1) and equation numbering"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The original restarts (1) in each §; PreTeXt numbers equations chapter-wide (publication.ptx). The cross-references already carry the printed labels as custom text. Whether the displayed numbers should match the print needs a book-wide decision; nothing to change in the entry."
+  - pdf_page: 151
+    where: "§ 4 lemma, \"These functions remain finite in the circle\" after f(0) = 0, f'(0) = 1"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    note: "This line is flush left after the display, but the file had it as a new <p>; joined to the paragraph before, as conventions.md requires."
+  - pdf_page: 151
+    where: "§ 4, \"Moreover,\" after the first bound on |f(z)|"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "In the file, \"Moreover,\" already sits in the same <p> as the display before it; there is no break to remove."
+  - pdf_page: 151
+    where: "§ 4, uncaptioned figure"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The book's practice for unlabelled figures is a <figure> with an empty caption (dodd-1913, emch-1912). Dropping the figure wrapper would be a book-wide change, not one for this entry."
+  - pdf_page: 152
+    where: "§ 4, \"Hence the interior of the fixed circle\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Already in the same <p> as the display d ≧ ρ/𝔣 before it; no break in the file."
+  - pdf_page: 152
+    where: "§ 4, after display (3), \"on a regon of the t-plane\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "\"regon\" is printed (zoom confirms); kept, and an As-printed comment added."
+  - pdf_page: 153
+    where: "§ 4 general theorem, \"These functions f(z) remain finite in Σ.\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the f(0) = 0, f'(0) = 1 display; joined to the paragraph before."
+  - pdf_page: 155
+    where: "§ 5, first line, \"x = a₃, etc.\""
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: rejected
+    note: "At 300 dpi the subscript has no flat foot, unlike the clear a₂ on the line above; its shape is an open top curl over a lower bowl, i.e. a broken 3. The sense (the next point of the sequence) also gives a₃. Kept as a₃."
+  - pdf_page: 155
+    where: "§ 5, \"We are thus let to a double array\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "\"let\" is printed; kept, and an As-printed comment added."
+  - pdf_page: 155
+    where: "§ 5, first double array, row of dots"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "A tight zoom shows 7 dots; the file had 8. Changed to 7."
+  - pdf_page: 155
+    where: "§ 5, \"Let (a₁, b₁) (a₂, b₂), ⋯\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "No comma after (a₁, b₁) on the page; kept, and an As-printed comment added."
+  - pdf_page: 156
+    where: "§ 5, harmonic double array, row of dots"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "A tight zoom shows 9 dots; the file had 10. Changed to 9."
+  - pdf_page: 156
+    where: "§ 5, \"on the circumferene of C\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "\"circumferene\" is printed; kept, and an As-printed comment added."
+  - pdf_page: 157
+    where: "§ 5 application, \"the sct (4)\""
+    reviewers: [codex, checks]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi the middle letter shows no crossbar, unlike the e of \"the\" beside it, so the page reads \"sct\". Kept as printed (not changed to \"set\"), and an As-printed comment added. A person with a sharper copy may confirm it is not a broken e."
+  - pdf_page: 157
+    where: "§ 5 application, double array, row of dots"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "A tight zoom shows 7 dots; the file had 8. Changed to 7."
+  - pdf_page: 158
+    where: "§ 6, last paragraph, \"goe.\" / \"in Ts\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Both line endings are printed this way (s and period transposed); kept, and As-printed comments added."
+  - pdf_page: 158
+    where: "§ 7 heading, \"The Function φ(t) Automorphic\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoom shows the stroked φ (closed loop crossed by an upright stroke). conventions.md says to write by printed shape (reviewer, 2026-12-20), so this becomes \\phi, though the worker's notes chose \\varphi."
+  - pdf_page: 159
+    where: "§ 7, \"LEMMA.\" before (3)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The heading word \"Lemma.\" is printed, unnumbered. Under the conventions' rule for printed unnumbered blocks (\"and the like\") it is now <paragraphs> titled \"Lemma\". The xml:id is kept, so the xrefs still resolve. The italic statement words are <em>."
+  - pdf_page: 160
+    where: "§ 8, \"The points zₙ\" after display (2)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Already in the same <p> as display (2) in the file; no break."
+  - pdf_page: 161
+    where: "§ 9, \"Applying to the integrand the algebraic relation\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Already in the same <p> as the opening double integral in the file; no break."
+  - pdf_page: 161
+    where: "§ 9, display (1), second term in the braces"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints |χ′ₙ(z₂)| with no exponent 2; kept, and an As-printed comment added before the display."
+  - pdf_page: 162
+    where: "§ 9, \"But\" after the bound for lₙ²"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "\"But\" is set at the paragraph indent (x ≈ 316, like the indented \"Applying this result\" and \"The series\"; flush lines start at ≈ 275), so it starts a new paragraph."
+  - pdf_page: 162
+    where: "§ 10 heading, \"Completion of the Proof that φ(t) is Automorphic\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Stroked φ in the bold heading, as in § 7; changed to \\phi under the shape rule."
+  - pdf_page: 164
+    where: "§ 10, \"the length of the image of l_k^(n)\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed l_k^(n) (one expects the curve C_k^(n)); the notes list it as a kept misprint. Kept, and an As-printed comment added."
+summary: "The fixes: three dot rows recounted (7, 9, 7), the stroked φ in the § 7 and § 10 headings changed to \\phi, the printed LEMMA turned into <paragraphs>, two flush-left continuations joined, one indented \"But\" split off, and As-printed comments added for all nine kept misprints. Rejected: four paragraph breaks that are not in the file, the figure caption, and the a₃ subscript. Open questions: the theorem, section and equation numbering need book-wide decisions."

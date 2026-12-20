@@ -1,7 +1,1293 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="osgood-1913" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the Uniformization of Algebraic Functions</title>
-    <p>
-        Not yet transcribed (printed pages 143-162).
-    </p>
+    <author>William F. Osgood</author>
+
+    <introduction>
+        <!-- page 143 (PDF 145) -->
+        <p>
+            In his investigations on the uniformization of algebraic functions by
+            means of automorphic functions with domain of definition <m>T</m>, <em>Koebe</em><!-- Original: footnote * (p. 143) --><fn xml:id="osgood-1913-fn-koebe">Koebe, <pubtitle>Mathematische Annalen</pubtitle>, vol. 67 (1909), p. 145 and vol. 69 (1910), p. 1. These
+            papers were preceded by a series of notes in the <pubtitle>Göttinger Nachrichten</pubtitle> beginning in 1907.</fn> has
+            solved two central problems.
+        </p>
+
+        <!-- Original: centred heading "I." in small capitals; an introduction admits no titled division, so the heading is a paragraph of its own -->
+        <p xml:id="osgood-1913-part-circle">
+            <alert>I. The Domain <m>T</m>, Bounded by a Circle.</alert>
+        </p>
+
+            <!-- Original: Theorem I -->
+            <theorem xml:id="osgood-1913-theorem-one">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Let <m>w</m> be an algebraic function of <m>z</m> of deficiency <m>p > 1</m>.
+                        Then there exist two automorphic functions, <m>\varphi(t)</m>, <m>\psi(t)</m>, whose domain of definition
+                        <m>T</m> is the interior of the unit circle, <m>\lvert t\rvert \lt 1</m>, and such that the algebraic
+                        configuration <m>\mathfrak{A}</m> whose points are <m>(w, z)</m> is represented by the pair of equations:
+                        <md>
+                            z = \varphi(t), \qquad w = \psi(t).
+                        </md>
+                    </p>
+                    <p>
+                        To each point <m>t_0</m> within <m>T</m> corresponds a single point <m>(w_0, z_0)</m> of <m>\mathfrak{A}</m>.
+                        Conversely, to each point <m>(w_0, z_0)</m> of <m>\mathfrak{A}</m> correspond points <m>t_0</m>, <m>t_0'</m>, <m>\cdots</m>, interior to <m>T</m>
+                        and having as their points of condensation the boundary of <m>T</m>.
+                    </p>
+                    <p>
+                        Finally, to a certain neighborhood of <m>(w_0, z_0)</m> corresponds a region of <m>T</m>
+                        including <m>t_0</m> in its interior and such that the relation between the points of the
+                        two regions in question is one-to-one.
+                    </p>
+                </statement>
+            </theorem>
+
+        <!-- Original: centred heading "II." in small capitals; a paragraph of its own, as for "I." -->
+        <p xml:id="osgood-1913-part-discrete">
+            <alert>II. The Domain <m>T</m>, Bounded by the Points of a Discrete Set.</alert>
+        </p>
+
+            <p>
+                A set of points in the <m>t</m>-plane shall be said to be <em>discrete</em> when it satisfies the
+                following conditions. Let <m>t = a</m> be any finite point of the set, and let a
+                circle of arbitrarily small radius be drawn about <m>a</m> as center. Then it
+                shall be possible to draw a simple closed curve inside this circle, which encloses
+                the point <m>a</m> and does not go through either a point of the set or a
+                cluster point of the set.
+            </p>
+            <p>
+                It is clear that the points of the plane that remain after the points of
+                a discrete set and their limiting points have been removed constitute a
+                single continuum; and, furthermore, that this latter region extends into
+                every neighborhood of each point of the plane.
+            </p>
+            <p>
+                In the case of the second theorem <m>T</m> is a region whose boundary consists
+                of a discrete set of points.
+            </p>
+
+            <!-- page 144 (PDF 146) -->
+            <!-- Original: Theorem II -->
+            <theorem xml:id="osgood-1913-theorem-two">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Let <m>w</m> be an algebraic function of <m>z</m> of deficiency <m>p > 0</m>.
+                        Then there exist two automorphic functions,<!-- Original: footnote * (p. 144) --><fn xml:id="osgood-1913-fn-automorphic">By an <em>automorphic function</em> shall be understood in this paper a <em>single-valued</em> automorphic
+                        function.</fn> <m>\varphi(t)</m>, <m>\psi(t)</m>, whose domain of definition
+                        <m>T</m> is bounded by the points of a discrete set, and which are such that
+                        the algebraic configuration <m>\mathfrak{A}</m> whose points are <m>(w, z)</m> is represented by the
+                        pair of equations
+                        <md>
+                            z = \varphi(t), \qquad w = \psi(t)
+                        </md>
+                        in the same sense as in <xref ref="osgood-1913-theorem-one" text="custom">Theorem I</xref>.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                <em>Koebe</em> has collected his earlier results and given a systematic treatment
+                of <xref ref="osgood-1913-theorem-one" text="custom">Theorem I</xref> and related problems in the first of the <pubtitle>Annalen</pubtitle> papers
+                above cited. To cull from the eighty pages of this article that which is
+                essential in the methods is a task of some labor, and furthermore the proofs
+                admit of simplification. In the second edition of my <pubtitle>Funktionentheorie</pubtitle>,
+                vol. 1, I have given what seems to me to be a simple and complete treatment
+                of this problem. The treatment is also typical for the other problems of
+                <em>Koebe's</em> first article. It is the purpose of the present paper to help the
+                reader to do the same thing for <xref ref="osgood-1913-theorem-two" text="custom">Theorem II</xref> and the related problems.
+            </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="osgood-1913-section-surfaces">
+        <title>The Surfaces <m>\Phi_n</m> and <m>\Phi = \lim\limits_{n=\infty} \Phi_n</m></title>
+
+        <p>
+            Consider an algebraic Riemann's surface <m>F</m>,<mdash/>i. e., a Riemann's surface
+            corresponding to an algebraic function,<mdash/>of deficiency <m>p > 0</m>. It is possible
+            to draw <m>p</m> loop cuts in it<!-- Original: footnote † (p. 144) --><fn xml:id="osgood-1913-fn-loop-cuts">When a simultaneous system of loop cuts is drawn in a surface, it is understood that they
+            are not to intersect one another, and that each loop cut is a simple curve on the surface.</fn> and still not have it fall apart. This is, however,
+            the maximum number of such cuts that can be drawn in <m>F</m>. The surface
+            thus cut, <m>F_1</m>, is called a surface of <em>planar character</em> (<em>schlichtartig</em>), and this
+            term will be applied to any surface of two sides which is cut in two by every
+            loop cut. The loop cuts may be taken as analytic curves lying in the finite
+            region.<!-- Original: footnote ‡ (p. 144) --><fn xml:id="osgood-1913-fn-analytic-cuts">A loop cut may be taken, first, as a polygon whose sides are each parallel to one of the
+            coordinate axes. The vertices can now be smoothed off by easement curves, so that the new
+            loop cut has continuous curvature. The coordinates of the latter cut can be represented
+            parametrically by two functions, each of which can be developed into a Fourier's series
+            differentiable term by term, the derivative series converging uniformly. A suitable number of terms
+            from each of these developments being chosen and their sum being set equal to the proper
+            coordinate, the new curve thus defined is a loop cut lying uniformly arbitrarily near to the original
+            cut and being simple and analytic throughout.</fn>
+        </p>
+        <p>
+            Suppose we have an unlimited number of duplicates of <m>F_1</m>. Let a surface
+            <m>\Phi_2</m> be constructed by extending <m>F_1</m> by <m>2p</m> duplicates, one being joined to <m>F_1</m>
+            along the opposite side of each bank of each of the <m>p</m> cuts. The resulting
+            surface is also of planar character, and like <m>F_1</m> it has a finite number of
+            <!-- page 145 (PDF 147) -->
+            leaves and branch points, and is bounded by a finite number of closed
+            analytic curves. Moreover, <m>F_1</m>, inclusive of its boundary, lies within <m>\Phi_2</m>.
+        </p>
+        <p>
+            Next, construct a surface <m>\Phi_3</m> out of <m>\Phi_2</m> in a precisely similar manner by
+            extending <m>\Phi_2</m> across each of its boundaries by means of further duplicates
+            of <m>F_1</m>. By repeating the process, an unlimited sequence of surfaces
+            <md>
+                \Phi_1 = F_1, \quad \Phi_2, \quad \Phi_3, \quad \cdots
+            </md>
+            is obtained, each with the above mentioned characteristics of <m>\Phi_1</m> and <m>\Phi_2</m>.
+            The limiting surface shall be denoted by <m>\Phi</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="osgood-1913-section-map-plane">
+        <title>The Map of <m>\Phi_n</m> on a Plane Region</title>
+
+        <p>
+            We proceed next to the consideration of the following theorem.
+        </p>
+        <!-- Original: unnumbered theorem, set in roman type, p. 145 -->
+        <theorem xml:id="osgood-1913-theorem-map-plane">
+            <statement>
+                <p>
+                    The region <m>\Phi_n</m> can be mapped by a function
+                    <md>
+                        t = F_n(z)
+                    </md>
+                    in a one-to-one manner and continuously, and in general conformally, on
+                    a region <m>T_n</m> consisting of the extended single-leaved <m>t</m>-plane with the
+                    exception of slits. The latter consist of segments of right lines, finite in
+                    number and parallel to the axis of reals, and they correspond to the boundary
+                    curves of <m>\Phi_n</m>. Furthermore, an ordinary interior point <m>O</m> of <m>\Phi_1</m> having been
+                    chosen at pleasure and the origin <m>z = 0</m> having been transformed to it,
+                    the neighborhood of <m>O</m> in its sheet of <m>\Phi_1</m> is mapped on the neighborhood of
+                    the point <m>t = \infty</m> as follows:
+                    <md>
+                        t = F_n(z) = \frac{1}{z} + \omega_n(z),
+                    </md>
+                    where <m>\omega_n(z)</m> remains finite in the neighborhood of <m>O</m>.
+                </p>
+                <p>
+                    Finally, one of these segments shall pass through the point <m>t = 0</m>.<!-- Original: footnote * (p. 145) --><fn xml:id="osgood-1913-fn-koebe-sketch">A proof of this theorem is sketched by Koebe in the second of the <pubtitle>Annalen</pubtitle> papers above
+                    cited, § 13. The problem has also been treated by Cecioni, <pubtitle>Rend. Circ. Mat. Palermo</pubtitle>, vol. 25
+                    (1908), p. 1; Hilbert, <pubtitle>Göttinger Nachrichten</pubtitle>, 1909, p. 314, and Courant, Göttingen Dissertation,
+                    <pubtitle>Math. Annalen</pubtitle>, vol. 72 (1912), p. 517.</fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove this theorem, we begin by constructing a function <m>\eta_0</m> which
+            shall be single-valued and continuous and in general harmonic on the
+            surface <m>\Phi_n</m>, except at the point <m>O</m>, where
+            <!-- Original: (1) of § 2 -->
+            <md number="yes" xml:id="osgood-1913-eq-2-1">
+                \eta_0 = - \frac{\sin\theta}{r} + \mu(x, y),
+            </md>
+            <m>\mu</m> remaining finite at <m>O</m>. On the boundary <m>C</m> of <m>\Phi_n</m>, <m>\eta_0</m> shall vanish:<!-- Original: footnote † (p. 145) --><fn xml:id="osgood-1913-fn-successive">The existence of such a function is established by the method of successive approximations
+            as applied by Schwarz and Neumann. For the details of the proof cf. Osgood, <pubtitle>Lehrbuch der
+            Funktionentheorie</pubtitle>, vol. 1, 2d ed., 1912, Ch. 14, § 9, in particular, footnote, p. 717.</fn>
+            <md>
+                \eta_0\big|_C = 0.
+            </md>
+        </p>
+        <!-- page 146 (PDF 148) -->
+        <p>
+            Let <m>\xi_0</m> be the negative of the function conjugate to <m>\eta_0</m>. Then, in the
+            neighborhood of <m>O</m>,
+            <!-- Original: (2) of § 2 -->
+            <md number="yes" xml:id="osgood-1913-eq-2-2">
+                \xi_0 = \frac{\cos\theta}{r} + \lambda(x, y),
+            </md>
+            <m>\lambda</m> remaining finite there. In general <m>\xi_0</m> will be multiple-valued on <m>\Phi_n</m>.
+            We proceed to replace <m>\eta_0</m> by such a function <m>\eta_n</m> that its conjugate will be
+            single-valued.
+        </p>
+        <p>
+            Denote the curves that form the boundary of <m>\Phi_n</m> by <m>C_1</m>, <m>\cdots</m>, <m>C_N</m>. Let
+            <m>v_1</m>, <m>\cdots</m>, <m>v_N</m> be functions single-valued and continuous in <m>\Phi_n</m>, and harmonic
+            in the ordinary points of <m>\Phi_n</m>, and let
+            <md>
+                v_j\big|_{C_j} = 1; \qquad v_j\big|_{C_k} = 0, \qquad j \neq k.
+            </md>
+        </p>
+        <p>
+            Let <m>u_1</m>, <m>\cdots</m>, <m>u_N</m> be the negatives of the functions which are conjugate
+            respectively to <m>v_1</m>, <m>\cdots</m>, <m>v_N</m>. Denote the moduli of periodicity of <m>u_1</m>, <m>\cdots</m>, <m>u_N</m>
+            along (not across) the curve <m>C_j</m>, when that curve is described in the positive
+            sense, by
+            <!-- Original: (3) of § 2 -->
+            <md number="yes" xml:id="osgood-1913-eq-2-3">
+                \omega_1^{(j)}, \quad \cdots, \quad \omega_N^{(j)}.
+            </md>
+        </p>
+        <p>
+            Let <m>c_1</m>, <m>\cdots</m>, <m>c_N</m> be <m>N</m> arbitrary constants, and form the functions
+            <md>
+                <mrow>u \amp = c_1 u_1 + \cdots + c_N u_N,</mrow>
+                <mrow>v \amp = c_1 v_1 + \cdots + c_N v_N.</mrow>
+            </md>
+            The modulus of periodicity of <m>u</m> along the curve <m>C_j</m> is
+            <!-- Original: (4) of § 2 -->
+            <md number="yes" xml:id="osgood-1913-eq-2-4">
+                c_1 \omega_1^{(j)} + c_2 \omega_2^{(j)} + \cdots + c_N \omega_N^{(j)}.
+            </md>
+        </p>
+        <p>
+            Some of these quantities may vanish, but not all of them, except when
+            all the <m>c</m>'s are 0. For, if they did, <m>u</m> would be single-valued. Consider the
+            curve
+            <md>
+                \Gamma: \qquad v = c \neq c_j, \qquad j = 1, 2, \cdots N.
+            </md>
+            Here, <m>\Gamma</m> is a regular closed curve<!-- Original: footnote * (p. 146) --><fn xml:id="osgood-1913-fn-isothermals">The discussion of the isothermals of the Green's function, <pubtitle>Funktionentheorie</pubtitle>, Ch. 13, § 7,
+            applies to the present locus.</fn> on <m>\Phi_n</m>, and since <m>\Phi_n</m> is of planar character,
+            <m>\Gamma</m> divides it into two or more pieces. Hence a connected region of <m>\Phi_n</m> has
+            as one of its boundaries a part or the whole of <m>\Gamma</m>, and in this region <m>v - c</m>
+            is always positive, or else always negative. From this it follows that
+            <m>\partial v/\partial\nu</m>, where <m>\nu</m> denotes the inner normal, does not change sign along the
+            boundary in question, and it cannot vanish along any arc of this boundary,
+            however short.<!-- Original: footnote † (p. 146) --><fn xml:id="osgood-1913-fn-p665"><pubtitle>Funktionentheorie</pubtitle>, p. 665.</fn> But the change in the conjugate function <m>-u</m> is given
+            <!-- page 147 (PDF 149) -->
+            precisely by the integral
+            <md>
+                - \int \frac{\partial v}{\partial\nu}\, ds
+            </md>
+            taken over the boundary in question, and here is a contradiction.
+        </p>
+        <p>
+            As a consequence of the foregoing we have the relation:
+            <md>
+                \begin{vmatrix}
+                    \omega_1^{(1)} \amp \cdots \amp \omega_N^{(1)} \\
+                    \cdot \amp \cdot \;\; \cdot \;\; \cdot \amp \cdot \\
+                    \cdot \amp \cdot \;\; \cdot \;\; \cdot \amp \cdot \\
+                    \omega_1^{(N)} \amp \cdots \amp \omega_N^{(N)}
+                \end{vmatrix}
+                \neq 0.
+            </md>
+        </p>
+        <p>
+            Returning now to the functions <m>\eta_0</m>, <m>\xi_0</m>, let us form the functions
+            <md>
+                <mrow>\xi_n \amp = \xi_0 + c_1 u_1 + \cdots + c_N u_N + a,</mrow>
+                <mrow>\eta_n \amp = \eta_0 + c_1 v_1 + \cdots + c_N v_N + b.</mrow>
+            </md>
+            We perceive that it is always possible so to determine the <m>c</m>'s that all the
+            moduli of periodicity of <m>\xi_n</m> shall vanish, and thus <m>\xi_n</m> will be a single-valued
+            function on the surface <m>\Phi_n</m>. Let this be done, and furthermore let <m>a</m>, <m>b</m>
+            be so chosen that <m>\xi_n</m>, <m>\eta_n</m> both vanish in a given boundary point of <m>\Phi_n</m>. We
+            note that
+            <md>
+                \eta_n\big|_{C_j} = c_j + b = c_j', \qquad j = 1, 2, \cdots, N.
+            </md>
+        </p>
+        <p>
+            Finally, the function
+            <!-- Original: (5) of § 2 -->
+            <md number="yes" xml:id="osgood-1913-eq-2-5">
+                t = \xi_n + i\eta_n = F_n(z)
+            </md>
+            yields the desired map. For, consider the curve
+            <md>
+                K: \qquad \eta_n = c \neq c_j', \qquad j = 1, 2, \cdots, N.
+            </md>
+            This curve, as in the case of <m>\Gamma</m> above, is seen to be a regular closed curve on
+            the surface, and it passes through <m>O</m>, having there a single branch. Since
+            <m>\Phi_n</m> is of planar character, it is cut in two by <m>K</m>. Moreover, <m>K</m> is simple on
+            the surface. For otherwise <m>\Phi_n</m> would be cut into more than two pieces by
+            <m>K</m>, and one of these pieces, then, would not abut on <m>O</m>. In this piece,
+            <m>\eta_n - c</m> would be always positive, or else always negative, and thus we are
+            led to a similar situation and contradiction to that on which was based
+            the proof above, that not all the quantities <xref ref="osgood-1913-eq-2-4" text="custom">(4)</xref> vanish.
+        </p>
+        <p>
+            Since the value of <m>\xi_n</m> along <m>K</m> is given by the integral
+            <md>
+                \xi_n = \int \frac{\partial\eta_n}{\partial\nu}\, ds + \text{const.}
+            </md>
+            extended along a variable arc of <m>K</m>, the proper normal <m>\nu</m> being chosen, and
+            since <m>\partial\eta_n/\partial\nu</m> does not change sign along <m>K</m> or vanish along any arc of <m>K</m>,
+            it follows, with reference to the relations <xref ref="osgood-1913-eq-2-1" text="custom">(1)</xref> and <xref ref="osgood-1913-eq-2-2" text="custom">(2)</xref>, that the points of <m>K</m>
+            <!-- page 148 (PDF 150) -->
+            are transformed by <xref ref="osgood-1913-eq-2-5" text="custom">(5)</xref> in a one-to-one manner and continuously into the
+            points of the right line of the <m>t = \xi + \eta i</m>-plane:
+            <md>
+                \eta = c.
+            </md>
+        </p>
+        <p>
+            Thus a one-to-one relation is established between all the points of the
+            surface <m>\Phi_n</m> for which <m>\eta_n \neq c_j'</m>, <m>j = 1, 2, \cdots, N</m>, and the points of the extended
+            <m>t</m>-plane exclusive of the <m>N</m> parallels to the axis of reals, <m>\eta = c_j'</m>.
+        </p>
+        <p>
+            To deal with the excepted points let <m>P</m> be an interior point of <m>\Phi_n</m> not a
+            branch point or a point <m>\infty</m>, in which <m>\eta_n = c_j'</m>. The function <xref ref="osgood-1913-eq-2-5" text="custom">(5)</xref> maps the
+            neighborhood of <m>P</m> either on a single-leaved region of the <m>t</m>-plane or on the
+            neighborhood of a branch point. From the foregoing result the latter
+            alternative is seen to be impossible. Hence the points of the curve <m>\eta_n = c_j'</m>
+            which lie in the neighborhood of <m>P</m> go over in a one-to-one manner into the
+            points of a segment of the line <m>\eta = c_j'</m>. In particular, then, it follows that
+            <m>\partial\eta_n/\partial x</m> and <m>\partial\eta_n/\partial y</m> never vanish simultaneously in a point, <m>P</m>,<mdash/>or in fact
+            in any finite point of <m>\Phi_n</m>. Hence the interior points of <m>\Phi_n</m> which lie on the
+            curves <m>\eta_n = c_j'</m> go over in a one-to-one manner into the points of segments
+            of the lines <m>\eta = c_j'</m>.
+        </p>
+        <p>
+            This completes the proof for interior points. It is easily seen that the
+            points of the boundary curves <m>C_j</m> go over in a one-to-two manner into
+            segments of the lines <m>\eta = c_j'</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="osgood-1913-section-map-single-leaved">
+        <title>The Map of <m>\Phi</m> on a Single-Leaved Region</title>
+
+        <p>
+            Let
+            <md>
+                f_n(z) = \frac{1}{F_n(z)}, \qquad z \neq 0; \qquad f_n(0) = 0,
+            </md>
+            the exceptional point <m>z = 0</m> being merely the point <m>O</m> of a single leaf. Then
+            the function
+            <md>
+                t = f_n(z)
+            </md>
+            maps <m>\Phi_n</m> on a single-leaved region <m>R_n</m> of the <m>t</m>-plane in a one-to-one manner
+            and continuously, and in general conformally, each interior point of <m>\Phi_n</m>
+            going over into a finite point <m>t</m>. Moreover,
+            <md>
+                f_n(0) = 0, \qquad f_n'(0) = 1.
+            </md>
+        </p>
+        <p>
+            The proof of <xref ref="osgood-1913-theorem-two" text="custom">Theorem II</xref> turns on the following theorem.
+        </p>
+        <!-- Original: unnumbered theorem, in italics, pp. 148-149 -->
+        <theorem xml:id="osgood-1913-theorem-selection">
+            <statement>
+                <p>
+                    Let <m>\Phi_k</m> be chosen arbitrarily from the regions <m>\Phi_1</m>, <m>\Phi_2</m>, <m>\cdots</m>. From the set
+                    of functions <m>f_1(z)</m>, <m>f_2(z)</m>, <m>\cdots</m> a set
+                    <md>
+                        f_{n_1}(z), \qquad f_{n_2}(z), \qquad \cdots \qquad\qquad n_i \lt n_{i+1},
+                    </md>
+                    can then be selected which converges uniformly in <m>\Phi_k</m>. The indices <m>n_i</m> are
+                    <!-- page 149 (PDF 151) -->
+                    independent of <m>k</m>; and it is, moreover, understood that those functions, if any
+                    such exist, for which <m>n_i \lt k</m> are to be omitted.
+                </p>
+                <p>
+                    The limiting function,
+                    <md>
+                        f(z) = \lim_{i=\infty} f_{n_i}(z),
+                    </md>
+                    is uniquely defined at each point of <m>\Phi</m>, and by means of it,
+                    <md>
+                        t = f(z),
+                    </md>
+                    <m>\Phi</m> is mapped on a single-leaved region <m>T</m> of the <m>t</m>-plane as required in <xref ref="osgood-1913-theorem-two" text="custom">Theorem II</xref>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove this theorem we begin by showing, in the next paragraph,
+            that the functions <m>f_n(z)</m>, <m>k \leqq n</m>, remain finite in <m>\Phi_k</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="osgood-1913-section-lemma">
+        <title>A Lemma</title>
+
+        <!-- Original: unnumbered lemma (the section's title); hypotheses in roman, conclusion in italics, p. 149 -->
+        <lemma xml:id="osgood-1913-lemma-koebe-constant">
+            <statement>
+                <p>
+                    Consider the functions
+                    <!-- Original: (1) of § 4 -->
+                    <md number="yes" xml:id="osgood-1913-eq-4-1">
+                        t = f(z)
+                    </md>
+                    which map a given circle <m>\lvert z\rvert \lt \rho</m> on single-leaved regions <m>S</m> not containing
+                    the point <m>t = \infty</m> in their interior (though it may lie on the boundary), and
+                    which, furthermore, are such that
+                    <md>
+                        f(0) = 0, \qquad f'(0) = 1.
+                    </md>
+                    These functions remain finite in the circle <m>\lvert z\rvert \leqq \rho/\mathfrak{f}^2</m>, where <m>\mathfrak{f}</m> denotes Koebe's
+                    constant;<!-- Original: footnote * (p. 149) --><fn xml:id="osgood-1913-fn-p727"><pubtitle>Funktionentheorie</pubtitle>, p. 727.</fn> in fact
+                    <md>
+                        \lvert f(z)\rvert \leqq \frac{\rho}{\mathfrak{f}}, \qquad \text{where} \qquad \lvert z\rvert \leqq \frac{\rho}{\mathfrak{f}^2}.
+                    </md>
+                    Moreover,
+                    <md>
+                        \lvert f'(z)\rvert \leqq 4\mathfrak{f}, \qquad \text{where} \qquad \lvert z\rvert \leqq \frac{\rho}{2\mathfrak{f}^2}.
+                    </md>
+                </p>
+            </statement>
+        </lemma>
+
+        <figure xml:id="osgood-1913-figure-circles">
+            <!-- Original: unlabelled, uncaptioned figure, p. 149 -->
+            <caption></caption>
+            <image source="osgood-1913-figure-1" width="70%">
+                <description><p>
+                    Two panels. Left: three nested closed curves about the point z = 0: an inner
+                    circle of radius rho over f-squared (Koebe's constant f, in Fraktur), a wavy
+                    closed curve marked Sigma, and an outer circle of radius rho; dotted radii
+                    are drawn to the inner and outer circles. Right: a large irregular region S
+                    containing a circle about t = 0 of radius rho over f; a dotted radius is drawn to
+                    the circle, and a dotted segment d runs from t = 0 to the nearest point of the
+                    boundary of S.
+                </p></description>
+            </image>
+        </figure>
+
+        <!-- page 150 (PDF 152) -->
+        <p>
+            Let <m>d</m> be the distance from the point <m>t = 0</m> to the boundary of <m>S</m>. Then<!-- Original: footnote * (p. 150) --><fn xml:id="osgood-1913-fn-p726"><pubtitle>Funktionentheorie</pubtitle>, p. 726, § 12. This theorem, which is due in substance to Koebe, is
+            fundamental both in the investigations referred to at the beginning of this paper and in those in
+            which we are now engaged.</fn>
+            <md>
+                d \geqq \frac{\rho}{\mathfrak{f}}.
+            </md>
+            Hence the interior of the fixed circle
+            <!-- Original: (2) of § 4 -->
+            <md number="yes" xml:id="osgood-1913-eq-4-2">
+                \lvert t\rvert \leqq \frac{\rho}{\mathfrak{f}}
+            </md>
+            is mapped by each of the functions <xref ref="osgood-1913-eq-4-1" text="custom">(1)</xref> on a region <m>\Sigma</m> of the <m>z</m>-plane.
+        </p>
+        <p>
+            Let <m>\delta</m> be the distance from <m>z = 0</m> to the boundary of <m>\Sigma</m>. Then, by a
+            second application of the above theorem
+            <md>
+                \delta \geqq \frac{\rho}{\mathfrak{f}^2},
+            </md>
+            and hence the fixed circle
+            <!-- Original: (3) of § 4 -->
+            <md number="yes" xml:id="osgood-1913-eq-4-3">
+                \lvert z\rvert \leqq \frac{\rho}{\mathfrak{f}^2}
+            </md>
+            is mapped by each of the functions <xref ref="osgood-1913-eq-4-1" text="custom">(1)</xref> on a regon<!-- As printed: "regon" (for "region") --> of the <m>t</m>-plane lying in
+            the fixed circle <xref ref="osgood-1913-eq-4-2" text="custom">(2)</xref>. Thus the first part of the theorem is established.
+        </p>
+        <p>
+            To prove the second part, represent <m>f'(z)</m> in the circle
+            <!-- Original: (4) of § 4 -->
+            <md number="yes" xml:id="osgood-1913-eq-4-4">
+                \lvert z\rvert \leqq \frac{\rho}{2\mathfrak{f}^2}
+            </md>
+            by the integral:
+            <md>
+                f'(z) = \frac{1}{2\pi i} \int_C \frac{f(\zeta)\, d\zeta}{(\zeta - z)^2},
+            </md>
+            extended over the circle <m>C</m>: <m>\lvert z\rvert = \rho/\mathfrak{f}^2</m>. Here,
+            <md>
+                \lvert f(\zeta)\rvert \leqq \frac{\rho}{\mathfrak{f}}, \qquad \lvert \zeta - z\rvert \geqq \frac{\rho}{2\mathfrak{f}^2}, \qquad \lvert d\zeta\rvert = \frac{\rho}{\mathfrak{f}^2}\, d\varphi,
+            </md>
+            and from these relations the proof follows at once.
+        </p>
+        <p>
+            From the results just obtained we can now deduce the following theorem,
+            which includes the foregoing as a special case.
+        </p>
+        <!-- Original: unnumbered theorem, in italics, pp. 150-151 -->
+        <theorem xml:id="osgood-1913-theorem-finite">
+            <statement>
+                <p>
+                    Let <m>\Sigma</m> be a region spread out over the extended <m>z</m>-plane, having a finite
+                    number of leaves and branch points, and bounded by a finite number of regular
+                    curves, none of which go through a branch point or the point <m>\infty</m>. Let <m>\Sigma'</m> be
+                    a second region containing <m>\Sigma</m> in its interior, but having no branch point on the
+                    boundary of <m>\Sigma</m>, and let <m>\Sigma</m>, <m>\Sigma'</m> be such that <m>\Sigma'</m> can be mapped on a single-leaved
+                    plane region.
+                </p>
+                <p>
+                    Consider the functions
+                    <md>
+                        t = f(z)
+                    </md>
+                    <!-- page 151 (PDF 153) -->
+                    which map <m>\Sigma'</m> on single-leaved regions of the <m>t</m>-plane not including the point <m>t = \infty</m>
+                    in their interior, and which, furthermore, are such that, at an ordinary interior
+                    point <m>O</m>, <m>z = 0</m>, of <m>\Sigma</m>
+                    <md>
+                        f(0) = 0, \qquad f'(0) = 1.
+                    </md>
+                    These functions <m>f(z)</m> remain finite in <m>\Sigma</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let the neighborhoods of the points <m>z = \infty</m> and of the branch points
+            be removed from <m>\Sigma</m>, the new region <m>\bar{\Sigma}</m>, which is finite and without branch
+            points, having as its additional boundaries circles. It is evidently sufficient
+            to show that, <em>in the region <m>\bar{\Sigma}</m>, the functions <m>f(z)</m> remain finite.</em>
+        </p>
+        <p>
+            It is possible to divide the plane up into a net work of squares, of length
+            <m>h</m> on a side, and such that the various leaves of <m>\bar{\Sigma}</m> are divided by the projection
+            of the boundaries of these squares into a finite number of squares or pieces
+            of squares in the following manner. A circle of radius
+            <md>
+                \rho = 2\sqrt{2}h \cdot 2\mathfrak{f}^2 = 4\sqrt{2}\mathfrak{f}^2 h
+            </md>
+            with its center within or on the boundary of a square which includes
+            interior points of <m>\bar{\Sigma}</m> shall not reach out in its leaf to a branch point or
+            boundary point of <m>\Sigma'</m>. In a square which contains <m>O</m> in its interior or on
+            its boundary the functions <m>f(z)</m> are seen from the theorem at the beginning
+            of the paragraph to remain finite, and moreover <m>\lvert f'(z)\rvert \leqq 4\mathfrak{f}</m> there.
+        </p>
+        <p>
+            Let <m>s</m> be any one of the squares in which <m>f(z)</m> and <m>f'(z)</m> remain finite;
+            <m>s_1</m>, an adjacent square, and <m>z_1</m> a point on the boundary of each. These
+            squares shall be considered as including their boundaries. Then <m>f(z)</m>
+            and <m>f'(z)</m> remain finite in <m>s_1</m>. For, <m>f'(z_1) \neq 0</m>, and the function
+            <md>
+                \bar{f}(z) = \frac{f(z) - f(z_1)}{f'(z_1)}
+            </md>
+            satisfies the conditions of the theorem proven at the beginning of the
+            paragraph, the point <m>z_1</m> corresponding to <m>O</m>.
+        </p>
+        <p>
+            Since there are only a finite number of squares to be considered, the
+            finiteness of <m>f(z)</m> and <m>f'(z)</m> in their totality is herewith established, and thus
+            the theorem is proven. Incidentally we have obtained the further result:
+            <em>In the region <m>\bar{\Sigma}</m> the functions <m>f'(z)</m> also remain finite.</em>
+        </p>
+        <p>
+            We are now in a position to take the first step in the proof of the theorem
+            of <xref ref="osgood-1913-section-map-single-leaved" text="custom">§ 3</xref>, indicated at the close of that paragraph. Let <m>\Sigma</m> be taken as the
+            domain <m>\Phi_k</m>, and <m>\Sigma'</m> as a domain <m>\Phi_m</m>, <m>m > k</m>. The functions <m>f_n(z)</m>, <m>n \geqq m</m>,
+            are then included in the class of functions <m>f(z)</m> of the theorem of the present
+            paragraph, and hence we see that the functions <m>f_n(z)</m>, <m>n > k</m>, remain finite
+            in <m>\Phi_k</m>.
+        </p>
+        <p>
+            The next step is to show that from these functions a set <m>f_{n_i}(z)</m> can be
+            selected which converge uniformly in <m>\Phi_k</m>.
+        </p>
+    </section>
+
+    <!-- page 152 (PDF 154) -->
+    <!-- Original: § 5 -->
+    <section xml:id="osgood-1913-section-uniform-convergence">
+        <title>A Theorem in Uniform Convergence</title>
+
+        <p>
+            We will begin by stating a theorem for a real function of a real variable,
+            which contains that which is essential in the theorem that follows later in
+            the paragraph.
+        </p>
+        <!-- Original: unnumbered theorem, in italics, p. 152 -->
+        <theorem xml:id="osgood-1913-theorem-real-selection">
+            <statement>
+                <p>
+                    Let <m>f_n(x)</m> be a real function of the positive integer <m>n</m> and the real variable <m>x</m>
+                    in the finite closed interval <m>a \leqq x \leqq b</m>; and let
+                </p>
+                <p>
+                    (<m>a</m>) <m>f_n(x)</m>, regarded as a function of <m>x</m> and <m>n</m>, be finite:
+                    <md>
+                        \lvert f_n(x)\rvert \lt M, \qquad a \leqq x \leqq b, \qquad n = 1, 2, 3, \cdots,
+                    </md>
+                    <m>M</m> being a positive constant;
+                </p>
+                <p>
+                    (<m>b</m>) let the difference quotient also remain finite
+                    <md>
+                        \left\lvert \frac{f_n(x') - f_n(x'')}{x' - x''} \right\rvert \lt M',
+                    </md>
+                    where <m>x'</m> and <m>x''</m> are any two distinct points of the above interval, and <m>n</m> is
+                    arbitrary; <m>M'</m> being a positive constant.
+                </p>
+                <p>
+                    Then it is possible to choose from the functions <m>f_n(x)</m> a set
+                    <md>
+                        f_{n_1}(x), \quad f_{n_2}(x), \quad \cdots,
+                    </md>
+                    which converges uniformly in the above interval <m>(a, b)</m>.<!-- Original: footnote * (p. 152) --><fn xml:id="osgood-1913-fn-vallee-poussin">The theorem and its proof are closely related to the investigations of de la Vallée-Poussin
+                    on differential equations, 1892; <pubtitle>Mém. Acad. Belgique</pubtitle>, 8<degree/>, vol. 47 (1892<ndash/>95). Cf. further Townsend,
+                    Göttingen Dissertation, 1900, p. 34. In the form given below for harmonic functions it
+                    was used in part by Hilbert, <pubtitle>Über das Dirichletsche Prinzip</pubtitle>, Festschrift, 150th anniversary of
+                    the Göttingen Academy, 1901, p. 8. Koebe refers to Ascoli, 1883; <pubtitle>Math. Annalen</pubtitle>, vol. 69 (1910),
+                    p. 71.</fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            From (<m>b</m>) it follows that <m>f_n(x)</m> is a continuous function of <m>x</m> in the closed
+            interval <m>(a, b)</m>. Moreover, Condition (<m>b</m>) will always be fulfilled when
+            <m>f_n(x)</m> possesses a derivative which, regarded as a function of <m>x</m> and <m>n</m>,
+            remains finite.
+        </p>
+        <p>
+            To prove the theorem, let <m>a_1</m>, <m>a_2</m>, <m>\cdots</m> be a set of distinct points of <m>(a, b)</m>
+            everywhere dense in this interval. For convenience, take them as the
+            points of division when the interval is divided into <m>2^k</m> equal intervals,
+            <m>k = 1, 2, 3, \cdots</m>.
+        </p>
+        <p>
+            From the set of functions <m>f_n(x)</m> it is possible to choose a set which we will
+            denote by
+            <!-- Original: (1) of § 5 -->
+            <md number="yes" xml:id="osgood-1913-eq-5-1">
+                f_{1,1}(x), \quad f_{1,2}(x), \quad \cdots,
+            </md>
+            and which converge for the value of the argument <m>x = a_1</m>.
+        </p>
+        <p>
+            From the set <xref ref="osgood-1913-eq-5-1" text="custom">(1)</xref> of functions we can now select a set
+            <!-- Original: (2) of § 5 -->
+            <md number="yes" xml:id="osgood-1913-eq-5-2">
+                f_{2,1}(x), \quad f_{2,2}(x), \quad \cdots
+            </md>
+            <!-- page 153 (PDF 155) -->
+            which converge for <m>x = a_2</m>. From this set is selected a set converging for
+            <m>x = a_3</m>, etc.
+        </p>
+        <p>
+            We are thus let<!-- As printed: "let" (for "led") --> to a double array of functions
+            <md>
+                <mrow>\amp f_{1,1}(x), \quad f_{1,2}(x), \quad \cdots</mrow>
+                <mrow>\amp f_{2,1}(x), \quad f_{2,2}(x), \quad \cdots</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            from which we can select in a great variety of ways a set converging in
+            each of the points <m>a_1</m>, <m>a_2</m>, <m>\cdots</m>. For example, it would suffice to choose the
+            functions of the principal diagonal of the array:
+            <!-- Original: (3) of § 5 -->
+            <md number="yes" xml:id="osgood-1913-eq-5-3">
+                f_{1,1}(x), \quad f_{2,2}(x), \quad \cdots.
+            </md>
+        </p>
+        <p>
+            So much without the use of Condition (<m>b</m>). It is now an easy matter
+            to show by the aid of this condition that the set <xref ref="osgood-1913-eq-5-3" text="custom">(3)</xref> converges uniformly
+            in the closed interval <m>(a, b)</m>, and this completes the proof.
+        </p>
+        <p>
+            We proceed now to a second theorem, the proof of which is similar to
+            that which has just been given, and which contains in substance the final
+            result we desire.
+        </p>
+        <!-- Original: unnumbered theorem, in italics, p. 153 -->
+        <theorem xml:id="osgood-1913-theorem-harmonic-selection">
+            <statement>
+                <p>
+                    Let <m>S</m> be an arbitrary Riemann's surface and let
+                    <md>
+                        u_1(x, y), \quad u_2(x, y), \quad \cdots
+                    </md>
+                    be a set of functions single-valued and continuous within <m>S</m>, and harmonic in
+                    the ordinary points of <m>S</m>. Furthermore, let <m>u_n(x, y)</m>, regarded as a function of
+                    the point <m>(x, y)</m> of <m>S</m> and the positive integer <m>n</m>, be finite:
+                    <md>
+                        \lvert u_n(x, y)\rvert \lt M,
+                    </md>
+                    where <m>M</m> is a constant. Then it is possible to choose from the above set of
+                    functions a set
+                    <md>
+                        u_{n_1}(x, y), \quad u_{n_2}(x, y), \quad \cdots
+                    </md>
+                    which converges at all interior points of <m>S</m>, and which, moreover, converges
+                    uniformly in any preassigned subregion <m>\Sigma</m> which together with its boundary
+                    lies within <m>S</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>(a_1, b_1)</m><!-- As printed: no comma after (a₁, b₁) --> <m>(a_2, b_2)</m>, <m>\cdots</m> be a set of distinct ordinary interior points
+            of <m>S</m> everywhere dense in <m>S</m>. From the set of functions <m>u_n(x, y)</m> it is possible
+            to choose a set which we will denote by
+            <md>
+                u_{1,1}(x, y), \quad u_{1,2}(x, y), \quad \cdots
+            </md>
+            and which converges for the point <m>(a_1, b_1)</m>.
+        </p>
+        <!-- page 154 (PDF 156) -->
+        <p>
+            From this set we can now select a set
+            <md>
+                u_{2,1}(x, y), \quad u_{2,2}(x, y), \quad \cdots
+            </md>
+            which converges for the point <m>(a_2, b_2)</m>. And so on.
+        </p>
+        <p>
+            We are thus led to a double array:
+            <md>
+                <mrow>\amp u_{1,1}(x, y), \quad u_{1,2}(x, y), \quad \cdots</mrow>
+                <mrow>\amp u_{2,1}(x, y), \quad u_{2,2}(x, y), \quad \cdots</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            The principal diagonal of this array will yield a set of functions <m>u_{i,i}(x, y)</m>
+            <m>= u_{n_i}(x, y)</m> which converge at every point <m>(a_l, b_l)</m> of the above set.
+        </p>
+        <p>
+            Let <m>(x_0, y_0)</m> be an ordinary interior point of <m>S</m>. With this point as center
+            describe a circle <m>C</m> which contains in its interior and on its boundary only
+            ordinary interior points of <m>S</m>, exclusive of branch points. In the interior of
+            this circle the value of <m>u_n(x, y)</m> for the points of the sheet of <m>S</m> in which <m>C</m>
+            lies is given by Poisson's integral:
+            <md>
+                u_n(x, y) = \frac{1}{2\pi} \int_0^{2\pi} U_n \frac{(a^2 - r^2)\, d\psi}{a^2 - 2ar\cos(\theta - \psi) + r^2},
+            </md>
+            where <m>U_n</m> denotes the value of <m>u_n</m> on the circumferene<!-- As printed: "circumferene" (for "circumference") --> of <m>C</m>, and <m>(r, \theta)</m> are
+            the polar coördinates of a point of <m>C</m> referred to <m>(x_0, y_0)</m> as pole.
+        </p>
+        <p>
+            The partial derivatives of <m>u_n(x, y)</m> at interior points of <m>C</m> are given by
+            differentiating under the sign of integration. On writing down these
+            formulas it becomes evident <em>that <m>\partial u_n/\partial x</m>, <m>\partial u_n/\partial y</m> are finite throughout a
+            circle concentric with <m>C</m> and of smaller radius.</em>
+        </p>
+        <p>
+            This property of the functions <m>u_n(x, y)</m> supplies the place of Condition
+            (<m>b</m>) in the earlier theorem, and thus it is easy to prove that the set of
+            functions <m>u_{n_i}(x, y)</m> defined above converges uniformly throughout a suitably
+            restricted neighborhood of the point <m>(x_0, y_0)</m>.
+        </p>
+        <p>
+            The passage from this last result to the uniform convergence in the above
+            region <m>\Sigma</m> is effected as follows. The boundary of <m>\Sigma</m> may be assumed to pass
+            through no branch point, since otherwise <m>\Sigma</m> could be replaced by a more
+            comprehensive region of the same nature and having this property. And
+            now the boundary can be divided up into a finite number of arcs, each lying
+            in a region in which the functions in question converge uniformly. Hence
+            the functions converge uniformly along the boundary, and consequently
+            throughout the interior, of <m>\Sigma</m>. This completes the proof.
+        </p>
+
+        <!-- Original: unnumbered italic subheading, p. 154 -->
+        <paragraphs xml:id="osgood-1913-paragraphs-application">
+            <title>Application to the Functions <m>f_n(z)</m></title>
+
+            <p>
+                We are now in a position to show that from the functions <m>f_n(z)</m> of <xref ref="osgood-1913-section-map-single-leaved" text="custom">§ 3</xref> a
+                set
+                <md>
+                    f_{n_1}(z), \quad f_{n_2}(z), \quad \cdots
+                </md>
+                <!-- page 155 (PDF 157) -->
+                can be selected converging uniformly in the arbitrary region <m>\Phi_k</m>. In fact,
+                we have but to write
+                <md>
+                    f_n(z) = u_n(x, y) + iv_n(x, y), \qquad\qquad n > 2,
+                </md>
+                and apply the foregoing theorem to <m>u_n(x, y)</m>, <m>\Phi_2</m> and <m>\Phi_1</m> being taken as the
+                regions <m>S</m> and <m>\Sigma</m>. We are thus led to a first set of functions
+                <!-- Original: (4) of § 5 -->
+                <md number="yes" xml:id="osgood-1913-eq-5-4">
+                    f_{1,1}(z), \quad f_{1,2}(z), \quad \cdots,
+                </md>
+                converging uniformly in <m>\Phi_1</m>.
+            </p>
+            <p>
+                We now make a second application of the theorem, taking as our
+                functions the sct<!-- As printed: "sct" (for "set"); the middle letter shows no crossbar --> <xref ref="osgood-1913-eq-5-4" text="custom">(4)</xref> (exclusive of <m>f_3(z)</m> if it occurs there) and as our regions <m>S</m>
+                and <m>\Sigma</m> the regions <m>\Phi_3</m> and <m>\Phi_2</m>. We are thus led to a second set of functions
+                <!-- Original: (5) of § 5 -->
+                <md number="yes" xml:id="osgood-1913-eq-5-5">
+                    f_{2,1}(z), \quad f_{2,2}(z), \quad \cdots,
+                </md>
+                converging uniformly in <m>\Phi_2</m>.
+            </p>
+            <p>
+                Repeating the process for the regions <m>\Phi_4</m> and <m>\Phi_3</m>, and the functions <xref ref="osgood-1913-eq-5-5" text="custom">(5)</xref>
+                (exclusive of <m>f_4(z)</m> if it occurs there), we obtain a third set, and so on.
+                Thus we have a double array of functions
+                <md>
+                    <mrow>\amp f_{1,1}(z), \quad f_{1,2}(z), \quad \cdots,</mrow>
+                    <mrow>\amp f_{2,1}(z), \quad f_{2,2}(z), \quad \cdots,</mrow>
+                    <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                </md>
+            </p>
+            <p>
+                If, now, from these we choose, say, the functions of the principal
+                diagonal and set
+                <md>
+                    f_{i,i}(z) = f_{n_i}(z),
+                </md>
+                the functions
+                <!-- Original: (6) of § 5 -->
+                <md number="yes" xml:id="osgood-1913-eq-5-6">
+                    f_{n_1}(z), \quad f_{n_2}(z), \quad \cdots
+                </md>
+                will form a set such as is desired. The indices <m>n_i</m> are independent of <m>k</m>, and
+                the functions <xref ref="osgood-1913-eq-5-6" text="custom">(6)</xref>,<mdash/>a fixed number of terms at the beginning having been
+                suppressed if necessary,<mdash/>converge uniformly in any given <m>\Phi_k</m>.
+            </p>
+            <p>
+                We are thus led to a limiting function
+                <md>
+                    \lim_{i=\infty} f_{n_i}(z) = f(z),
+                </md>
+                single-valued in <m>\Phi</m>, and the next step consists in showing that by it:
+                <md>
+                    t = f(z),
+                </md>
+                <m>\Phi</m> is mapped on a single-leaved domain <m>T</m> of the <m>t</m>-plane.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 156 (PDF 158) -->
+    <!-- Original: § 6 -->
+    <section xml:id="osgood-1913-section-map-defined">
+        <title>The Map Defined by <m>t = f(z)</m></title>
+
+        <p>
+            The desired proof is furnished at once by a theorem of Hurwitz's<!-- Original: footnote * (p. 156) --><fn xml:id="osgood-1913-fn-hurwitz"><pubtitle>Funktionentheorie</pubtitle>, p. 722. Cf. also the application of this theorem in the paragraph cited.</fn> which
+            says that if <m>\varphi(z, n)</m> is analytic in a region <m>S</m> and continuous on the boundary,
+            and if <m>\varphi(z, n)</m> converges uniformly in the closed region <m>S</m>, the limiting
+            function <m>\varphi(z)</m> not vanishing at any point of the boundary, then the number
+            of zeros of <m>\varphi(z)</m> in <m>S</m> is the same as the number of zeros of <m>\varphi(z, n)</m> in <m>S</m> for
+            all values of <m>n</m> from a definite point on: <m>n \geqq m</m>.
+        </p>
+        <p>
+            Suppose, then, that <m>f(z)</m> were to take on the same value <m>A</m> in two distinct
+            points of <m>\Phi</m>, <m>P</m> and <m>Q</m>. Let <m>S</m> be a region which together with its boundary
+            lies within <m>\Phi</m>, contains the points <m>P</m> and <m>Q</m> in its interior, and is such that
+            <m>f(z)</m> does not take on the value <m>A</m> on its boundary. Then <m>\varphi(z, i) = f_{n_i}(z) - A</m>
+            satisfies the conditions of Hurwitz's theorem.
+        </p>
+        <p>
+            As soon, however, as <m>i</m> is large enough for the region <m>\Phi_{n_i}</m> to enclose <m>S</m>,
+            this latter function has at most a single zero in <m>S</m>, since the function
+            <m>t = f_{n_i}(z)</m> maps <m>\Phi_{n_i}</m> on a single-leaved region. This proves the assertion
+            that <m>\Phi</m> is mapped by the function <m>t = f(z)</m> on a single-leaved region <m>T</m> of
+            the <m>t</m>-plane.
+        </p>
+        <p>
+            Let
+            <md>
+                z = \varphi(t)
+            </md>
+            be the function defined by this map, i. e., the inverse of the function
+            <m>t = f(z)</m>. Then <m>\varphi(t)</m> is single valued in <m>T</m>, and the function <m>w</m> of <xref ref="osgood-1913-section-surfaces" text="custom">§ 1</xref> goe.<!-- As printed: "goe." (for "goes") -->
+            over into a function <m>w = \psi(t)</m> likewise single-valued and analytic in <m>T</m>s<!-- As printed: "Ts" without a period (for "T."); the s and the period are transposed between the two line ends -->
+            Thus the given algebraic configuration has been uniformized, and it remains
+            merely to show that the functions <m>\varphi(t)</m>, <m>\psi(t)</m> are automorphic, and that the
+            boundary of <m>T</m> consists of a discrete set of points.
+        </p>
+    </section>
+
+    <!-- Original: § 7 -->
+    <section xml:id="osgood-1913-section-automorphic">
+        <title>The Function <m>\phi(t)</m> Automorphic</title>
+
+        <p>
+            It is clear that the surface <m>\Phi</m> admits an enumerably infinite group of
+            conformal transformations into itself, the generators of which consist of
+            those transformations obtained by projecting the first leaf of <m>\Phi_1 = F_1</m>
+            on the corresponding leaf of any duplicate of <m>F_1</m> which forms a part of <m>\Phi</m>.
+        </p>
+        <p>
+            To each of these transformations corresponds a transformation of <m>T</m>
+            into itself which is one-to-one and conformal without exception. We
+            proceed to prove that <em>each of these transformations is linear.</em>
+        </p>
+        <p>
+            It will be convenient to replace the region <m>T</m> by the region <m>\mathbf{T}</m> obtained
+            from <m>T</m> by the transformation
+            <md>
+                t = \frac{1}{x},
+            </md>
+            <!-- page 157 (PDF 159) -->
+            in order that the boundary may lie in the finite region of the plane. Let
+            <!-- Original: (1) of § 7 -->
+            <md number="yes" xml:id="osgood-1913-eq-7-1">
+                \varphi\left(\frac{1}{x}\right) = \omega(x); \quad \text{then} \quad z = \omega(x),
+            </md>
+            and let the transformations of <m>\mathbf{T}</m> into itself corresponding to those above
+            mentioned be denoted by
+            <!-- Original: (2) of § 7 -->
+            <md number="yes" xml:id="osgood-1913-eq-7-2">
+                x' = \chi_n(x) \qquad\qquad n = 1, 2, \cdots.
+            </md>
+        </p>
+        <p>
+            The initial region <m>\Phi_1 = F_1</m> of <m>\Phi</m> is mapped by the function <xref ref="osgood-1913-eq-7-1" text="custom">(1)</xref> on a
+            region <m>\mathbf{T}_1</m> which includes the point <m>x = \infty</m> in its interior and is bounded
+            by <m>2p</m> simple closed non-intersecting analytic curves exterior to one
+            another. Among the transformations <xref ref="osgood-1913-eq-7-2" text="custom">(2)</xref> there are <m>p</m> which, together with
+            their inverses, carry <m>\mathbf{T}_1</m> over into <m>2p</m> regions lying respectively in the <m>2p</m>
+            interiors of the curves which bound <m>\mathbf{T}_1</m>, each of these regions having with
+            <m>\mathbf{T}_1</m> a common boundary. There are further transformations <xref ref="osgood-1913-eq-7-2" text="custom">(2)</xref> which
+            carry <m>\mathbf{T}_1</m> into regions lying respectively in the interiors of the curves which
+            form the inner boundaries of the latter regions and having each a boundary
+            in common with one of these regions. And so on indefinitely.
+        </p>
+        <p>
+            We will denote the number of the inner boundary curves at the end of
+            the <m>n</m>-th step by <m>N</m>, the curves themselves by <m>C_k^{(n)}</m>, <m>k = 1, 2, \cdots, N</m>, and
+            their respective lengths by <m>l_k^{(n)}</m>. Thus for the initial region <m>n = 1</m>, <m>N = 2p</m>.
+            Let <m>\mathbf{T}_n</m> be the part of <m>\mathbf{T}</m> exterior to the curves <m>C_k^{(n)}</m>, <m>k = 1, 2, \cdots, N</m>.
+        </p>
+        <p>
+            The proof that the transformations <xref ref="osgood-1913-eq-7-2" text="custom">(2)</xref> are linear depends essentially
+            on the following
+        </p>
+        <!-- Original: "Lemma." (unnumbered, small capitals), statement in italics, p. 157 -->
+        <paragraphs xml:id="osgood-1913-lemma-series">
+            <title>Lemma</title>
+            <p>
+                <em>The series</em>
+                <!-- Original: (3) of § 7 -->
+                <md number="yes" xml:id="osgood-1913-eq-7-3">
+                    \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{(n)}]^2
+                </md>
+                <em>converges.</em>
+            </p>
+        </paragraphs>
+        <p>
+            The proof of this lemma depends in turn on a theorem relating to the
+            amount of deformation in certain conformal maps (<em>Verzerrungssatz</em>, Koebe),
+            to which we now turn.
+        </p>
+    </section>
+
+    <!-- Original: § 8 -->
+    <section xml:id="osgood-1913-section-deformation">
+        <title>The Amount of Deformation in Certain Conformal Maps</title>
+
+        <!-- Original: unnumbered theorem, in italics, pp. 157-158 -->
+        <theorem xml:id="osgood-1913-theorem-deformation">
+            <statement>
+                <p>
+                    Let <m>\Sigma'</m> be any single-leaved<!-- Original: footnote * (p. 157) --><fn xml:id="osgood-1913-fn-multiple-leaved">The theorem holds for a multiple-leaved region, provided <m>\Sigma</m> is taken, like the <m>\bar{\Sigma}</m> of <xref ref="osgood-1913-section-lemma" text="custom">§ 4</xref>, as
+                    a finite subregion without branch points.</fn> region of the <m>z</m>-plane not including the point
+                    <m>z = \infty</m> in its interior, and let <m>\Sigma</m> be a region which together with its boundary
+                    lies within <m>\Sigma'</m>. Consider the functions
+                    <md>
+                        Z = f(z)
+                    </md>
+                    <!-- page 158 (PDF 160) -->
+                    which map <m>\Sigma'</m> conformally on single-leaved regions <m>S'</m> not including the point
+                    <m>Z = \infty</m> in their interiors. Then, if <m>z_1</m> and <m>z_2</m> be any two distinct points of <m>\Sigma</m>,
+                    the ratio <m>f'(z_1)/f'(z_2)</m> remains finite:
+                    <md>
+                        \left\lvert \frac{f'(z_1)}{f'(z_2)} \right\rvert \lt M,
+                    </md>
+                    where <m>M</m> is a constant.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>O</m>: <m>z = 0</m>, be an interior point of <m>\Sigma</m>. The function
+            <md>
+                F(z) = \frac{f(z) - f(0)}{f'(0)}
+            </md>
+            satisfies the conditions imposed on <m>f(z)</m> in <xref ref="osgood-1913-section-lemma" text="custom">§ 4</xref>, the present region <m>\Sigma</m>, or if
+            necessary a larger one, corresponding to the region <m>\Sigma</m> of that paragraph,
+            and it follows from that paragraph that <m>F'(z)</m> is finite in <m>\Sigma</m>. Since
+            <md>
+                \frac{f'(z_1)}{f'(z_2)} = \frac{F'(z_1)}{F'(z_2)},
+            </md>
+            it will be sufficient to show that <m>\lvert F'(z)\rvert</m> has a positive lower limit in <m>\Sigma</m>.
+        </p>
+        <p>
+            Suppose this were not the case. Then it would be possible to find a
+            set of functions of the above class, <m>f_1(z)</m>, <m>f_2(z)</m>, <m>\cdots</m>, together with their
+            related functions
+            <!-- Original: (1) of § 8 -->
+            <md number="yes" xml:id="osgood-1913-eq-8-1">
+                F_n(z) = \frac{f_n(z) - f_n(0)}{f_n'(0)},
+            </md>
+            and a set of points <m>z_1</m>, <m>z_2</m>, <m>\cdots</m> in <m>\Sigma</m>, such that
+            <!-- Original: (2) of § 8 -->
+            <md number="yes" xml:id="osgood-1913-eq-8-2">
+                \lvert F_n'(z_n)\rvert \lt \epsilon \qquad\qquad n \geqq m.
+            </md>
+            The points <m>z_n</m> have at least one point of condensation in <m>\Sigma</m>, and it will
+            be convenient to take them as having but one, <m>\lim\limits_{n=\infty} z_n = \bar{z}</m>.
+        </p>
+        <p>
+            Let <m>\Sigma_1</m> be a finite region lying within <m>\Sigma'</m> and enclosing <m>\Sigma</m> in its interior.
+            Then, since <m>F_n(z)</m> remains finite in <m>\Sigma_1</m> by <xref ref="osgood-1913-section-lemma" text="custom">§ 4</xref>, it is possible by the method
+            of <xref ref="osgood-1913-section-uniform-convergence" text="custom">§ 5</xref> to pick out from the functions <xref ref="osgood-1913-eq-8-1" text="custom">(1)</xref> a set of functions
+            <md>
+                F_{n_1}(z), \quad F_{n_2}(z), \quad \cdots
+            </md>
+            converging uniformly in <m>\Sigma_1</m> and such that the indices <m>n_i</m> are independent
+            of the particular choice of <m>\Sigma_1</m>. It follows, then, by applying Hurwitz's
+            theorem as in <xref ref="osgood-1913-section-map-defined" text="custom">§ 6</xref>, that the limiting function<!-- Original: footnote * (p. 158) --><fn xml:id="osgood-1913-fn-not-vanish">That this function does not vanish identically is seen from the fact that <m>F_{n_i}'(0) = 1</m>.</fn>
+            <md>
+                F(z) = \lim_{i=\infty} F_{n_i}(z)
+            </md>
+            also corresponds to a function of the class considered in the theorem.
+        </p>
+        <!-- page 159 (PDF 161) -->
+        <p>
+            We now proceed to show that
+            <md>
+                F'(\bar{z}) = 0.
+            </md>
+            From this contradiction follows the truth of the theorem.
+        </p>
+        <p>
+            Since <m>F_{n_i}'(z)</m> converges uniformly in <m>\Sigma</m>, we have
+            <!-- Original: (3) of § 8 -->
+            <md number="yes" xml:id="osgood-1913-eq-8-3">
+                \lvert F_{n_i}'(z_{n_i}) - F'(z_{n_i})\rvert \lt \epsilon, \qquad\qquad i \geqq \mu.
+            </md>
+            Moreover, from the continuity of <m>F'(z)</m> it follows that
+            <!-- Original: (4) of § 8 -->
+            <md number="yes" xml:id="osgood-1913-eq-8-4">
+                \lvert F'(z_{n_i}) - F'(\bar{z})\rvert \lt \epsilon, \qquad\qquad i \geqq \mu'.
+            </md>
+            Combining <xref ref="osgood-1913-eq-8-2" text="custom">(2)</xref>, written for <m>n = n_i</m>, with <xref ref="osgood-1913-eq-8-3" text="custom">(3)</xref> and <xref ref="osgood-1913-eq-8-4" text="custom">(4)</xref>, we get
+            <md>
+                \lvert F'(\bar{z})\rvert \lt 3\epsilon,
+            </md>
+            and this completes the proof.
+        </p>
+    </section>
+
+    <!-- Original: § 9 -->
+    <section xml:id="osgood-1913-section-proof-lemma">
+        <title>Proof of the Lemma of <xref ref="osgood-1913-section-automorphic" text="custom">§ 7</xref></title>
+
+        <p>
+            We are now in a position to prove the <xref ref="osgood-1913-lemma-series" text="custom">lemma of § 7</xref>. Let <m>l = l_k^{(1)}</m>, i. e.,
+            let <m>l</m> be the length of one of the bounding curves <m>C = C_k^{(1)}</m> of <m>\mathbf{T}_1</m>, and let
+            <m>\Sigma' = \Sigma_1'</m> be a finite strip enclosing <m>C</m> in its interior and such that its
+            reproductions <m>\Sigma_n'</m> under the transformations of the group <xref ref="osgood-1913-eq-7-2" text="custom">(2) of § 7</xref> do not overlap.
+            Let <m>\Sigma = \Sigma_1</m> be a strip lying within <m>\Sigma'</m> and enclosing <m>C</m> in its interior. Then
+            it and its reproductions <m>\Sigma_n</m> lie in a finite region of the <m>x</m>-plane.
+        </p>
+        <p>
+            Let <m>l_n</m> be the length of the image of <m>C</m> when the transformation
+            <md>
+                x' = \chi_n(x)
+            </md>
+            is performed on <m>C</m>. Then we can write with Koebe<!-- Original: footnote * (p. 159) --><fn xml:id="osgood-1913-fn-koebe-p28"><pubtitle>Math. Annalen</pubtitle>, vol. 69, p. 28.</fn>
+            <md>
+                l_n^2 = \int_0^l \int_0^l \lvert \chi_n'(z_1)\rvert \cdot \lvert \chi_n'(z_2)\rvert \cdot \lvert dz_1\rvert \cdot \lvert dz_2\rvert.
+            </md>
+            Applying to the integrand the algebraic relation
+            <md>
+                2AB \leqq A^2 + B^2,
+            </md>
+            we have
+            <!-- Original: (1) of § 9 -->
+            <!-- As printed: the second term in the braces, |χ′ₙ(z₂)|, has no exponent 2 -->
+            <md number="yes" xml:id="osgood-1913-eq-9-1">
+                l_n^2 \leqq \frac{1}{2} \int_0^l \int_0^l \bigl\{ \lvert \chi_n'(z_1)\rvert^2 + \lvert \chi_n'(z_2)\rvert \bigr\} \lvert dz_1\rvert \cdot \lvert dz_2\rvert.
+            </md>
+        </p>
+        <p>
+            On the other hand, consider the area <m>f_1</m> of <m>\Sigma = \Sigma_1</m> and the area <m>f_n</m> of <m>\Sigma_n</m>.
+            Since the ratio of similitude in the two maps is <m>\lvert \chi_n'(z)\rvert</m>, we have
+            <md>
+                f_n = \iint\limits_{\Sigma} \lvert \chi_n'(z)\rvert^2\, dS,
+            </md>
+            extended over <m>\Sigma</m>, and hence
+            <md>
+                f_n = \lvert \chi_n'(\zeta)\rvert^2 f_1,
+            </md>
+            <!-- page 160 (PDF 162) -->
+            where <m>\lvert \chi_n'(\zeta)\rvert</m> denotes a mean value of the integrand, such a value actually
+            being taken on at a point <m>z = \zeta</m> of <m>\Sigma</m>.
+        </p>
+        <p>
+            From the theorem of <xref ref="osgood-1913-section-deformation" text="custom">§ 8</xref> it follows that at an arbitrary point <m>z</m> of <m>\Sigma</m>
+            <md>
+                \lvert \chi_n'(z)\rvert \lt M \lvert \chi_n'(z')\rvert,
+            </md>
+            where <m>z'</m> denotes any second point of <m>\Sigma</m>, and hence, in particular,
+            <md>
+                \lvert \chi_n'(z)\rvert^2 \lt M^2 \lvert \chi_n'(\zeta)\rvert^2 = \frac{M^2}{f_1} f_n.
+            </md>
+        </p>
+        <p>
+            Applying this result to the integrand of <xref ref="osgood-1913-eq-9-1" text="custom">(1)</xref>, we get
+            <md>
+                l_n^2 \leqq \frac{M^2 l^2}{f_1} f_n.
+            </md>
+        </p>
+        <p>
+            But
+            <md>
+                \sum_{n=1}^{\infty} f_n,
+            </md>
+            being a series of non-overlapping areas which lie in a finite region of the
+            plane, converges. Hence the series
+            <md>
+                \sum_{n=1}^{\infty} l_n^2
+            </md>
+            converges.
+        </p>
+        <p>
+            The series <xref ref="osgood-1913-eq-7-3" text="custom">(3) of § 7</xref> is the sum of the <m>p</m> series here obtained which
+            correspond to the <m>2p</m> boundaries of <m>\mathbf{T}_1</m> taken in pairs,<mdash/>a pair consisting of two
+            boundary curves which are carried over into each other by one of the
+            transformations <xref ref="osgood-1913-eq-7-2" text="custom">(2) of § 7</xref> and its inverse. This completes the proof of the <xref ref="osgood-1913-lemma-series" text="custom">lemma
+            of § 7</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 10 -->
+    <section xml:id="osgood-1913-section-completion">
+        <title>Completion of the Proof that <m>\phi(t)</m> is Automorphic</title>
+
+        <p>
+            Let
+            <!-- Original: (1) of § 10 -->
+            <md number="yes" xml:id="osgood-1913-eq-10-1">
+                x' = \chi(x)
+            </md>
+            be an arbitrary transformation of the group <xref ref="osgood-1913-eq-7-2" text="custom">(2), § 7</xref>, and let
+            <!-- Original: (2) of § 10 -->
+            <md number="yes" xml:id="osgood-1913-eq-10-2">
+                x'' = L(x')
+            </md>
+            be a linear transformation that carries the point <m>x' = \chi(\infty)</m> back to the
+            point <m>x'' = \infty</m>. Let
+            <!-- Original: (3) of § 10 -->
+            <md number="yes" xml:id="osgood-1913-eq-10-3">
+                y = f(x) = L[\chi(x)].
+            </md>
+            Then <m>f(x)</m> has a pole of the first order in the point <m>x = \infty</m>, and is analytic
+            everywhere else in <m>\mathbf{T}</m>.
+        </p>
+        <p>
+            Let <m>\Gamma</m> be a simple closed curve that contains in its interior all the boundary
+            points of <m>\mathbf{T}</m>. Let <m>x</m> be an arbitrary point of <m>\mathbf{T}</m> lying within <m>\Gamma</m>. Choose
+            <m>n</m> so that <m>x</m> lies within <m>\mathbf{T}_n</m>, and also that the boundary of <m>\mathbf{T}_n</m> lies within <m>\Gamma</m>.
+            Then <m>f(x)</m> can be represented by Cauchy's integral formula:
+            <!-- page 161 (PDF 163) -->
+            <md>
+                f(x) = \frac{1}{2\pi i} \int_{\Gamma} \frac{f(\xi)\, d\xi}{\xi - x} + \frac{1}{2\pi i} \sum_{k=1}^{N} \int_{C_k^{(n)}} \frac{f(\xi)\, d\xi}{\xi - x}.
+            </md>
+        </p>
+        <p>
+            The left hand side of this equation and the first term on the right are
+            independent of <m>n</m>. Hence the second term on the right must also be
+            independent of <m>n</m>. We proceed to show that it is independent of <m>x</m>, too, and that
+            it has, in fact, the value 0.
+        </p>
+        <p>
+            Let <m>n'</m> be a particular value of <m>n</m> satisfying the above condition, and let
+            <m>D</m> be the distance from <m>x</m> to the boundary of <m>\mathbf{T}_{n'}</m>. Then, for <m>n \geqq n'</m> and for
+            an arbitrary point <m>\xi</m> of the boundary of <m>\mathbf{T}_n</m>,
+            <md>
+                \lvert \xi - x\rvert \geqq D.
+            </md>
+        </p>
+        <p>
+            Let <m>\xi'</m> be a point of the curve <m>C = C_k^{(n)}</m>, and let <m>l</m> be the length of this
+            curve. Then
+            <md>
+                \int_C \frac{f(\xi)\, d\xi}{\xi - x} = f(\xi') \int_C \frac{d\xi}{\xi - x} + \int_C \frac{f(\xi) - f(\xi')}{\xi - x}\, d\xi.
+            </md>
+        </p>
+        <p>
+            The first integral on the right hand side vanishes by Cauchy's integral
+            theorem. As regards the second,
+            <md>
+                \left\lvert \int_C \frac{f(\xi) - f(\xi')}{\xi - x}\, d\xi \right\rvert \leqq \frac{1}{D} \int_C \lvert f(\xi) - f(\xi')\rvert \cdot \lvert d\xi\rvert.
+            </md>
+        </p>
+        <p>
+            Let <m>\Delta</m> be the oscillation of <m>f(\xi)</m> along <m>C</m>, i. e., the maximum value of
+            <m>\lvert f(z_1) - f(z_2)\rvert</m> for any two points of <m>C</m>. Then
+            <md>
+                \int_C \lvert f(\xi) - f(\xi')\rvert \cdot \lvert d\xi\rvert \leqq \Delta l \leqq \tfrac{1}{2}(\Delta^2 + l^2).
+            </md>
+            Hence it follows that
+            <md>
+                \left\lvert \sum_{k=1}^{N} \int_{C_k^{(n)}} \frac{f(\xi)\, d\xi}{\xi - x} \right\rvert \leqq \frac{1}{2D} \sum_{k=1}^{N} [(\Delta_k^{(n)})^2 + (l_k^{(n)})^2],
+            </md>
+            where <m>\Delta_k^{(n)}</m> denotes the oscillation of <m>f(\xi)</m> along <m>C_k^{(n)}</m>.
+        </p>
+        <p>
+            The sum on the right hand side can be made arbitrarily small, since, as
+            will now be shown, it is the general term of a convergent series.
+        </p>
+        <p>
+            The series
+            <md>
+                \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{(n)}]^2
+            </md>
+            converges by the <xref ref="osgood-1913-lemma-series" text="custom">lemma of § 7</xref>.
+        </p>
+        <p>
+            Furthermore, the curves <m>C_k^{(n)}</m> are carried by the transformation <xref ref="osgood-1913-eq-10-2" text="custom">(2)</xref> into
+            curves of the finite plane, and thus
+            <md>
+                l_k^{\prime(n)} \lt G l_k^{(n)},
+            </md>
+            <!-- page 162 (PDF 164) -->
+            where <m>l_k^{\prime(n)}</m> denotes the length of the image of <m>l_k^{(n)}</m><!-- As printed: "the image of l_k^(n)" (one expects the curve C_k^(n)) -->, and <m>G</m> is a constant. Hence
+            <!-- Original: (4) of § 10 -->
+            <md number="yes" xml:id="osgood-1913-eq-10-4">
+                \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{\prime(n)}]^2
+            </md>
+            is a convergent series.
+        </p>
+        <p>
+            Consider now the oscillation of <m>f(\xi)</m> along the curve <m>C_k^{(n)}</m>. By means of
+            <xref ref="osgood-1913-eq-10-1" text="custom">(1)</xref> this curve is carried into a curve <m>C_{k'}^{(n')}</m>, and the latter curve is carried by
+            <xref ref="osgood-1913-eq-10-2" text="custom">(2)</xref> into a curve <m>C'</m> of length <m>l_{k'}^{\prime(n')}</m>. Hence the oscillation of <m>f(\xi)</m> along <m>C_k^{(n)}</m>,
+            being equal to the maximum diameter of <m>C'</m>, is less than half its length, or
+            <md>
+                \Delta_k^{(n)} \lt \tfrac{1}{2} l_{k'}^{\prime(n')}.
+            </md>
+            But the series
+            <md>
+                \sum_{n'} \sum_{k'} [l_{k'}^{\prime(n')}]^2
+            </md>
+            is made up of the same terms as the series <xref ref="osgood-1913-eq-10-4" text="custom">(4)</xref>. Hence the series
+            <md>
+                \sum_{n=1}^{\infty} \sum_{k=1}^{N} [\Delta_k^{(n)}]^2
+            </md>
+            converges.
+        </p>
+        <p>
+            We have thus arrived at the following representation of <m>f(x)</m>:
+            <md>
+                f(x) = \frac{1}{2\pi i} \int_{\Gamma} \frac{f(\xi)\, d\xi}{\xi - x}.
+            </md>
+            Thus it appears that <m>f(x)</m> can be continued analytically over the whole
+            interior of <m>\Gamma</m>, and <m>f(x)</m> is, therefore, a linear function of <m>x</m>. Consequently
+            <m>\chi(x)</m> is also a linear function of <m>x</m>, and the automorphic character of the
+            function <m>\omega(x)</m>, and with it <m>\varphi(t)</m>, is herewith established.
+        </p>
+    </section>
+
+    <!-- Original: § 11 -->
+    <section xml:id="osgood-1913-section-boundary-discrete">
+        <title>The Boundary of <m>T</m> Discrete</title>
+
+        <p>
+            Finally, it remains to show that the boundary of <m>T</m> is a discrete set of
+            points.
+        </p>
+        <p>
+            This property follows at once for <m>\mathbf{T}</m>, and hence also for <m>T</m>, from the
+            <xref ref="osgood-1913-lemma-series" text="custom">lemma of § 7</xref>, since all the boundary points of <m>\mathbf{T}</m> are included in the
+            interiors of the curves <m>C_k^{(n)}</m>, and the length of each of these curves can be made
+            arbitrarily small by a suitable choice of <m>n</m>.
+        </p>
+        <p>
+            Incidentally we have obtained the result that the area of the portion
+            of the <m>x</m>-plane exterior to <m>\mathbf{T}_n</m> can be made arbitrarily small by choosing <m>n</m>
+            large enough; for the area enclosed by <m>C_k^{(n)}</m> obviously cannot exceed
+            <m>[l_k^{(n)}]^2/4\pi</m>. Thus the boundary of <m>\mathbf{T}</m> can be enclosed in a finite number of
+            regions whose total area is arbitrarily small.
+        </p>
+        <!-- Original: closing place and date, small capitals for the place, set flush left on two lines -->
+        <p>
+            Harvard University,
+            October 3, 1912.
+        </p>
+    </section>
 </chapter>
