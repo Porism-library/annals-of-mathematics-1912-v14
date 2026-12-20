@@ -56,3 +56,7 @@ short radical on 2026-12-20.**
 - A display of several lines with one number: a numbered `md` holding `aligned`.
 - A faint subscript that could be s or 8 on a group name (G₈): read by the context of the
   article's groups and noted; Baker PDF 133–134 is G₈ (confirmed by the reviewer).
+
+## Theorem numbers (reviewer, 2026-12-20)
+
+- **Printed unnumbered blocks** ("Definition.", "Definitions.", "Example.", "Corollary.", "Remark.", "Note." and the like, with no number) are `paragraphs` with the printed word as their `title`, not `definition`/`example`/`corollary` blocks, so they take nothing from the block counter and the printed theorem numbers survive.  A printed "Theorem 8" must build as a theorem whose number matches the print; check it after building.
