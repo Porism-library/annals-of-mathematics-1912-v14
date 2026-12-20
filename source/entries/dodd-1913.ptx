@@ -167,7 +167,7 @@
         </definition>
 
         <p>
-            Some such restriction as that imposed upon <m>\alpha</m> is needed to avoid anommalies.
+            Some such restriction as that imposed upon <m>\alpha</m> is needed to avoid anommalies.<!-- As printed: "anom-malies" across a line break (PDF 190) -->
             For example: if <m>\alpha</m> is taken equal to <m>a</m>, the probability of <m>bm</m> is
             greater than that of <m>m</m>, where <m>b</m> is any proper fraction. For <m>bm</m> will lie in
             the interval, <m>(a - \alpha, a + \alpha) = (0, 2a)</m>, whenever <m>m</m> lies in <m>(0, 2a/b)</m>.
@@ -192,8 +192,6 @@
             <md number="yes" xml:id="dodd-1913-equation-mean-of-two">
                 P_\alpha = \frac{2\sqrt{2}h}{\sqrt{\pi}}\int_0^\alpha e^{-2h^2x^2}dx = \frac{2}{\sqrt{\pi}}\int_0^{\sqrt{2}h\alpha} e^{-t^2}dt = \Theta(\sqrt{2}h\alpha).
             </md>
-        </p>
-        <p>
             This is not a new theorem. It may be proved as follows.<!-- Original: footnote † --><fn>The proof given here is regarded as simpler than a proof using a non-convergent <q>discontinuity
             factor,</q> such as
             <!-- Original: a display inside the footnote; fn allows no md, so it is set inline with \displaystyle -->
@@ -314,7 +312,7 @@
             </p>
             <p>
                 Let the axes be rotated through 45<degree/>; and set <m>R = a\sqrt{2}</m>, <m>\delta = \alpha\sqrt{2}</m>.
-                Let the intersections of <m>C</m> with the boundaries of <m>A</m> in the first quadraut
+                Let the intersections of <m>C</m> with the boundaries of <m>A</m> in the first quadraut<!-- As printed: "quadraut", a turned n (PDF 192) -->
                 be <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> when
                 <!-- Original: (7) -->
                 <md number="yes" xml:id="dodd-1913-equation-r-range">
@@ -337,8 +335,6 @@
                 <md number="yes" xml:id="dodd-1913-equation-angle">
                     \theta \gt \frac{2\delta}{r}\left[1 + \frac{r^2 - \delta^2}{8R^2}\right].
                 </md>
-            </p>
-            <p>
                 Now, if <xref ref="dodd-1913-equation-r-range"/> did not need to be satisfied, it would be found upon passing
                 to polar coördinates, and using
                 <md>
@@ -754,8 +750,8 @@
         </theorem>
 
         <p>
-            The proof of this theorem<!-- Original: footnote † --><fn>For a generalization of this theorem, see: Dodd, <q>The Least Square Method grounded
-            with the aid of an Orthogonal Transformation,</q> <pubtitle>Jahresbericht der Deutschen Mathematiker-Vereinigung</pubtitle>,
+            The proof of this theorem<!-- Original: footnote † --><fn>For a generalization of this theorem, see: Dodd, <articletitle>The Least Square Method grounded
+            with the aid of an Orthogonal Transformation,</articletitle> <pubtitle>Jahresbericht der Deutschen Mathematiker-Vereinigung</pubtitle>,
             21. Band (1912), p. 177.</fn> involves the use of an orthogonal transformation
             which can be set up with zero coefficients in the same places as in the
             orthogonal transformation indicated for the arithmetic mean. Now <m>H</m>

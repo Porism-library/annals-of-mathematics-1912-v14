@@ -118,3 +118,39 @@ dodd-1913-section-introduction, -root-mean-square, -m-and-bm, -median, -geometri
 ## References to other entries
 
 None.
+
+## After the AI review (20 December)
+
+Two reviews (Claude: no findings; Codex: 13 findings). Every point checked on the scan.
+
+### Fixes
+
+- PDF 190, after (2): "This is not a new theorem." begins flush left after the display, so it
+  continues the opening paragraph of § 2; joined into the paragraph before (checked on the scan).
+- PDF 192, after (8): "Now, if (7) did not need to be satisfied" begins flush left; joined into
+  the paragraph before (checked on the scan).
+- PDF 199, footnote †: Dodd's article title, "The Least Square Method grounded with the aid of
+  an Orthogonal Transformation," is now `articletitle` instead of `q` (the printed comma kept
+  inside) (checked on the scan).
+- PDF 190 "anommalies" and PDF 192 "quadraut": already kept as printed; added
+  `<!-- As printed: ... -->` comments (checked on the scan: "anom-" ends the line and "malies."
+  begins the next; the n of "quadraut" is a turned letter, unlike the u earlier in the word).
+
+### Points for the reviewer
+
+- PDF 195, first display after "the integrand for P_α′ is least": at about 2400 dpi there is
+  still no visible slash between "]²" and "b²" in the exponent of e, only a gap; the same
+  exponent three lines below shows "/b²". The slash may have faded (slashes are faint across
+  this scan) or may be missing in print. Left with the slash (`/b^2`); please decide.
+
+### Not changed
+
+- PDF 190 "anommalies", PDF 192 "quadraut" (Codex: read "anomalies", "quadrant"): false alarms;
+  the print has the double m and the turned n. Kept as printed (listed above under "What looks
+  wrong in the original").
+- PDF 190, footnote †: the two integrals are a display in print; a PreTeXt `fn` cannot hold a
+  display, so they stay inline with `\displaystyle`.
+- PDF 188, footnote ¶: the unpaired printed quotation mark before the Kries title stays `<lq/>`.
+- PDF 189 Definition, PDF 196 Example, PDF 200 Corollary acquiring numbers; PDF 191 figure
+  getting a generated label; PDF 199 xref to Theorem 3 printing the book's number: numbering
+  from PreTeXt's shared block counter, being settled volume-wide.
