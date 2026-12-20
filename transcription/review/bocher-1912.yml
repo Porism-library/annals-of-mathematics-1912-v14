@@ -1,33 +1,3 @@
 entry: bocher-1912
-decisions:
-  - pdf_page: 86
-    where: "Title footnote *, hung on the opening word 'Let'"
-    reviewers: [codex]
-    severity: minor
-    verdict: rejected
-    note: "PreTeXt allows no footnote in a title; the move to the first word is already documented in a source comment, and the footnote text matches the scan."
-  - pdf_page: 86
-    where: "Opening display, label I at the left margin"
-    reviewers: [codex]
-    severity: minor
-    verdict: rejected
-    note: "PreTeXt has no left-margin label for an md; the I is kept in the display with spacing, and a source comment records that it is printed at the margin."
-  - pdf_page: 86
-    where: "Paragraph 'Let us denote by G_φ', bordering row φ̄₁, ⋯, φₙ, 0"
-    reviewers: [claude, codex]
-    severity: minor
-    verdict: fixed
-    note: "Zoom confirms the bar is over φ₁ only; the text already matched the page. Added the missing <!-- As printed --> comment flagging the probable misprint (φₙ should be φ̄ₙ). The math is unchanged."
-  - pdf_page: 86
-    where: "Displays (1), (2), (3) and their four references"
-    reviewers: [codex]
-    severity: minor
-    verdict: rejected
-    note: "The labels and the references (2), (1), (2), (3) are correct xml:ids on numbered md. Whether a chapter prefix shows is a publication-wide numbering setting outside this entry file."
-  - pdf_page: 87
-    where: "Opening line, 'where |K| and |K²| are integrable'"
-    reviewers: [codex]
-    severity: minor
-    verdict: rejected
-    note: "The scan prints |K²|, as transcribed. It is not a misprint: |K²| = |K|² for complex K, so no As-printed comment is needed."
-summary: "The transcription matches both pages. The one change is an As-printed comment on the unbarred φₙ in the bordering row (PDF 86). The other findings were rejected: two are PreTeXt limits that source comments already record, one is a book-wide numbering setting, and one is a faithful reading that is not a misprint."
+decisions: []
+summary: "Both reviewers (claude, codex) reported no findings and there was no checks file. I read both scan pages (PDF 86-87) against the transcription and found no unreported error. The bar printed over φ₁ alone in the row φ̄₁, ⋯, φₙ, 0 is already kept as printed with a comment, and the transcription is unchanged."
