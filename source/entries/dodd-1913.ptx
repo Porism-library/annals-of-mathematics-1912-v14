@@ -52,7 +52,7 @@
                     <p>
                         An objective<!-- Original: footnote ¶ --><fn>For the view that probability is <q>purely subjective,</q> see Sigwart's <pubtitle>Logic</pubtitle>, trans. by Dendy,
                         vol. 2, p. 224. For a distinction between objective probability and subjective probability, see
-                        Kries, <lq/><pubtitle>Die Prinzipien der Wahrscheinlichkeitsrechnung</pubtitle> (1886), p. 95. Reference is made to the
+                        Kries, <lq/><!-- As printed: opening quotation mark with no closing mark (PDF 188) --><pubtitle>Die Prinzipien der Wahrscheinlichkeitsrechnung</pubtitle> (1886), p. 95. Reference is made to the
                         distinction in the <pubtitle>Encyklopädie</pubtitle> (I, D. 1), p. 735.</fn> or physical probability may exist, when its value is
                         unknown or but <q>approximately</q> known.
                     </p>
@@ -151,20 +151,19 @@
         </p>
 
         <!-- Original: unnumbered Definition, page 187 -->
-        <definition xml:id="dodd-1913-definition-greater-probability">
-            <statement>
-                <p>
-                    The probability of <m>f_1</m> will be said to be greater than that of <m>f_2</m>,
-                    if the probability that the error of <m>f_1</m> will<!-- Original: footnote ‡ --><fn>The future tense. By <q>measurements,</q> as discussed here, will be meant contemplated
-                    measurements.</fn> lie in the interval from <m>-\alpha</m> to <m>+\alpha</m>
-                    <!-- page 188 (PDF 190) -->
-                    is greater than the probability that the error of <m>f_2</m> will lie in the same interval,
-                    for all positive values of <m>\alpha</m> less than some <m>\alpha'</m>,<mdash/>in other words, if the probability
-                    that <m>f_1</m> will differ from <m>a</m> by less than <m>\alpha</m> is greater than that <m>f_2</m> will differ
-                    from <m>a</m> by less than <m>\alpha</m>, when <m>\alpha \lt \alpha'</m>.
-                </p>
-            </statement>
-        </definition>
+        <paragraphs xml:id="dodd-1913-definition-greater-probability">
+            <title>Definition</title>
+            <p>
+                The probability of <m>f_1</m> will be said to be greater than that of <m>f_2</m>,
+                if the probability that the error of <m>f_1</m> will<!-- Original: footnote ‡ --><fn>The future tense. By <q>measurements,</q> as discussed here, will be meant contemplated
+                measurements.</fn> lie in the interval from <m>-\alpha</m> to <m>+\alpha</m>
+                <!-- page 188 (PDF 190) -->
+                is greater than the probability that the error of <m>f_2</m> will lie in the same interval,
+                for all positive values of <m>\alpha</m> less than some <m>\alpha'</m>,<mdash/>in other words, if the probability
+                that <m>f_1</m> will differ from <m>a</m> by less than <m>\alpha</m> is greater than that <m>f_2</m> will differ
+                from <m>a</m> by less than <m>\alpha</m>, when <m>\alpha \lt \alpha'</m>.
+            </p>
+        </paragraphs>
 
         <p>
             Some such restriction as that imposed upon <m>\alpha</m> is needed to avoid anommalies.<!-- As printed: "anom-malies" across a line break (PDF 190) -->
@@ -534,7 +533,8 @@
         </p>
 
         <!-- Original: unnumbered Example, page 194 -->
-        <example xml:id="dodd-1913-example-meter-bar">
+        <paragraphs xml:id="dodd-1913-example-meter-bar">
+            <title>Example</title>
             <p>
                 If the Gaussian law be assumed, and if it be admitted that
                 of two values for the unknown it is better to accept that which has the
@@ -547,7 +547,7 @@
                 mean is subject to the Gaussian law when the individual measurements
                 are thus subject.
             </p>
-        </example>
+        </paragraphs>
 
         <p>
             But the difference of 39.37 and such a number is so small<mdash/>if the measurements
@@ -777,16 +777,15 @@
 
         <!-- page 198 (PDF 200) -->
         <!-- Original: unnumbered Corollary, page 198 -->
-        <corollary xml:id="dodd-1913-corollary-arithmetic-mean">
-            <statement>
-                <p>
-                    The probability of the arithmetic mean of <m>n</m> measurements
-                    with the same precision, <m>h</m>, is greater than the probability of any other linear
-                    homogeneous function of the measurements with constant coefficients whose
-                    sum is unity.
-                </p>
-            </statement>
-        </corollary>
+        <paragraphs xml:id="dodd-1913-corollary-arithmetic-mean">
+            <title>Corollary</title>
+            <p>
+                The probability of the arithmetic mean of <m>n</m> measurements
+                with the same precision, <m>h</m>, is greater than the probability of any other linear
+                homogeneous function of the measurements with constant coefficients whose
+                sum is unity.
+            </p>
+        </paragraphs>
 
         <p>
             For, in the first place, the arithmetic mean is the weighted mean for
