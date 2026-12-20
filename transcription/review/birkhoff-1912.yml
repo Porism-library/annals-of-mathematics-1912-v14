@@ -1,0 +1,21 @@
+entry: birkhoff-1912
+decisions:
+  - pdf_page: 44
+    where: "Article title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The words of the title match the scan. The full stop after MAP and the capitals are just how the heading is set; a PreTeXt <title> takes neither."
+  - pdf_page: 44
+    where: "Author byline"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The name matches the scan. \"By\" and the closing full stop belong to the printed byline; the <author> element holds only the name."
+  - pdf_page: 45
+    where: "printed p. 43, paragraph \"At this point we introduce the symbol (i, k)\", \"and that (i, n − i) représents\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi the page shows a clean, slanted acute accent over the second e. It is a printed misprint, not a speck. Following the conventions' misprint rule, it is now kept as \"représents\" with an <!-- As printed --> comment. The entry has no notes section for the extra line the rule mentions, so only the comment was added."
+summary: "Three findings checked on the scan. The \"représents\" misprint is now kept as printed with a comment. The two title and byline findings were rejected because they concern only how the heading is set. Nothing is left open."
