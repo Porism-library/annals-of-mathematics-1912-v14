@@ -1,7 +1,478 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="gronwall-1912" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On Analytic Functions of Constant Modulus on a Given Contour</title>
-    <p>
-        Not yet transcribed (printed pages 72-80).
-    </p>
+    <author>T. H. Gronwall</author>
+
+    <!-- page 72 (PDF 74) -->
+    <!-- Original: § 1 -->
+    <section xml:id="gronwall-1912-section-introduction">
+        <title>Introduction</title>
+
+        <p>
+            <!-- The original's footnote * hangs on the article's title; PreTeXt allows no footnote in a title. -->
+            <!-- Original: footnote * to the title --><fn>Presented to the American Mathematical Society Sept. 10, 1912.</fn>Let <m>A</m> be a simply-connected area in the plane of the complex variable
+            <m>x</m>, and <m>C</m> the limiting contour of <m>A</m>. We assume <m>C</m> to be composed of a
+            finite number of parts of analytic curves, or more generally, to be such as
+            to allow the conformal representation of <m>A</m> on the interior of a circle. Let
+            <m>f(x)</m> be an analytic function uniform in <m>A</m> and on <m>C</m>, and having only a finite
+            number of essential singularities <m>c_1</m>, <m>c_2</m>, <m>\cdots</m>, <m>c_n</m> inside <m>A</m> and on <m>C</m>. Finally
+            let <m>P</m> be an infinite set of points on <m>C</m>, having at least one limit point distinct
+            from any of the points <m>c_1</m>, <m>\cdots</m>, <m>c_n</m> which may lie on <m>C</m>, and suppose that,
+            <m>K</m> being a given constant,
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="gronwall-1912-eq-1">
+                |f(x)| = K
+            </md>
+            in all points of <m>P</m>. It is required to find the general analytic expression for
+            <m>f(x)</m>.
+        </p>
+        <p>
+            As stated above, <m>A</m> may be represented conformally on the interior of a
+            circle, so that it is sufficient to consider the case of <m>A</m> being the interior of
+            the circle
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="gronwall-1912-eq-2">
+                |x| = R.
+            </md>
+            In <xref ref="gronwall-1912-section-preliminary" text="custom">§2</xref>, it will first be shown that under the given assumptions equation <xref ref="gronwall-1912-eq-1"/>
+            holds not only for the points of <m>P</m>, but for all points on the circumference
+            <xref ref="gronwall-1912-eq-2"/>, except for such of the essential singular points as may lie on it. Furthermore,
+            the principle of analytic continuation due to H. A. Schwarz will
+            be applied to the determination of all essential singularities, poles and zeros
+            of the function. In <xref ref="gronwall-1912-section-no-essential" text="custom">§3</xref>, the general expression for <m>f(x)</m> is given in the
+            simplest case, where there are no essential singularities inside or on the
+            circumference, and finally <xref ref="gronwall-1912-section-general-case" text="custom">§4</xref> gives the desired analytic expression in the
+            general case.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="gronwall-1912-section-preliminary">
+        <title>Preliminary investigation of the properties of <m>f(x)</m></title>
+
+        <p>
+            According to our assumption, there exists at least one limit point <m>a</m> of
+            the point-set <m>P</m> for which <m>|f(x)| = K</m>, such that <m>|a| = R</m> and is not coincident
+            with any of the essential singularities of <m>f(x)</m>.
+        </p>
+        <!-- page 73 (PDF 75) -->
+        <p>
+            Now the relation
+            <!-- Original: (3) -->
+            <md number="yes" xml:id="gronwall-1912-eq-3">
+                x = a\frac{1 + iy}{1 - iy}, \qquad y = i\frac{a - x}{a + x},
+            </md>
+            establishes a conformal representation of the interior of the circle <xref ref="gronwall-1912-eq-2"/> on
+            the upper half plane, the circumference corresponding to the real axis,
+            and <m>x = a</m> to <m>y = 0</m>. In particular, the point-set <m>P</m> is transformed into
+            a point-set <m>Q</m> on the real axis, one of the limit points of <m>Q</m> being <m>y = 0</m>.
+        </p>
+        <p>
+            Making
+            <!-- Original: (4) -->
+            <md number="yes" xml:id="gronwall-1912-eq-4">
+                g(y) = f\left(a\frac{1 + iy}{1 - iy}\right) = f(x),
+            </md>
+            it follows from the assumptions made regarding <m>f(x)</m>, that <m>g(y)</m> is uniform
+            in the upper half plane and on the real axis, having only a finite number of
+            essential singularities <m>d_1</m>, <m>d_2</m>, <m>\cdots</m>, <m>d_n</m> <m>\left(\text{where } d_\nu = i\dfrac{a - c_\nu}{a + c_\nu} \neq 0\right)</m> in the area
+            considered and on its boundary, and furthermore <m>|g(y)| = K</m> on the point-set
+            <m>Q</m>.
+        </p>
+        <p>
+            If <m>y = 0</m> were a pole of <m>g(y)</m>, we would have <m>|g(y)| \gt 2K</m> in a certain
+            vicinity of <m>y = 0</m>, which is contrary to our assumption that <m>y = 0</m> is a
+            limit point of <m>Q</m>. We therefore have, for a certain radius <m>r</m>,
+            <md>
+                g(y) = \sum_{\nu=0}^{\infty} (\alpha_\nu + i\beta_\nu)y^\nu, \qquad |y| \lt r,
+            </md>
+            where <m>\alpha_\nu</m> and <m>\beta_\nu</m> are real quantities. Writing
+            <!-- Original: (5) -->
+            <md number="yes" xml:id="gronwall-1912-eq-5">
+                \varphi(y) = \sum_{\nu=0}^{\infty} \alpha_\nu y^\nu, \qquad \psi(y) = \sum_{\nu=0}^{\infty} \beta_\nu y^\nu,
+            </md>
+            we have
+            <!-- Original: (6) -->
+            <md number="yes" xml:id="gronwall-1912-eq-6">
+                g(y) = \varphi(y) + i\psi(y), \qquad |y| \lt r,
+            </md>
+            and the condition <m>|g(y)| = K</m> for the point-set <m>Q</m> gives
+            <!-- Original: (7) -->
+            <md number="yes" xml:id="gronwall-1912-eq-7">
+                \varphi(y)^2 + \psi(y)^2 = K^2
+            </md>
+            for the points of <m>Q</m> verifying the condition <m>|y| \lt r</m>. The left hand member of
+            <xref ref="gronwall-1912-eq-7"/> being holomorphic for <m>|y| \lt r</m>, and <m>y = 0</m> being a limit point of <m>Q</m>,
+            it follows that <xref ref="gronwall-1912-eq-7"/> holds identically for <m>|y| \lt r</m>. From <xref ref="gronwall-1912-eq-6"/> and <xref ref="gronwall-1912-eq-7"/> we
+            obtain
+            <!-- Original: (8) -->
+            <md number="yes" xml:id="gronwall-1912-eq-8">
+                \varphi(y) = \frac{1}{2}\left(g(y) + \frac{K^2}{g(y)}\right), \qquad \psi(y) = \frac{1}{2i}\left(g(y) - \frac{K^2}{g(y)}\right),
+            </md>
+            and from these equations, which define <m>\varphi</m> and <m>\psi</m> throughout the entire region
+            of existence of <m>g(y)</m>, it is obvious that in the upper half plane and on the
+            real axis, <m>\varphi</m> and <m>\psi</m> are uniform and have the essential singularities <m>d_1</m>, <m>\cdots</m>, <m>d_n</m>
+            <!-- page 74 (PDF 76) -->
+            only, and from <xref ref="gronwall-1912-eq-5"/> it follows that <m>\varphi</m> and <m>\psi</m> both assume real values on the
+            part of the real axis given by <m>- r \lt y \lt r</m>.
+        </p>
+        <p>
+            Hence we may apply the principle of analytic continuation given by
+            H. A. Schwarz,<!-- Original: footnote * --><fn>H. A. Schwarz, <q>Über einige Abbildungsaufgaben,</q> <pubtitle>Journ. f. Math.</pubtitle>, 70 (1869), 105<ndash/>120.
+            See p. 107 of this paper or G. Darboux, <pubtitle>Théorie des Surfaces</pubtitle>, vol. I (1887), 174<ndash/>176.</fn> and find that <m>\varphi</m> and <m>\psi</m> are uniform in the entire <m>y</m>-plane,
+            having for essential singularities the points <m>d_1</m>, <m>\cdots</m>, <m>d_n</m> and their conjugate
+            points <m>d_1^0</m>, <m>\cdots</m>, <m>d_n^0</m>, and both assuming conjugate values for conjugate values
+            of <m>y</m>. From the last property it follows that <m>\varphi</m> and <m>\psi</m> are both real in all
+            points of the real axis (except for any of the essentially singular points
+            which may lie on it), and consequently eq. <xref ref="gronwall-1912-eq-6"/> and <xref ref="gronwall-1912-eq-7"/>, which now are
+            proved valid in the entire <m>y</m>-plane, show <em>that</em> <m>|g(y)| = K</m> <em>for all points of
+            the real axis</em>, with the possible exception of some of the essential singularities.
+            Hence <m>g(y)</m> has neither zeros nor poles on the real axis. Equations <xref ref="gronwall-1912-eq-8"/>
+            further show that a pole of either <m>\varphi(y)</m> or <m>\psi(y)</m> must be either a pole or a
+            zero of <m>g(y)</m> and conversely, that a pole or a zero of <m>g(y)</m> must be a pole for
+            both <m>\varphi(y)</m> and <m>\psi(y)</m>. Thus the poles of <m>\varphi(y)</m> are the same as those of <m>\psi(y)</m>
+            and coincide with the point-set formed by the zeros and poles of <m>g(y)</m>, and
+            if <m>y = a</m> belongs to this point-set, the same is the case with the conjugate
+            point <m>y = a_0</m>. Let <m>y = a</m> be a pole of <m>g(y)</m> of the <m>n</m>th order; then <m>a</m> is a
+            pole of the <m>n</m>th order of <m>\varphi(y)</m> and <m>\psi(y)</m>, and these functions assuming conjugate
+            values for conjugate values of <m>y</m>, <m>y = a_0</m> must be a pole of the <m>n</m>th
+            order of both <m>\varphi(y)</m> and <m>\psi(y)</m>, that is, either a pole or a zero of the <m>n</m>th order
+            of <m>g(y)</m>. Suppose <m>a_0</m> to be a pole of <m>g(y)</m>; then we have the developments
+            <md>
+                g(y) = \frac{A}{(y - a)^n} + \cdots, \qquad g(y) = \frac{B}{(y - a_0)^n} + \cdots,
+            </md>
+            whence according to <xref ref="gronwall-1912-eq-8"/>
+            <md>
+                <mrow>2\varphi(y) \amp = \frac{A}{(y - a)^n} + \cdots, \amp 2\varphi(y) \amp = \frac{B}{(y - a_0)^n} + \cdots,</mrow>
+                <mrow>2\psi(y) \amp = \frac{1}{i} \cdot \frac{A}{(y - a)^n} + \cdots, \amp 2\psi(y) \amp = \frac{1}{i} \cdot \frac{B}{(y - a_0)^n} + \cdots,</mrow>
+            </md>
+            and as <m>\varphi(y)</m> and <m>\varphi(y_0)</m>, <m>\psi(y)</m> and <m>\psi(y_0)</m> are conjugate quantities, we must
+            have
+            <md>
+                <mrow>B \amp = A_0,</mrow>
+                <mrow>\frac{B}{i} \amp = \left(\frac{A}{i}\right)_0 = - \frac{A_0}{i}, \qquad \text{or} \qquad B = - A_0,</mrow>
+            </md>
+            whence <m>B = A_0 = A = 0</m> contrary to our assumption. Therefore <m>a_0</m>
+            is a zero of the <m>n</m>th order of <m>g(y)</m>, and in the same way it is shown that if
+            <m>y = a</m> is a zero of the <m>n</m>th order of <m>g(y)</m>, <m>y = a_0</m> is a pole of the <m>n</m>th order.
+        </p>
+        <!-- page 75 (PDF 77) -->
+        <p>
+            Returning to the variable <m>x</m>, it is known that to two conjugate values of
+            <m>y</m> there correspond two points <m>x = a</m> and <m>x = a'</m>, which are connected through
+            the transformation by reciprocal radii
+            <!-- Original: (9) -->
+            <md number="yes" xml:id="gronwall-1912-eq-9">
+                a' = \frac{R^2}{a_0}, \qquad a = \frac{R^2}{a_0'},
+            </md>
+            and for <m>|x| = R</m>, we have
+            <!-- Original: (10) -->
+            <md number="yes" xml:id="gronwall-1912-eq-10">
+                \left|\frac{x - a}{x - a'}\right| = \frac{|a|}{R}.
+            </md>
+        </p>
+        <p>
+            From what we have shown for the <m>y</m>-plane it then follows that <m>f(x)</m> exists
+            and is uniform in the entire <m>x</m>-plane; that two reciprocal points <m>c_\nu</m> and <m>c_\nu'</m>
+            are both, or neither, essential singularities of <m>f(x)</m>, and that <m>x = a</m> being a
+            zero of the <m>n</m>th order (or <m>x = b</m> a pole of the <m>n</m>th order) inside the circle
+            <m>|x| = R</m>, <m>x = a'</m> is a pole of the <m>n</m>th order (or <m>x = b'</m> a zero of the <m>n</m>th order)
+            outside the circle, and vice versa.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="gronwall-1912-section-no-essential">
+        <title>The analytic expression for <m>f(x)</m> when there are no essential singularities</title>
+
+        <p>
+            We now consider the particularly simple case where <m>f(x)</m> has no essential
+            singularities inside or on the circle <m>|x| = R</m>. According to the preceding
+            paragraph, <m>f(x)</m> then has no essential singularities outside of <m>|x| = R</m>, so
+            that <m>f(x)</m> is a rational function. Let
+            <md>
+                a_1, \quad a_2, \quad \cdots, \quad a_m
+            </md>
+            be the zeros, and
+            <md>
+                b_1, \quad b_2, \quad \cdots, \quad b_n
+            </md>
+            the poles of <m>f(x)</m> inside <m>|x| = R</m>, each written as many times as indicated
+            by its order; making
+            <!-- Original: (11) -->
+            <md number="yes" xml:id="gronwall-1912-eq-11">
+                f_1(x) = \frac{\displaystyle\prod_{\nu=1}^{m} \frac{R(x - a_\nu)}{a_\nu(x - a_\nu')}}{\displaystyle\prod_{\nu=1}^{n} \frac{R(x - b_\nu)}{b_\nu(x - b_\nu')}}
+            </md>
+            (where, for <m>a_\nu = 0</m>, the factor <m>R(x - a_\nu)/a_\nu(x - a_\nu')</m> has to be replaced by
+            <m>x/R</m>, the same remark applying to any <m>b_\nu = 0</m>), and
+            <!-- Original: (12) -->
+            <md number="yes" xml:id="gronwall-1912-eq-12">
+                f(x) = f_1(x)f_2(x),
+            </md>
+            it is seen that <m>f_2(x)</m>, being rational and having neither zeros nor poles, must
+            be a constant, and as further, according to <xref ref="gronwall-1912-eq-10"/>,
+            <md>
+                |f_1(x)| = 1 \qquad \text{for} \qquad |x| = R,
+            </md>
+            we have <m>|f_2(x)| = K</m> for <m>|x| = R</m> and consequently for every <m>x</m>, so that
+            <!-- page 76 (PDF 78) -->
+            <m>f_2(x) = Ke^{\gamma i}</m>, where <m>\gamma</m> is real. We thus finally obtain
+            <!-- Original: (13) -->
+            <md number="yes" xml:id="gronwall-1912-eq-13">
+                f(x) = Ke^{\gamma i} \prod_{\nu=1}^{m} \frac{R(x - a_\nu)}{a_\nu(x - a_\nu')} \cdot \prod_{\nu=1}^{n} \frac{b_\nu(x - b_\nu')}{R(x - b_\nu)}.
+            </md>
+        </p>
+        <p>
+            This result is known<!-- Original: footnote * --><fn>See, for instance, O. Blumenthal, <q>Sur le mode de croissance des fonctions entières,</q> <pubtitle>Bull.
+            Soc. Math. de France</pubtitle>, 35 (1907), 213<ndash/>232, where it is obtained on pp. 214<ndash/>215 by the aid of
+            harmonic functions.</fn> in the particular case where it is supposed from the
+            beginning that <m>f(x)</m> has a constant modulus on the entire circumference
+            and not only in a point-set <m>P</m>. It may also be obtained in the following
+            manner after showing that <m>|f(x)| = K</m> on the entire circumference <m>|x| = R</m>,
+            but without investigating the properties of <m>f(x)</m> outside the circle. Forming
+            <xref ref="gronwall-1912-eq-11"/> and <xref ref="gronwall-1912-eq-12"/> as previously, it is seen at once that <m>f_2(x)</m> has neither zeros
+            nor poles for <m>|x| \eqqlt R</m>, and that
+            <md>
+                |f_2(x)| = K \qquad \text{for} \qquad |x| = R,
+            </md>
+            whence
+            <md>
+                \left|\frac{1}{f_2(x)}\right| = \frac{1}{K} \qquad \text{for} \qquad |x| = R.
+            </md>
+            Both <m>f_2(x)</m> and <m>1/f_2(x)</m> being holomorphic for <m>|x| \eqqlt R</m>, it follows that
+            <md>
+                <mrow>|f_2(x)| \amp \eqqlt K \qquad \text{for} \qquad |x| \eqqlt R,</mrow>
+                <mrow>\left|\frac{1}{f_2(x)}\right| \amp \eqqlt \frac{1}{K} \qquad \text{for} \qquad |x| \eqqlt R,</mrow>
+            </md>
+            so that
+            <md>
+                |f_2(x)| = K \qquad \text{for} \qquad |x| \eqqlt R,
+            </md>
+            whence it is easily seen that <m>f_2(x) = \text{const.} = Ke^{\gamma i}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="gronwall-1912-section-general-case">
+        <title>The analytic expression for <m>f(x)</m> in the general case</title>
+
+        <p>
+            We first remark that, for <m>|x| = R</m>, <m>x</m> and <m>R^2/x</m> are conjugate quantities,
+            and consequently also
+            <md>
+                \frac{A}{(x - a)^n} \qquad \text{and} \qquad \frac{A_0}{\left(\dfrac{R^2}{x} - a_0\right)^n}.
+            </md>
+            By a simple transformation of the latter expression, we see that, for <m>|x| = R</m>,
+            <!-- Original: (14) -->
+            <md number="yes" xml:id="gronwall-1912-eq-14">
+                \frac{A}{(x - a)^n} \qquad \text{and} \qquad \frac{(- 1)^n A_0 a'^n x^n}{R^{2n}(x - a')^n}
+            </md>
+            are conjugate quantities.
+        </p>
+        <p>
+            Furthermore, let us distribute the zeros of <m>f(x)</m> inside <m>|x| = R</m> into <m>n</m>
+            groups
+            <!-- page 77 (PDF 79) -->
+            <md>
+                \begin{array}{ccccc}
+                a_{11}, \amp a_{12}, \amp \cdots, \amp a_{1\lambda}, \amp \cdots\\
+                \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots\\
+                a_{n1}, \amp a_{n2}, \amp \cdots, \amp a_{n\lambda}, \amp \cdots
+                \end{array}
+            </md>
+            such that
+            <md>
+                \lim_{\lambda=\infty} a_{\nu\lambda} = c_\nu \qquad (\nu = 1, 2, \cdots, n),
+            </md>
+            and similarly the poles inside <m>|x| = R</m>:
+            <md>
+                \begin{array}{ccccc}
+                b_{11}, \amp b_{12}, \amp \cdots, \amp b_{1\lambda}, \amp \cdots\\
+                \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots\\
+                b_{n1}, \amp b_{n2}, \amp \cdots, \amp b_{n\lambda}, \amp \cdots
+                \end{array}
+            </md>
+            so that
+            <md>
+                \lim_{\lambda=\infty} b_{\nu\lambda} = c_\nu \qquad (\nu = 1, 2, \cdots n)
+            </md>
+            <!-- The original's footnote mark * stands at the end of the display above; PreTeXt allows no footnote in mathematics. -->
+            <!-- Original: footnote * --><fn>In the case where <m>c_\nu</m> is not a limit point of poles or zeros, the corresponding primary factors
+            should be suppressed in equations <xref ref="gronwall-1912-eq-15"/> to <xref ref="gronwall-1912-eq-17"/>.</fn>
+        </p>
+        <p>
+            We now form the primary factor
+            <!-- Original: (15); the number is not printed beside the display, but the text cites it as (15) -->
+            <md number="yes" xml:id="gronwall-1912-eq-15">
+                E(x; a_{\nu\lambda}, a_{\nu\lambda}'; c_\nu, c_\nu') = \frac{1 - \dfrac{a_{\nu\lambda} - c_\nu}{a_{\nu\lambda}} \cdot \dfrac{x}{x - c_\nu}}{1 - \dfrac{a_{\nu\lambda}' - c_\nu'}{x - c_\nu'}} \cdot e^{\sum\limits_{\mu=1}^{n_\lambda - 1} \frac{1}{\mu} \left[\left(\frac{a_{\nu\lambda} - c_\nu}{a_{\nu\lambda}} \frac{x}{x - c_\nu}\right)^\mu - \left(\frac{a_{\nu\lambda}' - c_\nu'}{x - c_\nu'}\right)^\mu\right]},
+            </md>
+            where <m>n_\lambda</m> is an integer to be determined later.
+        </p>
+        <p>
+            For <m>|x| = R</m>, we have by <xref ref="gronwall-1912-eq-10"/>
+            <md>
+                \left|\frac{1 - \dfrac{a_{\nu\lambda} - c_\nu}{a_{\nu\lambda}} \dfrac{x}{x - c_\nu}}{1 - \dfrac{a_{\nu\lambda}' - c_\nu'}{x - c_\nu'}}\right| = \left|\frac{c_\nu}{a_{\nu\lambda}} \frac{x - c_\nu'}{x - c_\nu} \frac{x - a_{\nu\lambda}}{x - a_{\nu\lambda}'}\right| = \left|\frac{c_\nu}{a_{\nu\lambda}}\right| \cdot \frac{R}{|c_\nu|} \cdot \frac{|a_{\nu\lambda}|}{R} = 1,
+            </md>
+            and according to <xref ref="gronwall-1912-eq-14"/>, the two terms inside the bracket in the exponential
+            are conjugate quantities for <m>|x| = R</m>. Therefore we have
+            <!-- Original: (16) -->
+            <md number="yes" xml:id="gronwall-1912-eq-16">
+                |E(x; a_{\nu\lambda}, a_{\nu\lambda}'; c_\nu, c_\nu')| = 1 \qquad \text{for} \qquad |x| = R.
+            </md>
+            In the case <m>c_\nu = 0</m>, <m>c_\nu' = \infty</m>, the expression <xref ref="gronwall-1912-eq-15"/> should be replaced by
+            <!-- Original: (15a); PreTeXt cannot letter an equation number, so the display is unnumbered -->
+            <md xml:id="gronwall-1912-eq-15a">
+                E(x; a_{\nu\lambda}, a_{\nu\lambda}'; 0, \infty) = \frac{1 - \dfrac{a_{\nu\lambda}}{x}}{1 - \dfrac{x}{a_{\nu\lambda}'}} e^{\sum\limits_{\mu=1}^{n_\lambda - 1} \frac{1}{\mu} \left[\left(\frac{a_{\nu\lambda}}{x}\right)^\mu - \left(\frac{x}{a_{\nu\lambda}'}\right)^\mu\right]},
+            </md>
+            where we obviously have
+            <!-- Original: (16a); unnumbered, as (15a) -->
+            <md xml:id="gronwall-1912-eq-16a">
+                |E(x; a_{\nu\lambda}, a_{\nu\lambda}'; 0, \infty)| = 1 \qquad \text{for} \qquad |x| = R,
+            </md>
+            and in the case of <m>a_{\nu\lambda} = 0</m>, <m>a_{\nu\lambda}' = \infty</m> we write
+            <!-- Original: (15b); unnumbered, as (15a) -->
+            <md xml:id="gronwall-1912-eq-15b">
+                E(x; 0, \infty; c_\nu, c_\nu') = \frac{x}{R},
+            </md>
+            <!-- page 78 (PDF 80) -->
+            so that
+            <!-- Original: (16b); unnumbered, as (15a) -->
+            <md xml:id="gronwall-1912-eq-16b">
+                |E(x; 0, \infty; c_\nu, c_\nu')| = 1 \qquad \text{for} \qquad |x| = R.
+            </md>
+        </p>
+        <p>
+            It is shown in the classical way,<!-- Original: footnote * --><fn>See, for instance, K. Weierstrass, <q>Zur Theorie der eindeutigen analytischen Funktionen,</q>
+            <pubtitle>Abhandl. d. Ak. d. Wiss. Berlin</pubtitle>, 1876, 11<ndash/>60, or <pubtitle>Abhandlungen aus der Funktionenlehre</pubtitle>, 1<ndash/>52,
+            or <pubtitle>Math. Werke</pubtitle>, II, 77<ndash/>124; G. Mittag-Leffler, <q>Sur la représentation analytique des fonctions
+            monogènes uniformes d'une variable indépendante,</q> <pubtitle>Acta Math.</pubtitle>, 4 (1884), 1<ndash/>79.</fn> that by conveniently determining <m>n_\lambda</m>
+            (for instance, <m>n_\lambda = \lambda</m>), the infinite product
+            <md>
+                \prod_{\lambda=1}^{\infty} E(x; a_{\nu\lambda}, a_{\nu\lambda}'; c_\nu, c_\nu')
+            </md>
+            is uniformly convergent in any part of the plane for which <m>c_\nu</m>, <m>c_\nu'</m> and <m>a_{\nu1}'</m>,
+            <m>a_{\nu2}'</m>, <m>\cdots</m> are exterior points, and that the product represents a uniform
+            analytic function of <m>x</m>, having <m>c_\nu</m> and <m>c_\nu'</m> for its essential singularities, <m>a_{\nu1}</m>, <m>a_{\nu2}</m>,
+            <m>\cdots</m> for its zeros, <m>a_{\nu1}'</m>, <m>a_{\nu2}'</m>, <m>\cdots</m> for its poles, and finally of modulus <m>= 1</m> for
+            <m>|x| = R</m>.
+        </p>
+        <p>
+            Now make
+            <!-- Original: (17) -->
+            <md number="yes" xml:id="gronwall-1912-eq-17">
+                f(x) = \prod_{\nu=1}^{n} \prod_{\lambda=1}^{\infty} E(x; a_{\nu\lambda}, a'_{\nu\lambda}; c_\nu, c_\nu') \cdot f_1(x);
+            </md>
+            then <m>f_1(x)</m> has neither zeros, nor poles, nor essential singularities outside of
+            the points <m>c_\nu</m>, <m>c_\nu'</m> (<m>\nu = 1, 2, \cdots, n</m>), and furthermore
+            <!-- Original: (18); the number is not printed beside the display, but the text cites it as (18) on page 79 -->
+            <md number="yes" xml:id="gronwall-1912-eq-18">
+                |f_1(x)| = K \quad \text{for} \quad |x| = R.
+            </md>
+        </p>
+        <p>
+            Let <m>c_1</m>, <m>c_2</m>, <m>\cdots</m>, <m>c_m</m> be those of the points <m>c_1</m>, <m>\cdots</m>, <m>c_n</m> that lie inside, and
+            <m>c_{m+1}</m>, <m>\cdots</m>, <m>c_n</m> those that lie on the circumference <m>|x| = R</m>; as obviously
+            <m>c_\nu' = c_\nu</m> for <m>\nu = m + 1</m>, <m>\cdots</m>, <m>n</m>, the only possible zeros or singularities of
+            <m>f_1(x)</m> are <m>c_1, \cdots, c_m; c_1', \cdots, c_m'; c_{m+1}, \cdots, c_n</m>.
+        </p>
+        <p>
+            In the vicinity of <m>x = c_\nu</m> (<m>\nu = 1, 2, \cdots, n</m>) we have the following development
+            (Weierstrass, l. c.):
+            <!-- Original: (19) -->
+            <md number="yes" xml:id="gronwall-1912-eq-19">
+                f_1(x) = (x - c_\nu)^{l_\nu} e^{G_\nu\left(\frac{1}{x - c_\nu}\right) + P_\nu(x - c_\nu)},
+            </md>
+            where <m>l_\nu</m> is an integer and
+            <!-- Original: (20) -->
+            <md number="yes" xml:id="gronwall-1912-eq-20">
+                G_\nu\left(\frac{1}{x - c_\nu}\right) = \sum_{\lambda=1}^{\infty} A_{\nu\lambda}\left(\frac{1}{x - c_\nu}\right)^\lambda
+            </md>
+            an integral function of its argument. Writing
+            <!-- Original: (21) -->
+            <md number="yes" xml:id="gronwall-1912-eq-21">
+                \varphi_\nu(x) = \left(\frac{R}{c_\nu} \frac{x - c_\nu}{x - c_\nu'}\right)^{l_\nu} e^{\sum\limits_{\lambda=1}^{\infty} \left[\frac{A_{\nu\lambda}}{(x - c_\nu)^\lambda} + \frac{(-1)^{\lambda+1}(A_{\nu\lambda})_0 {c_\nu'}^{\lambda} x^\lambda}{R^{2\lambda}(x - c_\nu')^\lambda}\right]},
+            </md>
+            <!-- page 79 (PDF 81) -->
+            or, respectively, for <m>c_\nu = 0</m>,
+            <!-- Original: (21a); unnumbered, as (15a) -->
+            <md xml:id="gronwall-1912-eq-21a">
+                \varphi_\nu(x) = \left(\frac{x}{R}\right)^{l_\nu} e^{\sum\limits_{\lambda=1}^{\infty} \left[\frac{A_{\nu\lambda}}{x^\lambda} - \frac{(A_{\nu\lambda})_0 x^\lambda}{R^{2\lambda}}\right]},
+            </md>
+            <m>\varphi_\nu(x)</m> has no zeros or singularities except <m>c_\nu</m>, <m>c_\nu'</m>, and by <xref ref="gronwall-1912-eq-10"/> and <xref ref="gronwall-1912-eq-14"/>
+            <!-- Original: (22) -->
+            <md number="yes" xml:id="gronwall-1912-eq-22">
+                |\varphi_\nu(x)| = 1 \qquad \text{for} \qquad |x| = R.
+            </md>
+            Now let us make
+            <!-- Original: (23) -->
+            <md number="yes" xml:id="gronwall-1912-eq-23">
+                f_1(x) = \varphi_1(x)\varphi_2(x) \cdots \varphi_m(x) \cdot f_2(x);
+            </md>
+            then, by <xref ref="gronwall-1912-eq-19"/> and <xref ref="gronwall-1912-eq-21"/>, <m>f_2(x)</m> is holomorphic and different from zero for
+            <m>x = c_\nu</m> (<m>\nu = 1, 2, \cdots, m</m>), and by <xref ref="gronwall-1912-eq-18"/> and <xref ref="gronwall-1912-eq-22"/>,
+            <!-- Original: (24) -->
+            <md number="yes" xml:id="gronwall-1912-eq-24">
+                |f_2(x)| = K \quad \text{for} \quad |x| = R.
+            </md>
+            Accordingly, <m>f_2(x)</m> is also holomorphic and different from zero for <m>x = c_\nu'</m>
+            (<m>\nu = 1, 2, \cdots, m</m>), so that the only possible singularities or zeros of <m>f_2(x)</m>
+            are <m>x = c_{m+1}</m>, <m>\cdots</m>, <m>c_n</m>, and in the vicinity of each of these we have, by <xref ref="gronwall-1912-eq-19"/>
+            and <xref ref="gronwall-1912-eq-23"/>,
+            <!-- Original: (25) -->
+            <md number="yes" xml:id="gronwall-1912-eq-25">
+                f_2(x) = (x - c_\nu)^{l_\nu} e^{G_\nu\left(\frac{1}{x - c_\nu}\right) + P_{\nu1}(x - c_\nu)} \qquad (\nu = m + 1, \cdots, n).
+            </md>
+        </p>
+        <p>
+            Now make the conformal representation
+            <md>
+                y = i\frac{c_\nu - x}{c_\nu + x};
+            </md>
+            then in the vicinity of <m>y = 0</m> (corresponding to <m>x = c</m>) we have
+            <md>
+                \log f_2(x) = l_\nu \log\left(\frac{- 2c_\nu y}{y + i}\right) + \sum_{\lambda=1}^{\infty} \frac{B_{\nu\lambda} + iC_{\nu\lambda}}{y^\lambda} + \sum_{\lambda=0}^{\infty} (\bar{B}_{\nu\lambda} + i\bar{C}_{\nu\lambda})y^\lambda,
+            </md>
+            where all <m>B</m> and <m>C</m> are real quantities. For <m>y</m> real (corresponding to <m>|x| = R</m>)
+            the real part of this expression is
+            <md>
+                \frac{1}{2}l_\nu \log \frac{y^2}{y^2 + 1} + l_\nu \log(2R) + \sum_{\lambda=1}^{\infty} \frac{B_{\nu\lambda}}{y^\lambda} + \sum_{\lambda=0}^{\infty} \bar{B}_{\nu\lambda} y^\lambda,
+            </md>
+            and as, according to <xref ref="gronwall-1912-eq-24"/>, this is equal to <m>\log K</m>, we must have
+            <md>
+                l_\nu = 0, \qquad B_{\nu\lambda} = \bar{B}_{\nu\lambda} = 0 \quad \left(\begin{array}{l} \lambda = 1, 2, 3, \cdots\\ \nu = m + 1, \cdots, n \end{array}\right).
+            </md>
+            Consequently, making
+            <!-- Original: (26) -->
+            <md number="yes" xml:id="gronwall-1912-eq-26">
+                \varphi_\nu(x) = e^{\sum\limits_{\lambda=1}^{\infty} iC_{\nu\lambda}\left(\frac{c_\nu + x}{i(c_\nu - x)}\right)^\lambda} = e^{\sum\limits_{\lambda=1}^{\infty} i^{\lambda+1}C_{\nu\lambda}\left(\frac{x + c_\nu}{x - c_\nu}\right)^\lambda} \qquad (\nu = m + 1, \cdots, n),
+            </md>
+            <m>\varphi_\nu</m> has neither zeros nor poles, its only possible essential singularity is <m>c_\nu</m>,
+            and
+            <!-- Original: (27) -->
+            <md number="yes" xml:id="gronwall-1912-eq-27">
+                |\varphi_\nu(x)| = 1 \quad \text{for} \quad |x| = R.
+            </md>
+        </p>
+        <!-- page 80 (PDF 82) -->
+        <p>
+            Now writing
+            <!-- Original: (28) -->
+            <md number="yes" xml:id="gronwall-1912-eq-28">
+                f_2(x) = \varphi_{m+1}(x) \cdots \varphi_n(x) \cdot f_3(x),
+            </md>
+            <m>f_3(x)</m> has no singularities and therefore is a constant; furthermore <m>|f_3(x)| = K</m>
+            for <m>|x| = R</m>, so that finally
+            <!-- Original: (29) -->
+            <md number="yes" xml:id="gronwall-1912-eq-29">
+                f_3(x) = Ke^{\gamma i}.
+            </md>
+        </p>
+        <p>
+            We have thus solved the proposed problem, and it is evident that the method
+            used may be extended to the case where the essential singularities of <m>f(x)</m>
+            inside or on <m>|x| = R</m>, instead of being finite in number, form a point-set
+            belonging to the general class considered by Mittag-Leffler in the paper
+            previously quoted.
+        </p>
+    </section>
 </chapter>
