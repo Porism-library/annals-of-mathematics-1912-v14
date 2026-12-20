@@ -63,6 +63,28 @@ short radical on 2026-12-20.**
 
 - **Printed unnumbered blocks** ("Definition.", "Definitions.", "Example.", "Corollary.", "Remark.", "Note." and the like, with no number) are `paragraphs` with the printed word as their `title`, not `definition`/`example`/`corollary` blocks, so they take nothing from the block counter and the printed theorem numbers survive.  A printed "Theorem 8" must build as a theorem whose number matches the print; check it after building.
 
+## Printed numbers (reviewer, 2026-12-20)
+
+Zach chose "as printed" for journal volumes: every number a reader sees matches the page.
+
+- The build numbers each article on its own (`porism.numbering="article"` in `project.ptx`):
+  equation (1), Theorem 8, Section 3, Figure 2, with no article prefix, in the web edition and
+  the PDF.
+- **A display gets `number="yes"` only when its printed label is the next number in the
+  article's run** (1, 2, 3, …).  Every other printed label is written by hand at the end of
+  the display: `\tag{15a}`, `\tag{A}`, `\tag{10'}` (primes as apostrophes), or `\tag*{(30)'}`
+  where the prime stands outside the brackets.  A display of several lines with one hand
+  label has no numbered lines.  Articles that restart their numbering in each § (Osgood)
+  are hand-labelled throughout.
+- **References to a hand-labelled display** are `xref`s with `text="custom"` and the printed
+  label as link text: `<xref ref="…" text="custom">(15a)</xref>`.
+- **A block printed with a Roman numeral** ("Theorem I.", "Property IV.") keeps its block
+  (`theorem`, `proposition`, …) with the bare numeral as its `title`.  The build shows the
+  numeral as its number ("Theorem I") and the numeral takes nothing from the counter the other
+  blocks share.  References to it are `xref`s and read "Theorem I".
+- An unnumbered printed statement is still a block (standing rule), so PreTeXt gives it the
+  article's next number; that number is the only one the page does not print.
+
 ## Other text rules (reviewer, 2026-12-20)
 
 - **An unnumbered block inside an introduction** (e.g. MacGregor's run-in "Definitions." in § 1's introduction): PreTeXt allows no `paragraphs` there, so the printed run-in head becomes the paragraph's opening words (`<em>Definitions.</em> …`), with a comment.
