@@ -106,7 +106,7 @@
             of this group. This transformation group is evidently simply isomorphic
             with the central quotient group of <m>G</m>, and hence it follows that the index of
             the central of <m>G</m> under <m>H</m> is a divisor of <m>p - 1</m>. If <m>i</m> represents this index,
-            the order of the cental quotient group of <m>G</m> is <m>ip</m>, and it is evident that any
+            the order of the cental<!-- As printed: "cental" (for "central") --> quotient group of <m>G</m> is <m>ip</m>, and it is evident that any
             possible isomorphism between the group of order <m>ip</m> contained in the
             <!-- page 97 (PDF 99) -->
             metacyclic group of order <m>p(p - 1)</m> and any abelian group whatever will result
