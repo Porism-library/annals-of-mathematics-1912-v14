@@ -1,0 +1,45 @@
+entry: bateman-1912
+decisions:
+  - pdf_page: 53
+    where: "Article title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Every entry of the volume gives its title in title case without the full stop of the all-capitals heading; the wording matches the scan."
+  - pdf_page: 53
+    where: "Numbered equations (1)–(12)"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The entry is correct: it uses number=\"yes\" and xrefs, and comments record the printed numbers. But publication/publication.ptx sets <equations level=\"1\"/>, so the build will probably print chapter-prefixed labels such as (4.1) where the page prints (1). That file is book-wide and outside this entry. A person must decide whether to change the equation numbering level (e.g. to 0) for the whole volume."
+  - pdf_page: 55
+    where: "First display after 'Differentiating we find that' (commas)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already has ',\\quad' after the first and second equations, as the scan shows."
+  - pdf_page: 55
+    where: "Same display, third equation ∂w/∂z = m + K ∂θ/∂z"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoomed scan does print m, which is a misprint for n. Kept as printed and added the required <!-- As printed --> comment."
+  - pdf_page: 55
+    where: "Definition of K, last term η′(z − ζ)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoomed scan does print η′, which is a misprint for n′. Kept as printed and added the <!-- As printed --> comment."
+  - pdf_page: 58
+    where: "First toroidal identity after 'we find that'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints no constant factor. From the given coordinates, ρ² + (z + ia)² = 2a²e^{iψ}/(cosh σ − cos ψ), so the right-hand side lacks the factor 1/(a√2). Kept as printed, and the existing As-printed comment now records the omission as well as the stray parenthesis."
+  - pdf_page: 58
+    where: "Closing place and date"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Under the closing-line convention, added a comment recording the two-line layout and the small capitals of 'Bryn Mawr College,'."
+summary: "Out of seven distinct findings, four were real but small. Two misprints on PDF 55 and an omitted constant on PDF 58 lacked As-printed comments, and the layout of the closing line was not recorded; all four now have XML comments, and the text is unchanged. Two findings were rejected (title case; commas already present). One book-wide question remains: the equation-numbering level in publication.ptx may make the labels differ from the printed (1)–(12)."
