@@ -88,14 +88,13 @@
         </statement>
     </theorem>
 
-    <p>
-        To prove this theorem we make use of the following inequality<!-- Original: footnote * --><fn xml:id="hildebrandt-1912-fn-riesz">Cf. Riess, <pubtitle>Math. Ann.</pubtitle>, vol. 69 (1910), p. 455.</fn>
+    <!-- The display (1) and "where m > 0, ..." are one paragraph as printed; the id names it for references to (1′). -->
+    <p xml:id="hildebrandt-1912-p-extension">
+        To prove this theorem we make use of the following inequality<!-- Original: footnote * --><fn xml:id="hildebrandt-1912-fn-riesz"><!-- As printed: "Riess" (for Riesz) -->Cf. Riess, <pubtitle>Math. Ann.</pubtitle>, vol. 69 (1910), p. 455.</fn>
         <!-- Original: (1) -->
         <md number="yes" xml:id="hildebrandt-1912-equation-inequality">
             \left[ \sum_{p=1}^{n} |a_p + b_p|^m \right]^k \eqoverlt \left[ \sum_{p=1}^{n} |a_p|^m \right]^k + \left[ \sum_{p=1}^{n} |b_p|^m \right]^k,
         </md>
-    </p>
-    <p xml:id="hildebrandt-1912-p-extension">
         where <m>m > 0</m>, and <m>k = 1/m</m> if <m>m > 1</m> and <m>k = 1</m> if <m>m \lt 1</m>. This inequality
         may be extended to <m>n</m> infinite if the series on the right hand side are convergent.
         We shall refer to this extension as inequality <m>(1')</m>.
@@ -118,6 +117,7 @@
         Using the inequality <xref ref="hildebrandt-1912-p-extension" text="custom"><m>(1')</m></xref> and the fact that <m>k \eqoverlt 1</m> for every <m>m</m>, we have:
         <md>
             <mrow>\left[ \sum_{p} |x_{np} - x_p|^m \right]^k \amp \eqoverlt \sum_{p=1}^{p_1} \left[ |x_{np} - x_p|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x_{np} - x_p|^m \right]^k</mrow>
+            <!-- As printed: "|x|^m" without the subscript p in the last sum (the sense wants |x_p|^m) -->
             <mrow>\amp \eqoverlt e + \left[ \sum_{p=p_1}^{\infty} |x_{np}|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x|^m \right]^k \eqoverlt 3e,</mrow>
         </md>
         i. e., for every <m>e > 0</m> there exists an <m>n_e</m>, viz., the <m>n_e</m> needed for inequality

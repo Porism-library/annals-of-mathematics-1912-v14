@@ -68,3 +68,32 @@ None (the article has no divisions).
 ## Unreadable
 
 Nothing.
+
+## After the AI review (20 December)
+
+Two reviews (Claude: no findings; Codex: four). Each place was checked on the scan.
+
+### Fixes
+
+- PDF 84, Theorem II, equation (1): the display ends with a comma and "where m > 0, and
+  k = 1/m …" starts at the left margin without indent, continuing the same sentence. The
+  paragraph break after (1) is removed; the `xml:id` `hildebrandt-1912-p-extension` (target
+  of the references to (1′)) now sits on the merged paragraph. Checked on the scan.
+- PDF 84 footnote * ("Riess") and PDF 85 first display, second line (`|x|^m`): the misprints
+  were already kept as printed and listed above; they now also carry an
+  `<!-- As printed: ... -->` comment in the source. Checked on the scan.
+
+### Points for the reviewer
+
+- PDF 85, first display, second line: the small mark to the upper right of the first Σ
+  (Codex: "prime-like"). At 6× it is a small tick at mid-height of the Σ; a prime makes no
+  sense there. Still transcribed as a blemish (no prime); please confirm.
+- PDF 85, second display after (3), right side: the opening delimiter before
+  `\sum_p |x_p|^m` is a thin upright stroke with no arms, unlike the other `[` in the same
+  line. Kept as a damaged `[` (it pairs with the following `]^k`); please confirm.
+
+### Not changed
+
+- PDF 83, second display: the dark upright mark before "follows" (Codex, low confidence).
+  At 8× it is a stray ")"-like mark standing alone between the two formulas, with nothing
+  for it to close; a blemish, already noted above. False alarm.
