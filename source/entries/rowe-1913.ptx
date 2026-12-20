@@ -41,6 +41,7 @@
             Let the parametric equations of the rational curve of order <m>n</m> in space
             of <m>d</m> dimensions which we call <m>R_d^n</m> be written
             <!-- Original: (1) -->
+            <!-- As printed: denominator "1 - 2", a misprint for 1·2 (PDF 201) -->
             <md number="yes" xml:id="rowe-1913-equation-parametric">
                 x_i = a_i t^n + nb_i t^{n-1} + \frac{n(n - 1)}{1 - 2} c_i t^{n-2} \cdots; \qquad i = 0, 1, 2, 3, \cdots d;
             </md>
@@ -100,8 +101,6 @@
             <md number="yes" xml:id="rowe-1913-equation-quartic-symbolic">
                 x_0 = (\alpha t)^4, \quad x_1 = (\beta t)^4, \quad x_2 = (\gamma t)^4.
             </md>
-        </p>
-        <p>
             For <xref ref="rowe-1913-equation-quartic-symbolic"/> the expression <xref ref="rowe-1913-equation-fourfold-matrix"/> becomes
             <!-- Original: (8) -->
             <md number="yes" xml:id="rowe-1913-equation-quartic-matrix">
@@ -112,8 +111,6 @@
                     \gamma_1^3 \amp \gamma_1^2\gamma_2 \amp \gamma_1\gamma_2^2 \amp \gamma_2^3
                 \end{vmatrix} = 0.
             </md>
-        </p>
-        <p>
             <!-- (9) and (10) are names the text gives to two cubics that are never displayed; they stay as printed text. -->
             Let us actually calculate the two cubics found by striking out the fourth
             and third columns in the matrix <xref ref="rowe-1913-equation-quartic-matrix"/>; the first of these we shall refer to as
@@ -230,12 +227,12 @@
             For convenience let the following system of abbreviations be used for the <m>R_2^5</m>:
             <!-- Original: (20), one number for the four lines -->
             <md number="yes" xml:id="rowe-1913-equation-abbreviations">
-                \begin{array}{lllll}
-                \alpha = \lvert abc\rvert \amp \beta = \lvert abd\rvert \amp \gamma = \lvert abe\rvert \amp \delta = \lvert abf\rvert \amp \lambda = \lvert acd\rvert \\
-                \alpha' = \lvert def\rvert \amp \beta' = \lvert cef\rvert \amp \gamma' = \lvert bef\rvert \amp \delta' = \lvert aef\rvert \amp \lambda' = \lvert cdf\rvert \\
-                \mu = \lvert ace\rvert \amp \nu = \lvert acf\rvert \amp \psi = \lvert ade\rvert \amp \varphi = \lvert bcd\rvert \amp \chi = \lvert bce\rvert \\
-                \mu' = \lvert bdf\rvert \amp \nu' = \lvert adf\rvert \amp \psi' = \lvert bcf\rvert \amp \varphi' = \lvert cde\rvert \amp \chi' = \lvert bde\rvert.
-                \end{array}
+                \begin{aligned}
+                \amp \alpha = \lvert abc\rvert \amp\amp \beta = \lvert abd\rvert \amp\amp \gamma = \lvert abe\rvert \amp\amp \delta = \lvert abf\rvert \amp\amp \lambda = \lvert acd\rvert \\
+                \amp \alpha' = \lvert def\rvert \amp\amp \beta' = \lvert cef\rvert \amp\amp \gamma' = \lvert bef\rvert \amp\amp \delta' = \lvert aef\rvert \amp\amp \lambda' = \lvert cdf\rvert \\
+                \amp \mu = \lvert ace\rvert \amp\amp \nu = \lvert acf\rvert \amp\amp \psi = \lvert ade\rvert \amp\amp \varphi = \lvert bcd\rvert \amp\amp \chi = \lvert bce\rvert \\
+                \amp \mu' = \lvert bdf\rvert \amp\amp \nu' = \lvert adf\rvert \amp\amp \psi' = \lvert bcf\rvert \amp\amp \varphi' = \lvert cde\rvert \amp\amp \chi' = \lvert bde\rvert.
+                \end{aligned}
             </md>
             The four sextics <xref ref="rowe-1913-equation-quintic-matrix"/> may now be put in the form
             <!-- Original: (21), one number for the four equations; the fourth begins with a straight phi (PDF 204) -->
@@ -250,9 +247,7 @@
                 \amp \qquad\qquad + 2\beta' t + \alpha' = 0.
                 \end{aligned}
             </md>
-        </p>
-        <!-- page 203 (PDF 205) -->
-        <p>
+            <!-- page 203 (PDF 205) -->
             If these four equations are multiplied by <m>t</m> the four equations so obtained
             together with the four of <xref ref="rowe-1913-equation-four-sextics"/> form 8 septemics whose determinant equated
             to zero is the required condition. Hence the undulation of the <m>R_2^5</m> of <xref ref="rowe-1913-equation-quintic-parametric"/> is
@@ -269,8 +264,6 @@
                     0 \amp \varphi \amp 2\chi \amp \psi'+3\chi' \amp 2\mu'+4\varphi' \amp \gamma'+3\lambda' \amp 2\beta' \amp \alpha'
                 \end{vmatrix} = 0.
             </md>
-        </p>
-        <p>
             So far as we know from the actual work the conditions <xref ref="rowe-1913-equation-quartic-undulation"/> and <xref ref="rowe-1913-equation-quintic-undulation"/> are
             only <em>necessary</em> conditions for undulations. Hence the question arises,
             do we obtain by this method a condition which is <em>sufficient</em> for an undulation?
@@ -335,15 +328,12 @@
                     a_2 \amp b_2 \amp c_2 \amp d_2 \amp e_2 \amp f_2
                 \end{Vmatrix}.
             </md>
-        </p>
-
-        <!-- page 205 (PDF 207) -->
-        <p>
+            <!-- page 205 (PDF 207) -->
             Suppose the combinants of <xref ref="rowe-1913-equation-apolar-quintics"/> are given in terms of the three-rowed
             determinants of the matrix <xref ref="rowe-1913-equation-apolar-matrix"/>; to obtain the combinants of the three
             binary quintics which symmetrically represent the <m>R_2^5</m> <em>in terms of the three-rowed
             determinants of</em> <xref ref="rowe-1913-equation-coefficient-matrix"/>, it is only necessary to make the substitution of
-            complimentary determinants, i. e., for <m>\lvert \alpha_0\, \beta_1\, \gamma_2\rvert</m> substitute <m>\lvert def\rvert</m>, for
+            complimentary<!-- As printed: "complimentary" for complementary --> determinants, i. e., for <m>\lvert \alpha_0\, \beta_1\, \gamma_2\rvert</m> substitute <m>\lvert def\rvert</m>, for
             <m>\lvert \alpha_2\, \beta_3\, \gamma_5\rvert</m> substitute <m>\lvert abe\rvert</m>, etc., after which allowance can be made for
             binomial coefficients, the exact substitution being illustrated in what
             follows. Since this method holds for any three binary quintics it must
@@ -351,7 +341,7 @@
             <m>R_2^5</m> is given in terms of the determinants of the matrix <xref ref="rowe-1913-equation-coefficient-matrix"/> <em>it may be looked
             upon as a combinant of the three binary forms</em> <xref ref="rowe-1913-equation-quintic-parametric"/>; by substituting <m>\lvert def\rvert</m>
             for <m>\lvert abc\rvert</m>, <m>\lvert bce\rvert</m> for <m>\lvert adf\rvert</m>, etc., we obtain the same combinant of the three
-            binary quintics which symmetrically represent the <m>R_5^2</m> <em>written without
+            binary quintics which symmetrically represent the <m>R_5^2</m><!-- As printed: R_5^2, indices swapped, for R_2^5 --> <em>written without
             binomial coefficients</em>; hence by allowing for these coefficients the same combinants
             of the three binary quintics which symmetrically represent the
             <m>R_2^5</m> of <xref ref="rowe-1913-equation-quintic-parametric"/> are obtained. The exact substitutions which must be made in
@@ -361,19 +351,17 @@
             in terms of the Greek letters of <xref ref="rowe-1913-equation-abbreviations"/>
             <!-- Original: (27), one number for the four lines -->
             <md number="yes" xml:id="rowe-1913-equation-substitutions">
-                \begin{array}{lllll}
-                \alpha = 50\alpha', \amp \beta = 50\beta', \amp \gamma = 100\lambda', \amp \delta = 500\varphi, \amp \lambda = 25\gamma', \\
-                \alpha' = 50\alpha, \amp \beta' = 50\beta, \amp \gamma' = 100\lambda, \amp \delta' = 500\varphi', \amp \lambda' = 25\gamma, \\
-                \mu = 50\mu', \amp \nu = 250\chi', \amp \psi = 50\psi', \amp \varphi = 5\delta', \amp \chi = 10\nu', \\
-                \mu' = 50\mu, \amp \nu' = 250\chi, \amp \psi' = 50\psi, \amp \varphi' = 5\delta, \amp \chi' = 10\nu.
-                \end{array}
+                \begin{aligned}
+                \amp \alpha = 50\alpha', \amp\amp \beta = 50\beta', \amp\amp \gamma = 100\lambda', \amp\amp \delta = 500\varphi, \amp\amp \lambda = 25\gamma', \\
+                \amp \alpha' = 50\alpha, \amp\amp \beta' = 50\beta, \amp\amp \gamma' = 100\lambda, \amp\amp \delta' = 500\varphi', \amp\amp \lambda' = 25\gamma, \\
+                \amp \mu = 50\mu', \amp\amp \nu = 250\chi', \amp\amp \psi = 50\psi', \amp\amp \varphi = 5\delta', \amp\amp \chi = 10\nu', \\
+                \amp \mu' = 50\mu, \amp\amp \nu' = 250\chi, \amp\amp \psi' = 50\psi, \amp\amp \varphi' = 5\delta, \amp\amp \chi' = 10\nu.
+                \end{aligned}
             </md>
-        </p>
-        <p>
             It might be supposed that each invariant of the <m>R_2^5</m> by means of the substitutions
             <xref ref="rowe-1913-equation-substitutions"/> transforms into a multiple of itself, but this is not always
             the case. Consider the set of five points cut out of the <m>R_2^5</m> by the covariant
-            line<!-- Original: footnote * --><fn>The equation of this line is <m>\lvert afx\rvert - 5\lvert bex\rvert + 10cdx = 0</m> and is obtained from the apolarity condition of two line sections by making <m>x_0</m>, <m>x_1</m>, <m>x_2</m> the coordinates of the point in which the two secant lines intersect.</fn> of the <m>R_2^5</m> whose parameters are given by
+            line<!-- Original: footnote * --><fn>The equation of this line is <m>\lvert afx\rvert - 5\lvert bex\rvert + 10cdx = 0</m><!-- As printed: "10cdx" without determinant bars --> and is obtained from the apolarity condition of two line sections by making <m>x_0</m>, <m>x_1</m>, <m>x_2</m> the coordinates of the point in which the two secant lines intersect.</fn> of the <m>R_2^5</m> whose parameters are given by
             <!-- Original: (28) -->
             <md number="yes" xml:id="rowe-1913-equation-covariant-line">
                 \begin{aligned}
@@ -381,8 +369,6 @@
                 \amp \qquad\qquad + (10\varphi' - \delta')t + (2\lambda' - \gamma') = 0.
                 \end{aligned}
             </md>
-        </p>
-        <p>
             By means of the substitutions <xref ref="rowe-1913-equation-substitutions"/> the equation <xref ref="rowe-1913-equation-covariant-line"/> transforms into a
             quintic whose roots are the reciprocals of the roots of <xref ref="rowe-1913-equation-covariant-line"/>; hence the invariants
             of <xref ref="rowe-1913-equation-covariant-line"/> are the same as the invariants of the transformed equation.
@@ -468,7 +454,7 @@
         <p>
             We recall that every <m>R_d^n</m> is symmetrically<!-- Original: footnote * --><fn>Meyer, <pubtitle>Apolarität und rationale Curven</pubtitle>, p. 9.</fn> represented by <m>n - d</m> binary
             forms of order <m>n</m> and that combinants of these <m>n - d</m> binary forms are
-            invariants of the <m>R_d^n</m>. Hence in the plane the <m>R_2^n</m> is symmetricaly represented
+            invariants of the <m>R_d^n</m>. Hence in the plane the <m>R_2^n</m> is symmetricaly<!-- As printed: "symmetricaly" --> represented
             by <m>n - 2</m> binary forms of order <m>n</m>; i. e., the <m>R_2^3</m> is symmetrically represented
             by a binary cubic whose invariants are invariants of the <m>R_2^3</m> and since a
             binary cubic has only one invariant, its discriminant, the condition for
@@ -505,8 +491,6 @@
             <md number="yes" xml:id="rowe-1913-equation-ratios">
                 \frac{a_0}{b_0} = \frac{a_1}{b_1} = \frac{a_2}{b_2}.
             </md>
-        </p>
-        <p>
             What effect does this have upon the parametric equations of the <m>R_2^n</m>? By
             reason of <xref ref="rowe-1913-equation-ratios"/> these may be written in the form
             <!-- Original: (39), one number for the three lines -->
@@ -585,8 +569,6 @@
                     {\pi_1'}^{n-2} \amp {\pi_1'}^{n-3}\pi_2' \amp \cdots \amp {\pi_2'}^{n-2}
                 \end{vmatrix}.
             </md>
-        </p>
-        <p>
             The matrix <xref ref="rowe-1913-equation-involution-matrix"/> yields <m>(n - 1)</m> equations of degree <m>(2n - 4)</m> which such
             a value of <m>t</m> must satisfy; the coefficients of these <m>(2n - 4)</m>-ics are expressible
             in terms of the <m>(n - 2)</m>-rowed determinants of the matrix of coefficients
@@ -605,7 +587,7 @@
             to obtain the cusp condition of an <m>R_2^n</m> as the vanishing of a determinant of
             order <m>2(n - 1)</m> whose constituents are the three-rowed determinants of
             the type <m>\lvert abc\rvert</m>. If we understand that in both matrices binomial coefficients
-            have been ignored the invariant obtained in the above maner would be that
+            have been ignored the invariant obtained in the above maner<!-- As printed: "maner" --> would be that
             invariant for the <m>R_2^n</m> whose parametric equations do not contain binomial
             coefficients; hence allowance must be made for these in every case if we
             wish to find the cusp invariant for the <m>R_2^n</m> as written in <xref ref="rowe-1913-equation-parametric"/>. In the case
@@ -627,8 +609,6 @@
                     {\delta_1'}^4 \amp {\delta_1'}^3\delta_2' \amp {\delta_1'}^2{\delta_2'}^2 \amp \delta_1'{\delta_2'}^3 \amp {\delta_2'}^4
                 \end{vmatrix} = 0.
             </md>
-        </p>
-        <p>
             If <xref ref="rowe-1913-equation-sextic-matrix"/> is expanded the result is 5 octavics whose coefficients are four-rowed
             determinants of the matrix of coefficients of <xref ref="rowe-1913-equation-sextic-involution"/>; if the coefficients of these
             octavics are replaced by the three-rowed determinants of the matrix of
