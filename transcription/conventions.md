@@ -1,0 +1,54 @@
+# Transcription conventions: Annals of Mathematics, Second Series, Volume 14
+
+These are the single choices for every article of the volume.  They come from a glyph census
+of the scan (Internet Archive `sim_annals-of-mathematics_1912-1913_14`, about 400 dpi,
+from microfilm), sampled across thirteen articles: MacGregor, Miles, Glenn, Gronwall, Emch,
+Veblen (1912), Brand, Baker, Osgood, Veblen–Alexander, Reddick, Dodd and Rowe.  Every
+article is set in the same Modern face; no article was seen to use a different fount for
+mathematics.  Each article follows these rules; anything an article must decide differently
+is raised in its notes for the reviewer rather than changed silently.
+
+"PDF n" is the scan's page n: <https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n{n−1}>
+(Internet Archive counts from 0).
+
+**Status: written by Claude from the scan; not yet checked by a reviewer.**  Rows marked
+*open* need a reviewer's decision before an article relies on them.
+
+## Look-alike letters
+
+| In the original | Write | How to tell them apart | Reference |
+| --- | --- | --- | --- |
+| italic a and α | `a`, `\alpha` | a is the italic a with a stem on the right and a short hooked foot; α is a closed round loop whose right side crosses into a tail, with no stem.  Easy at this resolution. | [PDF 123](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n122) "giving a₁ an increment α"; [PDF 189](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n188) "from a − α to a + α"; [PDF 66](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n65) "α₁ = c₂ … δ₂ = − d₁ = a₁" |
+| italic v and ν | `v`, `\nu` | v has a rounded bottom and a curl at the top right; ν comes to a point at the bottom, with a straight left stroke. | [PDF 148](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n147) "∂v/∂ν, where ν denotes the inner normal"; [PDF 204](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n203) eq. (20)–(21) |
+| italic x and χ | `x`, `\chi` | x is the italic x with curled ends; χ is larger, with straight crossing strokes, one descending below the line. | [PDF 204](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n203) "x₀ = (αt)⁵" and "χ = \|bce\|", eq. (21) |
+| italic k and κ | `k`, `\kappa` | k has an ascender; κ is x-height only. | [PDF 135](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n134) "κ = 1 + ε"; PDF 137 |
+| italic o and σ | `o`, `\sigma` | σ has a flat stroke leaving the top to the right; o is a plain oval. | [PDF 42](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n41) "σ₁² + σ₂² + … ≡ 0 (mod q)" |
+| italic n and η | `n`, `\eta` | η has a long descender on the right; n sits on the line.  Watch subscripts: Osgood writes η with subscript n, "ηₙ". | [PDF 150](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n149) "ηₙ = c_j′" |
+| δ and the figure 8 | `\delta`, `8` | δ has an open hook at the top left; 8 is two closed loops.  At subscript size they are close: compare with a full-size δ on the same page. | PDF 124–126 (Baker, see that article's notes); [PDF 27](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n26) table heads |
+| u and υ, w and ω | `u`, `w` | Not seen: no υ or ω turned up in the sample; u and w occur (PDF 21, 189).  An article that prints υ or ω notes it. | — |
+
+## Letter forms
+
+| In the original | Write | Notes | Reference |
+| --- | --- | --- | --- |
+| ε, printed lunate (like ∈ without the bar reaching through) | `\epsilon` | The only form seen.  Never `\varepsilon`, never `\in`. | [PDF 66](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n65) "ε₂ = d₂"; [PDF 112](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n111) "every positive ε"; PDF 135 |
+| φ, printed open and curly (a loop with a tail, no vertical stroke) | `\varphi` | One form throughout. | [PDF 66](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n65) "φ₂ = b₁"; PDF 76, 112, 129, 204 |
+| ψ | `\psi` | | PDF 76, 112, 204 |
+| Fraktur capital, MacGregor's three-chains | `\mathfrak{C}` | *Open:* read as Fraktur C (no middle bar, as Fraktur E would have); the paper's "three-chain" suggests C.  Reviewer: confirm. | [PDF 12](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n11) "a point of ℭ³. Therefore ℭ³ is invariant" |
+
+## Signs
+
+| In the original | Write | Notes | Reference |
+| --- | --- | --- | --- |
+| double-bar ≦, ≧ | `\leqq`, `\geqq` | The form seen in the sample; no single-bar ≤ was seen.  An article that prints ≤ or ⩽ writes `\leq` or `\leqslant` by shape. | [PDF 189](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n188) "x′ ≦ x″"; [PDF 42](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n41) footnote "m ≧ 4" |
+| ≠, printed as = crossed by a short upright stroke (it can look like ‡ or +) | `\neq` | Two bars, not one: a plus sign has one bar. | [PDF 150](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n149) "z ≠ 0" |
+| ≡ | `\equiv` | | PDF 42 "(mod q)", PDF 66 |
+| determinant and absolute-value bars \|abc\| | `\lvert abc\rvert` (or `\|`) | | PDF 204 |
+| radical sign printed short, with no overline: √2, √Δ, √k | `\sqrt{2}`, `\sqrt{\Delta}`, `\sqrt{k}`, the radicand being the single symbol after the sign | *Open:* this follows the Baker article (PR #2).  *Orders of Infinity* chose `\surd` for the same printed form.  Reviewer: choose one for the volume. | PDF 125–137 (Baker) |
+| radical with an overline | `\sqrt{…}` over exactly the overlined extent | | PDF 130, 133 |
+| `lim` with `n = ∞` beneath | `\lim_{n=\infty}` | As printed (not `n \to \infty`). | [PDF 112](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n111) |
+
+## Open questions for the reviewer
+
+1. Fraktur capital in MacGregor (PDF 12 and throughout that article): Fraktur C (`\mathfrak{C}`)?
+2. Short radical sign: `\sqrt{x}` (Baker's choice) or `\surd x` (Hardy's) for the volume?
