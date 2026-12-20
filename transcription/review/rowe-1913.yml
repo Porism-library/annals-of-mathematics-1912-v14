@@ -1,0 +1,165 @@
+entry: rowe-1913
+decisions:
+  - pdf_page: 201
+    where: "Title, asterisk footnote"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no footnote in a title; the footnote is hung on the first sentence and an XML comment already says so."
+  - pdf_page: 201
+    where: "The Undulation Invariants, display (1), denominator 1 − 2"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Scan shows 1 − 2 (a misprint for 1·2). Kept as printed; added the <!-- As printed --> comment the conventions require."
+  - pdf_page: 202
+    where: "After (7), 'For (7) the expression (5) becomes'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Line starts flush left after the display; joined to the paragraph before, as the conventions require."
+  - pdf_page: 202
+    where: "After (8), 'Let us actually calculate'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined to the paragraph before."
+  - pdf_page: 202
+    where: "Equation numbering from (8) onward (gaps at 9–10, 23, 30–33; primed 12′, 13′)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt numbers md displays automatically and cannot reproduce arbitrary printed labels; every printed label is recorded in an 'Original:' comment, and (9), (10) are never displayed, so they stay as text."
+  - pdf_page: 204
+    where: "(20), four lines under one number"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "conventions.md: a display of several lines under one number is a numbered md holding aligned. Replaced array with aligned; the entries sit in left-aligned columns (\\amp\\amp separators), so the grid looks the same."
+  - pdf_page: 205
+    where: "Top of page, 'If these four equations…' after (21)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left at the top of the page, continuing after display (21) at the foot of PDF 204; joined."
+  - pdf_page: 205
+    where: "After (22), 'So far as we know'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined."
+  - pdf_page: 206
+    where: "'(24) in terms of', faint raised mark after (24)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "At 300 dpi the mark is a tiny speck, not a prime. No (24′) exists in the article."
+  - pdf_page: 207
+    where: "Top of page, 'Suppose the combinants of (24)…' after (26)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left, continuing after (26) at the foot of PDF 206; joined."
+  - pdf_page: 207
+    where: "'complimentary determinants'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed so; kept, and added the <!-- As printed --> comment."
+  - pdf_page: 207
+    where: "'symmetrically represent the R_5^2'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed R₅² (indices swapped, for R₂⁵); kept, and added the <!-- As printed --> comment."
+  - pdf_page: 207
+    where: "(27), four lines under one number"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Replaced array with aligned (left-aligned columns), following the convention as for (20)."
+  - pdf_page: 207
+    where: "After (27), 'It might be supposed'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined."
+  - pdf_page: 207
+    where: "'but this is not. always'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "Zoomed: a baseline dot sits in the narrowed space between 'not' and 'always'. It is either a stray period (a misprint to keep with a comment) or an inking blemish. The text stays 'not always'. Someone must decide whether to print it as 'not. always' with an As-printed comment."
+  - pdf_page: 207
+    where: "Footnote to 'covariant line', '+ 10cdx = 0'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "10cdx is printed without bars; kept, and added the <!-- As printed --> comment."
+  - pdf_page: 207
+    where: "After (28), 'By means of the substitutions'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined."
+  - pdf_page: 208
+    where: "Footnote to '9 flex parameters', 'equation (34) on page 151'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The reference is kept as printed. Its target is unresolved, an XREF comment and the notes already flag it, and nothing can be linked."
+  - pdf_page: 209
+    where: "The Cusp Invariant, 'symmetricaly represented'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed so; kept, and added the <!-- As printed --> comment."
+  - pdf_page: 209
+    where: "The Cusp Invariant, 'the previous section of this paper'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The convention links only printed '§ N' references. This phrase names no section, and the section it means is not the immediately preceding one, so a link would be an interpretation."
+  - pdf_page: 210
+    where: "After (38), 'What effect does this have'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined."
+  - pdf_page: 210
+    where: "Footnote to the italic cusp statement, 'similar to that on page 8'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The reference is kept as printed. Its target is unresolved, an XREF comment and the notes already flag it, and nothing can be linked."
+  - pdf_page: 211
+    where: "Top of page, 'The condition for there to be a member…' after (42)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already continues this text in the same paragraph as (42); there is no <p> break."
+  - pdf_page: 211
+    where: "(43), dotted rows between γ and π"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already has four dotted rows, which matches the scan. The three-row display the reviewer quoted is (42), and the scan of (42) also shows three rows."
+  - pdf_page: 211
+    where: "After (43), 'The matrix (43) yields'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined."
+  - pdf_page: 211
+    where: "'in the above maner'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed so; kept, and added the <!-- As printed --> comment."
+  - pdf_page: 212
+    where: "After (45), 'If (45) is expanded'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left after the display; joined."
+summary: "The transcription was accurate. I fixed eleven paragraphs wrongly split after displays, added the required As-printed comments to the six kept misprints, and moved (20) and (27) to aligned. Rejected: the title footnote, equation numbering, unresolved page references, the speck after (24), and the dotted rows of (43). One question is open: the possible stray period in 'not. always' (PDF 207)."
