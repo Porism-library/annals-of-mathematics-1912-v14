@@ -36,46 +36,45 @@
     </p>
     <p>
         On the other hand the condition is <em>necessary</em>. Since <m>\sum_p |x_p|</m> converges
-        we have for every <m>e > 0</m> a <m>p_e</m> such that if <m>P \eqovergt p_e</m> then:
+        we have for every <m>e > 0</m> a <m>p_e</m> such that if <m>P \geqq p_e</m> then:
         <md>
-            \sum_{p=P}^{\infty} |x_p| \eqoverlt e/2.
+            \sum_{p=P}^{\infty} |x_p| \leqq e/2.
         </md>
         Take a particular value of <m>P</m>, say <m>p_1 = p_e</m>. Then from
         <md>
             \mathop{L}\limits_{n} \sum_{p} |x_{np}| = \sum_{p} |x_p| \qquad \text{follows} \qquad \mathop{L}\limits_{n} \sum_{p=p_1}^{\infty} |x_{np}| = \sum_{p=p_1}^{\infty} |x_p|,
         </md>
-        i. e., for every <m>e</m> there exists an <m>n_e</m> such that if <m>n \eqovergt n_e</m> we have:
+        i. e., for every <m>e</m> there exists an <m>n_e</m> such that if <m>n \geqq n_e</m> we have:
         <md>
-            \left| \sum_{p=p_1}^{\infty} |x_{np}| - \sum_{p=p_1}^{\infty} |x_p| \right| \eqoverlt e/2.
+            \left| \sum_{p=p_1}^{\infty} |x_{np}| - \sum_{p=p_1}^{\infty} |x_p| \right| \leqq e/2.
         </md>
         <!-- page 82 (PDF 84) -->
-        Then if <m>P \eqovergt p_1 = p_e</m> and <m>n \eqovergt n_e</m>, we have:
+        Then if <m>P \geqq p_1 = p_e</m> and <m>n \geqq n_e</m>, we have:
         <md>
-            \sum_{p=P}^{\infty} |x_{np}| \leqq \sum_{p=p_1}^{\infty} |x_{np}| \eqoverlt \sum_{p=p_1}^{\infty} |x_p| + e/2 \eqoverlt e/2 + e/2 = e.
+            \sum_{p=P}^{\infty} |x_{np}| \leqq \sum_{p=p_1}^{\infty} |x_{np}| \leqq \sum_{p=p_1}^{\infty} |x_p| + e/2 \leqq e/2 + e/2 = e.
         </md>
         Since there will be a finite number of values of <m>n</m> less than <m>n_e</m> we have: for
-        every <m>e > 0</m> there exists a <m>p_e'</m> such that for <m>P \eqovergt p_e'</m> we have:
+        every <m>e > 0</m> there exists a <m>p_e'</m> such that for <m>P \geqq p_e'</m> we have:
         <md>
-            \sum_{p=P}^{\infty} |x_{np}| \eqoverlt e, \qquad n \lt n_e.
+            \sum_{p=P}^{\infty} |x_{np}| \leqq e, \qquad n \lt n_e.
         </md>
         Hence if <m>p_e''</m> is the greater of <m>p_e</m> and <m>p_e'</m> we have for every <m>n</m> and for every
-        <m>e > 0</m> there exists a <m>p_e''</m> such that for <m>P \eqovergt p_e''</m> we have:
+        <m>e > 0</m> there exists a <m>p_e''</m> such that for <m>P \geqq p_e''</m> we have:
         <md>
-            \sum_{p=P}^{\infty} |x_{np}| \eqoverlt e;
+            \sum_{p=P}^{\infty} |x_{np}| \leqq e;
         </md>
         which is the uniformity of convergence desired.
     </p>
 
     <!-- Original: Corollary (unnumbered) -->
-    <corollary xml:id="hildebrandt-1912-corollary">
-        <statement>
-            <p>
-                If <m>m > 0</m>, <m>\sum_p |x_{np}|^m</m> is convergent for every <m>n</m> and <m>L_n x_{np} = x_p</m>
-                for every <m>p</m>, then a necessary and sufficient condition that <m>\sum_p |x_p|^m</m> be convergent
-                and <m>L_n \sum_p |x_{np}|^m = \sum_p |x_p|^m</m> is that <m>\sum_p |x_{np}|^m</m> be uniformly convergent.
-            </p>
-        </statement>
-    </corollary>
+    <paragraphs xml:id="hildebrandt-1912-corollary">
+        <title>Corollary</title>
+        <p>
+            If <m>m > 0</m>, <m>\sum_p |x_{np}|^m</m> is convergent for every <m>n</m> and <m>L_n x_{np} = x_p</m>
+            for every <m>p</m>, then a necessary and sufficient condition that <m>\sum_p |x_p|^m</m> be convergent
+            and <m>L_n \sum_p |x_{np}|^m = \sum_p |x_p|^m</m> is that <m>\sum_p |x_{np}|^m</m> be uniformly convergent.
+        </p>
+    </paragraphs>
 
     <!-- Original: Theorem II -->
     <theorem xml:id="hildebrandt-1912-theorem-two">
@@ -93,7 +92,7 @@
         To prove this theorem we make use of the following inequality<!-- Original: footnote * --><fn xml:id="hildebrandt-1912-fn-riesz"><!-- As printed: "Riess" (for Riesz) -->Cf. Riess, <pubtitle>Math. Ann.</pubtitle>, vol. 69 (1910), p. 455.</fn>
         <!-- Original: (1) -->
         <md number="yes" xml:id="hildebrandt-1912-equation-inequality">
-            \left[ \sum_{p=1}^{n} |a_p + b_p|^m \right]^k \eqoverlt \left[ \sum_{p=1}^{n} |a_p|^m \right]^k + \left[ \sum_{p=1}^{n} |b_p|^m \right]^k,
+            \left[ \sum_{p=1}^{n} |a_p + b_p|^m \right]^k \leqq \left[ \sum_{p=1}^{n} |a_p|^m \right]^k + \left[ \sum_{p=1}^{n} |b_p|^m \right]^k,
         </md>
         where <m>m > 0</m>, and <m>k = 1/m</m> if <m>m > 1</m> and <m>k = 1</m> if <m>m \lt 1</m>. This inequality
         may be extended to <m>n</m> infinite if the series on the right hand side are convergent.
@@ -103,27 +102,27 @@
         The condition of the theorem is <em>necessary</em>. Since <m>\sum_p |x_p|^m</m> is convergent
         and <m>L_n \sum_p |x_{np}|^m = \sum_p |x_p|^m</m>, we have by the <xref ref="hildebrandt-1912-corollary" text="custom">corollary above</xref> that <m>\sum_p |x_{np}|^m</m> are
         uniformly convergent, i. e., for every <m>e > 0</m> there exists a <m>p_e</m> such that if
-        <m>P \eqovergt p_e</m>, we have:
+        <m>P \geqq p_e</m>, we have:
         <md>
-            \sum_{p=P}^{\infty} |x_{np}|^m \eqoverlt e^{1/k} \qquad \text{and} \qquad \sum_{p=P}^{\infty} |x_p|^m \eqoverlt e^{1/k}.
+            \sum_{p=P}^{\infty} |x_{np}|^m \leqq e^{1/k} \qquad \text{and} \qquad \sum_{p=P}^{\infty} |x_p|^m \leqq e^{1/k}.
         </md>
         Take <m>P = p_1</m> fixed. For <m>p = 1, 2, \cdots, p_1</m>, we have, since <m>L_n x_{np} = x_p</m> for
-        every <m>p</m>: for every <m>e > 0</m> there exists an <m>n_e</m> such that if <m>n \eqovergt n_e</m> we have:
+        every <m>p</m>: for every <m>e > 0</m> there exists an <m>n_e</m> such that if <m>n \geqq n_e</m> we have:
         <!-- Original: (2) -->
         <md number="yes" xml:id="hildebrandt-1912-equation-pointwise">
-            |x_{np} - x_p|^m \eqoverlt (e/p_1)^{1/k}.
+            |x_{np} - x_p|^m \leqq (e/p_1)^{1/k}.
         </md>
         <!-- page 83 (PDF 85) -->
-        Using the inequality <xref ref="hildebrandt-1912-p-extension" text="custom"><m>(1')</m></xref> and the fact that <m>k \eqoverlt 1</m> for every <m>m</m>, we have:
+        Using the inequality <xref ref="hildebrandt-1912-p-extension" text="custom"><m>(1')</m></xref> and the fact that <m>k \leqq 1</m> for every <m>m</m>, we have:
         <md>
-            <mrow>\left[ \sum_{p} |x_{np} - x_p|^m \right]^k \amp \eqoverlt \sum_{p=1}^{p_1} \left[ |x_{np} - x_p|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x_{np} - x_p|^m \right]^k</mrow>
+            <mrow>\left[ \sum_{p} |x_{np} - x_p|^m \right]^k \amp \leqq \sum_{p=1}^{p_1} \left[ |x_{np} - x_p|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x_{np} - x_p|^m \right]^k</mrow>
             <!-- As printed: "|x|^m" without the subscript p in the last sum (the sense wants |x_p|^m) -->
-            <mrow>\amp \eqoverlt e + \left[ \sum_{p=p_1}^{\infty} |x_{np}|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x|^m \right]^k \eqoverlt 3e,</mrow>
+            <mrow>\amp \leqq e + \left[ \sum_{p=p_1}^{\infty} |x_{np}|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x|^m \right]^k \leqq 3e,</mrow>
         </md>
         i. e., for every <m>e > 0</m> there exists an <m>n_e</m>, viz., the <m>n_e</m> needed for inequality
-        <xref ref="hildebrandt-1912-equation-pointwise"/>, such that if <m>n \eqovergt n_e</m>, we have:
+        <xref ref="hildebrandt-1912-equation-pointwise"/>, such that if <m>n \geqq n_e</m>, we have:
         <md>
-            \left[ \sum_{p=1}^{\infty} |x_{np} - x_p|^m \right]^k \eqoverlt e,
+            \left[ \sum_{p=1}^{\infty} |x_{np} - x_p|^m \right]^k \leqq e,
         </md>
         in other words:
         <md>
@@ -133,31 +132,32 @@
     <p>
         The condition is <em>sufficient</em>.<!-- Original: footnote * --><fn xml:id="hildebrandt-1912-fn-hilbert">For <m>m = 2</m> this is a consequence of a theorem due to Hilbert, <pubtitle>Goett. Nach. Math. Phys. Klasse</pubtitle> (1906), p. 177.</fn>
         Since <m>L_n \sum_p |x_{np} - x_p|^m = 0</m>, for every <m>e > 0</m>
-        there will exist an <m>n_e</m> such that if <m>n \eqovergt n_e</m> we have:
+        there will exist an <m>n_e</m> such that if <m>n \geqq n_e</m> we have:
         <!-- Original: (3) -->
         <md number="yes" xml:id="hildebrandt-1912-equation-uniform">
-            \sum_{p} |x_{np} - x_p|^m \eqoverlt e.
+            \sum_{p} |x_{np} - x_p|^m \leqq e.
         </md>
         Let <m>x_{np} - x_p = e_{np}</m>. Then <m>x_p = x_{np} + e_{np}</m> and <m>x_{np} = x_p - e_{np}</m>. Applying
         inequality <xref ref="hildebrandt-1912-p-extension" text="custom"><m>(1')</m></xref>, we obtain:
         <md>
-            [\sum_{p} |x_p|^m]^k = [\sum_{p} |x_{np} + e_{np}|^m]^k \eqoverlt [\sum_{p} |x_{np}|^m]^k + [\sum_{p} |e_{np}|^m]^k
+            [\sum_{p} |x_p|^m]^k = [\sum_{p} |x_{np} + e_{np}|^m]^k \leqq [\sum_{p} |x_{np}|^m]^k + [\sum_{p} |e_{np}|^m]^k
         </md>
         and
         <md>
-            [\sum_{p} |x_{np}|^m]^k = [\sum_{p} |x_p - e_{np}|^m]^k \eqoverlt [\sum_{p} |x_p|^m]^k + [\sum_{p} |e_{np}|^m]^k.
+            [\sum_{p} |x_{np}|^m]^k = [\sum_{p} |x_p - e_{np}|^m]^k \leqq [\sum_{p} |x_p|^m]^k + [\sum_{p} |e_{np}|^m]^k.
         </md>
         From the first of these inequalities we conclude that <m>\sum\limits_{p} |x_p|^m</m> is convergent.<!-- Original: footnote † --><fn xml:id="hildebrandt-1912-fn-moore">Also a consequence of Moore, <pubtitle>General Analysis</pubtitle> (Yale Coll. Lect.) §16, p. 38.</fn>
-        From the two inequalities taken together and the condition <m>n \eqovergt n_e</m>, which
+        From the two inequalities taken together and the condition <m>n \geqq n_e</m>, which
         gives us inequality <xref ref="hildebrandt-1912-equation-uniform"/>, we have:
         <md>
-            [\sum_{p} |x_{np}|^m]^k - e^k \eqoverlt [\sum_{p} |x_p|^m]^k \eqoverlt [\sum_{p} |x_{np}|^m]^k + e^k
+            [\sum_{p} |x_{np}|^m]^k - e^k \leqq [\sum_{p} |x_p|^m]^k \leqq [\sum_{p} |x_{np}|^m]^k + e^k
         </md>
         and so
         <md>
             \mathop{L}\limits_{n} \sum_{p} |x_{np}|^m = \sum_{p} |x_p|^m.
         </md>
     </p>
+    <!-- Original: two lines, "Ann Arbor, Mich.," in small capitals above "March, 1912." -->
     <p>
         Ann Arbor, Mich.,
         March, 1912.
