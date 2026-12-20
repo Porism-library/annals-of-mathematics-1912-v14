@@ -311,7 +311,7 @@
             </p>
             <p>
                 Let the axes be rotated through 45<degree/>; and set <m>R = a\sqrt{2}</m>, <m>\delta = \alpha\sqrt{2}</m>.
-                Let the intersections of <m>C</m> with the boundaries of <m>A</m> in the first quadraut<!-- As printed: "quadraut", a turned n (PDF 192) -->
+                Let the intersections of <m>C</m> with the boundaries of <m>A</m> in the first quadrant<!-- PDF 192: the n is damaged in the print and can look like u; checked at full resolution, its top is closed (an n). -->
                 be <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> when
                 <!-- Original: (7) -->
                 <md number="yes" xml:id="dodd-1913-equation-r-range">
@@ -702,7 +702,7 @@
             first with respect to <m>x</m>; the integral with <m>y</m> fixed and not zero<mdash/>will
             be less for the geometric mean than for the arithmetic mean. In <m>n</m> dimensions,
             the proof is facilitated, by translating to <m>(a, a \cdots a)</m> as a new
-            origin, using the <q>surfaces</q> upon which the points have positive co-ordinates,
+            origin, using the <q>surfaces</q> upon which the points have positive coördinates,<!-- PDF 198: printed "co-" at a line end; the article spells "coördinates" elsewhere (PDF 191, 192). -->
             and showing that if <m>(x_1, x_2, \cdots x_n)</m> lies on one surface,
             <m>(x_1 + 2\alpha, x_2 + 2\alpha, \cdots x_n + 2\alpha)</m> falls <q>outside</q> the region bounded by
             the two surfaces.

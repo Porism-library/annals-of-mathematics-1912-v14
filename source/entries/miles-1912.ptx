@@ -418,13 +418,13 @@
                 </md>
                 Further the relations <xref ref="miles-1912-equation-transformation-n"/> and <xref ref="miles-1912-equation-delta-n"/> now become
                 <!-- Original: (10′) -->
-                <md number="yes" xml:id="miles-1912-equation-transformation-one-cusp">
-                    \left\{ \begin{aligned} \alpha \amp = \varphi - u,\\ \beta \amp = v - \varphi - \pi, \end{aligned} \right.
+                <md xml:id="miles-1912-equation-transformation-one-cusp">
+                    \left\{ \begin{aligned} \alpha \amp = \varphi - u,\\ \beta \amp = v - \varphi - \pi, \end{aligned} \right. \tag{10'}
                 </md>
                 and
                 <!-- Original: (11′) -->
-                <md number="yes" xml:id="miles-1912-equation-delta-one-cusp">
-                    \delta = \alpha + \beta = v - u - \pi,
+                <md xml:id="miles-1912-equation-delta-one-cusp">
+                    \delta = \alpha + \beta = v - u - \pi, \tag{11'}
                 </md>
                 <!-- page 22 (PDF 24) -->
                 respectively, from which it follows that <m>u</m> actually has the range
@@ -435,9 +435,9 @@
                 and <xref ref="miles-1912-equation-tan-alpha-two-n"/> for <m>n = 1</m> are
                 <md>
                     <!-- Original: (13′) -->
-                    <mrow number="yes" xml:id="miles-1912-equation-tan-alpha-one-one-cusp">\tan\alpha_1 = \frac{\pi + \delta - \sin\delta\cos\delta}{\sin^2\delta},</mrow>
+                    <mrow xml:id="miles-1912-equation-tan-alpha-one-one-cusp">\tan\alpha_1 = \frac{\pi + \delta - \sin\delta\cos\delta}{\sin^2\delta}, \tag{13'}</mrow>
                     <!-- Original: (14′) -->
-                    <mrow number="yes" xml:id="miles-1912-equation-tan-alpha-two-one-cusp">\tan\alpha_2 = \frac{\sin\delta - (\pi + \delta)\cos\delta}{(\pi + \delta)\sin\delta}.</mrow>
+                    <mrow xml:id="miles-1912-equation-tan-alpha-two-one-cusp">\tan\alpha_2 = \frac{\sin\delta - (\pi + \delta)\cos\delta}{(\pi + \delta)\sin\delta}. \tag{14'}</mrow>
                 </md>
                 From these relations <xref ref="miles-1912-table-b" text="custom">table B</xref> can be computed.
             </p>
@@ -579,26 +579,26 @@
                 are then given by the formulæ
                 <md>
                     <!-- Original: (13″) -->
-                    <mrow number="yes" xml:id="miles-1912-equation-tan-alpha-one-negative-one-cusp">\tan\alpha_1 = \frac{\sin\delta - (\pi + \delta)\cos\delta}{(\pi + \delta)\sin\delta},</mrow>
+                    <mrow xml:id="miles-1912-equation-tan-alpha-one-negative-one-cusp">\tan\alpha_1 = \frac{\sin\delta - (\pi + \delta)\cos\delta}{(\pi + \delta)\sin\delta}, \tag{13''}</mrow>
                     <!-- Original: (14″) -->
-                    <mrow number="yes" xml:id="miles-1912-equation-tan-alpha-two-negative-one-cusp">\tan\alpha_2 = \frac{\pi + \delta - \sin\delta\cos\delta}{\sin^2\delta},</mrow>
+                    <mrow xml:id="miles-1912-equation-tan-alpha-two-negative-one-cusp">\tan\alpha_2 = \frac{\pi + \delta - \sin\delta\cos\delta}{\sin^2\delta}, \tag{14''}</mrow>
                     <!-- Original: (15″) -->
-                    <mrow number="yes" xml:id="miles-1912-equation-symmetry-negative-one-cusp">\tan\alpha_2 = \tan(\delta - \alpha_1),</mrow>
+                    <mrow xml:id="miles-1912-equation-symmetry-negative-one-cusp">\tan\alpha_2 = \tan(\delta - \alpha_1), \tag{15''}</mrow>
                 </md>
                 <!-- page 25 (PDF 27) -->
                 in case <m>n = 1</m>; and by the formulæ
                 <md>
                     <!-- Original: (13‴) -->
-                    <mrow number="yes" xml:id="miles-1912-equation-tan-alpha-one-negative-n">\tan\alpha_1 = \frac{\sin\delta - (n\pi + \delta)\cos\delta}{(n\pi + \delta)\sin\delta},</mrow>
+                    <mrow xml:id="miles-1912-equation-tan-alpha-one-negative-n">\tan\alpha_1 = \frac{\sin\delta - (n\pi + \delta)\cos\delta}{(n\pi + \delta)\sin\delta}, \tag{13'''}</mrow>
                     <!-- Original: (14‴) -->
-                    <mrow number="yes" xml:id="miles-1912-equation-tan-alpha-two-negative-n">\tan\alpha_2 = \frac{n\pi + \delta - \sin\delta\cos\delta}{\sin^2\delta},</mrow>
+                    <mrow xml:id="miles-1912-equation-tan-alpha-two-negative-n">\tan\alpha_2 = \frac{n\pi + \delta - \sin\delta\cos\delta}{\sin^2\delta}, \tag{14'''}</mrow>
                     <!-- Original: (15‴) -->
-                    <mrow number="yes" xml:id="miles-1912-equation-symmetry-negative-n">\tan\alpha_2 = \tan(\delta - \alpha_1)</mrow>
+                    <mrow xml:id="miles-1912-equation-symmetry-negative-n">\tan\alpha_2 = \tan(\delta - \alpha_1) \tag{15'''}</mrow>
                 </md>
                 in case <m>n \gt 1</m>.
             </p>
             <p>
-                From the formulæ <xref ref="miles-1912-equation-tan-alpha-one-negative-one-cusp"/>, <xref ref="miles-1912-equation-tan-alpha-two-negative-one-cusp"/>, <xref ref="miles-1912-equation-symmetry-negative-one-cusp"/> the <xref ref="miles-1912-table-c" text="custom">table <m>C</m></xref> can be computed and
+                From the formulæ <xref ref="miles-1912-equation-tan-alpha-one-negative-one-cusp" text="custom">(13″)</xref>, <xref ref="miles-1912-equation-tan-alpha-two-negative-one-cusp" text="custom">(14″)</xref>, <xref ref="miles-1912-equation-symmetry-negative-one-cusp" text="custom">(15″)</xref> the <xref ref="miles-1912-table-c" text="custom">table <m>C</m></xref> can be computed and
                 a continuous graph joining the points <m>(0, -\pi)</m>, <m>(\pi/2, -\pi/2)</m> and <m>(-\pi, 0)</m>,
                 <m>(-\pi/2; \pi/2)</m><!-- As printed: semicolon in "(−π/2; π/2)" --> is found<!-- Original: footnote * --><fn xml:id="miles-1912-fn-cusp-excluded">In case <m>n = 1</m> and <m>\delta = -\pi</m> the points <m>A</m> and <m>B</m> must coincide at the cusp, as is readily verified geometrically. Hence this value of <m>\delta</m> must be excluded.</fn> as shown in III, <xref ref="miles-1912-figure-regions-two-three" text="custom">Fig. 5</xref>.
             </p>
@@ -624,7 +624,7 @@
             </table>
             <p>
                 As an illustration of the case <m>n \gt 1</m> let <m>n</m> have the particular value <m>n = 2</m>.
-                The formulæ <xref ref="miles-1912-equation-tan-alpha-one-negative-n"/>, <xref ref="miles-1912-equation-tan-alpha-two-negative-n"/>, <xref ref="miles-1912-equation-symmetry-negative-n"/> then allow us to compute the <xref ref="miles-1912-table-d" text="custom">tables
+                The formulæ <xref ref="miles-1912-equation-tan-alpha-one-negative-n" text="custom">(13‴)</xref>, <xref ref="miles-1912-equation-tan-alpha-two-negative-n" text="custom">(14‴)</xref>, <xref ref="miles-1912-equation-symmetry-negative-n" text="custom">(15‴)</xref> then allow us to compute the <xref ref="miles-1912-table-d" text="custom">tables
                 <m>D</m></xref><!-- As printed: "the tables D" (plural) for the single Table D --> from which follows the continuous graph joining the points <m>(-\pi/2, -\pi/2)</m>,
                 <m>(-\pi/2, \pi/2)</m> and <m>(-\pi/2, -\pi/2)</m>, <m>(\pi/2, -\pi/2)</m> as shown in III, <xref ref="miles-1912-figure-regions-two-three" text="custom">Fig. 5</xref>.
             </p>

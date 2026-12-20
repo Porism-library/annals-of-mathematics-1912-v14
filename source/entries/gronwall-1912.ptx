@@ -315,25 +315,25 @@
                 |E(x; a_{\nu\lambda}, a_{\nu\lambda}'; c_\nu, c_\nu')| = 1 \qquad \text{for} \qquad |x| = R.
             </md>
             In the case <m>c_\nu = 0</m>, <m>c_\nu' = \infty</m>, the expression <xref ref="gronwall-1912-eq-15"/> should be replaced by
-            <!-- Original: (15a); PreTeXt cannot letter an equation number, so the display is unnumbered -->
+            <!-- Original: (15a); the printed label is written with \tag (book convention "Printed numbers") -->
             <md xml:id="gronwall-1912-eq-15a">
-                E(x; a_{\nu\lambda}, a_{\nu\lambda}'; 0, \infty) = \frac{1 - \dfrac{a_{\nu\lambda}}{x}}{1 - \dfrac{x}{a_{\nu\lambda}'}} e^{\sum\limits_{\mu=1}^{n_\lambda - 1} \frac{1}{\mu} \left[\left(\frac{a_{\nu\lambda}}{x}\right)^\mu - \left(\frac{x}{a_{\nu\lambda}'}\right)^\mu\right]},
+                E(x; a_{\nu\lambda}, a_{\nu\lambda}'; 0, \infty) = \frac{1 - \dfrac{a_{\nu\lambda}}{x}}{1 - \dfrac{x}{a_{\nu\lambda}'}} e^{\sum\limits_{\mu=1}^{n_\lambda - 1} \frac{1}{\mu} \left[\left(\frac{a_{\nu\lambda}}{x}\right)^\mu - \left(\frac{x}{a_{\nu\lambda}'}\right)^\mu\right]}, \tag{15a}
             </md>
             where we obviously have
-            <!-- Original: (16a); unnumbered, as (15a) -->
+            <!-- Original: (16a); \tag, as (15a) -->
             <md xml:id="gronwall-1912-eq-16a">
-                |E(x; a_{\nu\lambda}, a_{\nu\lambda}'; 0, \infty)| = 1 \qquad \text{for} \qquad |x| = R,
+                |E(x; a_{\nu\lambda}, a_{\nu\lambda}'; 0, \infty)| = 1 \qquad \text{for} \qquad |x| = R, \tag{16a}
             </md>
             and in the case of <m>a_{\nu\lambda} = 0</m>, <m>a_{\nu\lambda}' = \infty</m> we write
-            <!-- Original: (15b); unnumbered, as (15a) -->
+            <!-- Original: (15b); \tag, as (15a) -->
             <md xml:id="gronwall-1912-eq-15b">
-                E(x; 0, \infty; c_\nu, c_\nu') = \frac{x}{R},
+                E(x; 0, \infty; c_\nu, c_\nu') = \frac{x}{R}, \tag{15b}
             </md>
             <!-- page 78 (PDF 80) -->
             so that
-            <!-- Original: (16b); unnumbered, as (15a) -->
+            <!-- Original: (16b); \tag, as (15a) -->
             <md xml:id="gronwall-1912-eq-16b">
-                |E(x; 0, \infty; c_\nu, c_\nu')| = 1 \qquad \text{for} \qquad |x| = R.
+                |E(x; 0, \infty; c_\nu, c_\nu')| = 1 \qquad \text{for} \qquad |x| = R. \tag{16b}
             </md>
             It is shown in the classical way,<!-- Original: footnote * --><fn>See, for instance, K. Weierstrass, <articletitle>Zur Theorie der eindeutigen analytischen Funktionen,</articletitle>
             <pubtitle>Abhandl. d. Ak. d. Wiss. Berlin</pubtitle>, 1876, 11<ndash/>60, or <pubtitle>Abhandlungen aus der Funktionenlehre</pubtitle>, 1<ndash/>52,
@@ -387,9 +387,9 @@
             </md>
             <!-- page 79 (PDF 81) -->
             or, respectively, for <m>c_\nu = 0</m>,
-            <!-- Original: (21a); unnumbered, as (15a) -->
+            <!-- Original: (21a); \tag, as (15a) -->
             <md xml:id="gronwall-1912-eq-21a">
-                \varphi_\nu(x) = \left(\frac{x}{R}\right)^{l_\nu} e^{\sum\limits_{\lambda=1}^{\infty} \left[\frac{A_{\nu\lambda}}{x^\lambda} - \frac{(A_{\nu\lambda})_0 x^\lambda}{R^{2\lambda}}\right]},
+                \varphi_\nu(x) = \left(\frac{x}{R}\right)^{l_\nu} e^{\sum\limits_{\lambda=1}^{\infty} \left[\frac{A_{\nu\lambda}}{x^\lambda} - \frac{(A_{\nu\lambda})_0 x^\lambda}{R^{2\lambda}}\right]}, \tag{21a}
             </md>
             <m>\varphi_\nu(x)</m> has no zeros or singularities except <m>c_\nu</m>, <m>c_\nu'</m>, and by <xref ref="gronwall-1912-eq-10"/> and <xref ref="gronwall-1912-eq-14"/>
             <!-- Original: (22) -->

@@ -49,7 +49,7 @@
     </p>
     <p>
         Ramus,<!-- Original: footnote * --><fn xml:id="rice-1913-fn-ramus">Ramus, C., <articletitle>Determinanternes Anvendelse til at bestemme hoven<!-- As printed: "hoven"; the Danish title has "Loven" --> for de convergerende
-        Brōker.<!-- As printed: "Brōker", o with a bar (or fused dots); Danish has "Brøker" --></articletitle> <pubtitle>Oversigt <ellipsis/> danske Vidensk. Selsk. Forhandl. <ellipsis/> Kjøbenhavn</pubtitle>, pp. 106<ndash/>119.
+        Bröker.<!-- As printed: "Bröker" with two dots (checked at full resolution, PDF 142); Danish has "Brøker". --></articletitle> <pubtitle>Oversigt <ellipsis/> danske Vidensk. Selsk. Forhandl. <ellipsis/> Kjøbenhavn</pubtitle>, pp. 106<ndash/>119.
         Muir's <pubtitle>Theory of Determinants</pubtitle>, vol. II, p. 427.</fn> in 1856, obtained a result which we may express in the form
         <md>
             \left|\begin{matrix}
@@ -104,7 +104,7 @@
         which is the rational term in <xref ref="rice-1913-equation-expansion"/>. We may therefore rewrite <xref ref="rice-1913-equation-expansion"/> in the
         forms
         <!-- Original: (A), one label for the two lines -->
-        <md number="yes" xml:id="rice-1913-equation-continuant-power">
+        <md xml:id="rice-1913-equation-continuant-power">
             \begin{aligned}
             (\sqrt{a^2+b}+a)^n \amp = \left|\begin{matrix}
             2a \amp b \amp \amp \\
@@ -125,7 +125,7 @@
             \amp \amp -1 \amp 2a \amp b \amp \cdot \\
             \amp \amp \amp \cdot \amp \cdot \amp \cdot
             \end{matrix}\right|_{n+1}.
-            \end{aligned}
+            \end{aligned} \tag{A}
         </md>
     </p>
     <p>
@@ -182,8 +182,8 @@
         which holds for both positive and negative values of <m>a</m>. Hence we have,
         finally,
         <!-- Original: (B) -->
-        <md number="yes" xml:id="rice-1913-equation-continued-fraction">
-            \sqrt{a^2+b} = |a| + \frac{b}{2|a|+}\,\frac{b}{2|a|+}\,\cdots.
+        <md xml:id="rice-1913-equation-continued-fraction">
+            \sqrt{a^2+b} = |a| + \frac{b}{2|a|+}\,\frac{b}{2|a|+}\,\cdots. \tag{B}
         </md>
     </p>
     <!-- page 142 (PDF 144) -->
@@ -193,7 +193,7 @@
         No. (9).
     </p>
     <p>
-        In the proof leading up to equation <xref ref="rice-1913-equation-continued-fraction"/> it is a necessary condition, in
+        In the proof leading up to equation <xref ref="rice-1913-equation-continued-fraction" text="custom">(B)</xref> it is a necessary condition, in
         case <m>b</m> is negative, that <m>a^2 \gt |b|</m>.
     </p>
     <!-- Original: the place and date, in two lines, the first in small capitals -->

@@ -46,6 +46,8 @@ short radical on 2026-12-20.**
 | determinant and absolute-value bars \|abc\| | `\lvert abc\rvert` (or `\|`) | | PDF 204 |
 | radical sign printed short, with no overline: √2, √Δ, √k | `\sqrt{2}`, `\sqrt{\Delta}`, `\sqrt{k}`, the radicand being the single symbol after the sign | Chosen by the reviewer for the volume, 2026-12-20 (as in the Baker article); not `\surd`. | PDF 125–137 (Baker) |
 | radical with an overline | `\sqrt{…}` over exactly the overlined extent | | PDF 130, 133 |
+| radical printed short over more than one symbol, where the single-symbol reading is mathematically wrong (Brand PDF 110–111: "√G_{n−1}/G_n") | `\sqrt{…}` over the extent the mathematics requires, checked against the same expression elsewhere in the article (Brand's (16) prints the overline over the whole quotient) | Refines the short-radical rule above: the single symbol after the sign is the default, not a reason to write wrong mathematics (2026-12-20). | PDF 110, 111 |
+| similarity sign printed as a tilde with curled ends (∾, ∽) | `\sim` | The period's form of the similarity sign; the plain standard rendering (clarity rule), 2026-12-20. | [PDF 62](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n61) "△MY₁Z ∾ △XY₁Y" |
 | `lim` with `n = ∞` beneath | `\lim_{n=\infty}` | As printed (not `n \to \infty`). | [PDF 112](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n111) |
 
 ## Other rules (from the Baker article)
@@ -61,6 +63,28 @@ short radical on 2026-12-20.**
 
 - **Printed unnumbered blocks** ("Definition.", "Definitions.", "Example.", "Corollary.", "Remark.", "Note." and the like, with no number) are `paragraphs` with the printed word as their `title`, not `definition`/`example`/`corollary` blocks, so they take nothing from the block counter and the printed theorem numbers survive.  A printed "Theorem 8" must build as a theorem whose number matches the print; check it after building.
 
+## Printed numbers (reviewer, 2026-12-20)
+
+Zach chose "as printed" for journal volumes: every number a reader sees matches the page.
+
+- The build numbers each article on its own (`porism.numbering="article"` in `project.ptx`):
+  equation (1), Theorem 8, Section 3, Figure 2, with no article prefix, in the web edition and
+  the PDF.
+- **A display gets `number="yes"` only when its printed label is the next number in the
+  article's run** (1, 2, 3, …).  Every other printed label is written by hand at the end of
+  the display: `\tag{15a}`, `\tag{A}`, `\tag{10'}` (primes as apostrophes), or `\tag*{(30)'}`
+  where the prime stands outside the brackets.  A display of several lines with one hand
+  label has no numbered lines.  Articles that restart their numbering in each § (Osgood)
+  are hand-labelled throughout.
+- **References to a hand-labelled display** are `xref`s with `text="custom"` and the printed
+  label as link text: `<xref ref="…" text="custom">(15a)</xref>`.
+- **A block printed with a Roman numeral** ("Theorem I.", "Property IV.") keeps its block
+  (`theorem`, `proposition`, …) with the bare numeral as its `title`.  The build shows the
+  numeral as its number ("Theorem I") and the numeral takes nothing from the counter the other
+  blocks share.  References to it are `xref`s and read "Theorem I".
+- An unnumbered printed statement is still a block (standing rule), so PreTeXt gives it the
+  article's next number; that number is the only one the page does not print.
+
 ## Other text rules (reviewer, 2026-12-20)
 
 - **An unnumbered block inside an introduction** (e.g. MacGregor's run-in "Definitions." in § 1's introduction): PreTeXt allows no `paragraphs` there, so the printed run-in head becomes the paragraph's opening words (`<em>Definitions.</em> …`), with a comment.
@@ -70,3 +94,22 @@ short radical on 2026-12-20.**
 - **Misprints are kept as printed**, with `<!-- As printed: … -->` beside them and a line in the entry's notes ("What looks wrong in the original").
 - **Paragraphs that continue flush left after a display** are part of the paragraph before; join them.
 - **Quoted article titles** in references are `articletitle` (which prints its own quotation marks); the printed comma stays inside the element.
+
+## Page-reading rules (settled from the review questions, 2026-12-20)
+
+- **Check faint marks at full resolution before asking.** The scan's own page images are about
+  400 dpi: `https://archive.org/download/sim_annals-of-mathematics_1912-1913_14/page/n{n−1}.jpg`.
+  Settled there: "quadrant" (Dodd PDF 192, a damaged n), "Bröker" with two dots (Rice PDF 142),
+  the bars in Brand's series (PDF 114), no comma after "that" (Glenn PDF 33, a speck on the t),
+  and a real stray period in "not. always" (Rowe PDF 207, kept as printed).
+- **A faint mark that does not change the meaning** is kept at its sensible reading with a
+  comment, and is not raised as a question.
+- **A word hyphenated at a line end** follows the article's own spelling elsewhere: Dodd's
+  "co-/ordinates" (PDF 198) is "coördinates", as on PDF 191–192.
+- **A footnote mark printed twice** with one footnote: the note goes on the mark its text belongs
+  to; the other mark is recorded in a comment, not printed (Veblen–Alexander PDF 166).
+- **A figure broken in the print** that the mathematics forces may be supplied, keeping the
+  `UNREADABLE` comment (Veblen–Alexander PDF 169, x_l^{n−2}).
+- **Lists that match the page** need no "As printed" comment unless they are clearly misprints
+  (Emch PDF 62 coefficient lists).
+
