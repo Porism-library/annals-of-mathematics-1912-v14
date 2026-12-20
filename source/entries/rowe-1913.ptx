@@ -359,7 +359,7 @@
                 \end{aligned}
             </md>
             It might be supposed that each invariant of the <m>R_2^5</m> by means of the substitutions
-            <xref ref="rowe-1913-equation-substitutions"/> transforms into a multiple of itself, but this is not always
+            <xref ref="rowe-1913-equation-substitutions"/> transforms into a multiple of itself, but this is not. always<!-- As printed: a stray period after "not" (PDF 207, checked at full resolution). -->
             the case. Consider the set of five points cut out of the <m>R_2^5</m> by the covariant
             line<!-- Original: footnote * --><fn>The equation of this line is <m>\lvert afx\rvert - 5\lvert bex\rvert + 10cdx = 0</m><!-- As printed: "10cdx" without determinant bars --> and is obtained from the apolarity condition of two line sections by making <m>x_0</m>, <m>x_1</m>, <m>x_2</m> the coordinates of the point in which the two secant lines intersect.</fn> of the <m>R_2^5</m> whose parameters are given by
             <!-- Original: (28) -->
