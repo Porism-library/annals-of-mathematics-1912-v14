@@ -44,3 +44,24 @@ None. Native book numbering may prefix equation labels and the added theorem hea
 
 ## Conventions to add
 No existing conventions.md was present. Standard `\nabla^2`, `\xi`, `\eta`, `\zeta`, `\rho`, `\phi`, `\sigma`, `\psi`, and `\epsilon` suffice; apostrophes use ASCII source characters so validation remains clean. Square roots use `\sqrt` and stacked one-half exponents use `\frac12`.
+
+## After the AI review (20 December)
+
+### Fixes
+- PDF 55 (printed 53), equation (9): one number shared by the two lines. Now a numbered `md` holding `aligned`, as the conventions and the Baker article do; the `xml:id` `bateman-1912-equation-9` moved to the `md`, so both references to (9) still resolve. Checked on the scan.
+- PDF 55 (printed 53), equation (11): the last term prints `n δθ/δz`, with a Greek δ in the denominator. Restored as printed (`\delta z`), with an `<!-- As printed -->` comment. Checked on the scan.
+- PDF 56 (printed 54), first display (`3 − 2(ξ′ δθ/∂x + …) = M∇²θ`): the first numerator prints δθ. Restored as printed, with a comment. Checked on the scan.
+- PDF 58 (printed 56), first display after "we find that": a stray ")" is printed after cos ψ, at the end of the radical's overline, with no opening parenthesis. Restored as printed (`\sqrt{\cosh\sigma - \cos\psi)}`), with a comment. Checked on the scan.
+- PDF 53 (printed 51), footnote †: Volterra's article title, printed in quotation marks, now uses `articletitle` in place of `q`. Checked on the scan.
+
+### What looks wrong in the original (additions)
+- PDF 55, (11): δz for ∂z in the last denominator.
+- PDF 56, first display: δθ for ∂θ in the first numerator.
+- PDF 58, first display: a stray ")" under the radical with no "(".
+
+### Points for the reviewer
+- PDF 53: the run-in "1." is the only division number in the article (no "2." follows anywhere on PDF 53–58). It is left as text at the start of the opening paragraph, and no section was made for a single division. The Codex review raised this; it does not look clearly wrong, so it is not changed.
+- Not raised by either review: the conventions ask for `\varphi` for φ, but this entry writes `\phi` (6 places, PDF 58). I have not changed it here; please say whether it should follow the volume rule.
+
+### Not changed
+- Numbers from PreTeXt's shared counter (the unheaded theorem on PDF 54, the chapter prefix on equation numbers): being settled across the volume.
