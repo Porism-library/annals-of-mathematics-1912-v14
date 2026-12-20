@@ -113,3 +113,40 @@ corollaries and the unheaded Gauss–Eisenstein theorem share PreTeXt's block co
 ## Not settled
 
 Nothing unreadable.  Items 2 and 16 above are the ones most worth a look.
+
+## After the AI review (20 December)
+
+Two AI reviews (Claude, Codex) of PR 9.  Every finding was checked on the scan (400 dpi crops) before
+anything was changed.
+
+### Fixes
+
+- PDF 30, (2), the sentence after it and the factorization display: the subscript of f is printed with a
+  small low separator between p and N, the same mark as the commas in the summation subscript
+  "j₁, …, j_p" on the same line.  `f_{pN}` → `f_{p,N}` (three places).  Checked on the scan.
+- PDF 42, (33): five lines with one number and a brace carrying "(mod q)" were an `array`; now
+  `\left.\begin{aligned} … \end{aligned}\right\}` inside the numbered `md`, each line starting at the
+  left as printed (volume convention: one number, several lines → `md` holding `aligned`).  Checked on
+  the scan.
+
+### For the reviewer
+
+- PDF 36, the first term φ_{0 x₁x₂} of the expansion of f₃ₘ and the left side of (12) φ_{r x₁x₂}: at
+  high zoom there is no stroke between x₁ and x₂ in either place (the second term φ_{1 x₁/x₂} on the same
+  line shows a faint one).  Either the stroke failed to print or it was never set.  Still written
+  `x_1/x_2` on the evidence of the clear places (PDF 37, 41, 42).  If the reviewer counts a missing stroke
+  as a misprint, these two become `x_1x_2` with an "As printed" comment.
+- PDF 33, (8), lower entry of the first binomial "p − μ .": the dot is a round, well-inked mark set
+  apart from μ, like a period.  It cannot be told from a speck on the scan; still left out.  If it is a
+  printed period, the volume rule would keep it as printed.
+- φ: every φ looked at (PDF 36, 42) is the open curly form, so `\varphi` throughout agrees with the
+  shape rule; no stroked φ seen.
+
+### Not changed
+
+- The theorem and corollary references ("theorem (6)", "corollary 4", "theorem 8", etc., PDF 30, 37–40,
+  43) are `xref`s whose default text gives PreTeXt's numbers: numbering from the shared block counter,
+  being settled volume-wide.
+- PDF 29, footnote 1: its three paragraphs are run together, since a PreTeXt `fn` holds no paragraphs.
+- PDF 42, footnote 11: the centred line "1, 2, 3, ⋯, m − 2, m − 1" stays inline `<m>`, since a `fn`
+  can hold no display (both reviews raised this).

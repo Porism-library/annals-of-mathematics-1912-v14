@@ -74,13 +74,13 @@
             of order <m>N = m + n</m>, by means of the following notation:
             <!-- Original: (2) -->
             <md number="yes" xml:id="glenn-1912-equation-2">
-                f_{pN} = \sum_{j_1, \ldots, j_p = 0}^{N} c_{j_1j_2\ldots j_p}x_1^{j_1}x_2^{j_2} \cdots x_p^{j_p} \quad (j_1 + j_2 + \cdots + j_p = N;\ m \geqq n),
+                f_{p,N} = \sum_{j_1, \ldots, j_p = 0}^{N} c_{j_1j_2\ldots j_p}x_1^{j_1}x_2^{j_2} \cdots x_p^{j_p} \quad (j_1 + j_2 + \cdots + j_p = N;\ m \geqq n),
             </md>
-            no numerical factors being involved with the <m>c</m>'s. Assume that <m>f_{pN}</m> is
+            no numerical factors being involved with the <m>c</m>'s. Assume that <m>f_{p,N}</m> is
             reducible in the absolute field, so that for some set of values <m>(m, n)</m> we will
             have a relation of the form
             <md>
-                <mrow>f_{pN} \amp = \biggl(\sum_{k_1, \ldots, k_p = 0}^{m} a_{k_1k_2\ldots k_p}x_1^{k_1}x_2^{k_2} \cdots x_p^{k_p}\biggr)\biggl(\sum_{l_1, \ldots, l_p = 0}^{n} b_{l_1l_2\ldots l_p}x_1^{l_1}x_2^{l_2} \cdots x_p^{l_p}\biggr)</mrow>
+                <mrow>f_{p,N} \amp = \biggl(\sum_{k_1, \ldots, k_p = 0}^{m} a_{k_1k_2\ldots k_p}x_1^{k_1}x_2^{k_2} \cdots x_p^{k_p}\biggr)\biggl(\sum_{l_1, \ldots, l_p = 0}^{n} b_{l_1l_2\ldots l_p}x_1^{l_1}x_2^{l_2} \cdots x_p^{l_p}\biggr)</mrow>
                 <mrow>\amp \qquad (k_1 + k_2 + \cdots + k_p = m;\ l_1 + l_2 + \cdots + l_p = n),</mrow>
             </md>
             where the <m>a</m>'s and <m>b</m>'s are all integers.<!-- Original: footnote * (page 28) --><fn xml:id="glenn-1912-fn-2">If a <m>p</m>-ary form with integral coefficients is reducible in the absolute field into two factors,
@@ -878,13 +878,13 @@
             of the congruences
             <!-- Original: (33) -->
             <md number="yes" xml:id="glenn-1912-equation-33">
-                \left.\begin{array}{l}
-                \sigma_1^2 + \sigma_2^2 + \sigma_3^2 + \cdots + \sigma_n^2 \equiv 0\\
-                \xi_1\sigma_1^2 + \xi_2\sigma_2^2 + \xi_3\sigma_3^2 + \cdots + \xi_n\sigma_n^2 \equiv 0\\
-                \xi_1^2\sigma_1^2 + \xi_2^2\sigma_2^2 + \xi_3^2\sigma_3^2 + \cdots + \xi_n^2\sigma_n^2 \equiv 0\\
-                \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\\
-                \xi_1^{n-1}\sigma_1^2 + \xi_2^{n-1}\sigma_2^2 + \xi_3^{n-1}\sigma_3^2 + \cdots + \xi_n^{n-1}\sigma_n^2 \equiv 0
-                \end{array}\right\} (\mathrm{mod}\ q)
+                \left.\begin{aligned}
+                \amp \sigma_1^2 + \sigma_2^2 + \sigma_3^2 + \cdots + \sigma_n^2 \equiv 0\\
+                \amp \xi_1\sigma_1^2 + \xi_2\sigma_2^2 + \xi_3\sigma_3^2 + \cdots + \xi_n\sigma_n^2 \equiv 0\\
+                \amp \xi_1^2\sigma_1^2 + \xi_2^2\sigma_2^2 + \xi_3^2\sigma_3^2 + \cdots + \xi_n^2\sigma_n^2 \equiv 0\\
+                \amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\\
+                \amp \xi_1^{n-1}\sigma_1^2 + \xi_2^{n-1}\sigma_2^2 + \xi_3^{n-1}\sigma_3^2 + \cdots + \xi_n^{n-1}\sigma_n^2 \equiv 0
+                \end{aligned}\right\} (\mathrm{mod}\ q)
             </md>
             <!-- page 41 (PDF 43) -->
             is incongruent to zero, so that we have at once
