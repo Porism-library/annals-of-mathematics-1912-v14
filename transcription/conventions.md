@@ -63,6 +63,9 @@ short radical on 2026-12-20.**
 
 ## Other text rules (reviewer, 2026-12-20)
 
+- **An unnumbered block inside an introduction** (e.g. MacGregor's run-in "Definitions." in § 1's introduction): PreTeXt allows no `paragraphs` there, so the printed run-in head becomes the paragraph's opening words (`<em>Definitions.</em> …`), with a comment.
+- **No small capitals inside a footnote or a paragraph's inline text**: PreTeXt allows `sc` in neither place here; write the words plainly and note the small capitals in a comment.
+
 - **Closing place-and-date lines** ("Lincoln, Nebr., November 28, 1911."): one paragraph at the end of the article; the two-line layout and the small capitals of the place are recorded in an XML comment only.
 - **Misprints are kept as printed**, with `<!-- As printed: … -->` beside them and a line in the entry's notes ("What looks wrong in the original").
 - **Paragraphs that continue flush left after a display** are part of the paragraph before; join them.
