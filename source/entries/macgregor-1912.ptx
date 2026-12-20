@@ -78,9 +78,9 @@
             </p>
 
             <!-- Original: unnumbered run-in head "Definitions.", page 2 -->
-            <paragraphs xml:id="macgregor-1912-definition-three-chain">
-                <title>Definitions</title>
-                <p>
+            <!-- PreTeXt allows no <paragraphs> in an introduction, so the run-in head is the paragraph's opening words. -->
+                <p xml:id="macgregor-1912-definition-three-chain">
+                    <em>Definitions.</em>
                     A point is said to be <em>linearly related</em> to two planar chains
                     <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m> on distinct planes and having a linear chain <m>\mathfrak{C}</m> in common,
                     provided it is the intersection of two lines each of which joins a point of
@@ -91,7 +91,6 @@
                     briefly, the <em>three-chain</em> defined by <m>\mathfrak{C}_1^2</m> and <m>\mathfrak{C}_2^2</m>. This definition is equivalent
                     to the analytic definition suggested in <xref ref="macgregor-1912-introduction" text="custom">the introduction</xref>.
                 </p>
-            </paragraphs>
         </introduction>
 
         <!-- Original: unnumbered heading "Fundamental Properties of Three-Chains." -->
