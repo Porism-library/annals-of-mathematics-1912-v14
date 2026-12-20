@@ -94,7 +94,7 @@
                 us with any new invariants of a manifold. They seem to us, however,
                 to deserve attention because they are connected in a fundamental way with
                 the definition of a manifold and because of the generality and simplicity of
-                the relations <xref ref="veblen-1913-eq-3" text="custom">(3)</xref> and <xref ref="veblen-1913-eq-4" text="custom">(4)</xref>.
+                the relations <xref ref="veblen-1913-eq-3" text="custom">(3)</xref> and <xref ref="veblen-1913-eq-4" text="custom">(4)</xref>.<!-- As printed: "(3) and (4)"; the relations just stated for the R's are (4) and (5) -->
             </p>
             <p>
                 In <xref ref="veblen-1913-art-17" text="custom">§§ 17</xref>, <xref ref="veblen-1913-art-18" text="custom">18</xref>, we show how a manifold may be described in a simple
@@ -198,7 +198,7 @@
         <paragraphs xml:id="veblen-1913-art-6">
             <title>6</title>
             <p>
-                On page 87<!-- XREF: page 87 (PDF 89), veblen-1912, the matrices of the tetrahedron --> of this volume of the <pubtitle>Annals</pubtitle> are given the matrices
+                On <xref ref="veblen-1912" text="custom">page 87</xref><!-- page 87 (PDF 89) of veblen-1912: the matrices of the tetrahedron --> of this volume of the <pubtitle>Annals</pubtitle> are given the matrices
                 which describe the surface of a tetrahedron. We give below the matrices
                 for the real projective plane when subdivided into triangles by means of
                 three straight lines.
@@ -334,13 +334,13 @@
                 that every <m>(n - 1)</m>-cell <m>x_i^{n-1}</m> of a manifold is on two and only two <m>n</m>-cells,
                 that every <m>x_i^{n-2}</m> is on a set of <m>x_j^n</m>'s and <m>x_k^{n-1}</m>'s which are related like a set
                 of points and arcs making up a circle, that every <m>x_i^{n-3}</m> is on a set of <m>x_j^n</m>'s,
-                <m>x_k^{n-1}</m>'s, and <m>x_l^{n-}</m><!-- UNREADABLE: PDF page 169, the figure after "n −" in the superscript of x_l is broken in the print; only a dot shows (the sense suggests 2) -->'s which are related like the points, arcs, and spherical
+                <m>x_k^{n-1}</m>'s, and <m>x_l^{n-2}</m><!-- UNREADABLE: PDF page 169, the figure after "n −" in the superscript of x_l is broken in the print; only a dot shows. Read as 2 from the sense (cells x^n, x^{n-1}, x^{n-2} about an x^{n-3}); to be confirmed against a better copy. -->'s which are related like the points, arcs, and spherical
                 regions forming the surface of a sphere, and so on. Among the possibilities
                 which are excluded are surfaces such as the complete cone, because of the
                 singularity at the apex, and complexes such as the one obtained by partitioning
                 the surface of an anchor ring into cells, selecting a point <m>P</m> not
                 on the 3-space of the anchor ring and erecting upon each cell of the anchor
-                ring as base a pyramid with <m>P</m> as apex.<!-- Original: footnote † --><fn><pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, III, <em>A</em>, <em>B</em>, 3 (Dehn and Heegard), p. 183.</fn>
+                ring as base a pyramid with <m>P</m> as apex.<!-- Original: footnote † --><fn><pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, III, <em>A</em>, <em>B</em>, 3 (Dehn and Heegard<!-- As printed: "Heegard" (Heegaard) -->), p. 183.</fn>
             </p>
         </paragraphs>
 
@@ -464,7 +464,7 @@
                 all the equations <m>(X_{0, 1})</m>, their sum must be identically zero, modulo 2;
                 <!-- page 170 (PDF 172) -->
                 or in other words, the last column must be equal to the sum of the first
-                <m>\alpha_0 - 1</m> columns, and <m>\rho_{0, 1}</m> cannot be greater than <m>\alpha_0 - 1</m>. Nor is <m>\rho_{0, 1}</m> less than
+                <m>\alpha_0 - 1</m> columns,<!-- As printed: "column" and "columns"; adding the equations (X_{0, 1}) adds the alpha_0 rows of X_{0, 1}, so the sense is "row" and "rows" --> and <m>\rho_{0, 1}</m> cannot be greater than <m>\alpha_0 - 1</m>. Nor is <m>\rho_{0, 1}</m> less than
                 <m>\alpha_0 - 1</m>. For if it were, the sum of some subset <m>(X'_{0, 1})</m> of the equations would
                 vanish identically, and we could subdivide the vertices of <m>C_n</m> into two classes,
                 the first being made up of the vertices corresponding to the equations <m>(X'_{0, 1})</m>
@@ -521,7 +521,7 @@
                 <md>
                     (5) \qquad\qquad \sum_0^n (-1)^i \alpha_i = 1 + (-1)^n + \sum_1^{n-1} (-1)^i (R_i - 1),
                 </md>
-                which is the same as <xref ref="veblen-1913-eq-5" text="custom">(5)</xref>, <xref ref="veblen-1913-art-1" text="custom">§ 1</xref>.
+                which is the same as <xref ref="veblen-1913-eq-5" text="custom">(5)</xref>, <xref ref="veblen-1913-art-1" text="custom">§ 1</xref>.<!-- As printed: "§ 1"; equation (5) stands in § 2 -->
             </p>
         </paragraphs>
     </section>
@@ -807,7 +807,7 @@
                     R_i = R_{n-i}.
                 </md>
                 That this last relation also holds for one-sided manifolds will follow as a
-                result of the discussion in <xref ref="veblen-1913-art-18" text="custom">§ 18</xref>.
+                result of the discussion in <xref ref="veblen-1913-art-18" text="custom">§ 18</xref>.<!-- As printed: "§ 18"; the duality relation for one-sided manifolds is proved in § 19 -->
             </p>
         </paragraphs>
     </section>
@@ -899,7 +899,7 @@
                 made to correspond the one-cell <m>V_i V_j</m> of <m>S</m>; to every 2-cell <m>x_i^0 x_j^0 x_k^0</m>, the 2-cell
                 <m>V_i V_j V_k</m>; and so on. Moreover, no two cells of <m>\bar{C}_n</m> are made to correspond
                 to the same cell of <m>S</m>, otherwise the boundaries of both would include the
-                same vertices of <m>C_n</m>, which we proved to be impossible.
+                same vertices of <m>C_n</m><!-- As printed: C_n without the bar; the cells in question are those of \bar{C}_n -->, which we proved to be impossible.
             </p>
             <!-- page 177 (PDF 179) -->
             <p>
@@ -987,6 +987,7 @@
                     <mrow>R_i \amp = \alpha_i - \rho_{i-1, i} - \rho_{i, i+1},</mrow>
                     <mrow>\amp = \alpha'_{n-i} - \rho'_{n-i, n-i+1} - \rho'_{n-i-1, n-i} = R'_{n-i},</mrow>
                 </md>
+                <!-- As printed: both lines lack the "+ 1" that Equations (6) give (R_i = alpha_i - rho_{i-1, i} - rho_{i, i+1} + 1) -->
                 where <m>R_i</m> and <m>R'_i</m> denote the space constants of <m>C_n</m> and <m>C'_n</m> respectively.
             </p>
             <p>
