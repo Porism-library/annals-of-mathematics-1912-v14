@@ -66,3 +66,12 @@ None (the article has no divisions).
 
 "BécHer" → Bôcher; "¢" → φ throughout; "Einfiihrung" → Einführung; "Sevitien" →
 functions; "BunTensocK 1m Harz" → Buntenbock im Harz; "TOW" → row.
+
+## After the AI review (20 December)
+
+Claude and Codex each reviewed this entry. These are the fixes from their findings, each checked on the scan.
+
+- PDF 86–87: the subscript of the bordered determinant is a small straight phi at subscript size (an upright stroke through a closed loop), not a capital Φ, and unlike the curly φ of φ₁, …, φₙ: now `G_{\phi}` (three places).
+- PDF 87: the dateline's place is in small capitals: `<sc>Buntenbock im Harz</sc>`.
+
+Not changed: the title's footnote stays on the first word (PreTeXt allows no footnote in a title); `|K|` follows the conventions file, which allows plain bars.
