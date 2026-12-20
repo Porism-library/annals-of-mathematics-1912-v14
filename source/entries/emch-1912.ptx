@@ -1,7 +1,787 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="emch-1912" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Involutoric Circular Transformations as a Particular Case of the Steinerian Transformation and their Invariant Nets of Cubics</title>
-    <p>
-        Not yet transcribed (printed pages 57-71).
-    </p>
+    <author>Arnold Emch</author>
+
+    <!-- page 57 (PDF 59) -->
+    <introduction>
+        <p>
+            <!-- Original: footnote * on the title, moved to the first words of the text -->It is well known<fn xml:id="emch-1912-fn-read-before">Read before the American Mathematical Society in Chicago, Dec. 29, 1911.</fn> that with every Steinerian<!-- Original: footnote † --><fn xml:id="emch-1912-fn-steiner-disteli">Steiner, <pubtitle>Werke</pubtitle>, vol. I, pp. 409<ndash/>421; Disteli, <articletitle>Die Metrik der circularen Curven dritter Ordnung,</articletitle> <pubtitle>Vierteljahrsschrift Zürich</pubtitle>, vol. 37, pp. 255<ndash/>305.</fn> or involutoric quadratic
+            transformation in a plane is associated an invariant net of cubics passing
+            through the fundamental quadruple of the transformation and its diagonal
+            points. Conversely, every plane cubic admits of an infinite number of
+            birational transformations in itself, which form a continuous group. In
+            case of a rational cubic (deficiency 0) the group depends upon three parameters.
+            For a cubic of deficiency 1, there exists a mixed one-parameter
+            group consisting of a linear system <m>g_2^1</m> of Steinerian transformations, and a
+            group of non-central transformations. The transformations of the first
+            kind do not form a group and are involutoric, while those of the second kind
+            form a one-parameter group with three involutoric transformations. The
+            product of two transformations of the first kind is equivalent with a transformation
+            of the second kind.<!-- Original: footnote ‡ --><fn xml:id="emch-1912-fn-weyer-segre">Weyer, <articletitle>Über eindeutige Beziehungen auf einer allgemeinen ebenen Curve dritter Ordnung,</articletitle> <pubtitle>Wiener Ber.</pubtitle>, vol. 87, pp. 837<ndash/>872; Segre, <articletitle>Remarques sur les transformations uniformes des courbes elliptiques en elles-mêmes,</articletitle> <pubtitle>Math. Ann.</pubtitle>, vol. 27, p. 296.</fn>
+        </p>
+        <p>
+            The involutoric circular transformation in a complex plane
+            <md>
+                z' = \frac{az + b}{cz - a}
+            </md>
+            is a particular case of a Steinerian transformation. It is the purpose of
+            this paper to establish this equivalence and the principal properties of the
+            two nets of cubics which remain invariant in the transformations of the
+            first and second kind, respectively.
+        </p>
+        <p>
+            In order to gain a general standpoint, I shall first briefly discuss the
+            well-known conditions for conformal rational transformations in a plane,
+            and then apply the results to birational quadratic transformations. This
+            will lead immediately to general circular<mdash/>and in particular to circular
+            transformations in the Steinerian form.<!-- Original: footnote § --><fn xml:id="emch-1912-fn-newtonian-types">A discussion of the five Newtonian types of plane cubics and their construction by means of the Steinerian transformation was given by the author in the <pubtitle>Univ. of Colorado Studies</pubtitle>, vol. 1, pp. 275<ndash/>284.</fn>
+        </p>
+    </introduction>
+
+    <!-- page 58 (PDF 60) -->
+    <!-- Original: section 1 -->
+    <section xml:id="emch-1912-section-general-rational">
+        <title>General Rational Algebraic Transformations</title>
+
+        <p>
+            Let <m>R_1</m>, <m>R_2</m>, <m>R_3</m>, <m>R_4</m> designate polynomials in <m>x</m> and <m>y</m> of any degree, then
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="emch-1912-equation-1">
+                x' = \frac{R_1}{R_3}, \qquad y' = \frac{R_2}{R_4}
+            </md>
+            represents a general rational algebraic transformation of the <m>xy</m>-plane into
+            the <m>x'y'</m>-plane. It is furthermore assumed that the fractions <m>R_1/R_3</m> and
+            <m>R_2/R_4</m> are irreducible. To every point <m>(x, y)</m> corresponds uniformly a
+            point <m>(x', y')</m>. Conversely, to a point <m>(x', y')</m> correspond the points of
+            intersection of the curves <m>x' R_3 - R_1 = 0</m> and <m>y' R_4 - R_2 = 0</m>. Thus, in
+            case of a general quadratic transformation, there is a (1, 4) correspondence
+            between the points of the two planes. Applying the conditions for conformity
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="emch-1912-equation-2">
+                \frac{\partial x'}{\partial x} = \frac{\partial y'}{\partial y}, \qquad \frac{\partial x'}{\partial y} = -\frac{\partial y'}{\partial x}
+            </md>
+            to <xref ref="emch-1912-equation-1"/>, we get
+            <!-- Original: (3) -->
+            <md number="yes" xml:id="emch-1912-equation-3">
+                \frac{\dfrac{\partial R_1}{\partial x} R_3 - \dfrac{\partial R_3}{\partial x} R_1}{R_3^2} = \frac{\dfrac{\partial R_2}{\partial y} R_4 - \dfrac{\partial R_4}{\partial y} R_2}{R_4^2},
+            </md>
+            <!-- Original: (4) -->
+            <!-- As printed: "=" with no minus sign; condition (2) calls for "= -" -->
+            <md number="yes" xml:id="emch-1912-equation-4">
+                \frac{\dfrac{\partial R_1}{\partial y} R_3 - \dfrac{\partial R_3}{\partial y} R_1}{R_3^2} = \frac{\dfrac{\partial R_2}{\partial x} R_4 - \dfrac{\partial R_4}{\partial x} R_2}{R_4^2}.
+            </md>
+        </p>
+        <p>
+            <xref ref="emch-1912-equation-3"/> and <xref ref="emch-1912-equation-4"/> must be satisfied for all possible pairs of values of <m>x</m> and <m>y</m>.
+            But two rational fractions in <m>x</m> and <m>y</m> which are equal for all pairs of values
+            of <m>x</m> and <m>y</m> have identical numerators and denominators (except as to a factor
+            of proportionality which we may assume as cancelled). Hence <m>R_4 = R_3</m>.
+            The other possibility <m>R_4 = -R_3</m> may be disregarded, since it may be obtained
+            from the first merely by a reflection on the <m>x</m>-axis. Thus putting
+            in <xref ref="emch-1912-equation-3"/> and <xref ref="emch-1912-equation-4"/> <m>R_4 = R_3</m>, from these equations follows
+            <md>
+                <mrow>\amp \left(\frac{\partial R_1}{\partial x} R_3 - \frac{\partial R_3}{\partial x} R_1\right)\left(\frac{\partial R_2}{\partial x} R_3 - \frac{\partial R_3}{\partial x} R_2\right)</mrow>
+                <mrow>\amp \qquad\qquad + \left(\frac{\partial R_1}{\partial y} R_3 - \frac{\partial R_3}{\partial y} R_1\right)\left(\frac{\partial R_2}{\partial y} R_3 - \frac{\partial R_3}{\partial y} R_2\right) = 0,</mrow>
+            </md>
+            or, dividing through by <m>R_3</m>, and replacing <m>R_1/R_3</m> by <m>x'</m> and <m>R_2/R_3</m> by <m>y'</m>,
+            and developing:
+            <!-- Original: (5), one number for the two lines -->
+            <md number="yes" xml:id="emch-1912-equation-5">
+                \begin{aligned}
+                x'y' \amp \left[\left(\frac{\partial R_3}{\partial x}\right)^2 + \left(\frac{\partial R_3}{\partial y}\right)^2\right] - x'\left(\frac{\partial R_3}{\partial x} \cdot \frac{\partial R_2}{\partial x} + \frac{\partial R_3}{\partial y} \cdot \frac{\partial R_2}{\partial y}\right)\\
+                \amp - y'\left(\frac{\partial R_1}{\partial x} \cdot \frac{\partial R_3}{\partial x} + \frac{\partial R_1}{\partial y} \cdot \frac{\partial R_3}{\partial y}\right) + \left(\frac{\partial R_1}{\partial x} \cdot \frac{\partial R_2}{\partial x} + \frac{\partial R_1}{\partial y} \cdot \frac{\partial R_2}{\partial y}\right) = 0.
+                \end{aligned}
+            </md>
+        </p>
+        <!-- page 59 (PDF 61) -->
+        <p>
+            This, as can easily be established, is the condition that all curves of the two
+            pencils <m>x'R_3 - R_1 = 0</m> and <m>y'R_3 - R_2 = 0</m> are orthogonal to each other,
+            and in case of conformity is a well-known fact. From <xref ref="emch-1912-equation-5"/> we conclude that
+            also <em>the curves <m>R_1 = 0</m>, <m>R_2 = 0</m> and <m>R_3 = 0</m> are orthogonal among themselves.</em>
+            To the infinite corresponds the curve <m>R_3 = 0</m>, which according to <xref ref="emch-1912-equation-5"/>, when
+            <m>x' = \infty</m>, <m>y' = \infty</m>, must satisfy the differential equation
+            <!-- Original: (6) -->
+            <md number="yes" xml:id="emch-1912-equation-6">
+                \left(\frac{\partial R_3}{\partial x}\right)^2 + \left(\frac{\partial R_3}{\partial y}\right)^2 = 0.
+            </md>
+            The general solution of this equation is of the form
+            <!-- Original: (7) -->
+            <md number="yes" xml:id="emch-1912-equation-7">
+                [\phi(x, y)]^2 + [\psi(x, y)]^2 = 0,
+            </md>
+            in which both <m>\phi (x, y)</m> and <m>\psi (x, y)</m> satisfy Laplace's differential equation.<!-- Original: footnote * --><fn xml:id="emch-1912-fn-laplace">There is of course: <m>\dfrac{\partial \phi}{\partial x} = \dfrac{\partial \psi}{\partial y}</m>, <m>\dfrac{\partial \phi}{\partial y} = -\dfrac{\partial \psi}{\partial x}</m>.</fn>
+            In case of a rational transformation <m>\phi</m> and <m>\psi</m> are polynomials in <m>x</m> and <m>y</m>.
+            The real part of the curve <m>R_3 = 0</m> consists therefore only of a limited number
+            of points, namely the real points of intersection of the two curves
+            <md>
+                \phi(x, y) = 0 \qquad \text{and} \qquad \psi(x, y) = 0.
+            </md>
+            As <m>R_1 = 0</m> and <m>R_2 = 0</m> are orthogonal to <m>R_3 = 0</m>, they necessarily pass
+            through these points of intersection. By means of the foregoing properties
+            it is now easy to establish conformal quadratic transformations.
+        </p>
+    </section>
+
+    <!-- Original: section 2 -->
+    <section xml:id="emch-1912-section-conformal-quadratic">
+        <title>Conformal Quadratic Transformations</title>
+
+        <p>
+            In this case the pencils <m>x'R_3 - R_1 = 0</m> and <m>y'R_3 - R_2 = 0</m> must form
+            two orthogonal pencils of conics. This is possible only when the conics
+            are circles, so that the two pencils are conjugate. But as <m>R_3</m> is common to
+            both pencils, the real part of the circle <m>R_3 = 0</m> must necessarily degenerate
+            into a point. The two pencils have therefore a common point and any curve
+            of the first pencil cuts every curve of the second pencil in one point only.
+            From this it follows that the transformation is birational and of the form<!-- Original: footnote † --><fn xml:id="emch-1912-fn-doehlemann">K. Doehlemann: <pubtitle>Geometrische Transformationen</pubtitle>, vol. II, pp. 56<ndash/>78.</fn>
+            <!-- Original: (8), one number for the two lines, a brace between the left sides and the fractions -->
+            <md number="yes" xml:id="emch-1912-equation-8">
+                \begin{aligned}
+                x' \amp = \vphantom{\frac{A_2B_3}{A_1B_2}}\\[1ex]
+                y' \amp = \vphantom{\frac{A_2B_3}{A_1B_2}}
+                \end{aligned}
+                \left\{
+                \begin{aligned}
+                \amp \frac{A_2B_3 - A_3B_2}{A_1B_2 - A_2B_1},\\[1ex]
+                \amp \frac{A_3B_1 - A_1B_3}{A_1B_2 - A_2B_1},
+                \end{aligned}
+                \right.
+            </md>
+            where the <m>A</m>'s and <m>B</m>'s represent arbitrary linear expressions in <m>x</m> and <m>y</m>.
+            According to <xref ref="emch-1912-equation-2"/> and <xref ref="emch-1912-equation-7"/> <m>R_3 = A_1B_2 - A_2B_1</m> has the form
+            <md>
+                (c_1x - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2,
+            </md>
+            <!-- page 60 (PDF 62) -->
+            hence
+            <md>
+                -B_1 = A_2 = c_1x - c_2y + d_1,
+            </md>
+            and
+            <md>
+                A_1 = B_2 = c_1y + c_2x + d_2.
+            </md>
+            Substituting these expressions in <xref ref="emch-1912-equation-8"/> and replacing <m>A_3</m> and <m>B_3</m> also by linear
+            expressions the transformation assumes the form
+            <!-- As printed: "c_1x_1" in the denominator of y' (for c_1x) -->
+            <md>
+                <mrow>x' \amp = \frac{(\alpha_1x + \alpha_2y + b_1)(c_1x - c_2y + d_1) + (a_1y + a_2x + b_2)(c_1y + c_2x + d_2)}{(c_1x - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2},</mrow>
+                <mrow>y' \amp = \frac{(a_1y + a_2x + b_2)(c_1x - c_2y + d_1) - (\alpha_1x + \alpha_2y + b_1)(c_1y + c_2x + d_2)}{(c_1x_1 - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            It will be noticed that so far the coefficients <m>\alpha_1</m>, <m>\alpha_2</m>, <m>b_1</m>, <m>-a_1</m>, <m>-a_2</m>, <m>-b_2</m>
+            are entirely arbitrary and independent of <m>c_1</m>, <m>c_2</m>, <m>d_2</m>. The numerators of
+            these expressions however must also represent circles, which requires the
+            equality of the coefficients of <m>x^2</m> and <m>y^2</m> in each case and the vanishing of
+            the coefficients of <m>xy</m>. This leads to the two conditions
+            <md>
+                <mrow>\alpha_1c_1 + \alpha_2c_2 \amp = a_1c_1 - a_2c_2,</mrow>
+                <mrow>\alpha_1c_2 - \alpha_2c_1 \amp = a_1c_2 + a_2c_1.</mrow>
+            </md>
+            Solving for <m>\alpha_1</m> and <m>\alpha_2</m>, we find <m>\alpha_1 = a_1</m>, <m>\alpha_2 = -a_2</m>. Writing <m>p_1 = a_1x - a_2y + b_1</m>,
+            <m>q_1 = c_1x - c_2y + d_1</m>, <m>p_2 = a_1y + a_2x + b_2</m>, <m>q_2 = c_1y + c_2x + d_2</m> the
+            equations of the circles <m>R_1 = 0</m> and <m>R_2 = 0</m> may be written in the form
+            <!-- Original: (9) -->
+            <md number="yes" xml:id="emch-1912-equation-9">
+                R_1 \equiv p_1q_1 + p_2q_2 = 0, \qquad R_2 \equiv p_2q_1 - p_1q_2 = 0.
+            </md>
+        </p>
+
+        <!-- Original: Fig. 1, printed on page 61 (PDF 63) between the display and the word "results" -->
+        <figure xml:id="emch-1912-figure-1">
+            <caption/>
+            <image source="emch-1912-figure-1" width="55%">
+                <description><p>
+                    A large circle R sub 1 through the points X and Y at its top and bottom, and a smaller circle R sub 2 through Y sub 1, Z and X sub 1, the two circles crossing.
+                    The triangle X Y Z with the segment Z sub 1 Z across the middle through M; rays labelled p sub 1, p sub 2, q sub 1, q sub 2 join the points.
+                </p></description>
+            </image>
+        </figure>
+
+        <p>
+            From this is seen that both circles pass through the points of intersection
+            of the rays <m>p_1 = 0</m> and <m>p_2 = 0</m>, and <m>q_1 = 0</m> and <m>q_2 = 0</m>. The first circle
+            (<m>R_1</m>) passes also through the intersection of <m>p_1 = 0</m> and <m>q_2 = 0</m>, and also of
+            <m>q_1 = 0</m> and <m>p_2 = 0</m>. The second circle (<m>R_2</m>) passes through the vertices of
+            the pairs <m>p_1 = 0</m>, <m>q_1 = 0</m> and <m>p_2 = 0</m>, <m>q_2 = 0</m>, <xref ref="emch-1912-figure-1"/>. The real portion of
+            <m>R_3 = 0</m> is clearly the point of intersection of <m>q_1 = 0</m> and <m>q_2 = 0</m>. From the
+            equations of the rays <m>p_1</m>, <m>p_2</m>, <m>q_1</m>, <m>q_2</m> it is seen that <m>p_1 \perp p_2</m> and <m>q_1 \perp q_2</m>.
+            (In <xref ref="emch-1912-figure-1"/> the letters contained in the equations are used to designate
+            the corresponding rays and circles.) Hence, <m>p_1</m> and <m>q_1</m> are altitudes in
+            the triangle <m>XYZ</m>, and also <m>ZM</m>, cutting <m>XY</m> in <m>Z_1</m>, is an altitude and
+            <m>\triangle MY_1Z \sim \triangle XY_1Y</m>. These two triangles are brought into a homologous
+            position by turning them through an angle of <m>90^\circ</m>, and as the circles <m>R_1</m>
+            and <m>R_2</m> are also homologously related to the triangles, it follows that in
+            their original position they are orthogonal. This as we have seen in the
+            general case, is a necessary condition. The orthogonality of <m>R_1</m> and <m>R_2</m>
+            might of course also be proved analytically without difficulty. Writing
+            <!-- page 61 (PDF 63) -->
+            the transformations in the form
+            <!-- Original: (10) -->
+            <md number="yes" xml:id="emch-1912-equation-10">
+                x' = \frac{p_1q_1 + p_2q_2}{q_1^2 + q_2^2}, \qquad y' = \frac{p_2q_1 - p_1q_2}{q_1^2 + q_2^2},
+            </md>
+            and making use of the identities
+            <md>
+                \frac{\partial p_1}{\partial x} - \frac{\partial p_2}{\partial y} = 0, \qquad \frac{\partial p_1}{\partial y} + \frac{\partial p_2}{\partial x} = 0, \qquad \frac{\partial q_1}{\partial x} - \frac{\partial q_2}{\partial y} = 0, \qquad \frac{\partial q_1}{\partial y} + \frac{\partial q_2}{\partial x} = 0,
+            </md>
+            it is easily verified that <xref ref="emch-1912-equation-10"/> satisfies <xref ref="emch-1912-equation-2"/>. <em>The transformation is therefore
+            conformal.</em> Substituting in the equation <m>ux' + vy' + w = 0</m> for <m>x'</m> and <m>y'</m>
+            their expressions as given by <xref ref="emch-1912-equation-10"/>, the equation
+            <md>
+                u(p_1q_1 + p_2q_2) + v(p_2q_1 - p_1q_2) + w(q_1^2 + q_2^2) = 0
+            </md>
+            results. In each parenthesis the coefficients of <m>x^2</m> and <m>y^2</m> are equal, so that
+            this equation represents a circle passing through <m>Y_1</m>, (<m>R_3 = 0</m>), the point
+            corresponding to the infinite point of the straight line in the <m>x'y'</m>-plane.
+            Consider now a point <m>P'</m> in the <m>x'y'</m>-plane and the pencil of rays through it.
+            This pencil is transformed into the pencil of circles through <m>Y_1</m> and <m>P</m> (corresponding
+            to <m>P'</m>) in the <m>xy</m>-plane. Any circle with <m>P'</m> as a center is transformed
+            into a circle of the conjugate pencil in the <m>xy</m>-plane. Thus every
+            circle in the <m>x'y'</m>-plane is transformed into a circle of the <m>xy</m>-plane. Conversely,
+            every circle in the <m>xy</m>-plane may be considered as a circle of a pencil
+            which is conjugate to a pencil having <m>Y_1</m> as one of the base points. The two
+            pencils are transformed into a pencil of rays and the corresponding systems
+            <!-- page 62 (PDF 64) -->
+            of concentric circles. Every circle of the <m>xy</m>-plane is therefore transformed
+            into a circle of the <m>x'y'</m>-plane. The transformation is therefore circular.
+            By this the theorem is established:
+        </p>
+
+        <!-- Original: unheaded italic statement, page 62 (PDF 64) -->
+        <theorem xml:id="emch-1912-theorem-conformal-circular">
+            <statement>
+                <p>
+                    All conformal quadratic transformations are circular transformations.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            It remains to be shown that the transformation as represented by <xref ref="emch-1912-equation-14"/><!-- As printed: (14); the sense calls for (10) -->
+            may be expressed as a transformation between complex variables. For
+            this purpose we have from <xref ref="emch-1912-equation-10"/>
+            <md>
+                x' + iy' = \frac{p_1q_1 - i \cdot ip_2q_2 + ip_2q_1 - ip_1q_2}{(q_1 + iq_2)\,(q_1 - iq_2)},
+            </md>
+            or
+            <md>
+                x' + iy' = \frac{(p_1 + ip_2)\,(q_1 - iq_2)}{(q_1 + iq_2)\,(q_1 - iq_2)},
+            </md>
+            or
+            <md>
+                x' + iy' = \frac{p_1 + ip_2}{q_1 + iq_2} = \frac{a_1x - a_2y + b_1 + i(a_1y + a_2x + b_2)}{c_1x - c_2y + d_1 + i(c_1y + c_2x + d_2)}.
+            </md>
+            Replacing <m>-a_2 y</m> by <m>ia_2 \cdot iy</m> and <m>-c_2y</m> by <m>ic_2 \cdot iy</m>, this, by factoring,
+            becomes
+            <md>
+                x' + iy' = \frac{(a_1 + ia_2)\,(x + iy) + b_1 + ib_2}{(c_1 + ic_2)\,(x + iy) + d_1 + id_2},
+            </md>
+            or, in the usual form
+            <!-- Original: (11) -->
+            <md number="yes" xml:id="emch-1912-equation-11">
+                z' = \frac{az + b}{cz + d}.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: section 3 -->
+    <section xml:id="emch-1912-section-involutoric-circular">
+        <title>Involutoric Circular Transformation</title>
+
+        <p>
+            If in <xref ref="emch-1912-equation-11"/> <m>d = -a</m>, or <m>d_1 = -a_1</m>, <m>d_2 = -a_2</m>, the transformation becomes
+            involutoric:
+            <!-- Original: (12) -->
+            <md number="yes" xml:id="emch-1912-equation-12">
+                z' = \frac{az + b}{cz - a},
+            </md>
+            or in Cartesian coördinates
+            <!-- Original: (13), one number for the two lines, with a brace -->
+            <md number="yes" xml:id="emch-1912-equation-13">
+                \left\{
+                \begin{aligned}
+                x' \amp = \frac{(a_1x - a_2y + b_1)(c_1x - c_2y - a_1) + (a_1y + a_2x + b_2)(c_1y + c_2x - a_2)}{(c_1x - c_2y - a_1)^2 + (c_1y + c_2x - a_2)^2}\\
+                y' \amp = \frac{(a_1y + a_2x + b_2)(c_1x - c_2y - a_1) - (a_1x - a_2y + b_1)(c_1y + c_2x - a_2)}{(c_1x - c_2y - a_1)^2 + (c_1y + c_2x - a_2)^2}.
+                \end{aligned}
+                \right.
+            </md>
+        </p>
+        <p>
+            The general involutoric quadratic (Steinerian) transformation of a plane
+            in itself may be defined in the following manner:<!-- Original: footnote * --><fn xml:id="emch-1912-fn-steiner-sturm">Steiner, Disteli, loc. cit. R. Sturm: <pubtitle>Die Lehre von den geometr. Verwandtschaften</pubtitle>, vol. II, pp. 72<ndash/>95; A. Emch: <pubtitle>Introduction to Projective Geometry</pubtitle>, pp. 185<ndash/>216.</fn> Let
+            <md>
+                <mrow>P_1 \amp \equiv \alpha_1x^2 + 2\beta_1xy + \gamma_1y^2 + 2\delta_1x + 2\epsilon_1y + \varphi_1 = 0,</mrow>
+                <mrow>P_2 \amp \equiv \alpha_2x^2 + 2\beta_2 xy + \gamma_2y^2 + 2\delta_2x + 2\epsilon_2y + \varphi_2 = 0</mrow>
+            </md>
+            <!-- page 63 (PDF 65) -->
+            represent two distinct conics. Then the polars of a point <m>(x', y')</m> with
+            respect to the pencil
+            <md>
+                P_1 + \lambda P_2 = 0
+            </md>
+            are concurrent at a point <m>(x, y)</m>. Conversely all polars of the point <m>(x, y)</m>
+            with respect to the pencil pass through the point <m>(x', y')</m>. Thus, to every
+            point <m>(x, y)</m> corresponds a point <m>(x', y')</m> and conversely. The transformation
+            established in this manner is involutoric and quadratic. It is evident
+            that any two conics of the pencil, consequently also two of the degenerate
+            conics may serve as a base of the transformation. Designate the quadrangle
+            through which the pencil passes by <m>A_1A_2A_3A_4</m> and its diagonal
+            points by <m>B_1</m>, <m>B_2</m>, <m>B_3</m>. To find <m>P'</m> when <m>P</m> is given, join <m>P</m> to <m>B_1</m>, <m>B_2</m>, <m>B_3</m>,
+            <xref ref="emch-1912-figure-2"/>, and construct the fourth harmonic rays to <m>PB_1</m>, <m>PB_2</m>, <m>PB_3</m> respectively
+            with respect to the corresponding pairs of lines (degenerate conics) through
+            <m>B_1</m>, <m>B_2</m>, <m>B_3</m>. The three harmonic rays intersect each other at <m>P'</m>. To the
+            points <m>B</m> correspond all points of their opposite sides of the triangle <m>B_1B_2B_3</m>.
+            The points <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m> are invariant. To a point on any line joining any
+            two <m>A</m>'s, say <m>A_1A_3</m>, corresponds the fourth harmonic point to the pair <m>A_1A_3</m>
+            on the same line. All other points are in uniform correspondence. To the
+            straight lines of the plane corresponds the net of conics through <m>B_1B_2B_3</m>.
+            To the line at infinity corresponds a conic through these points which bisects
+            the sides of the quadrilateral. This conic is a circle if two of the degenerate
+            conics consist of rectangular pairs of lines. In this case the conics of the
+            <!-- page 64 (PDF 66) -->
+            pencil are all equilateral hyperbolas. Conversely, two equilateral hyperbolas
+            determine a pencil, whose degenerate conics consist of rectangular
+            pairs of lines and all of whose conics are equilateral hyperbolas.
+        </p>
+
+        <!-- Original: Fig. 2, printed on page 63 (PDF 65) -->
+        <figure xml:id="emch-1912-figure-2">
+            <caption/>
+            <image source="emch-1912-figure-2" width="40%">
+                <description><p>
+                    The quadrangle A sub 1, A sub 2, A sub 3, A sub 4 with its diagonal points B sub 1 (at the bottom), B sub 2 (near A sub 2) and B sub 3 (at the top).
+                    A point P at the right and its corresponding point P prime near B sub 2, with full and dotted lines joining them to the diagonal points.
+                </p></description>
+            </image>
+        </figure>
+
+        <p>
+            The analytic form of the general involutoric quadratic transformation is
+            <!-- Original: (14), one number for the two lines, with a brace -->
+            <md number="yes" xml:id="emch-1912-equation-14">
+                \left\{
+                \begin{aligned}
+                x' \amp = \frac{(\beta_1x + \gamma_1y + \epsilon_1)(\delta_2x + \epsilon_2y + \varphi_2) - (\beta_2x + \gamma_2y + \epsilon_2)(\delta_1x + \epsilon_1y + \varphi_1)}{(\alpha_1x + \beta_1y + \delta_1)(\beta_2x + \gamma_2y + \epsilon_2) - (\alpha_2x + \beta_2y + \delta_2)(\beta_1x + \gamma_1y + \epsilon_1)},\\
+                y' \amp = \frac{(\alpha_2x + \beta_2y + \delta_2)(\delta_1x + \epsilon_1y + \varphi_1) - (\alpha_1x + \beta_1y + \delta_1)(\delta_2x + \epsilon_2y + \varphi_2)}{(\alpha_1x + \beta_1y + \delta_1)(\beta_2x + \gamma_2y + \epsilon_2) - (\alpha_2x + \beta_2y + \delta_2)(\beta_1x + \gamma_1y + \epsilon_1)}.
+                \end{aligned}
+                \right.
+            </md>
+            In order that this be at the same time a circular transformation, we must
+            dispose of the coefficients in such a manner that <xref ref="emch-1912-equation-14"/> becomes identical
+            with <xref ref="emch-1912-equation-13"/>. This is the case, if we put
+            <!-- As printed: "\delta = d_2" with no subscript (for \delta_1) -->
+            <md>
+                \begin{array}{llll}
+                \alpha_1 = c_2, \qquad \amp \varphi_2 = b_1, \qquad \amp \alpha_2 = -c_1, \qquad \amp \varphi_1 = -b_2\\[1ex]
+                \beta_1 = c_1, \qquad \amp \gamma_2 = c_1, \qquad \amp \beta_2 = c_2, \qquad \amp \gamma_1 = -c_2\\[1ex]
+                \delta = d_2 = -a_2, \qquad \amp \epsilon_2 = d_2 = -a_2, \qquad \amp \delta_2 = -d_1 = a_1, \qquad \amp \epsilon_1 = d_1 = -a_1.
+                \end{array}
+            </md>
+            The conics which determine the pencil are now
+            <!-- Original: (15), one number for the two lines, with a brace -->
+            <md number="yes" xml:id="emch-1912-equation-15">
+                \left\{
+                \begin{aligned}
+                P_1 \amp \equiv c_2x^2 + 2c_1xy - c_2y^2 - 2a_2x - 2a_1y - b_2 = 0,\\
+                P_2 \amp \equiv -c_1x^2 + 2c_2xy + c_1y^2 + 2a_1x - 2a_2y + b_1 = 0.
+                \end{aligned}
+                \right.
+            </md>
+            Eliminating from these equations in turn <m>xy</m>, and <m>x^2</m> and <m>y^2</m>, the two new
+            conics belonging to the same pencil arise:
+            <!-- Original: (16), one number for the two lines, with a brace -->
+            <md number="yes" xml:id="emch-1912-equation-16">
+                \left\{
+                \begin{aligned}
+                Q_1 \amp \equiv x^2 - y^2 - 2\frac{a_1c_1 + a_2c_2}{c_1^2 + c_2^2}x + 2\frac{a_2c_1 - a_1c_2}{c_1^2 + c_2^2}y - \frac{b_1c_1 + b_2c_2}{c_1^2 + c_2^2} = 0,\\[1ex]
+                Q_2 \amp \equiv 2xy - 2\frac{a_2c_1 - a_1c_2}{c_1^2 + c_2^2}x - 2\frac{a_1c_1 + a_2c_2}{c_1^2 + c_2^2}y + \frac{b_1c_2 - b_2c_1}{c_1^2 + c_2^2} = 0.
+                \end{aligned}
+                \right.
+            </md>
+            They clearly represent two equilateral hyperbolas. All conics of the pencil
+            are therefore equilateral hyperbolas and the degenerate conics are three
+            pairs of rectangular lines with the points <m>B_1</m>, <m>B_2</m>, <m>B_3</m> as vertices. To the
+            line at infinity corresponds a circle through these three points, whose equation
+            is
+            <!-- Original: (17) -->
+            <md number="yes" xml:id="emch-1912-equation-17">
+                R_3 \equiv (c_1x - c_2y - a_1)^2 + (c_1y + c_2x - a_2)^2 = 0.
+            </md>
+            The real portion of this circle is the point <m>Y_1</m> with the coördinates
+            <!-- Original: (18) -->
+            <!-- As printed: a comma inside the numerator of t, "a_2c_1 - a_1c_2," -->
+            <md number="yes" xml:id="emch-1912-equation-18">
+                s = \frac{a_1c_1 + a_2c_2}{c_1^2 + c_2^2}, \qquad t = \frac{a_2c_1 - a_1c_2,}{c_1^2 + c_2^2},
+            </md>
+            which according to <xref ref="emch-1912-equation-16"/> is apparently the common center of the two hyperbolas
+            <m>Q_1 = 0</m>, <m>Q_2 = 0</m>. As the circles corresponding to the straight lines
+            <!-- page 65 (PDF 67) -->
+            of the plane all pass through <m>B_1</m>, <m>B_2</m>, <m>B_3</m>, it follows that these points coincide
+            with the point <m>Y_1</m> (<m>R_3 = 0</m>) and the circular points at infinity. The quadrangle
+            <m>A_1A_2A_3A_4</m> has therefore only two real points, while the remaining
+            two are conjugate imaginary. Writing <m>a = a_1 + ia_2</m>, <m>b = b_1 + ib_2</m>,
+            <m>c = c_1 + ic_2</m>, and forming <m>Q_1 + iQ_2 = 0</m>, and reducing we find
+            <!-- Original: (19) -->
+            <md number="yes" xml:id="emch-1912-equation-19">
+                cz^2 - 2az - b = 0,
+            </md>
+            which is recognized as the equation for the double points of the transformation.
+            The real points of intersection of the two hyperbolas coincide
+            with these double-points and are therefore given by
+            <!-- Original: (20) -->
+            <md number="yes" xml:id="emch-1912-equation-20">
+                A_1 \equiv \frac{a + \sqrt{a^2 + bc}}{c}, \qquad A_2 \equiv \frac{a - \sqrt{a^2 + bc}}{c}.
+            </md>
+            The middle-point <m>B_3</m> between <m>A_1</m> and <m>A_2</m> is determined by <m>a/c</m> and in
+            <m>z' = (az + b)/(cz - a)</m> clearly corresponds to the point at infinity <m>z = \infty</m>.
+            <m>B_3</m> is the center of the involution and its coördinates, resulting by separating
+            real and imaginary of <m>a/c</m>, are identical with <m>s</m> and <m>t</m>. Thus <m>B_3</m> coincides
+            with <m>Y_1</m>. The pencil of circles through <m>A_1</m> and <m>A_2</m> and its conjugate orthogonal
+            pencil are invariant in the transformation. The two imaginary
+            points of intersection of all circles of the conjugate pencil are identical with
+            the imaginary pair <m>A_3A_4</m> of the quadruple determined by the hyperbolas.<!-- Original: footnote * --><fn xml:id="emch-1912-fn-darboux-study">Darboux in <articletitle>Sur une classe remarquable de courbes et de surfaces algébriques,</articletitle> pp. 61<ndash/>66, calls <m>A_3A_4</m> <q>points associés</q> of <m>A_1A_2</m>, and conversely.<mdash/>Study in <!-- As printed: an opening quotation mark with no closing mate --><lq/><pubtitle>Vorlesungen über ausgewählte Gegenstände der Geometrie</pubtitle>. Erstes Heft, pp. 8<ndash/>19, calls <m>A_1A_2</m> the <q>first picture</q> (erstes Bild) of <m>A_3A_4</m>.</fn>
+            From the equations of these we see that any two equilateral orthogonal
+            hyperbolas determine such a quadrangle. Hence, the theorem may be
+            stated:
+        </p>
+
+        <!-- Original: unheaded italic statement, page 65 (PDF 67) -->
+        <theorem xml:id="emch-1912-theorem-steinerian-circular">
+            <statement>
+                <p>
+                    The Steinerian transformation (involutoric quadratic transformation) based
+                    on a pencil of conics determined by two equilateral orthogonal hyperbolas is
+                    identical with the involutoric circular transformation (involution) having the
+                    real pair of the quadruple of the pencil as double points.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: section 4 -->
+    <section xml:id="emch-1912-section-invariant-cubics">
+        <title>The Invariant Cubics</title>
+
+        <p>
+            Designating by <m>P</m> and <m>P'</m> two corresponding points of a Steinerian
+            transformation based on a quadruple <m>A_1A_2A_3A_4</m> with the diagonal points
+            <m>B_1B_2B_3</m>, every cubic through these nine points is left invariant by the transformation.
+            With every point <m>P</m> in a general position is associated such
+            a cubic, so that there is a net of cubics through the seven points (<m>A</m>) and
+            (<m>B</m>), in which every cubic is invariant. Geometrically nothing is lost in
+            generality if we assume the center of involution <m>B_3</m> as the origin and the
+            <!-- page 66 (PDF 68) -->
+            line joining <m>A_1A_2</m> as the real axis. We may also assume <m>B_3A_1 = 1</m>, so that
+            the circular transformation assumes the simple form
+            <!-- Original: (21) -->
+            <md number="yes" xml:id="emch-1912-equation-21">
+                z' = \frac{1}{z}.
+            </md>
+            The equations of the hyperbolas determining the pencil of conics through
+            the fundamental quadruple are now
+            <!-- Original: (22) -->
+            <md number="yes" xml:id="emch-1912-equation-22">
+                Q_1 \equiv x^2 - y^2 - 1 = 0, \qquad Q_2 \equiv 2xy = 0.
+            </md>
+            The polars of a point <m>P(x_1, y_1)</m> with respect to these conics have the equations
+            <md>
+                q_1 \equiv x_1x - y_1y - 1 = 0, \qquad q_2 \equiv x_1y + y_1x = 0.
+            </md>
+            The two pencils <m>Q_1 + \lambda Q_2 = 0</m> and <m>q_1 + \lambda q_2</m> are projective and produce the
+            circular cubic <m>Q_1q_2 - Q_2q_1 = 0</m>, or explicitly:
+            <!-- Original: (23) -->
+            <md number="yes" xml:id="emch-1912-equation-23">
+                (x^2 + y^2)\,(y_1x - x_1y) + 2xy - y_1x - x_1y = 0.
+            </md>
+            This cubic is also generated by all pairs of corresponding points on the rays
+            of the pencil through <m>(x_1, y_1)</m>. Hence the theorem:
+        </p>
+
+        <!-- Original: unheaded italic statement, page 66 (PDF 68) -->
+        <theorem xml:id="emch-1912-theorem-locus-cubic">
+            <statement>
+                <p>
+                    The locus of all pairs of corresponding points of a circular transformation
+                    on the rays of a pencil in a general position is a circular cubic.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The tangents from
+            <md>
+                P'\left(x_1' = \frac{x_1}{x_1^2 + y_1^2}, \qquad y_1' = \frac{-y_1}{x_1^2 + y_1^2}\right)
+            </md>
+            to the cubic pass through <m>B_3</m>, <m>B_1</m>, <m>B_2</m>, i. e., they have these as points of
+            tangency. As <m>B_1</m> and <m>B_2</m> are the circular points at infinity, <m>P'</m> is the real
+            focus or center of the cubic. The fourth (real) tangent passes through <m>P</m>
+            as the point of tangency. The direction of the real asymptoteis<!-- As printed: "asymptoteis", run together --> determined
+            by the slope <m>y_1/x_1</m> or the ray through <m>P</m> and <m>B_3</m>. The equation of the asymptote
+            is therefore <m>y = (y_1/x_1)x + k</m>, in which <m>k</m> is easily determined as
+            <m>k = 2y_1/(x_1^2 + y_1^2)</m>. The asymptote cuts the cubic in the principal point
+            <m>H</m> with the abscissa <m>h = x_1(k^3 + k)/2(k - k^2y_1 - y_1)</m> and the ordinate
+            <m>j = (y_1/x_1)\, h + k</m>.
+        </p>
+        <p>
+            The properties of the inversion <m>z' = 1/z</m> lead to the following results:
+            Every pair of corresponding or inverse points on the cubic, like <m>A</m> and <m>A'</m>
+            on a ray through P<!-- As printed: an upright roman P, not italic --> is concyclic with the double points <m>A_1</m> and <m>A_2</m>, <xref ref="emch-1912-figure-3"/>;
+            in fact <m>(AA'A_1A_2) = -1</m>. The same pair of points also lies on a circle
+            of the orthogonal conjugate pencil of circles. The same is true for any
+            other pair of inverse points on the cubic. Hence the theorem:
+        </p>
+
+        <!-- Original: unheaded italic statement, page 66 (PDF 68) -->
+        <theorem xml:id="emch-1912-theorem-serpentine-pencils">
+            <statement>
+                <p>
+                    The circular cubic (elliptic serpentine) may be produced by the pencil of
+                    circles through <m>A_1A_2</m> and a projective conjugate pencil.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 67 (PDF 69) -->
+        <p>
+            Designating the first pencil of circles by (<m>S_1</m>), the second by (<m>S_2</m>) and
+            the corresponding pencil of rays through <m>P</m> by (<m>T</m>), the theorem follows:
+        </p>
+
+        <!-- Original: unheaded italic statement, page 67 (PDF 69) -->
+        <theorem xml:id="emch-1912-theorem-either-pencil">
+            <statement>
+                <p>
+                    The same cubic may be produced by either pencil (<m>S_1</m>) or (<m>S_2</m>) and the
+                    corresponding projective pencil (<m>T</m>).
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 3, printed on page 67 (PDF 69) -->
+        <figure xml:id="emch-1912-figure-3">
+            <caption/>
+            <image source="emch-1912-figure-3" width="65%">
+                <description><p>
+                    The circular cubic drawn as a heavy curve, with the axes X and Y through O at the lower left.
+                    Circles K, L, M, C, S sub 1, S sub 2 and T prime; the straight ray T through P, A and A prime;
+                    the two curved branches of the hyperbola Q sub 1, each labelled Q sub 1; lines Q sub 2, q sub 2 and the asymptote m;
+                    the points P, P prime, A, A prime, A sub 1, A sub 2, B sub 3, E, H and H prime, with many dotted and dashed construction lines.
+                </p></description>
+            </image>
+        </figure>
+
+        <p>
+            If <m>S_1</m>, <m>S_2</m>, <m>T</m> is a corresponding set in this projectivity, the tangents from
+            <m>P</m> to <m>S_1</m> and <m>S_2</m> are equal, since <m>PA \cdot PA'</m> equals the squares of these tangents.
+            <m>S_1</m> and <m>S_2</m> are therefore orthogonal to a circle <m>K</m> with <m>P</m> as a center. Conversely
+            any pair of (<m>S_1</m>) and (<m>S_2</m>) simultaneously orthogonal to a circle of
+            the concentric pencil around <m>P</m> cuts out two inverse points on the cubic.
+            Hence the theorem:
+        </p>
+
+        <!-- Original: unheaded italic statement, page 67 (PDF 69) -->
+        <theorem xml:id="emch-1912-theorem-orthogonal-pairs">
+            <statement>
+                <p>
+                    If for every circle of a concentric pencil an orthogonal pair (orthogonal to
+                    the given circle) from two conjugate pencils of circles is determined, then the
+                    locus of the points of intersection of all such pairs is a circular cubic.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 68 (PDF 70) -->
+        <p>
+            By means of this theorem it is easy to construct any number of points
+            of the cubic. To get such a pair of points draw any circle <m>S_1</m> of the first
+            pencil; next draw the circle <m>K</m> with <m>P</m> as a center and orthogonal to <m>S_1</m>; then
+            draw a circle of (<m>S_2</m>) (center on <m>A_1A_2</m> produced) orthogonal to <m>S_1</m> and <m>K</m>.
+            The intersections <m>A</m> and <m>A'</m> of <m>S_1</m> and <m>S_2</m> are two required points.
+        </p>
+        <p>
+            By the inversion <m>z' = 1/z</m> the pencils (<m>S_1</m>) and (<m>S_2</m>) are transformed into
+            themselves, while the pencil of rays (<m>T</m>) is transformed into the pencil of
+            circles through <m>B_3</m> and <m>P'</m>, (<m>T'</m>), and there is clearly
+            <md>
+                (T') \barwedge (S_1) \barwedge (S_2).
+            </md>
+            The cubic is therefore also produced by the following projectivities: (<m>T'</m>)
+            and (<m>T</m>), (<m>T'</m>) and (<m>S_1</m>), (<m>T'</m>) and (<m>S_2</m>). It is known that every conic of a
+            pencil of conics through four points of a cubic cuts the cubic in two other
+            points and that all rays joining two such points concur in a point of the cubic.
+            Hence, every tangent circle to the cubic at <m>B_3</m> cuts the cubic in two points
+            and the ray joining them passes through a fixed point <m>E</m> of the cubic. In the
+            figure this point was determined by means of the tangent-circle <m>L</m>. Conversely,
+            every ray through <m>E</m> cuts the cubic in two points which with <m>B_3</m>
+            determine a tangent-circle at <m>B_3</m>. Hence, connecting <m>E</m> with <m>B_3</m> and producing,
+            the cubic is cut in a point <m>H'</m>, so that three points of the cubic and
+            on the corresponding tangent circle are now assembled at <m>B_3</m>. This circle,
+            <m>M</m> with <m>B_3H'</m> as a diameter, is therefore osculating the cubic at <m>B_3</m>, and its
+            inverse in<!-- As printed: "in"; the sense calls for "is" --> the real asymptote <m>m</m> of the cubic. The inverse <m>H</m> of <m>H'</m>,
+            through which <m>m</m> passes is called the principal point of the cubic.
+        </p>
+        <p>
+            The concentric pencil of circles around <m>P'</m> touches the cubic at the circular
+            points. The rays connecting every pair of points of intersection of circles
+            of this pencil with the cubic concur in a point of the cubic. In the limiting
+            case of an infinitely large circle (with <m>P'</m> as a center), the ray joining the
+            two points of intersection is the asymptote. Hence, <m>H</m> is the point of concurrence
+            of those rays, and the well-known theorems follow:
+        </p>
+
+        <!-- Original: unheaded italic statement, page 68 (PDF 70) -->
+        <theorem xml:id="emch-1912-theorem-principal-point">
+            <statement>
+                <p>
+                    Every ray through the principal point <m>H</m> of the circular cubic cuts the
+                    latter in two points which are equidistant from the center (real focus) <m>P'</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unheaded italic statement, page 68 (PDF 70) -->
+        <theorem xml:id="emch-1912-theorem-rays-concentric">
+            <statement>
+                <p>
+                    The circular cubic is the product of a pencil of rays and a projective pencil
+                    of concentric circles.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            An interesting particular case is obtained when the point <m>P</m>, <xref ref="emch-1912-figure-3"/>,
+            is assumed infinitely distant. In this case the circular points at infinity
+            are conjugate with respect to the cubic and the points <m>P'</m> and <m>H</m> coincide
+            with <m>B_3</m>, <xref ref="emch-1912-figure-4"/>. The curve is symmetric with respect to <m>B_3</m> and the tangents
+            at <m>A_1</m> and <m>A_2</m> are parallel to the asymptote <m>m</m>. The construction of the
+            curve itself is remarkably simple: Draw any line perpendicular to <m>m</m> and
+            cutting the coördinate-axes at <m>\sigma_1</m> and <m>\sigma_2</m>; <m>\sigma_1\sigma_2</m> corresponds to one of the circles
+            <!-- page 69 (PDF 71) -->
+            <m>K</m> of the concentric pencil around <m>P</m> in the general case. With <m>\sigma_1</m> as a
+            center and <m>\sigma_1A_2</m> as a radius draw a circle <m>S_1</m>; from <m>\sigma_2</m> draw tangents to <m>S_1</m>;
+            the points of tangency of these, <m>A</m> and <m>A'</m>, are two corresponding points of
+            the cubic and are on a ray <m>T \parallel m</m>. <m>A</m> and <m>A'</m> are, of course, also situated
+            on the circle <m>S_2</m> of the conjugate pencil to (<m>S_1</m>), and on a circle <m>T'</m> tangent
+            to the cubic at <m>B_3</m>. <m>B_3</m> is a point of inflexion of the cubic. Designating the
+            slope of <m>m</m> by <m>\mu</m>, the equation of the cubic, according to <xref ref="emch-1912-equation-23"/>, becomes
+            <!-- Original: (24) -->
+            <md number="yes" xml:id="emch-1912-equation-24">
+                (x^2 + y^2)\,(\mu x - y) - \mu x - y = 0.
+            </md>
+        </p>
+
+        <!-- Original: Fig. 4, printed on page 69 (PDF 71) -->
+        <figure xml:id="emch-1912-figure-4">
+            <caption/>
+            <image source="emch-1912-figure-4" width="45%">
+                <description><p>
+                    The cubic for P at infinity (labelled P equals infinity at the top), a heavy curve through A sub 2, B sub 3 and A sub 1 on the horizontal axis, symmetric about B sub 3, with the asymptote m.
+                    Circles S sub 1, S sub 2, C, T prime and K; points A, A prime, sigma sub 1, sigma sub 2; the ray T parallel to m.
+                </p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: section 5 -->
+    <section xml:id="emch-1912-section-invariant-nets">
+        <title>The Invariant Nets</title>
+
+        <p>
+            It has been seen that with every point <m>P</m> in a Steinerian transformation
+            is associated an invariant cubic. If the transformation is at the same time
+            circular, the cubic also will be circular and of the elliptic serpentine type.
+            In an involutoric circular transformation, there exists therefore a net of
+            such cubics, of which every individual remains invariant. <em>The net is
+            produced by all the projectivities that may be established between the two conjugate
+            pencils of circles having the double points of the transformation as a
+            base.</em> Two circles chosen at random from the two pencils determine a
+            transformation, which clearly is possible in a doubly infinite number of
+            ways. The equation of the net belonging to the transformation <m>z' = 1/z</m> is
+            <!-- Original: (25) -->
+            <md number="yes" xml:id="emch-1912-equation-25">
+                (x^2 + y^2)\,(y_1x - x_1y) + 2xy - y_1x - x_1y = 0.
+            </md>
+        </p>
+        <!-- page 70 (PDF 72) -->
+        <p>
+            These transformations of the cubic in itself, or central correspondences,
+            are of the first kind. There are <m>\infty^4</m> such transformations and consequently
+            that many nets and <m>\infty^6</m> circular elliptic serpentines admitting of such
+            transformations.
+        </p>
+        <p>
+            The second kind of involutoric circular transformations of a cubic in
+            itself, the noncentral correspondences on the cubic, are obtained in the
+            following manner. In <xref ref="emch-1912-figure-5"/> let <m>O</m> be the origin; on the real axis
+            <m>OA_1 \cdot OA_2 = +1</m>; and on the imaginary axis <m>OA_3 \cdot OA_4 = -1</m>. Draw
+            the diagonal points <m>B_2(\equiv 0)</m>, <m>B_3</m>, <m>B_4</m>, and construct a cubic associated with
+            an infinitely distant point <m>P</m>, in the Steinerian transformation belonging
+            to the quadruple <m>A_1A_2A_3A_4</m>. Such a cubic passes through the circular
+            points at infinity, hence through nine points (the two circular points, the
+            <m>A</m>'s and <m>B</m>'s) which as a whole remain invariant in the inversion <m>z' = 1/z</m>.
+            Designating by <m>P = 0</m> and <m>Q = 0</m> the equations of any two conics through
+            the <m>A</m>'s and by <m>p = 0</m> and <m>q = 0</m> the polars of <m>P \infty</m> with respect to <m>P = 0</m>
+            and <m>Q = 0</m>, the equation of the cubic will be <m>Pq - Qp = 0</m>. If the coördinates
+            of <m>A_i</m> are <m>x_i</m>, <m>y_i</m>, we may assume for <m>P</m> and <m>Q</m> the expressions
+            <md>
+                P \equiv xy \qquad \text{and} \qquad Q \equiv (xx_1y_3 + y - y_3)\,(x - yx_1y_3 - x_1),
+            </md>
+            <!-- page 71 (PDF 73) -->
+            so that the polars of <m>P \infty</m> with respect to <m>P</m> and <m>Q</m> are represented by
+            <md>
+                p \equiv y + mx,
+            </md>
+            and
+            <md>
+                <mrow>q \equiv \amp [x_1y_3 + \frac{m}{2}(1 - x_1^2y_3^2)]x + [\tfrac{1}{2}(1 - x_1^2y_3^2) - mx_1y_3]y</mrow>
+                <mrow>\amp \qquad\qquad - \tfrac{1}{2}[x_1^2y_3 + y_3 + m(x_1 - x_1y_3^2)].</mrow>
+            </md>
+            The equation of the cubic in its explicit form is now
+            <!-- Original: (26) -->
+            <md number="yes" xml:id="emch-1912-equation-26">
+                (y - mx)(x^2 + y^2) + \frac{m(1 - x_1^2)}{x_1}x^2 + \frac{1 - y_3^2}{y_3}y^2 - mx - ey = 0.
+            </md>
+            For every set of values <m>x_1</m>, <m>y_3</m>, <m>m</m> an invariant cubic is obtained. With every
+            inversion <m>z' = 1/z</m> a triply-infinite system of invariant cubics may thus be
+            established. For all these cubics the transformation is non-central, or of
+            the second kind, and is one of the three which are involutoric and of the
+            second kind for all circular cubics through the fundamental quadruple
+            <m>A_1A_2A_3A_4</m> and its diagonal points. The other two have their centers at
+            <m>B_3</m> and <m>B_4</m>. Geometrically the relation between the transformations <m>J</m> and
+            <m>E</m> of the first and second kind is as stated at the beginning. By a <m>J</m> with
+            <m>P</m> as a center a point <m>D</m> is transformed to <m>D'</m>; by a <m>J</m> with <m>O</m> as a center <m>D'</m> is
+            transformed to <m>D''</m>. By an <m>E</m> with <m>O</m> as a center, <m>D</m> is transformed to <m>D''</m>.
+            Thus, the product of two <m>J</m>'s is an <m>E</m>.
+        </p>
+
+        <!-- Original: Fig. 5, printed on page 70 (PDF 72) between "on the real axis" and "OA_1 · OA_2" -->
+        <figure xml:id="emch-1912-figure-5">
+            <caption/>
+            <image source="emch-1912-figure-5" width="45%">
+                <description><p>
+                    A horizontal axis through the points minus 1, B sub 2 and O, A sub 1, plus 1 and A sub 2, with a dotted circle about O and a vertical axis through A sub 3 and A sub 4.
+                    A cubic drawn heavy, with an oval through A sub 1, B sub 4, D, A sub 2, B sub 3 and D prime and an unbounded branch through A sub 3 and A sub 4;
+                    the dashed line m, a line towards P at the top, the points D double prime and P, and construction lines.
+                </p></description>
+            </image>
+        </figure>
+
+        <p>
+            As there are <m>\infty^4</m> circular involutoric transformations in a plane, there
+            are as many systems of invariant cubics, or <m>\infty^7</m> circular cubics bearing
+            non central involutoric correspondences. As the general equation of a
+            circular cubic depends on 7 essential constants it follows, that by means of
+            Steinerian transformations and their circular specialization it is possible
+            to derive all circular cubics of a plane and their properties.
+        </p>
+        <!-- Original: "University of Illinois." set in small capitals on one line -->
+        <p>
+            University of Illinois.
+        </p>
+    </section>
 </chapter>
