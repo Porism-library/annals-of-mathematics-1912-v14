@@ -1,7 +1,1158 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="brand-1913" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On Infinite Systems of Linear Integral Equations</title>
-    <p>
-        Not yet transcribed (printed pages 101-118).
-    </p>
+    <author>Louis Brand</author>
+
+    <introduction>
+        <!-- page 101 (PDF 103) -->
+        <p>
+            The principal problem of this paper is the solution of a denumerably
+            infinite system of linear integral equations of the type
+            <md>
+                \int_a^b \varphi_i(x)\xi(x)dx = b_i \qquad (i = 1,\ 2,\ \cdots),
+            </md>
+            the <m>\varphi</m>'s being given functions and the <m>b</m>'s given constants. The solution
+            of such a system of equations, besides its intrinsic importance, enables us
+            to approach in a simple manner other matters such as the existence of
+            biorthogonal systems of functions and the expansion of an arbitrary function
+            in terms of a given system of functions by the method of least squares.
+            The method of procedure is closely analogous to that employed in an earlier
+            paper in these <pubtitle>Annals</pubtitle><fn xml:id="brand-1913-fn-I">June, 1912. This article will be referred to as (I).</fn> by Professor Bôcher and myself, treating of the solution
+            of an infinite number of linear equations in an infinite number of
+            unknowns, and is chiefly characterized by the preliminary solution of a finite
+            number of equations and the treatment of the infinite system as a limiting
+            case. The trend of this analogy is fully exhibited in Theorems <xref ref="brand-1913-thm-1" text="global"/> and <xref ref="brand-1913-thm-2" text="global"/>; subsequently
+            the proofs of the theorems having close analogues in (I) are given in
+            much less detail<mdash/>sometimes in mere outline when reference to this article
+            will make the detailed procedure evident.
+        </p>
+        <p>
+            This paper is a development of a manuscript handed me by Professor
+            Bôcher a year ago in which the method of proceeding for <xref ref="brand-1913-art-2" text="custom">§§ 2</xref>, <xref ref="brand-1913-art-3" text="custom">3</xref>, and the
+            beginning of <xref ref="brand-1913-art-6" text="custom">§ 6</xref>, was sketched in outline. This manuscript was written
+            in June, 1910, several months before the appearance of a paper by F. Riesz<fn xml:id="brand-1913-fn-riesz"><q>Systeme integrierbare Funktionen,</q> <pubtitle>Mathematische Annalen</pubtitle>, 69 (1910), p. 451, p. 469.</fn>
+            in which it was mentioned how Schmidt's method,<fn xml:id="brand-1913-fn-schmidt"><q>Über die Auflösung linearer Gleichungen mit unendlich vielen Unbekannten,</q> <pubtitle>Rend. Circ. Matem. Palermo</pubtitle>, 25 (1908), pp. 53<ndash/>77.</fn> of which a modification
+            is used in (I), can be applied to the problem here considered. The method
+            here developed has in comparison to that suggested by Riesz<fn xml:id="brand-1913-fn-riesz-method">The method actually used by Riesz in the article above cited differs from both of these and leads to different results.</fn> all the advantages
+            which the treatment in (I) has over the original treatment of
+            that problem by Schmidt.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="brand-1913-art-1">
+        <title/>
+        <p>
+            We will consider real or complex functions of the real variable <m>x</m>
+            on the arbitrary interval <m>a \leqq x \leqq b</m>, denoting such functions by <m>f</m>, <m>\varphi</m>, etc.,
+            <!-- page 102 (PDF 104) -->
+            and their conjugate imaginary functions by <m>\bar{f}</m>, <m>\bar{\varphi}</m>, etc., omitting the arguments.
+            All integrals shall be taken in the sense of Lebesgue, and the
+            term <em>integrable</em> shall mean integrable in this sense<fn xml:id="brand-1913-fn-lebesgue-115">Lebesgue, <pubtitle>Leçons sur l'intégration</pubtitle>, Paris (1904), p. 115. Lebesgue terms functions integrable in this sense <em>sommable</em>. See also F. Riesz, l. c., § 1.</fn> on the interval <m>(a, b)</m>.
+            <m>\Omega</m> is the class of all such functions <m>\varphi</m> for which <m>|\varphi|^2</m> is integrable. It
+            may be readily shown that if <m>|\varphi|^2</m> is integrable (we denote functions
+            of the class <m>\Omega</m> by Greek letters) both <m>|\varphi|</m> and <m>\varphi</m> are integrable.<fn xml:id="brand-1913-fn-riesz-2">Cf. F. Riesz, l. c., § 2.</fn> But
+            the chief characteristic of functions of the class <m>\Omega</m> is expressed in the following
+            theorem: <em>The product of any two functions of the class <m>\Omega</m> is integrable;
+            and every function which yields an integrable product with all the functions
+            of the class <m>\Omega</m> is itself a member of this class.</em><fn xml:id="brand-1913-fn-lebesgue-singulieres">Lebesgue, <q>Sur les intégrales singulières,</q> <pubtitle>Annales de la Faculté des Sciences de Toulouse</pubtitle>, 3<degree/> serie, t. I, p. 37, p. 39; F. Riesz, l. c., p. 459. Riesz proves a more general theorem than the one stated above.</fn> From this theorem it follows
+            that the sum of two functions of the class <m>\Omega</m> is likewise a member of this
+            class; or, more generally, any linear combination of functions of the class
+            <m>\Omega</m> belongs to this class.
+        </p>
+        <p>
+            A function is said to be <em>essentially zero</em> if it differs from zero merely on a
+            point set of content<fn xml:id="brand-1913-fn-content">Content as defined by Lebesgue, <pubtitle>Leçons sur l'intégration</pubtitle>, p. 102 et seq., i. e., <em>mesure</em>.</fn> zero. The integral of a function essentially zero is,
+            of course, zero. The <m>n</m> functions <m>f_1</m>, <m>\cdots</m>, <m>f_n</m> are said to be <em>essentially linearly
+            dependent</em> in <m>(a, b)</m> if there exist <m>n</m> constants, <m>c_1</m>, <m>\cdots</m>, <m>c_n</m>, not all zero, such
+            that <m>c_1f_1 + \cdots + c_nf_n</m> is essentially zero in this interval.
+        </p>
+        <p>
+            By the <em>norm</em> of a function <m>\varphi</m> of the class <m>\Omega</m> is understood the real constant
+            <md>
+                \text{norm } \varphi = \int_a^b \varphi\bar{\varphi}dx = \int_a^b |\varphi|^2dx.
+            </md>
+            Norm <m>\varphi = 0</m> when and only when <m>\varphi</m> is essentially zero, and is otherwise
+            positive.
+        </p>
+        <p>
+            In the following we shall omit the limits of integration, <m>a</m>, <m>b</m>, and the <m>dx</m>
+            in writing integrals; these are to be understood in all cases.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="brand-1913-art-2">
+        <title/>
+        <p>
+            Consider now the system of <m>n</m> homogeneous integral equations
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="brand-1913-eq-1">
+                \int\varphi_1\xi = 0, \qquad \int\varphi_2\xi = 0, \qquad \cdots, \qquad \int\varphi_n\xi = 0,
+            </md>
+            where <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_n</m> are functions of the class <m>\Omega</m>. We propose to determine
+            all the functions <m>\xi</m> of the class <m>\Omega</m> satisfying <xref ref="brand-1913-eq-1"/>.
+        </p>
+
+        <!-- Original: Theorem 1. -->
+        <theorem xml:id="brand-1913-thm-1">
+            <statement>
+                <p>
+                    If <m>\xi</m> is a solution of <xref ref="brand-1913-eq-1"/> which is essentially linearly dependent
+                    upon <m>\bar{\varphi}_1</m>, <m>\bar{\varphi}_2</m>, <m>\cdots</m>, <m>\bar{\varphi}_n</m>, then <m>\xi</m> is essentially zero.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Suppose that
+            <md>
+                \xi = c_1\bar{\varphi}_1 + c_2\bar{\varphi}_2 + \cdots + c_n\bar{\varphi}_n
+            </md>
+            <!-- page 103 (PDF 105) -->
+            (essentially). Multiplying equations <xref ref="brand-1913-eq-1"/> by <m>\bar{c}_1</m>, <m>\bar{c}_2</m>, <m>\cdots</m>, <m>\bar{c}_n</m> respectively and
+            adding we get
+            <md>
+                \int(\bar{c}_1\varphi_1 + \bar{c}_2\varphi_2 + \cdots + \bar{c}_n\varphi_n)\xi = \int\xi\xi = \int|\xi|^2 = 0.
+            </md>
+            Hence <m>\xi</m> is essentially zero, as was to be proved.
+        </p>
+        <p>
+            We are now in position to obtain a criterion for the essential linear
+            dependence of <m>n</m> functions of the class <m>\Omega</m>. If <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_n</m> are essentially
+            linearly dependent
+            <md>
+                c_1\varphi_1 + c_2\varphi_2 + \cdots + c_n\varphi_n = 0
+            </md>
+            (essentially), where not all of the <m>c</m>'s are zero. Multiplying this relation
+            in succession by <m>\bar{\varphi}_1</m>, <m>\bar{\varphi}_2</m>, <m>\cdots</m>, <m>\bar{\varphi}_n</m>, and integrating from <m>a</m> to <m>b</m> we get the <m>n</m>
+            equations
+            <md>
+                c_1\int\varphi_1\bar{\varphi}_i + c_2\int\varphi_2\bar{\varphi}_i + \cdots + c_n\int\varphi_n\bar{\varphi}_i = 0 \qquad (i = 1,\ 2,\ \cdots,\ n).
+            </md>
+            Since the <m>c</m>'s are not all zero the determinant of this system must vanish;
+            thus, interchanging rows and columns in this determinant, we have
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="brand-1913-eq-2">
+                \begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \int\varphi_1\bar{\varphi}_2 \amp \cdots \amp \int\varphi_1\bar{\varphi}_n \\
+                \int\varphi_2\bar{\varphi}_1 \amp \int\varphi_2\bar{\varphi}_2 \amp \cdots \amp \int\varphi_2\bar{\varphi}_n \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \int\varphi_n\bar{\varphi}_2 \amp \cdots \amp \int\varphi_n\bar{\varphi}_n
+                \end{vmatrix} = 0.
+            </md>
+            This relation is therefore a necessary condition for essential linear dependence.
+        </p>
+        <p>
+            It is also a sufficient condition. For suppose that <xref ref="brand-1913-eq-2"/> is fulfilled; then
+            the <m>n</m> sets of constants forming the rows of the determinant are linearly
+            dependent, and we have
+            <md>
+                \int\bar{\varphi}_i(c_1\varphi_1 + c_2\varphi_2 + \cdots + c_n\varphi_n) = 0 \quad (i = 1, 2, \cdots, n),
+            </md>
+            where not all of the <m>c</m>'s vanish. From <xref ref="brand-1913-thm-1"/> we now readily infer
+            that
+            <md>
+                c_1\varphi_1 + c_2\varphi_2 + \cdots + c_n\varphi_n = 0
+            </md>
+            (essentially), which establishes the essential linear dependence of <m>\varphi_1</m>, <m>\varphi_2</m>,
+            <m>\cdots</m>, <m>\varphi_n</m>.
+        </p>
+        <p>
+            We term the determinant in <xref ref="brand-1913-eq-2"/> the <em>Gramian</em> of <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_n</m> and denote
+            it by <m>G(\varphi_1,\ \varphi_2,\ \cdots,\ \varphi_n)</m>. Thus we have
+        </p>
+
+        <!-- Original: Theorem 2. -->
+        <theorem xml:id="brand-1913-thm-2">
+            <statement>
+                <p>
+                    A necessary and sufficient condition that the <m>n</m> functions
+                    <!-- page 104 (PDF 106) -->
+                    <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_n</m> of the class <m>\Omega</m> be essentially linearly dependent is that their
+                    Gramian vanish.<fn xml:id="brand-1913-fn-gramian-relation">We note in passing that <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_n</m> are connected by the same linear relation that connects the rows of their Gramian, <em>written as above</em>.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            We turn now to the solution of the system <xref ref="brand-1913-eq-1"/>, assuming that <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>,
+            <m>\varphi_n</m> are essentially linearly independent, so that <m>G(\varphi_1,\ \cdots,\ \varphi_n) \neq 0</m>. This
+            entails no loss in generality; since if, for example, <m>\varphi_n</m> were essentially linearly
+            dependent on <m>\varphi_1</m>, <m>\cdots</m>, <m>\varphi_{n-1}</m>, the equation <m>\int\varphi_n\xi = 0</m> would be satisfied by
+            all the solutions of the preceding system and could therefore be omitted.
+            Every solution <m>\xi_1</m> of <xref ref="brand-1913-eq-1"/> of the class <m>\Omega</m> may be written in the form
+            <!-- Original: (3) -->
+            <md number="yes" xml:id="brand-1913-eq-3">
+                \xi_1 = c_1\bar{\varphi}_1 + \cdots + c_n\bar{\varphi}_n + \bar{\eta},
+            </md>
+            <m>\eta</m> being some function of the class <m>\Omega</m>. In order that this be a solution the
+            constants <m>c_i</m> must satisfy the system of linear equations
+            <md>
+                c_1\int\varphi_i\bar{\varphi}_1 + \cdots + c_n\int\varphi_i\bar{\varphi}_n + \int\varphi_i\bar{\eta} = 0 \quad (i = 1,\ 2,\ \cdots,\ n),
+            </md>
+            which may be solved by Cramer's rule as their determinant is precisely
+            <m>G(\varphi_1,\ \cdots,\ \varphi_n)</m>. These values substituted in <xref ref="brand-1913-eq-3"/> give
+            <!-- Original: (4) -->
+            <!-- The first row's last element is printed ∫φ₁η, without the bar of the last row's ∫φₙη̄ (PDF 106, zoomed); kept as printed. -->
+            <md number="yes" xml:id="brand-1913-eq-4">
+                \xi_1 = \frac{\begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_n \amp \int\varphi_1\eta \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \cdots \amp \int\varphi_n\bar{\varphi}_n \amp \int\varphi_n\bar{\eta} \\
+                \bar{\varphi}_1 \amp \cdots \amp \bar{\varphi}_n \amp \bar{\eta}
+                \end{vmatrix}}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+            </md>
+        </p>
+        <p>
+            That, no matter what the function <m>\eta</m> of the class <m>\Omega</m> may be, the formula
+            <xref ref="brand-1913-eq-4"/> always gives a solution of <xref ref="brand-1913-eq-1"/> belonging to this class is seen by direct
+            substitution.
+        </p>
+
+        <!-- Original: Theorem 3. -->
+        <theorem xml:id="brand-1913-thm-3">
+            <statement>
+                <p>
+                    If in equations <xref ref="brand-1913-eq-1"/> <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_n</m> are essentially linearly
+                    independent functions belonging to the class <m>\Omega</m>, their general solution of this
+                    class is given by <xref ref="brand-1913-eq-4"/>, <m>\eta</m> being an arbitrary function of the class <m>\Omega</m>.<fn xml:id="brand-1913-fn-eta-given">If <m>\eta</m> is given the solution <m>\xi_1</m> is essentially unique.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            A line of reasoning analogous to that on p. 171 of (I) shows that two
+            different <m>\bar{\eta}</m>'s yield essentially the same <m>\xi_1</m> when and only when their difference
+            is essentially linearly dependent upon <m>\bar{\varphi}_1</m>, <m>\bar{\varphi}_2</m>, <m>\cdots</m>, <m>\bar{\varphi}_n</m>.
+        </p>
+        <p>
+            To find a formula for norm <m>\xi_1</m> we form <m>\int\xi_1\bar{\xi}_1</m> from <xref ref="brand-1913-eq-3"/>, whence, remembering
+            that the norm is real,
+            <!-- Original: (5) -->
+            <md number="yes" xml:id="brand-1913-eq-5">
+                \text{norm } \xi_1 = \int\eta\xi_1;
+            </md>
+            <!-- page 105 (PDF 107) -->
+            and from <xref ref="brand-1913-eq-4"/> the latter integral is seen to be equal to
+            <!-- Original: (6) -->
+            <md number="yes" xml:id="brand-1913-eq-6">
+                \text{norm } \xi_1 = \frac{G(\varphi_1,\ \cdots,\ \varphi_n,\ \eta)}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+            </md>
+        </p>
+        <p>
+            Just as in (I), p. 171, this relation may be used to establish
+        </p>
+
+        <!-- Original: Theorem 4. -->
+        <theorem xml:id="brand-1913-thm-4">
+            <statement>
+                <p>
+                    The Gramian of any number of essentially linearly independent
+                    functions of the class <m>\Omega</m> is real and positive.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="brand-1913-art-3">
+        <title/>
+        <p>
+            We now pass to the non-homogeneous system
+            <!-- Original: (7) -->
+            <md number="yes" xml:id="brand-1913-eq-7">
+                \int\varphi_1\xi = b_1, \qquad \int\varphi_2\xi = b_2, \qquad \cdots, \qquad \int\varphi_n\xi = b_n,
+            </md>
+            where we again assume that <m>\varphi_1</m>, <m>\cdots</m>, <m>\varphi_n</m> are essentially linearly independent
+            functions of the class <m>\Omega</m>. We seek a solution of the form
+            <!-- Original: (8) -->
+            <md number="yes" xml:id="brand-1913-eq-8">
+                \xi_0 = c_1\bar{\varphi}_1 + \cdots + c_n\bar{\varphi}_n.
+            </md>
+            Substituting this in <xref ref="brand-1913-eq-7"/> we obtain <m>n</m> linear equations to determine the <m>c</m>'s.
+            These can, as above, be solved by Cramer's rule; and the result substituted
+            in <xref ref="brand-1913-eq-8"/> gives
+            <!-- Original: (9) -->
+            <md number="yes" xml:id="brand-1913-eq-9">
+                \xi_0 = \frac{\begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_n \amp -b_1 \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \cdots \amp \int\varphi_n\bar{\varphi}_n \amp -b_n \\
+                \bar{\varphi}_1 \amp \cdots \amp \bar{\varphi}_n \amp 0
+                \end{vmatrix}}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+            </md>
+            That this is really a solution of <xref ref="brand-1913-eq-7"/> we see by direct substitution. Hence
+            we may state
+        </p>
+
+        <!-- Original: Theorem 5. -->
+        <theorem xml:id="brand-1913-thm-5">
+            <statement>
+                <p>
+                    If <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_n</m> are essentially linearly independent
+                    functions of the class <m>\Omega</m>, the equations <xref ref="brand-1913-eq-7"/> have one and only one solution of the
+                    form <xref ref="brand-1913-eq-8"/>, and this is given by <xref ref="brand-1913-eq-9"/>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The general solution of <xref ref="brand-1913-eq-7"/> is obtained by adding to the particular
+            solution <xref ref="brand-1913-eq-9"/> the general solution <xref ref="brand-1913-eq-4"/> of the homogeneous system <xref ref="brand-1913-eq-1"/>; it is
+            therefore
+            <!-- Original: (10) -->
+            <!-- The last row's ∫φₙη is printed without the bar of the first row's ∫φ₁η̄ (PDF 107, zoomed); kept as printed. -->
+            <md number="yes" xml:id="brand-1913-eq-10">
+                \xi = \xi_0 + \xi_1 = \frac{\begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_n \amp \int\varphi_1\bar{\eta} - b_1 \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \cdots \amp \int\varphi_n\bar{\varphi}_n \amp \int\varphi_n\eta - b_n \\
+                \bar{\varphi}_1 \amp \cdots \amp \bar{\varphi}_n \amp \bar{\eta}
+                \end{vmatrix}}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+            </md>
+        </p>
+        <p>
+            The solution <xref ref="brand-1913-eq-9"/> of <xref ref="brand-1913-eq-7"/>, which is characterized by being the only solution
+            of <xref ref="brand-1913-eq-7"/> which is linearly dependent upon the <m>\bar{\varphi}</m>'s, shall be called the <em>principal
+            <!-- page 106 (PDF 108) -->
+            solution</em> of <xref ref="brand-1913-eq-7"/>. Another characteristic property of <m>\xi_0</m>, which can be readily
+            deduced from <xref ref="brand-1913-eq-10"/> and <xref ref="brand-1913-eq-8"/>, is that
+            <!-- Original: (11) -->
+            <md number="yes" xml:id="brand-1913-eq-11">
+                \text{norm } \xi = \text{norm } \xi_0 + \text{norm } \xi_1
+            </md>
+            and hence
+            <md>
+                \text{norm } \xi \geqq \text{norm } \xi_0,
+            </md>
+            the equality sign holding only when <m>\xi_1</m> is essentially zero, in which case
+            <m>\xi</m> and <m>\xi_0</m> are essentially equal. Thus we have
+        </p>
+
+        <!-- Original: Theorem 6. -->
+        <theorem xml:id="brand-1913-thm-6">
+            <statement>
+                <p>
+                    Among the solutions of <xref ref="brand-1913-eq-7"/> no others have so small a norm
+                    as the principal solution except those essentially equal to it.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            To obtain a formula for norm <m>\xi_0</m> we form <m>\int\xi_0\bar{\xi}_0</m> from <xref ref="brand-1913-eq-9"/>:<fn xml:id="brand-1913-fn-bordered">As in (I), p. 173, footnote, we may use <xref ref="brand-1913-eq-12"/> to prove the <em>theorem</em>: <em>If the Gramian of essentially linearly independent functions of the class <m>\Omega</m> is bordered by constants, which do not all vanish, so as to form a bordered Gramian of the type of that in <xref ref="brand-1913-eq-12"/>, this bordered Gramian is negative.</em></fn>
+            <!-- Original: (12) -->
+            <md number="yes" xml:id="brand-1913-eq-12">
+                \text{norm } \xi_0 = -\frac{\begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_n \amp b_1 \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \cdots \amp \int\varphi_n\bar{\varphi}_n \amp b_n \\
+                \bar{b}_1 \amp \cdots \amp \bar{b}_n \amp 0
+                \end{vmatrix}}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+            </md>
+            Norm <m>\xi</m> is now given by <xref ref="brand-1913-eq-11"/>.
+        </p>
+        <p>
+            Let us now write those particular <m>c_i</m>'s which when substituted in <xref ref="brand-1913-eq-8"/>
+            give <m>\xi_0</m> as <m>c_i^0</m>, so that
+            <md>
+                \xi_0 = c_1^0\bar{\varphi}_1 + \cdots + c_n^0\bar{\varphi}_n.
+            </md>
+            Then
+            <!-- Original: (13) -->
+            <md number="yes" xml:id="brand-1913-eq-13">
+                \text{norm } \xi_0 = \int\xi_0\bar{\xi}_0 = \sum_{i=1}^n c_i^0\bar{b}_i.
+            </md>
+        </p>
+        <p>
+            We now inquire as to what special role the solution <m>\xi_0</m> plays in the totality
+            of expressions essentially of the form <m>\Sigma_{i=1}^n c_i\bar{\varphi}_i</m>, regarded as functions of the
+            <m>c</m>'s, which may vary subject to the condition
+            <!-- Original: (14) -->
+            <md number="yes" xml:id="brand-1913-eq-14">
+                \text{norm} \sum_{i=1}^n c_i\bar{\varphi}_i = \sum_{i=1}^n c_i\bar{b}_i
+            </md>
+            suggested by <xref ref="brand-1913-eq-13"/>. For a convenience in the following argument we will
+            exclude the case <m>c_1 = c_2 = \cdots = c_n = 0</m>; then, as the <m>\varphi</m>'s are essentially
+            linearly independent, <xref ref="brand-1913-eq-14"/> requires, in particular, that <m>\Sigma_{i=1}^n c_i\bar{b}_i</m> be always
+            real and positive. Letting <m>\xi</m> represent an arbitrary solution of <xref ref="brand-1913-eq-7"/>, we
+            have from Theorems <xref ref="brand-1913-thm-2" text="global"/> and <xref ref="brand-1913-thm-4" text="global"/>
+            <!-- page 107 (PDF 109) -->
+            <md>
+                G(\xi,\ \Sigma c_i\bar{\varphi}_i) = \begin{vmatrix}
+                \int|\xi|^2 \amp \int\xi\Sigma\bar{c}_i\varphi_i \\
+                \int\bar{\xi}\Sigma c_i\bar{\varphi}_i \amp \int|\Sigma c_i\bar{\varphi}_i|^2
+                \end{vmatrix} \geqq 0,
+            </md>
+            or
+            <!-- "Σc₁φ̄ᵢ" (subscript 1, not i) is as printed (PDF 109, zoomed at 600 dpi). -->
+            <md>
+                \int|\xi|^2 \cdot \int|\Sigma c_1\bar{\varphi}_i|^2 \geqq [\Sigma c_i\bar{b}_i]^2.
+            </md>
+            In view of <xref ref="brand-1913-eq-14"/> this yields
+            <!-- Original: (15) -->
+            <md number="yes" xml:id="brand-1913-eq-15">
+                \text{norm } \xi \geqq \Sigma c_i\bar{b}_i,
+            </md>
+            the sign of equality holding when and only when <m>\xi</m> and <m>\Sigma c_i\bar{\varphi}_i</m> are essentially
+            linearly dependent. This is clearly not the case when <m>\xi</m> is essentially <em>not</em>
+            of the form <m>\Sigma c_i\bar{\varphi}_i</m>, i. e., when <m>\xi</m> is essentially different from <m>\xi_0</m>; hence writing
+            <m>c_i = c_i^0</m> in <xref ref="brand-1913-eq-15"/>, we have that norm <m>\xi \gt</m> norm <m>\xi_0</m> except when <m>\xi</m> and <m>\xi_0</m>
+            are essentially equal. This constitutes another proof of <xref ref="brand-1913-thm-6"/>.
+        </p>
+        <p>
+            Again, letting <m>\xi = \xi_0</m> in <xref ref="brand-1913-eq-15"/>, we have
+            <!-- "Σcb̄ᵢ" (no subscript on c) is as printed (PDF 109, zoomed at 600 dpi). -->
+            <md>
+                \text{norm } \xi_0 \geqq \Sigma c\bar{b}_i,
+            </md>
+            the equality sign holding only when
+            <md>
+                \xi_0 = k\Sigma c_i\bar{\varphi}_i
+            </md>
+            (essentially), in which case we find from <xref ref="brand-1913-eq-14"/>
+            <md>
+                \text{norm } \xi_0 = |k|^2\Sigma c_i\bar{b}_i = k\Sigma c_i\bar{b}_i.
+            </md>
+            Hence <m>k = 1</m>, the value <m>k = 0</m> being excluded as <m>\xi_0</m> is not essentially zero, and
+            <md>
+                \Sigma(c_i^0 - c_i)\bar{\varphi}_i = 0
+            </md>
+            (essentially), which, in view of essential linear independence of the <m>\bar{\varphi}</m>'s, can
+            only be true when <m>c_i^0 = c_i</m>. Thus we have shown that the polynomial
+            <m>\Sigma c_i\bar{b}_i</m> in <m>c_1</m>, <m>\cdots</m>, <m>c_n</m>, when subject to the condition <xref ref="brand-1913-eq-14"/> attains its maximum
+            value, norm <m>\xi_0</m>, when and only when <m>c_i = c_i^0</m>.
+        </p>
+
+        <!-- Original: Theorem 7. -->
+        <theorem xml:id="brand-1913-thm-7">
+            <statement>
+                <p>
+                    In the principal solution
+                    <md>
+                        \xi_0 = c_1^0\bar{\varphi}_1 + \cdots + c_n^0\bar{\varphi}_n
+                    </md>
+                    the constants <m>(c_1^0,\ \cdots,\ c_n^0)</m> form that set of values which render the polynomial
+                    <m>c_1\bar{b}_1 + \cdots + c_n\bar{b}_n</m> a maximum when it is subject to the condition <xref ref="brand-1913-eq-14"/>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Thus the finding of the principal solution of equations <xref ref="brand-1913-eq-7"/> may be
+            regarded as a problem in conditional maxima, and in fact <m>\xi_0</m> may be obtained
+            by the classical procedure for such problems.<fn xml:id="brand-1913-fn-riesz-9">See F. Riesz, l. c., § 9, where a more general problem is treated in this way.</fn>
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="brand-1913-art-4">
+        <title/>
+        <p>
+            Before giving an application of the preceding results we lay down
+            the following definitions:
+        </p>
+        <!-- page 108 (PDF 110) -->
+        <p>
+            A function of the class <m>\Omega</m> is said to be <em>normalized</em> when its norm is
+            unity.
+        </p>
+        <p>
+            Two functions <m>\varphi</m>, <m>\psi</m> are said to be <em>orthogonal</em> in the interval <m>a \leqq x \leqq b</m>
+            if <m>\int_a^b \varphi\bar{\psi}dx</m>, and hence also <m>\int_a^b \bar{\varphi}\psi dx</m>, is zero. The system of functions <m>\{\varphi_i\}</m>,
+            finite or infinite in number, is termed orthogonal in the interval <m>a \leqq x \leqq b</m>
+            when
+            <md>
+                \int_a^b \varphi_i\bar{\varphi}_jdx = \int_a^b \bar{\varphi}_i\varphi_jdx = 0 \qquad (i \neq j).
+            </md>
+        </p>
+        <p>
+            We now propose to solve the problem: <em>Given the system of functions
+            <m>\{\varphi_n\}</m> of the class <m>\Omega</m>, none of which are essentially linearly dependent, to find
+            a system of normalized, orthogonal functions <m>\{\Phi_n\}</m> such that</em>
+            <md>
+                \Phi_n = \sum_{i=1}^{i=n} a_{ni}\varphi_i, \qquad a_{nn} \neq 0,
+            </md>
+            <em>the <m>a</m>'s being constants.</em>
+        </p>
+        <p>
+            <m>\Phi_n</m> must satisfy the <m>n</m> equations
+            <md>
+                \int\bar{\Phi}_i\xi = \begin{cases} 0 \amp (i \neq n), \\ 1 \amp (i = n); \end{cases}
+            </md>
+            and upon substituting for <m>\bar{\Phi}_i</m> the linear expression in the <m>\bar{\varphi}</m>'s an evident
+            reduction yields the equivalent system
+            <md>
+                \int\bar{\varphi}_1\xi = 0, \qquad \int\bar{\varphi}_2\xi = 0, \qquad \cdots, \qquad \int\bar{\varphi}_{n-1}\xi = 0, \qquad \int\bar{\varphi}_n\xi = \frac{1}{\bar{a}_{nn}}.
+            </md>
+            From <xref ref="brand-1913-thm-5"/> we see that the only solution of this system having the
+            form of <m>\Phi_n</m> is its principal solution <m>\xi_0</m>. To determine <m>a_{nn}</m> we have from <xref ref="brand-1913-eq-12"/>
+            <md>
+                \text{norm } \xi_0 = \frac{1}{|a_{nn}|^2} \cdot \frac{G_{n-1}}{G_n} = 1,
+            </md>
+            <!-- Original: (16) -->
+            <md number="yes" xml:id="brand-1913-eq-16">
+                |a_{nn}| = \sqrt{\frac{G_{n-1}}{G_n}},
+            </md>
+            where we have written <m>G_n = G(\varphi_1,\ \cdots,\ \varphi_n) = G(\bar{\varphi}_1,\ \cdots,\ \bar{\varphi}_n)</m> with the
+            convention that <m>G_0 = 1</m>. Thus, choosing <m>a_{nn}</m> in accordance with <xref ref="brand-1913-eq-16"/>,
+            we may write <m>\Phi_n = \xi_0</m>. However <m>\Phi_n</m> is not uniquely determined for there
+            are infinitely many complex numbers satisfying <xref ref="brand-1913-eq-16"/>; but if we impose the
+            further condition that <m>a_{nn}</m> be real and positive <m>a_{nn} = \sqrt{G_{n-1}}/G_n</m> and <m>\Phi_n</m> will
+            be uniquely determined. Then we have from <xref ref="brand-1913-eq-9"/>, after interchanging rows
+            and columns in the determinant in the numerator,<fn xml:id="brand-1913-fn-kowalewski">These formulæ are given by Kowalewski, <pubtitle>Einführung in die Determinantentheorie</pubtitle>, Leipzig (1909), p. 337.</fn>
+            <!-- page 109 (PDF 111) -->
+            <!-- Original: (17) -->
+            <md number="yes" xml:id="brand-1913-eq-17">
+                \Phi_n = \frac{1}{\sqrt{G_{n-1}G_n}} \begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_{n-1} \amp \varphi_1 \\
+                \int\varphi_2\bar{\varphi}_1 \amp \cdots \amp \int\varphi_2\bar{\varphi}_{n-1} \amp \varphi_2 \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \cdots \amp \int\varphi_n\bar{\varphi}_{n-1} \amp \varphi_n
+                \end{vmatrix} \qquad (n = 1,\ 2,\ \cdots).
+            </md>
+            Denoting the cofactor of the element in the last column and <m>i</m>th row of
+            <m>G_n</m> by <m>G_n^{(i)}</m>, it is clear that
+            <!-- Original: (18) -->
+            <md number="yes" xml:id="brand-1913-eq-18">
+                a_{ni} = \frac{G_n^{(i)}}{\sqrt{G_{n-1}G_n}} \qquad (i = 1,\ 2,\ \cdots,\ n).
+            </md>
+            Thus the problem is solved; if we require that <m>a_{nn}</m> be real and positive
+            there is only one solution and this is given by <xref ref="brand-1913-eq-17"/>.
+        </p>
+    </section>
+
+    <!-- Original: 5. (with a footnote on the number) -->
+    <section xml:id="brand-1913-art-5">
+        <title/>
+        <p>
+            We proceed<fn xml:id="brand-1913-fn-art5">This article is closely analogous to § 5 of (I), to which reference should be made for details of proofs.</fn> to establish two important inequalities. If <m>\varphi</m> and <m>\psi</m>
+            are functions of the class <m>\Omega</m> we have from Theorems <xref ref="brand-1913-thm-2" text="global"/> and <xref ref="brand-1913-thm-4" text="global"/> that <m>G(\varphi, \bar{\psi}) \geqq 0</m>,
+            which upon expansion gives Schwarz's Inequality:
+            <!-- Original: (19) -->
+            <md number="yes" xml:id="brand-1913-eq-19">
+                \left|\int\varphi\psi\right| \leqq \left[\int|\varphi|^2\right]^{\frac{1}{2}}\left[\int|\psi|^2\right]^{\frac{1}{2}}.
+            </md>
+            Applying this result to <m>\int(\varphi + \psi)(\bar{\varphi} + \bar{\psi})</m> we deduce further that
+            <!-- Original: (20) -->
+            <md number="yes" xml:id="brand-1913-eq-20">
+                \left[\int|\varphi + \psi|^2\right]^{\frac{1}{2}} \leqq \left[\int|\varphi|^2\right]^{\frac{1}{2}} + \left[\int|\psi|^2\right]^{\frac{1}{2}}.
+            </md>
+        </p>
+        <p>
+            We next lay down the following
+        </p>
+
+        <!-- Original: Definition. -->
+        <definition xml:id="brand-1913-def-mean">
+            <statement>
+                <p>
+                    <em>The sequence of functions <m>\{\varphi_n\}</m> of the class <m>\Omega</m> is said to
+                    converge in the mean to the function <m>\varphi</m> of this class if</em>
+                    <md>
+                        \lim_{n=\infty}\int|\varphi - \varphi_n|^2 = 0,
+                    </md>
+                    <fn xml:id="brand-1913-fn-fischer">E. Fischer, <q>Sur la convergence en moyenne,</q> <pubtitle>Comptes Rendus</pubtitle>, May, 1907, p. 1022. For a generalization of this conception see F. Riesz, l. c., p. 464. We note also that if the sequence <m>\{\varphi_n\}</m> of the class <m>\Omega</m> fulfils this relation, <m>\varphi</m> is necessarily of the class <m>\Omega</m>. For the definition implies that <m>\varphi - \varphi_n</m> is of the class <m>\Omega</m> for sufficiently large values of <m>n</m>, and hence the sum of <m>\varphi - \varphi_n</m> and <m>\varphi_n</m> is also of this class.</fn>
+                    <em>and we write <m>\lim_{n=\infty} \varphi_n = \varphi</m>.</em>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The function <m>\varphi</m> is essentially unique; that is, if <m>\{\varphi_n\}</m> converges in the
+            mean to both <m>\varphi</m> and <m>\psi</m>, these functions are essentially equal. For by <xref ref="brand-1913-eq-20"/>
+            <md>
+                \left[\int|\varphi - \psi|^2\right]^{\frac{1}{2}} = \left[\int|\varphi - \varphi_n + \varphi_n - \psi|^2\right]^{\frac{1}{2}} \leqq \left[\int|\varphi - \varphi_n|^2\right]^{\frac{1}{2}} + \left[\int|\varphi_n - \psi|^2\right]^{\frac{1}{2}},
+            </md>
+            and upon passing to the limit <m>n = \infty</m> we have <m>\int|\varphi - \psi|^2 = 0</m>.
+        </p>
+        <p>
+            It is clear that uniform convergence implies mean convergence. On
+            <!-- page 110 (PDF 112) -->
+            the contrary, mean convergence does not even imply convergence in the
+            ordinary sense.
+        </p>
+        <p>
+            If <m>\lim_{n=\infty} \varphi_n = \varphi</m>, <m>\lim_{n=\infty} \psi_n = \psi</m>, it follows from <xref ref="brand-1913-eq-20"/> that
+            <!-- Original: (21) -->
+            <md number="yes" xml:id="brand-1913-eq-21">
+                \lim_{n=\infty} (\varphi_n + \psi_n) = \varphi + \psi.
+            </md>
+            Furthermore
+            <!-- Original: (22) -->
+            <md number="yes" xml:id="brand-1913-eq-22">
+                \lim_{n=\infty}\int\varphi_n\psi_n = \varphi\psi
+            </md>
+            as we readily prove upon writing
+            <md>
+                \int(\varphi\psi - \varphi_n\psi_n) = \int(\varphi - \varphi_n)\psi + \int(\psi - \psi_n)\varphi - \int(\varphi - \varphi_n)(\psi - \psi_n)
+            </md>
+            and applying <xref ref="brand-1913-eq-19"/>. Important special cases of <xref ref="brand-1913-eq-22"/> are
+            <!-- Original: (23) -->
+            <md number="yes" xml:id="brand-1913-eq-23">
+                \lim_{n=\infty}\int\varphi_n\psi = \int\varphi\psi;
+            </md>
+            <!-- Original: (24) -->
+            <md number="yes" xml:id="brand-1913-eq-24">
+                \lim_{n=\infty} \text{norm } \varphi_n = \text{norm } \varphi.
+            </md>
+        </p>
+        <p>
+            We now state without proof an important criterion for mean convergence
+            due to E. Fischer.<fn xml:id="brand-1913-fn-fischer-lc">Sur la convergence en moyenne, l. c.</fn>
+        </p>
+
+        <!-- Original: Theorem 8. -->
+        <theorem xml:id="brand-1913-thm-8">
+            <statement>
+                <p>
+                    A necessary and sufficient condition that the sequence of
+                    functions <m>\{\varphi_n\}</m> of the class <m>\Omega</m> converge in the mean to a function of this class
+                    is that to every positive <m>\epsilon</m> there correspond an integer <m>N</m> such that
+                    <md>
+                        \int|\varphi_n - \varphi_m|^2 \lt \epsilon, \qquad m, n \gt N.
+                    </md>
+                    <fn xml:id="brand-1913-fn-redundant">The apparently redundant phrase <q>to a function of the class <m>\Omega</m></q> is inserted because E. Fischer <em>defines</em> the sequence to be convergent in the mean when this relation holds and then establishes the existence of a function of the class <m>\Omega</m> to which the sequence converges in the mean. For other proofs of this theorem see Weyl, <q>Über die Konvergenz von Reihen die nach Orthogonalfunktionen fortschreiten,</q> <pubtitle>Mathematische Annalen</pubtitle>, 67 (1909), p. 243; Plancherel, <q>Contribution à l'étude de la représentation d'une fonction arbitraire,</q> etc., <pubtitle>Rend. Circ. Matem. Palermo</pubtitle>, 30 (1910), p. 292. See also F. Riesz, l. c., p. 468, where a generalization of this theorem is proved.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The infinite series of functions of the class <m>\Omega</m>, <m>\varphi_1 + \varphi_2 + \cdots</m>, is said
+            to converge in the mean to the function <m>\sigma</m> when the sum of its first <m>n</m> terms,
+            <m>\sigma_n</m>, converges in the mean to <m>\sigma</m>. From <xref ref="brand-1913-thm-8"/> we see that a necessary
+            and sufficient condition for the mean convergence of the above series is
+            that, to every positive <m>\epsilon</m>, there correspond an integer <m>N</m> such that
+            <!-- Original: (25) -->
+            <md number="yes" xml:id="brand-1913-eq-25">
+                \int|\sigma_n - \sigma_m|^2 = \int|\varphi_{m+1} + \varphi_{m+2} + \cdots + \varphi_n|^2 \lt \epsilon, \qquad m, n \gt N.
+            </md>
+            If the <m>\varphi</m>'s are all mutually orthogonal <xref ref="brand-1913-eq-25"/> becomes
+            <md>
+                \int|\varphi_{m+1}|^2 + \int|\varphi_{m+2}|^2 + \cdots + \int|\varphi_n|^2 \lt \epsilon, \qquad m, n \gt N;
+            </md>
+            and as this is precisely a necessary and sufficient condition that the series
+            <m>\int|\varphi_1|^2 + \int|\varphi_2|^2 + \cdots</m> converge, we have proved
+        </p>
+
+        <!-- page 111 (PDF 113) -->
+        <!-- Original: Theorem 9. -->
+        <theorem xml:id="brand-1913-thm-9">
+            <statement>
+                <p>
+                    A series of mutually orthogonal functions of the class <m>\Omega</m>
+                    converges in the mean to a function <m>\sigma</m> of this class when and only when the
+                    series of their norms converges.<fn xml:id="brand-1913-fn-real-part">It is easily seen that this theorem still holds if the condition of orthogonality is replaced by the less restrictive requirement that the real part of <m>\int\varphi_i\bar{\varphi}_j</m> vanish, i. e., <m>\int\varphi_i\bar{\varphi}_j + \int\varphi_i\varphi_j = 0 \quad (i \neq j)</m>.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Moreover as
+            <md>
+                \int|\sigma_n|^2 = \int|\varphi_1|^2 + \int|\varphi_2|^2 + \cdots + \int|\varphi_n|^2
+            </md>
+            we infer from <xref ref="brand-1913-eq-24"/> the
+        </p>
+
+        <!-- Original: Corollary. -->
+        <corollary xml:id="brand-1913-cor-9">
+            <statement>
+                <p>
+                    If the conditions of <xref ref="brand-1913-thm-9"/> are fulfilled, the norm of the
+                    function <m>\sigma</m> is equal to the series of the norms of the terms.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="brand-1913-art-6">
+        <title/>
+        <p>
+            We are now in position to consider the infinite system of homogeneous
+            equations
+            <!-- Original: (26) -->
+            <md number="yes" xml:id="brand-1913-eq-26">
+                \int\varphi_1\xi = 0, \qquad \int\varphi_2\xi = 0, \qquad \cdots,
+            </md>
+            where we assume that <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m> are all of the class <m>\Omega</m> and none of them
+            are essentially linearly dependent. The general solution of the first <m>n</m>
+            of these equations, which we denote by <m>\xi_1^{(n)}</m>, is given by formula <xref ref="brand-1913-eq-4"/>. We
+            now express <m>\xi_1^{(m)}</m> as the sum of <m>m</m> terms of a series, writing
+            <md>
+                \xi_1^{(m)} = \xi_1^{(1)} + \sum_{n=2}^{n=m} (\xi_1^{(n)} - \xi_1^{(n-1)});
+            </md>
+            and by means of a device entirely analogous to that used in (I), pp. 179,
+            180, we find that<fn xml:id="brand-1913-fn-eq30-I">Cf. equation (30) of (I). The notation used above corresponds with that of (I).</fn>
+            <!-- Original: (27) -->
+            <md number="yes" xml:id="brand-1913-eq-27">
+                \xi_1^{(m)} = \bar{\eta} - \sum_{n=1}^{n=m} \frac{H_n}{G_{n-1}G_n}\psi_n,
+            </md>
+            where we have written
+            <md>
+                <mrow>\psi_1 = \bar{\varphi}_1, \qquad \psi_n = \begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_n \\
+                \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_{n-1}\bar{\varphi}_1 \amp \cdots \amp \int\varphi_{n-1}\bar{\varphi}_n \\
+                \bar{\varphi}_1 \amp \cdots \amp \bar{\varphi}_n
+                \end{vmatrix} \qquad (n = 2,\ 3,\ \cdots),</mrow>
+                <mrow>H_1 = \int\varphi_1\bar{\eta}, \qquad H_n = \begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_{n-1} \amp \int\varphi_1\bar{\eta} \\
+                \int\varphi_2\bar{\varphi}_1 \amp \cdots \amp \int\varphi_2\bar{\varphi}_{n-1} \amp \int\varphi_2\bar{\eta} \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \cdots \amp \int\varphi_n\bar{\varphi}_{n-1} \amp \int\varphi_n\bar{\eta}
+                \end{vmatrix} \qquad (n = 2,\ 3,\ \cdots),</mrow>
+            </md>
+            <!-- page 112 (PDF 114) -->
+            <md>
+                G_0 = 1, \qquad G_n = G(\varphi_1,\ \cdots,\ \varphi_n), \quad (n = 1,\ 2,\ 3,\ \cdots).
+            </md>
+            The <m>\psi</m>'s are all mutually orthogonal functions of the class <m>\Omega</m>; for as
+            <md>
+                \int\psi_n\varphi_i = \int\bar{\psi}_n\bar{\varphi}_i = 0 \qquad (i = 1,\ 2,\ \cdots,\ n - 1),
+            </md>
+            we have
+            <md>
+                \int\psi_n\bar{\psi}_m = 0 \qquad (m \neq n).
+            </md>
+            Moreover we have the relations
+            <md>
+                <mrow>\int|\psi_n|^2 = \int\psi_n\bar{\psi}_n = \int\psi_n\varphi_nG_{n-1} = G_nG_{n-1},</mrow>
+                <mrow>\int\psi_n\eta = \bar{H}_n, \qquad \int\bar{\psi}_n\bar{\eta} = H_n,</mrow>
+            </md>
+            so that <xref ref="brand-1913-eq-27"/> may be put in the form
+            <!-- Original: (28) -->
+            <md number="yes" xml:id="brand-1913-eq-28">
+                \xi_1^{(m)} = \bar{\eta} - \sum_{n=1}^{n=m} \frac{\int\bar{\psi}_n\bar{\eta}}{\int|\psi_n|^2}\psi_n.
+            </md>
+            From <xref ref="brand-1913-eq-5"/> we have
+            <md>
+                \text{norm } \xi_1^{(m)} = \int\eta\xi_1^{(m)} = \int|\eta|^2 - \sum_{n=1}^{n=m} \frac{\left|\int\psi_n\eta\right|^2}{\int|\psi_n|^2},
+            </md>
+            which shows that the series of positive or zero terms
+            <md>
+                \sum_{n=1}^{\infty} \frac{\left|\int\psi_n\eta\right|^2}{\int|\psi_n|^2}
+            </md>
+            is convergent for every function <m>\eta</m> of the class <m>\Omega</m> since the sum of its first
+            <m>m</m> terms is not greater than <m>\int|\eta|^2</m>. Now this series is precisely that formed
+            by the norms of the terms of the series
+            <!-- Original: (29) -->
+            <md number="yes" xml:id="brand-1913-eq-29">
+                \sum_{n=1}^{\infty} \frac{\int\bar{\psi}_n\bar{\eta}}{\int|\psi_n|^2}\psi_n,
+            </md>
+            whose terms are all mutually orthogonal; hence by <xref ref="brand-1913-thm-9"/> the series
+            <xref ref="brand-1913-eq-29"/> converges in the mean to a function of the class <m>\Omega</m> when <m>\eta</m> is a function
+            of this class, as does likewise the series obtained from <xref ref="brand-1913-eq-28"/> by extending
+            the summation to <m>n = \infty</m>. Thus we have shown the existence of a function
+            <m>\xi_1 = \lim_{m=\infty} \xi_1^{(m)}</m>, and from <xref ref="brand-1913-eq-23"/> it is clear that <m>\xi_1</m> is a solution of equations <xref ref="brand-1913-eq-26"/>.
+            Conversely, if <m>\xi_1</m> is any solution of these equations we may obtain it by
+            putting <m>\bar{\eta} = \xi_1</m> in <xref ref="brand-1913-eq-28"/>; for then all the terms after the first vanish. We
+            therefore have
+        </p>
+
+        <!-- Original: Theorem 10. -->
+        <theorem xml:id="brand-1913-thm-10">
+            <statement>
+                <p>
+                    If <m>\eta</m> is a function of the class <m>\Omega</m>, the function <m>\xi_1^{(n)}</m> given
+                    by formula <xref ref="brand-1913-eq-4"/> converges in the mean as <m>n</m> becomes infinite to a function <m>\xi_1</m>
+                    <!-- page 113 (PDF 115) -->
+                    of the class <m>\Omega</m> which is a solution of equations <xref ref="brand-1913-eq-26"/>. Conversely, every solution
+                    of <xref ref="brand-1913-eq-26"/>, whether of the class <m>\Omega</m> or not, can be obtained in this way by properly
+                    choosing <m>\eta</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The corollary to <xref ref="brand-1913-thm-9"/> shows that
+            <!-- Original: (30) -->
+            <md number="yes" xml:id="brand-1913-eq-30">
+                \text{norm } \xi_1 = \text{norm } \eta - \sum_{n=1}^{\infty} \frac{\left|\int\psi_n\eta\right|^2}{\int|\psi_n|^2}.
+            </md>
+            Referring to <xref ref="brand-1913-eq-6"/> we see that we may also write
+            <!-- Original: (30)′ — PreTeXt cannot number an equation (30)′; it is left unnumbered, and the reference to it in article 9 is an xref with the printed label. -->
+            <md xml:id="brand-1913-eq-30prime">
+                \text{norm } \xi_1 = \lim_{n=\infty} \frac{G(\eta,\ \varphi_1,\ \cdots,\ \varphi_n)}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+            </md>
+        </p>
+
+        <!-- Original: Definition. -->
+        <definition xml:id="brand-1913-def-complete">
+            <statement>
+                <p>
+                    <em>A system of functions of the class <m>\Omega</m> is termed complete
+                    in the interval <m>(a, b)</m> if there exists no other function of this class, not essentially
+                    zero, which is orthogonal to all the functions of the system in this interval.</em>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            If the system <m>\{\varphi_n\}</m> is complete the equations <xref ref="brand-1913-eq-26"/> have no solution not
+            essentially zero; then norm <m>\xi_1 = 0</m>, and in view of <xref ref="brand-1913-eq-30"/> we have
+        </p>
+
+        <!-- Original: Theorem 11. -->
+        <theorem xml:id="brand-1913-thm-11">
+            <statement>
+                <p>
+                    A necessary and sufficient condition that the system of
+                    functions <m>\{\varphi_n\}</m> of the class <m>\Omega</m> be complete is that, for any function <m>\eta</m> of this
+                    class, we have
+                    <!-- Original: (31) -->
+                    <md number="yes" xml:id="brand-1913-eq-31">
+                        \text{norm } \eta = \sum_{n=1}^{\infty} \frac{\left|\int\psi_n\eta\right|^2}{\int|\psi_n|^2},
+                    </md>
+                    or
+                    <!-- Original: (32) -->
+                    <md number="yes" xml:id="brand-1913-eq-32">
+                        \lim_{n=\infty} \frac{G(\eta,\ \varphi_1,\ \cdots,\ \varphi_n)}{G(\varphi_1,\ \cdots,\ \varphi_n)} = 0.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In terms of the normalized orthogonal system <m>\{\Phi_n\}</m> formed from <m>\{\varphi_n\}</m>
+            as indicated by <xref ref="brand-1913-eq-17"/>, the condition <xref ref="brand-1913-eq-31"/> takes the form
+            <!-- Original: (33) -->
+            <md number="yes" xml:id="brand-1913-eq-33">
+                \text{norm } \eta = \sum_{n=1}^{\infty} \left|\int\Phi_n\bar{\eta}\right|^2
+            </md>
+            since
+            <md>
+                \frac{\left|\int\psi_n\eta\right|^2}{\int|\psi_n|^2} = \frac{|H_n|^2}{G_{n-1}G_n} = \left|\int\Phi_n\bar{\eta}\right|^2.
+            </md>
+            If the system <m>\{\varphi_n\}</m> is incomplete we see from <xref ref="brand-1913-eq-30"/> that
+            <!-- Original: (34) -->
+            <md number="yes" xml:id="brand-1913-eq-34">
+                \text{norm } \eta \geqq \sum_{n=1}^{\infty} \left|\int\Phi_n\bar{\eta}\right|^2
+            </md>
+            so that the series on the right is convergent whenever <m>\eta</m> is of the class <m>\Omega</m>.
+        </p>
+        <p>
+            In the important case in which <m>\{\varphi_n\}</m> is a normalized orthogonal system
+            we may put <m>\Phi_n = \varphi_n</m> in <xref ref="brand-1913-eq-33"/> and <xref ref="brand-1913-eq-34"/>, which then yield the well-known
+            <em>Vollständigkeitsbedingung</em> and <em>Bessel's Inequality</em> respectively.
+        </p>
+    </section>
+
+    <!-- page 114 (PDF 116) -->
+    <!-- Original: 7. -->
+    <section xml:id="brand-1913-art-7">
+        <title/>
+        <p>
+            We proceed to apply the foregoing results to the problem of expanding
+            an arbitrary function in terms of a preassigned system of functions by the
+            method of least squares.<fn xml:id="brand-1913-fn-gram">See Gram, Über die Entwickelung reeler Funktionen in Reihen mittelst der Methode der kleinsten Quadrate, <pubtitle>Crelle</pubtitle>, 94 (1883), pp. 41<ndash/>73. Byerly, <q>Approximate Representation,</q> <pubtitle>Annals of Mathematics</pubtitle>, Ser. 2, 12 (1911), pp. 128<ndash/>148.</fn>
+        </p>
+
+        <!-- Original: Theorem 12. (with a footnote on the heading, hung on the first words of the statement) -->
+        <theorem xml:id="brand-1913-thm-12">
+            <statement>
+                <p>
+                    Let<fn xml:id="brand-1913-fn-gram-59">Cf. Gram, l. c., p. 59.</fn> <m>\theta</m> be any function of the class <m>\Omega</m> and <m>\{\varphi_k\}</m> a complete
+                    system of functions of this class none of which are essentially linearly dependent.
+                    Then if the constants <m>a_{nk}</m> in the finite series
+                    <md>
+                        \sigma_n = \sum_{k=1}^{k=n} a_{nk}\varphi_k \qquad (n = 1,\ 2,\ \cdots),
+                    </md>
+                    are chosen so that norm <m>(\theta - \sigma_n)</m> has the smallest value,
+                    <md>
+                        \lim_{n=\infty} \sigma_n = \theta.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Writing
+            <md>
+                a_{nk} = a_{nk}' + ia_{nk}'', \qquad \bar{a}_{nk} = a_{nk}' - ia_{nk}'' \quad (k = 1,\ 2,\ \cdots,\ n),
+            </md>
+            and employing the classical procedure to find the values of the <m>2n</m> constants,
+            <m>a_{nk}'</m>, <m>a_{nk}''</m> which render
+            <md>
+                I_n = \text{norm } (\theta - \sigma_n) = \int(\theta - \sigma_n)(\bar{\theta} - \bar{\sigma}_n)
+            </md>
+            a minimum, we find that
+            <!-- Original: (35) -->
+            <md number="yes" xml:id="brand-1913-eq-35">
+                \left\{\begin{aligned}
+                \frac{\partial I_n}{\partial a_{nk}'} \amp = -\int[(\theta - \sigma_n)\bar{\varphi}_k + (\bar{\theta} - \bar{\sigma}_n)\varphi_k] = 0, \\
+                \frac{\partial I_n}{\partial a_{nk}''} \amp = i\int[(\theta - \sigma_n)\bar{\varphi}_k - (\bar{\theta} - \bar{\sigma}_n)\varphi_k] = 0;
+                \end{aligned}\right. \qquad (k = 1,\ 2,\ \cdots,\ n)
+            </md>
+            <!-- Original: (36) -->
+            <md number="yes" xml:id="brand-1913-eq-36">
+                \frac{\partial^2 I_n}{\partial a_{nk}'^2} = \frac{\partial^2 I_n}{\partial a_{nk}''^2} = 2\int\varphi_k\bar{\varphi}_k \gt 0, \qquad \frac{\partial^2 I_n}{\partial a_{nk}'\partial a_{nk}''} = 0,
+            </md>
+            noticing that <m>\varphi_k</m> is not essentially zero as none of the <m>\varphi</m>'s are essentially
+            linearly dependent. Now equations <xref ref="brand-1913-eq-35"/> are equivalent to
+            <md>
+                \begin{aligned}
+                \amp \int(\theta - \sigma_n)\bar{\varphi}_k = 0, \\
+                \amp \int(\bar{\theta} - \bar{\sigma}_n)\varphi_k = 0,
+                \end{aligned} \qquad (k = 1,\ 2,\ \cdots,\ n)
+            </md>
+            either set of which follows from the other. Thus <m>\bar{\theta} - \sigma_n</m>, which is a linear
+            combination of <m>\bar{\theta}</m> and the <m>\bar{\varphi}</m>'s, is a solution of the homogeneous equations
+            <m>\int\varphi_k\xi = 0</m> <m>(k = 1,\ 2,\ \cdots,\ n)</m>, and is therefore uniquely determined by
+            formula <xref ref="brand-1913-eq-4"/> upon putting <m>\eta = \theta</m>. In view of <xref ref="brand-1913-eq-36"/> this expression for
+            <m>\bar{\theta} - \bar{\sigma}_n</m> gives <m>I_n</m> its minimum value, which by <xref ref="brand-1913-eq-6"/> is
+            <!-- page 115 (PDF 117) -->
+            <md>
+                \text{norm } (\theta - \sigma_n) = \frac{G(\theta,\ \varphi_1,\ \cdots,\ \varphi_n)}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+            </md>
+            Since the system <m>\{\varphi_k\}</m> is complete we have from <xref ref="brand-1913-thm-11"/> that
+            <md>
+                \lim_{n=\infty} \text{norm } (\theta - \sigma_n) = 0,
+            </md>
+            or, in our notation, <m>\lim_{n=\infty} \sigma_n = \theta</m>, as we wished to prove.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="brand-1913-art-8">
+        <title/>
+        <p>
+            Lastly we consider the infinite system of non-homogeneous equations
+            <!-- Original: (37) -->
+            <md number="yes" xml:id="brand-1913-eq-37">
+                \int\varphi_1\xi = b_1, \qquad \int\varphi_2\xi = b_2, \qquad \cdots,
+            </md>
+            where we again assume that <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m> are all of the class <m>\Omega</m> and none of
+            them essentially linearly dependent. The principal solution of the first
+            <m>n</m> of these equations, which we will denote by <m>\xi_0^{(n)}</m>, is given by formula <xref ref="brand-1913-eq-9"/>,
+            and an argument similar to that used in (I), p. 182, shows that we may write
+            <m>\xi_0^{(m)}</m> as the sum of <m>m</m> mutually orthogonal functions of the class <m>\Omega</m>,
+            <md>
+                \xi_0^{(m)} = \sum_{n=1}^{n=m} \frac{B_n}{G_{n-1}G_n}\psi_n,
+            </md>
+            where <m>\psi_n</m> is defined as in <xref ref="brand-1913-art-6" text="custom">§ 6</xref> and
+            <md>
+                B_1 = b_1, \qquad B_n = \begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_{n-1} \amp b_1 \\
+                \int\varphi_2\bar{\varphi}_1 \amp \cdots \amp \int\varphi_2\bar{\varphi}_{n-1} \amp b_2 \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \cdots \amp \int\varphi_n\bar{\varphi}_{n-1} \amp b_n
+                \end{vmatrix} \qquad (n = 2,\ 3,\ \cdots).
+            </md>
+            <xref ref="brand-1913-thm-9"/> shows that <m>\xi_0^{(m)}</m> will converge in the mean to a function of the
+            class <m>\Omega</m> when and only when the norms of the terms of the series
+            <md>
+                \sum_{n=1}^{\infty} \frac{B_n}{G_{n-1}G_n}\psi_n
+            </md>
+            form a convergent series. Thus when
+            <!-- Original: (38) -->
+            <md number="yes" xml:id="brand-1913-eq-38">
+                \sum_{n=1}^{\infty} \frac{|B_n|^2}{G_{n-1}G_n}
+            </md>
+            converges there exists a function <m>\xi_0 = \lim_{n=\infty} \xi_0^{(n)}</m> of the class <m>\Omega</m>, and from <xref ref="brand-1913-eq-23"/>
+            we see that <m>\xi_0</m> is a solution of <xref ref="brand-1913-eq-37"/>. Now if the equations <xref ref="brand-1913-eq-37"/> have <em>any</em>
+            solution, <m>\xi</m>, of the class <m>\Omega</m>, then, <m>\xi_0^{(m)}</m> being the solution of least norm of the
+            first <m>m</m> of these equations,
+            <md>
+                \text{norm } \xi_0^{(m)} \leqq \text{norm } \xi;
+            </md>
+            <!-- page 116 (PDF 118) -->
+            and as norm <m>\xi_0^{(m)}</m> is precisely the sum of the first <m>m</m> terms of series <xref ref="brand-1913-eq-38"/>,
+            whose terms are never negative, this series converges. Thus we have
+            proved
+        </p>
+
+        <!-- Original: Theorem 13. -->
+        <theorem xml:id="brand-1913-thm-13">
+            <statement>
+                <p>
+                    A necessary and sufficient condition that equations <xref ref="brand-1913-eq-37"/>
+                    have a solution of the class <m>\Omega</m> is that series <xref ref="brand-1913-eq-38"/> converge. When this is the
+                    case <m>\xi_0^{(n)}</m>, given by formula <xref ref="brand-1913-eq-9"/>, converges in the mean to a function of the class
+                    <m>\Omega</m> as <m>n</m> becomes infinite, and this function <m>\xi_0</m> is a solution of equations <xref ref="brand-1913-eq-37"/>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <m>\xi_0</m> is termed the <em>principal solution</em> of <xref ref="brand-1913-eq-37"/>. We may form the general
+            solution <m>\xi</m> by adding to <m>\xi_0</m> the general solution <m>\xi_1</m> of equations <xref ref="brand-1913-eq-26"/>: <m>\xi = \xi_0 + \xi_1</m>.
+            If the system <m>\{\varphi_n\}</m> is complete <m>\xi_1</m> is essentially zero; then if the series <xref ref="brand-1913-eq-38"/>
+            converge the equations <xref ref="brand-1913-eq-37"/> have essentially but one solution, the principal
+            solution.
+        </p>
+        <p>
+            If <m>\xi_1</m> is a function of the class <m>\Omega</m>, <m>\xi</m> is likewise and its norm is given by
+            <md>
+                \text{norm } \xi = \text{norm } \xi_0 + \text{norm } \xi_1;
+            </md>
+            for from <xref ref="brand-1913-eq-8"/> we have <m>\int\xi_0^{(n)}\bar{\xi}_1 = 0</m>, so that upon applying <xref ref="brand-1913-eq-23"/>, <m>\int\xi_0\bar{\xi}_1 = 0</m>.
+            Thus we have
+        </p>
+
+        <!-- Original: Theorem 14. -->
+        <theorem xml:id="brand-1913-thm-14">
+            <statement>
+                <p>
+                    Among the solutions of <xref ref="brand-1913-eq-37"/> no others have so small a
+                    norm as the principal solution except those essentially equal to it.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The norm of <m>\xi_0</m> is given by the series <xref ref="brand-1913-eq-38"/>, as is clear from the <xref ref="brand-1913-cor-9" text="custom">Corollary</xref>
+            to <xref ref="brand-1913-thm-9"/>; or we may write
+            <!-- Original: (39) -->
+            <md number="yes" xml:id="brand-1913-eq-39">
+                \text{norm } \xi_0 = \lim_{n=\infty} -\frac{\begin{vmatrix}
+                \int\varphi_1\bar{\varphi}_1 \amp \cdots \amp \int\varphi_1\bar{\varphi}_n \amp b_1 \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                \int\varphi_n\bar{\varphi}_1 \amp \cdots \amp \int\varphi_n\bar{\varphi}_n \amp b_n \\
+                \bar{b}_1 \amp \cdots \amp \bar{b}_n \amp 0
+                \end{vmatrix}}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+            </md>
+        </p>
+        <p>
+            An important case arises when, in <xref ref="brand-1913-eq-37"/>, the functions <m>\{\varphi_n\}</m> form a
+            normalized orthogonal system, when, in particular, none of them will be
+            essentially linearly dependent. Then <m>B_n = b_n</m> and series <xref ref="brand-1913-eq-38"/> becomes
+            <m>\Sigma|b_n|^2</m>; <xref ref="brand-1913-thm-13"/> for this case is the <em>Theorem of Riesz and Fischer</em>.<fn xml:id="brand-1913-fn-riesz-fischer">F. Riesz, <pubtitle>Comptes Rendus</pubtitle>, April, 1907, p. 734; E. Fischer, <pubtitle>Comptes Rendus</pubtitle>, May, 1907, p. 1022.</fn>
+        </p>
+
+        <!-- Original: Definition. -->
+        <definition xml:id="brand-1913-def-biorthogonal">
+            <statement>
+                <p>
+                    <em>Two systems of functions, <m>\{\varphi_n\}</m> and <m>\{\psi_n\}</m>, of the class <m>\Omega</m>
+                    are said to form a biorthogonal system <m>\{\varphi_n, \psi_n\}</m> in the interval <m>a \leqq x \leqq b</m> if</em>
+                    <md>
+                        \int_a^b \varphi_i\bar{\psi}_jdx = \int_a^b \bar{\varphi}_i\psi_jdx = \begin{cases} 1 \amp (i = j), \\ 0 \amp (i \neq j). \end{cases}
+                    </md>
+                    <em>Each of the systems <m>\{\varphi_n\}</m>, <m>\{\psi_n\}</m> is called the adjoint of the other.</em>
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 117 (PDF 119) -->
+        <p>
+            If <m>\{\varphi_n, \psi_n\}</m> is a biorthogonal system of functions, none of the functions of
+            <m>\{\varphi_n\}</m> or of <m>\{\psi_n\}</m> can be essentially linearly dependent; if, for example,
+            <md>
+                c_1\varphi_1 + c_2\varphi_2 + \cdots + c_k\varphi_k = 0
+            </md>
+            (essentially), we have, upon multiplying this relation by <m>\bar{\psi}_i</m> and integrating
+            from <m>a</m> to <m>b</m>, <m>c_i = 0</m> <m>(i = 1,\ 2,\ \cdots,\ k)</m>.
+        </p>
+        <p>
+            Now let <m>\{\varphi_n\}</m> be a system of functions of the class <m>\Omega</m> none of which are
+            essentially linearly dependent. We inquire under what condition <m>\{\varphi_n\}</m>
+            will have an adjoint system; or when the system of equations
+            <!-- Original: (40) -->
+            <md number="yes" xml:id="brand-1913-eq-40">
+                \int\varphi_i\xi = \begin{cases} 1 \amp (i = n), \\ 0 \amp (i \neq n), \end{cases}
+            </md>
+            has a solution of the class <m>\Omega</m> for <m>n = 1, 2, 3, \cdots</m>. A necessary and sufficient
+            condition that <xref ref="brand-1913-eq-40"/> have such a solution is that the series <xref ref="brand-1913-eq-38"/> converge for
+            <md>
+                b_i = \begin{cases} 1 \amp (i = n), \\ 0 \amp (i \neq n); \end{cases}
+            </md>
+            this series, in the notation of <xref ref="brand-1913-art-4" text="custom">§ 4</xref>, reduces to
+            <md>
+                \frac{G_{n-1}}{G_n} + \frac{|G_{n+1}^{(n)}|^2}{G_nG_{n+1}} + \frac{|G_{n+2}^{(n)}|^2}{G_{n+1}G_{n+2}} + \cdots
+            </md>
+            or with regard to <xref ref="brand-1913-eq-18"/>,
+            <!-- Original: (41) -->
+            <md number="yes" xml:id="brand-1913-eq-41">
+                a_{nn}^2 + |a_{n+1,\,n}|^2 + |a_{n+2,\,n}|^2 + \cdots.
+            </md>
+            Thus we have proved a theorem due to A. J. Pell:<fn xml:id="brand-1913-fn-pell"><q>Biorthogonal Systems of Functions,</q> <pubtitle>Transactions of the American Mathematical Society</pubtitle>, 12 (1911), p. 141.</fn>
+        </p>
+
+        <!-- Original: unlabelled italic statement (Pell's theorem), run on after "Pell:" -->
+        <theorem xml:id="brand-1913-thm-pell">
+            <statement>
+                <p>
+                    A necessary and sufficient
+                    condition that a system of function <m>\{\varphi_n\}</m> of the class <m>\Omega</m>, none of which are essentially
+                    linearly dependent, have an adjoint system is that the series <xref ref="brand-1913-eq-41"/>
+                    converge for <m>n = 1, 2, \cdots</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            When the conditions of this theorem are fulfilled and the system <m>\{\varphi_n\}</m>
+            is complete the adjoint system will be essentially unique.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="brand-1913-art-9">
+        <title/>
+        <p>
+            The expressions <xref ref="brand-1913-eq-30prime" text="custom">(30)′</xref> and <xref ref="brand-1913-eq-39"/> for the norms of <m>\xi_1</m> and <m>\xi_0</m> suggest
+            the problem of determining under what conditions the determinants in
+            the numerator and denominator converge as <m>n</m> becomes infinite. As the
+            quotient of these determinants converges we need merely inquire when the
+            <em>infinite Gramian</em> <m>G(\varphi_1,\ \varphi_2,\ \cdots)</m> converges. By means of <xref ref="brand-1913-thm-4"/> and
+            the theorem concerning bordered Gramians stated in the <xref ref="brand-1913-fn-bordered" text="custom">footnote</xref> to equation
+            <xref ref="brand-1913-eq-12"/> we may prove just as in (I), § 7, the following
+        </p>
+
+        <!-- page 118 (PDF 120) -->
+        <!-- Original: Theorem 15. -->
+        <theorem xml:id="brand-1913-thm-15">
+            <statement>
+                <p>
+                    A sufficient condition that the infinite Gramian of a system
+                    of essentially linearly independent functions <m>\{\varphi_n\}</m> of the class <m>\Omega</m> converge is
+                    that the infinite product <m>\Pi_{n=1}^{\infty}\int|\varphi_n|^2</m> diverge to zero or converge.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            From the proof of this theorem the following corollaries follow immediately.
+        </p>
+
+        <!-- Original: Corollary 1. -->
+        <corollary xml:id="brand-1913-cor-15-1">
+            <statement>
+                <p>
+                    If the infinite Gramian of the normalized system of functions
+                    formed from <m>\{\varphi_n\}</m> does not diverge to zero the condition that <m>\Pi_{n=1}^{\infty}|\varphi_n|^2</m>
+                    diverge to zero or converge is also necessary for the convergence of <m>G(\varphi_1,\ \varphi_2,\ \cdots)</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2. -->
+        <corollary xml:id="brand-1913-cor-15-2">
+            <statement>
+                <p>
+                    If <m>\Pi_{n=1}^{\infty}|\varphi_n|^2 = 0</m>, then <m>G(\varphi_1,\ \varphi_2,\ \cdots) = 0</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <conclusion>
+        <p>
+            University of Cincinnati,
+            March, 1912.
+        </p>
+    </conclusion>
 </chapter>
