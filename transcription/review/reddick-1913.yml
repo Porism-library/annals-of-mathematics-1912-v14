@@ -1,0 +1,81 @@
+entry: reddick-1913
+decisions:
+  - pdf_page: 181
+    where: "article title and the five section headings (PDF 181, 182, 183, 185, 186)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The headings do end in full stops on the page, but PreTeXt titles leave out terminal punctuation and the styling supplies it. The other entries follow the same practice."
+  - pdf_page: 181
+    where: "footnote * on the article title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page puts * after SYSTEM. in the title. A footnote cannot sit in a chapter title, so it was moved to the first words, and the XML comment there records the original position."
+  - pdf_page: 181
+    where: "numbered displays (1)-(19): chapter prefix"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Labels are (1)-(19) on the page. The prefix comes from the book's publication settings, not from this entry file. The xrefs already print the bare numbers."
+  - pdf_page: 181
+    where: "definitions of T, N, T1, N1 (description-list titles)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The dl with each 'T = dκ/ds =' as the item title matches the hanging layout on the page, and the text agrees with the scan. A dl title gets no added terminal punctuation."
+  - pdf_page: 181
+    where: "footnote †, Kasner article title"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The quoted article title was in <q>. Following conventions.md it is now articletitle, with the comma inside."
+  - pdf_page: 182
+    where: "section headings numbered by publication settings"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The headings are unnumbered on the page, and each section has an 'unnumbered heading' comment. Division numbering is a book-wide publication setting that this entry file does not control."
+  - pdf_page: 182
+    where: "systems (I)-(XII): mrow ids named for the left column"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "Each mrow holds two systems, and every xref lands on the right row. The ids are internal names that no reader sees, and the text matches the scan."
+  - pdf_page: 183
+    where: "'We shall also find in the last section'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The conventions ask for an xref only for printed '§ N' references. 'the last section' is ordinary prose that matches the scan."
+  - pdf_page: 184
+    where: "'The integration of equation (5)' after display (5)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "This line starts flush left on the page, so it was joined to the paragraph before, as conventions.md requires."
+  - pdf_page: 184
+    where: "'Writing √2c1 = a and √2c2 = b' after the F, E display"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left on the page, so it was joined to the paragraph before."
+  - pdf_page: 184
+    where: "'Making the same substitution as before' after the c1 dy display"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left on the page, so it was joined to the paragraph before."
+  - pdf_page: 184
+    where: "'Writing as before √2c1 = a' after the c1 y display"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Flush left on the page, so it was joined to the paragraph before."
+  - pdf_page: 185
+    where: "end of paragraph 'As all of these curves', 'in equations (9)'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoom confirms there is no full stop after (9). It stays as printed, and an <!-- As printed --> comment was added. The entry's notes ('What looks wrong in the original') are not in this file, so a person should check that they record it."
+summary: "Six fixes: the Kasner article title is now articletitle, four flush-left continuations on PDF 184 were joined to the paragraph before, and the missing full stop after (9) got an As-printed comment. The rest were rejected as publication-setting or PreTeXt-title matters, or as already matching the scan."

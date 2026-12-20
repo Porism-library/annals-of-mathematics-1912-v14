@@ -62,7 +62,7 @@
             </dl>
         </p>
         <p>
-            It is known that <m>T + T_1 = 0</m><!-- Original: footnote † --><fn>See Kasner, <q>The Riccati Differential Equations which Represent Isothermal Systems,</q> <pubtitle>Bull. Am. Math. Soc.</pubtitle>, vol. 10, p. 342.</fn> is the intrinsic equation of the important
+            It is known that <m>T + T_1 = 0</m><!-- Original: footnote † --><fn>See Kasner, <articletitle>The Riccati Differential Equations which Represent Isothermal Systems,</articletitle> <pubtitle>Bull. Am. Math. Soc.</pubtitle>, vol. 10, p. 342.</fn> is the intrinsic equation of the important
             <!-- page 180 (PDF 182) -->
             isothermal system. It would seem that equations analogous, from this
             point of view, to the intrinsic equation of an isothermal system (in particular,
@@ -199,8 +199,6 @@
             <md number="yes" xml:id="reddick-1913-equation-first-integral">
                 \lambda' \sqrt{\cos 2\lambda} = c_1.
             </md>
-        </p>
-        <p>
             The integration of equation <xref ref="reddick-1913-equation-first-integral" text="custom">(5)</xref> involves elliptic integrals. Writing it in
             the form
             <!-- Original: (6) -->
@@ -224,8 +222,6 @@
             <md>
                 F(k, \phi) = \int_0^{\phi} \frac{d\phi}{\sqrt{1 - k^2 \sin^2 \phi}}\,; \qquad E(k, \phi) = \int_0^{\phi} \sqrt{1 - k^2 \sin^2 \phi}\, d\phi.
             </md>
-        </p>
-        <p>
             Writing <m>\sqrt{2} c_1 = a</m> and <m>\sqrt{2} c_2 = b</m>, equation <xref ref="reddick-1913-equation-x-integral" text="custom">(7)</xref> becomes
             <md>
                 ax = 2E\left(\frac{1}{\sqrt{2}}, \phi\right) - F\left(\frac{1}{\sqrt{2}}, \phi\right) + b.
@@ -240,15 +236,11 @@
             <md>
                 c_1 dy = \tan \lambda \sqrt{1 - 2 \sin^2 \lambda}\, d\lambda.
             </md>
-        </p>
-        <p>
             Making the same substitution as before, <m>\sqrt{2} \sin \lambda = \sin \phi</m>, and integrating,
             we obtain
             <md>
                 c_1 y = \tan^{-1} \cos \phi - \cos \phi + c_3.
             </md>
-        </p>
-        <p>
             Writing as before <m>\sqrt{2} c_1 = a</m>, also <m>\sqrt{2} c_3 = c</m>, this becomes
             <md>
                 ay = \sqrt{2}(\tan^{-1} \cos \phi - \cos \phi) + c.
@@ -272,7 +264,7 @@
             As all of these curves may be obtained from any one of them by a translation
             and a homothetic transformation, there is essentially only one
             curve, which may be obtained, for example, by letting <m>a = 1</m>, <m>b = c = 0</m>,
-            in equations <xref ref="reddick-1913-equation-parametric-three" text="custom">(9)</xref>
+            in equations <xref ref="reddick-1913-equation-parametric-three" text="custom">(9)</xref><!-- As printed: no full stop after "(9)" -->
         </p>
         <p>
             The curve is symmetrical with respect to the <m>y</m>-axis and is periodic.
