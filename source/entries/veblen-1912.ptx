@@ -19,9 +19,9 @@
             For all known maps it is possible to assign to each region one of four
             colors in such a way that any two regions having an edge in common are
             differently colored. Whether or not this is true for all maps is still unknown
-            in spite of the investigations of a considerable number of mathematicians.<!-- Original: footnote † --><fn>A fairly complete set of references is to be found in the article on <q>Analysis Situs</q> in the
+            in spite of the investigations of a considerable number of mathematicians.<!-- Original: footnote † --><fn>A fairly complete set of references is to be found in the article on <articletitle>Analysis Situs</articletitle> in the
             <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, III, AB 3, p. 177. The most recent paper on
-            the subject, <q>On the Reducibility of Maps</q> by G. D. Birkhoff will appear in the <pubtitle>American
+            the subject, <articletitle>On the Reducibility of Maps</articletitle> by G. D. Birkhoff will appear in the <pubtitle>American
             Journal of Mathematics</pubtitle>, Vol. 35 (1913).</fn>
             It is therefore perhaps not without interest to show how the problem can be
             stated in terms of linear equations in a finite field.
@@ -101,7 +101,7 @@
             equations. In each case the variables and coefficients are regarded as
             integers reduced modulo two. In other words, let us add according to the
             rules <m>1 + 1 = 0</m>, <m>1 + 0 = 1</m>, <m>0 + 1 = 1</m>, <m>0 + 0 = 0</m>; and multiply according
-            to the rules <m>1 \times 1 = 1</m>, <m>1 \times 0 = 0</m>, <m>0 \times 1 = 1</m>, <m>0 \times 0 = 0</m>. All
+            to the rules <m>1 \times 1 = 1</m>, <m>1 \times 0 = 0</m>, <m>0 \times 1 = 1</m><!-- As printed: 0 × 1 = 1 (for 0 × 1 = 0) -->, <m>0 \times 0 = 0</m>. All
             the formal laws of elementary algebra are satisfied by this field.
         </p>
         <p>
@@ -128,7 +128,7 @@
         </p>
         <p>
             If <m>(x_1, x_2, \cdots, x_\alpha)</m> and <m>(x_1', x_2', \cdots, x_\alpha')</m> are solutions of the equations
-            <xref ref="veblen-1912-equation-vertex"/> it is clear that <m>(x_1 + x_1', x_2 + x_2', \cdots, x_{\alpha_1} + x_{\alpha_2}')</m> is also a solution.
+            <xref ref="veblen-1912-equation-vertex"/> it is clear that <m>(x_1 + x_1', x_2 + x_2', \cdots, x_{\alpha_1} + x_{\alpha_2}')</m><!-- As printed: last coordinate x_{α₁} + x_{α₂}′ (for x_{α₁} + x_{α₁}′) --> is also a solution.
             The boundary of each of the <m>\alpha_2</m> countries of the map is represented by a
             solution in which each edge of the boundary is marked with a 1 and each
             other edge with a 0. One such solution is supplied by each column of the
@@ -226,7 +226,7 @@
         <title/>
 
         <p>
-            The fourth set of equations correspond to the columns of the matrix
+            The fourth set of equations correspond<!-- As printed: "correspond" --> to the columns of the matrix
             <m>B</m>. The variables correspond to the edges of the map and for each country
             there is an equation of the form
             <!-- Original: (4) -->
@@ -278,9 +278,9 @@
             The set of values <m>(y_1, y_2, \cdots, y_{\alpha_2})</m> may be regarded as a point in a
             finite projective space of <m>\alpha_2 - 1</m> dimensions<!-- Original: footnote * --><fn>Cf. Veblen and Bussey, <pubtitle>Transactions of the American Mathematical Society</pubtitle>, vol. 7 (1906),
             p. 240.</fn> provided we exclude the set
-            <m>(0, 0, 0, \cdots, 0)</m> and regard <m>(ky_1, ky_2, \cdots ky_{\alpha_2})</m> as the same as <m>(y_1, y_2, \cdots, y_{\alpha_2})</m>.
+            <m>(0, 0, 0, \cdots, 0)</m> and regard <m>(ky_1, ky_2, \cdots ky_{\alpha_2})</m><!-- As printed: no comma after the dots --> as the same as <m>(y_1, y_2, \cdots, y_{\alpha_2})</m>.
             Each of the equations <xref ref="veblen-1912-equation-edge-countries"/> then represents an <m>(\alpha_2 - 2)</m>-space. If the variables
-            <m>y_1</m> range only over the <m>GF(2)</m> there will be <m>2^{\alpha_2} - 1</m> points in the <m>(\alpha_2 - 1)</m>
+            <m>y_1</m><!-- As printed: y₁ (for yᵢ) --> range only over the <m>GF(2)</m> there will be <m>2^{\alpha_2} - 1</m> points in the <m>(\alpha_2 - 1)</m>
             space. If the variables range over the <m>GF(2^2)</m> there will be <m>(4^{\alpha_2} - 1)/3</m>
             such points. The first space is included in the second and the points of
             the second space not included in the first may be regarded as <em>imaginary</em>
@@ -356,7 +356,7 @@
             through vertices and go only through 0-countries. The paths from <m>r_1</m>
             to any other country <m>r_2</m> of this set cross always an odd or always an even
             number of edges; for if not, on cancelling the common edges of two paths
-            from <m>r_1</m> to <m>r_2</m> there would remain at least one odd cycles of 0-countries.
+            from <m>r_1</m> to <m>r_2</m> there would remain at least one odd cycles<!-- As printed: "cycles" --> of 0-countries.
             Let us color white the country <m>r_1</m> and all countries of the set connected with
             it which are reached by crossing an even number of edges and let us color
             black all countries of the set which are reached by crossing an odd number of
@@ -433,7 +433,7 @@
         <p>
             It is well known that the four color problem may be reduced to the
             problem of coloring a map in which three edges meet at each vertex. In
-            this case the equations <xref ref="veblen-1912-equation-vertex"/> discussed in <xref ref="veblen-1912-section-11" text="custom">§11</xref> have only three turns each.
+            this case the equations <xref ref="veblen-1912-equation-vertex"/> discussed in <xref ref="veblen-1912-section-11" text="custom">§11</xref> have only three turns<!-- As printed: "turns" (for "terms") --> each.
             This form of the equations was found by Mr. A. A. Bennett by a method
             different from the above. Mr. Bennett however did not regard the variables
             as marks of a Galois Field.
@@ -452,7 +452,7 @@
             one another in the positive sense either in the cyclic order <m>1</m>, <m>i</m>, <m>i^2</m> or the
             cyclic order <m>1</m>, <m>i^2</m>, <m>i</m>. In the first case each mark is obtained from its predecessor
             by multiplying by <m>i</m>, in the second case by multiplying by <m>i^2</m>.
-            Thus by properly distributing the marks <m>i</m>, and <m>i^2</m> at the vertices the marks
+            Thus by properly distributing the marks <m>i</m>,<!-- As printed: stray comma --> and <m>i^2</m> at the vertices the marks
             of all edges are determined as soon as the mark on one edge is given. For
             if the mark <m>\alpha</m> on an edge, <m>e</m>, is given and <m>\beta</m> is the mark at one of its vertices,
             <m>v</m>, then the mark on the edge following <m>e</m> in the positive cyclic order at <m>v</m>
