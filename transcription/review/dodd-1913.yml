@@ -1,0 +1,99 @@
+entry: dodd-1913
+decisions:
+  - pdf_page: 188
+    where: "§ 1, footnote ¶, Kries citation"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The scan shows an opening “ before Die Prinzipien with no closing mark. <lq/> is the right markup for an unpaired mark (a <q> would invent the closing mark). Added the missing <!-- As printed --> comment as the misprint rule requires."
+  - pdf_page: 189
+    where: "§ 1, unnumbered Definition (continues onto PDF 190)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed as an unnumbered 'Definition.—'. Recoded as <paragraphs> titled 'Definition' (same xml:id), following conventions.md, Theorem numbers."
+  - pdf_page: 189
+    where: "Article-wide numbering of sections, equations and theorems; xref 'Theorem 3' on PDF 199"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "With the Definition and Example now coded as paragraphs, the seven theorems are the only numbered blocks before the Corollary, so they build as 8.1–8.7 and the xref on PDF 199 points to the third theorem, matching the printed numbers. The chapter prefix (8.) comes from publication.ptx (blocks/equations level 1, divisions level 2). That setting is book-wide and outside this entry."
+  - pdf_page: 190
+    where: "§ 2, subscript of P in (2) and throughout (P_α, P_α′)"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "At subscript size the glyph cannot be told apart in the scan. The text defines P_α as the probability for the interval (a−α, a+α), which depends on α, and full-size α appears in Θ(√2hα) in the same display. The reading is α."
+  - pdf_page: 190
+    where: "§ 2, upper limits in (2) and inner limits of the P_α double integral"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "The limits must agree with full-size Θ(√2hα) in (2) and with the full-size −2α−x ≦ y ≦ 2α−x in (3). The script-size glyphs are α. With a, the equations would be false."
+  - pdf_page: 190
+    where: "§ 2, footnote †, displayed pair of integrals"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt fn cannot contain a display. The inline \\displaystyle setting, with an XML comment recording the printed display, is the closest PreTeXt can come."
+  - pdf_page: 191
+    where: "§ 2, unlabelled figure"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The text refers to 'the figure' twice (PDF 193, 198), and those references need a figure element to point at. A PreTeXt figure is always numbered, and caption is empty as printed. The XML comment records that the original is unlabelled."
+  - pdf_page: 192
+    where: "§ 2, the word 'quadraut'"
+    reviewers: [checks]
+    severity: minor
+    verdict: question
+    note: "At 263–300 dpi the letter before the final t in 'quadra?t' looks different from the other n's on the line, but it is too blurred to say whether it is a turned n (u) or just a damaged n. The transcription keeps 'quadraut' with its As-printed comment, which the claude reviewer also read as on the page. A person should check a sharper copy: if the letter is a plain n, write 'quadrant' and delete the comment."
+  - pdf_page: 193
+    where: "Theorem 1 and Theorem 3 proofs, Q.E.D."
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed Q.E.D. is text on the page and is kept. Any end-of-proof mark a PreTeXt proof adds is styling, and it cannot be switched off in the entry."
+  - pdf_page: 195
+    where: "Theorem 3 proof, exponent of the first P_α′ display"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "The slash is faint, like other fine division strokes on this page (2α/b). It shows in the repeated exponent two lines below, and the next display, (h²/b²)[a(1−b)+α]² < log(1/b), requires division by b². Transcription is correct."
+  - pdf_page: 196
+    where: "§ 3, unnumbered Example (meter bar)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed as an unnumbered 'Example.—'. Recoded as <paragraphs> titled 'Example' (same xml:id), following conventions.md, so it no longer takes a number between Theorems 3 and 4."
+  - pdf_page: 197
+    where: "§ 4, equation (14), limits of integration"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "(14) is the probability that the median lies in (a−α, a+α), which is full-size on the same page. After the change of variable the limits are −α and α. The script-size glyphs cannot be told apart, and the meaning settles them."
+  - pdf_page: 198
+    where: "§ 4, exponent of P_α′/P_α"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "Faint division strokes. The exponent comes from Stirling's e^{θ/12ν} on PDF 197, so the terms are θ/24ν and θ′/6ν. Transcription is correct."
+  - pdf_page: 198
+    where: "§ 4, condition under lim"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "ε is the error term that vanishes as the interval half-width shrinks ('α taken small enough' in Theorem 5 just below). The tiny glyph is α, and \\lim_{\\alpha=0} follows the lim convention."
+  - pdf_page: 198
+    where: "§ 5, 'positive co-/ordinates' across a line break"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The scan shows 'co-' ending a line and 'ordinates' with no diaeresis starting the next. The article writes 'coördinates' on PDF 191 and 192, so this could be that word broken at the line, or a hard-hyphen 'co-ordinates'. The transcription keeps 'co-ordinates'. A person should decide whether to write 'coördinates', following the article's own spelling."
+  - pdf_page: 200
+    where: "§ 6, unnumbered Corollary"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed as an unnumbered 'Corollary.—'. Recoded as <paragraphs> titled 'Corollary' (same xml:id), following conventions.md."
+summary: "Fixed four things: the unnumbered Definition, Example and Corollary are now titled paragraphs, as conventions.md requires, so the theorems build with their printed numbers; and the unpaired quotation mark in the Kries footnote now has its As-printed comment. The glyph findings (a vs α at script size, faint slashes) are rejected because the full-size text and the mathematics settle them. Two questions are left for a person: 'quadraut' vs 'quadrant' on PDF 192, and 'co-ordinates' vs 'coördinates' on PDF 198."

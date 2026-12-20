@@ -1,0 +1,177 @@
+entry: glenn-1912
+decisions:
+  - pdf_page: 29
+    where: "§ 1, Gauss–Eisenstein footnote, the three quoted article titles (Eisenstein, Königsberger, Kronecker)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints the titles in quotation marks. conventions.md: quoted article titles are articletitle. <q> changed to <articletitle>, with the printed final period kept inside."
+  - pdf_page: 29
+    where: "§ 1, Gauss–Eisenstein footnote, paragraph breaks before Königsberger and Kronecker"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does start new paragraphs there, but PreTeXt's fn cannot hold <p>, so the footnote has to be one paragraph."
+  - pdf_page: 29
+    where: "§ 1, the unheaded Gauss–Eisenstein statement (part of the theorem-numbering fix, see PDF 32)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "The page has no heading or number on this statement, but as an untitled <theorem> it took block number 1 and pushed printed Theorem 1 to 2. It is now a plain <p>, so it takes no number. Its italic is recorded in a comment."
+  - pdf_page: 30
+    where: "§ 2, display (2), the product display, and inline 'Assume that f_{pN}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page prints f_{pN} with no comma in all three places. f_{p,N} changed to f_{pN}."
+  - pdf_page: 30
+    where: "§ 2 heading"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'theorem, etc.' The period belongs to the abbreviation, so it stays even though heading periods are otherwise dropped."
+  - pdf_page: 30
+    where: "§ 2, footnote 'proof of theorem (1) below'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This finding is about link wording. A bare xref to a theorem prints PreTeXt's own 'Theorem N', which the volume uses throughout (e.g. brand-1913). Once the numbering fix is in, the number matches the print."
+  - pdf_page: 32
+    where: "whole article: Theorems 1–8 and Corollaries 1–5 on PreTeXt's shared block counter"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "The page numbers Theorem 1–8 and Corollary 1–5 separately. conventions.md requires a printed 'Theorem 8' to build as Theorem 8. The fix follows the volume's own practice for numbered corollaries (brand-1913, 'Corollary 1' as a titled <paragraphs>): Corollaries 1–5 are now <paragraphs> titled 'Corollary N', and the Gauss–Eisenstein statement is a plain <p>. That leaves Theorems 1–8 as the only blocks on the counter, numbered as printed. xml:ids are unchanged, and corollary xrefs now carry the printed words as custom text. The italic of Corollaries 3–5 is recorded in comments, not kept. This has not been built, so a person should check the theorem numbers after building."
+  - pdf_page: 32
+    where: "proof of Theorem 1, 'of he theorem' and 'a_{…} ≡ (mod q)'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Both misprints really are on the page and are kept. The '<!-- As printed: … -->' comments that conventions.md requires were added."
+  - pdf_page: 33
+    where: "Corollaries 1 and 2, and 'by Corollary 2' in the proof of Theorem 2 (numbering fix)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "<corollary> changed to <paragraphs> titled 'Corollary 1' and 'Corollary 2', with the statements in roman as on the page. The xref is now custom text 'Corollary 2', as printed (capital C)."
+  - pdf_page: 33
+    where: "Corollary 2, footnote 'we indicate that a number'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "Zoomed: a tiny comma-like mark touches the foot of the t of 'that', and the following word space is normal. It could be a broken comma ('that, a number') or a speck, and the shape does not decide it. Left without the comma, which reads correctly. A person with a better copy should decide whether a comma is printed."
+  - pdf_page: 33
+    where: "Theorem 2, (8), lower entry of the first binomial 'p − μ .'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed: there is a stray dot after p − μ, but a period inside a binomial means nothing, and the parallel entries in (8), (9) and Corollary 3 have none. It is a speck or a type defect, not text."
+  - pdf_page: 34
+    where: "proof of Theorem 2, 'By repeating this argument' after the display ending '≡ 0 (mod q).'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: the line starts flush left at the margin, with no indent. Per conventions.md, it was joined into the paragraph before."
+  - pdf_page: 34
+    where: "Corollary 3 (numbering fix)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "<corollary> changed to <paragraphs> titled 'Corollary 3'. The text is unchanged, and the italic is recorded in a comment."
+  - pdf_page: 35
+    where: "Corollary 3, the last lines after the page break (numbering fix)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "Only the re-indentation from the Corollary 3 change. The text is unchanged."
+  - pdf_page: 36
+    where: "§ 3, the f_{3m} display and (12): slashes in φ_{0 x₁/x₂}, φ_{2 x₁/x₂}, φ_{m x₁/x₂}, φ_{r x₁/x₂}"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "On this page the slash is faint (visible in φ_{1 x₁/x₂}) and the others leave its gap. On PDF 37 and 41 the same subscripts clearly print x₁/x₂. The text also gives the meaning: φ_j = φ_{j x₁/x₂}, evaluated where x₁/x₂ = −r_i. The slash is the article's notation, so it stays."
+  - pdf_page: 36
+    where: "(12) and other aligned displays, period after '\\amp'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is markup only. In aligned, the empty left-aligned column after \\amp sets the period directly after the last term, as on the page, so nothing is lost."
+  - pdf_page: 36
+    where: "Corollary 4 (numbering fix)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "<corollary> changed to <paragraphs> titled 'Corollary 4'. The text, footnote and (13) are unchanged, and the italic is recorded in a comment."
+  - pdf_page: 37
+    where: "proof of Corollary 4, 'in theorem (3). Hence corollary 4 follows'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The corollary xref now points to a <paragraphs>, so it carries custom text 'corollary 4' as printed. The theorem (3) xref is rejected as link wording (see PDF 30)."
+  - pdf_page: 38
+    where: "Theorem 6, 'and theorem 4 is that'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is link wording that PreTeXt generates. The number matches the print once the numbering fix is in."
+  - pdf_page: 39
+    where: "(20), second term, bare y"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page does print bare y there, and it is kept. An As-printed comment was added."
+  - pdf_page: 39
+    where: "(21), '(a_i − k + 2)'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints italic a, not α. It is kept, and an As-printed comment was added."
+  - pdf_page: 39
+    where: "'theorem (6) follows', 'two special cases of theorem (6)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is link wording that PreTeXt generates (see PDF 30)."
+  - pdf_page: 40
+    where: "§ 4, 'conditions of theorem (6)', 'hypotheses of the theorem (6)', 'case of theorem (6)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is link wording that PreTeXt generates (see PDF 30)."
+  - pdf_page: 40
+    where: "§ 4, 'is thus, by corollary (4),'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The xref now points to a <paragraphs>, so it carries custom text 'corollary (4)' as printed."
+  - pdf_page: 41
+    where: "Theorem 8, 'if conditions (28)' before displays (27), (28)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '(28)'. It is kept, and an As-printed comment was added saying '(27), (28)' seems meant."
+  - pdf_page: 42
+    where: "proof of Theorem 8 and its footnote, '(28), k = 1' (twice)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Both places print italic k, while (28) uses κ. Kept, with an As-printed comment at each."
+  - pdf_page: 42
+    where: "footnote to 'properly selected', the list '1, 2, 3, ⋯, m − 2, m − 1'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    note: "The page centres the list on its own line, but PreTeXt's fn cannot hold a display (md needs a p, which fn does not allow), so it stays inline."
+  - pdf_page: 43
+    where: "Corollary 5 (numbering fix)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "<corollary> changed to <paragraphs> titled 'Corollary 5'. The text is unchanged, and the italic is recorded in a comment."
+  - pdf_page: 43
+    where: "last paragraph, 'analogous to theorem 8'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is link wording that PreTeXt generates. The number matches the print once the numbering fix is in."
+summary: "The printed theorem numbers now survive: Corollaries 1–5 are titled paragraphs and the unheaded Gauss–Eisenstein statement is a plain paragraph, so Theorems 1–8 build as printed (not yet checked by a build). Also fixed: f_{pN}, 'etc.', articletitle markup, one paragraph join, and As-printed comments for the misprints kept. The xref-wording, slash, footnote-layout and stray-dot findings are rejected. A possible comma in the Corollary 2 footnote (PDF 33) is left as a question."

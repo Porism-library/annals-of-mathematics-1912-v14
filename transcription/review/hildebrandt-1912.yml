@@ -1,0 +1,75 @@
+entry: hildebrandt-1912
+decisions:
+  - pdf_page: 83
+    where: "Theorem I, 'double sequence of numbers'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The dot between 'sequence' and 'of' is a raised speck in the word space, not punctuation (no period belongs mid-sentence); blemish."
+  - pdf_page: 83
+    where: "Theorem headings 'Theorem I.' and 'Theorem II.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The publication file numbers blocks at chapter level; PreTeXt cannot print a Roman 'I'/'II' label. The printed labels are recorded in comments. With the Corollary now a paragraphs block, Theorem II takes the second number."
+  - pdf_page: 83
+    where: "Double-bar inequality signs (bars above < and >), PDF 83"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "conventions.md (Signs) writes both bar placements as \\leqq/\\geqq, no new macro; \\eqovergt/\\eqoverlt replaced throughout. The Claude reviewer's approval of the macros goes against the conventions."
+  - pdf_page: 83
+    where: "Second display, mark before 'follows'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A thin stray stroke (inked spacing material) with no matching opening parenthesis; not part of the text."
+  - pdf_page: 84
+    where: "Double-bar inequality signs, PDF 84 (same decision as PDF 83)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "\\eqovergt/\\eqoverlt changed to \\geqq/\\leqq per conventions. The one bars-below ≦ in the first display was already \\leqq."
+  - pdf_page: 84
+    where: "Unnumbered 'Corollary.' after Theorem I"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed unnumbered; conventions call for paragraphs with title 'Corollary'. Changed from corollary to paragraphs, keeping the xml:id so the 'corollary above' xref still resolves."
+  - pdf_page: 84
+    where: "Equation labels (1), (2), (3) and references to them"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Equations are numbered at chapter level by the publication file; PreTeXt cannot set a printed '(1)' tag. Printed labels are in comments, and the xrefs are correct."
+  - pdf_page: 84
+    where: "'the series on the right hand side'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Speck in the word space between 'on' and 'the', not punctuation; blemish."
+  - pdf_page: 85
+    where: "Double-bar inequality signs, PDF 85 (same decision as PDF 83)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "\\eqovergt/\\eqoverlt changed to \\geqq/\\leqq per conventions."
+  - pdf_page: 85
+    where: "Opening two-line display, second line, Σ after 'e +'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The tiny tick beside the Σ is a speck. A prime makes no sense here, and the matching sum on the line above has none."
+  - pdf_page: 85
+    where: "'and' line after 'Applying inequality (1′)', opening bracket before Σ|x_p|^m"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    note: "Zoom shows a thin upright stroke with its arms not inked: a broken '[' (the matching ']^k' follows, and the parallel line above has '['). This is damaged type, not a different character, so '[' stays."
+  - pdf_page: 85
+    where: "Closing place and date"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Added the XML comment that conventions require, recording the two-line layout and the small capitals of 'Ann Arbor, Mich.,'."
+summary: "Fixed three things to match the conventions: the bars-above inequality signs are now \\leqq/\\geqq, the unnumbered Corollary is a paragraphs block, and the closing-line comment is added. The rest were rejected: specks and broken type on the page, or printed Roman and plain equation numbers that the chapter-level numbering cannot reproduce. Nothing is left as a question."
