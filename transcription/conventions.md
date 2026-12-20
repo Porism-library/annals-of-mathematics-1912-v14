@@ -11,8 +11,8 @@ is raised in its notes for the reviewer rather than changed silently.
 "PDF n" is the scan's page n: <https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n{n−1}>
 (Internet Archive counts from 0).
 
-**Status: written by Claude from the scan; not yet checked by a reviewer.**  Rows marked
-*open* need a reviewer's decision before an article relies on them.
+**Status: written by Claude from the scan; the reviewer settled the Fraktur capital and the
+short radical on 2026-12-20.**
 
 ## Look-alike letters
 
@@ -34,7 +34,7 @@ is raised in its notes for the reviewer rather than changed silently.
 | ε, printed lunate (like ∈ without the bar reaching through) | `\epsilon` | The only form seen.  Never `\varepsilon`, never `\in`. | [PDF 66](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n65) "ε₂ = d₂"; [PDF 112](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n111) "every positive ε"; PDF 135 |
 | φ, printed open and curly (a loop with a tail, no vertical stroke) | `\varphi` | One form throughout. | [PDF 66](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n65) "φ₂ = b₁"; PDF 76, 112, 129, 204 |
 | ψ | `\psi` | | PDF 76, 112, 204 |
-| Fraktur capital, MacGregor's three-chains | `\mathfrak{C}` | *Open:* read as Fraktur C (no middle bar, as Fraktur E would have); the paper's "three-chain" suggests C.  Reviewer: confirm. | [PDF 12](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n11) "a point of ℭ³. Therefore ℭ³ is invariant" |
+| Fraktur capital, MacGregor's three-chains | `\mathfrak{C}` | Fraktur C (no middle bar, as Fraktur E would have).  Confirmed by the reviewer, 2026-12-20. | [PDF 12](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n11) "a point of ℭ³. Therefore ℭ³ is invariant" |
 
 ## Signs
 
@@ -44,11 +44,15 @@ is raised in its notes for the reviewer rather than changed silently.
 | ≠, printed as = crossed by a short upright stroke (it can look like ‡ or +) | `\neq` | Two bars, not one: a plus sign has one bar. | [PDF 150](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n149) "z ≠ 0" |
 | ≡ | `\equiv` | | PDF 42 "(mod q)", PDF 66 |
 | determinant and absolute-value bars \|abc\| | `\lvert abc\rvert` (or `\|`) | | PDF 204 |
-| radical sign printed short, with no overline: √2, √Δ, √k | `\sqrt{2}`, `\sqrt{\Delta}`, `\sqrt{k}`, the radicand being the single symbol after the sign | *Open:* this follows the Baker article (PR #2).  *Orders of Infinity* chose `\surd` for the same printed form.  Reviewer: choose one for the volume. | PDF 125–137 (Baker) |
+| radical sign printed short, with no overline: √2, √Δ, √k | `\sqrt{2}`, `\sqrt{\Delta}`, `\sqrt{k}`, the radicand being the single symbol after the sign | Chosen by the reviewer for the volume, 2026-12-20 (as in the Baker article); not `\surd`. | PDF 125–137 (Baker) |
 | radical with an overline | `\sqrt{…}` over exactly the overlined extent | | PDF 130, 133 |
 | `lim` with `n = ∞` beneath | `\lim_{n=\infty}` | As printed (not `n \to \infty`). | [PDF 112](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14/page/n111) |
 
-## Open questions for the reviewer
+## Other rules (from the Baker article)
 
-1. Fraktur capital in MacGregor (PDF 12 and throughout that article): Fraktur C (`\mathfrak{C}`)?
-2. Short radical sign: `\sqrt{x}` (Baker's choice) or `\surd x` (Hardy's) for the volume?
+- Roman "Exp" in mathematics: `\mathrm{Exp}`.
+- A printed "§ N" reference to a section of the same article: `xref` with `text="custom"`
+  and the printed words as link text.
+- A display of several lines with one number: a numbered `md` holding `aligned`.
+- A faint subscript that could be s or 8 on a group name (G₈): read by the context of the
+  article's groups and noted; Baker PDF 133–134 is G₈ (confirmed by the reviewer).
