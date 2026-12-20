@@ -420,8 +420,6 @@
                     <md>
                         f(0) = 0, \qquad f'(0) = 1.
                     </md>
-                </p>
-                <p>
                     These functions remain finite in the circle <m>\lvert z\rvert \leqq \rho/\mathfrak{f}^2</m>, where <m>\mathfrak{f}</m> denotes Koebe's
                     constant;<!-- Original: footnote * (p. 149) --><fn xml:id="osgood-1913-fn-p727"><pubtitle>Funktionentheorie</pubtitle>, p. 727.</fn> in fact
                     <md>
@@ -477,7 +475,7 @@
             <md number="yes" xml:id="osgood-1913-eq-4-3">
                 \lvert z\rvert \leqq \frac{\rho}{\mathfrak{f}^2}
             </md>
-            is mapped by each of the functions <xref ref="osgood-1913-eq-4-1" text="custom">(1)</xref> on a regon of the <m>t</m>-plane lying in
+            is mapped by each of the functions <xref ref="osgood-1913-eq-4-1" text="custom">(1)</xref> on a regon<!-- As printed: "regon" (for "region") --> of the <m>t</m>-plane lying in
             the fixed circle <xref ref="osgood-1913-eq-4-2" text="custom">(2)</xref>. Thus the first part of the theorem is established.
         </p>
         <p>
@@ -523,8 +521,6 @@
                     <md>
                         f(0) = 0, \qquad f'(0) = 1.
                     </md>
-                </p>
-                <p>
                     These functions <m>f(z)</m> remain finite in <m>\Sigma</m>.
                 </p>
             </statement>
@@ -658,11 +654,11 @@
             <m>x = a_3</m>, etc.
         </p>
         <p>
-            We are thus let to a double array of functions
+            We are thus let<!-- As printed: "let" (for "led") --> to a double array of functions
             <md>
                 <mrow>\amp f_{1,1}(x), \quad f_{1,2}(x), \quad \cdots</mrow>
                 <mrow>\amp f_{2,1}(x), \quad f_{2,2}(x), \quad \cdots</mrow>
-                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
             </md>
             from which we can select in a great variety of ways a set converging in
             each of the points <m>a_1</m>, <m>a_2</m>, <m>\cdots</m>. For example, it would suffice to choose the
@@ -708,7 +704,7 @@
             </statement>
         </theorem>
         <p>
-            Let <m>(a_1, b_1)</m> <m>(a_2, b_2)</m>, <m>\cdots</m> be a set of distinct ordinary interior points
+            Let <m>(a_1, b_1)</m><!-- As printed: no comma after (a₁, b₁) --> <m>(a_2, b_2)</m>, <m>\cdots</m> be a set of distinct ordinary interior points
             of <m>S</m> everywhere dense in <m>S</m>. From the set of functions <m>u_n(x, y)</m> it is possible
             to choose a set which we will denote by
             <md>
@@ -729,7 +725,7 @@
             <md>
                 <mrow>\amp u_{1,1}(x, y), \quad u_{1,2}(x, y), \quad \cdots</mrow>
                 <mrow>\amp u_{2,1}(x, y), \quad u_{2,2}(x, y), \quad \cdots</mrow>
-                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
             </md>
             The principal diagonal of this array will yield a set of functions <m>u_{i,i}(x, y)</m>
             <m>= u_{n_i}(x, y)</m> which converge at every point <m>(a_l, b_l)</m> of the above set.
@@ -743,7 +739,7 @@
             <md>
                 u_n(x, y) = \frac{1}{2\pi} \int_0^{2\pi} U_n \frac{(a^2 - r^2)\, d\psi}{a^2 - 2ar\cos(\theta - \psi) + r^2},
             </md>
-            where <m>U_n</m> denotes the value of <m>u_n</m> on the circumferene of <m>C</m>, and <m>(r, \theta)</m> are
+            where <m>U_n</m> denotes the value of <m>u_n</m> on the circumferene<!-- As printed: "circumferene" (for "circumference") --> of <m>C</m>, and <m>(r, \theta)</m> are
             the polar coördinates of a point of <m>C</m> referred to <m>(x_0, y_0)</m> as pole.
         </p>
         <p>
@@ -795,7 +791,7 @@
             </p>
             <p>
                 We now make a second application of the theorem, taking as our
-                functions the sct <xref ref="osgood-1913-eq-5-4" text="custom">(4)</xref> (exclusive of <m>f_3(z)</m> if it occurs there) and as our regions <m>S</m>
+                functions the sct<!-- As printed: "sct" (for "set"); the middle letter shows no crossbar --> <xref ref="osgood-1913-eq-5-4" text="custom">(4)</xref> (exclusive of <m>f_3(z)</m> if it occurs there) and as our regions <m>S</m>
                 and <m>\Sigma</m> the regions <m>\Phi_3</m> and <m>\Phi_2</m>. We are thus led to a second set of functions
                 <!-- Original: (5) of § 5 -->
                 <md number="yes" xml:id="osgood-1913-eq-5-5">
@@ -810,7 +806,7 @@
                 <md>
                     <mrow>\amp f_{1,1}(z), \quad f_{1,2}(z), \quad \cdots,</mrow>
                     <mrow>\amp f_{2,1}(z), \quad f_{2,2}(z), \quad \cdots,</mrow>
-                    <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                    <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
                 </md>
             </p>
             <p>
@@ -875,8 +871,8 @@
                 z = \varphi(t)
             </md>
             be the function defined by this map, i. e., the inverse of the function
-            <m>t = f(z)</m>. Then <m>\varphi(t)</m> is single valued in <m>T</m>, and the function <m>w</m> of <xref ref="osgood-1913-section-surfaces" text="custom">§ 1</xref> goe.
-            over into a function <m>w = \psi(t)</m> likewise single-valued and analytic in <m>T</m>s
+            <m>t = f(z)</m>. Then <m>\varphi(t)</m> is single valued in <m>T</m>, and the function <m>w</m> of <xref ref="osgood-1913-section-surfaces" text="custom">§ 1</xref> goe.<!-- As printed: "goe." (for "goes") -->
+            over into a function <m>w = \psi(t)</m> likewise single-valued and analytic in <m>T</m>s<!-- As printed: "Ts" without a period (for "T."); the s and the period are transposed between the two line ends -->
             Thus the given algebraic configuration has been uniformized, and it remains
             merely to show that the functions <m>\varphi(t)</m>, <m>\psi(t)</m> are automorphic, and that the
             boundary of <m>T</m> consists of a discrete set of points.
@@ -885,7 +881,7 @@
 
     <!-- Original: § 7 -->
     <section xml:id="osgood-1913-section-automorphic">
-        <title>The Function <m>\varphi(t)</m> Automorphic</title>
+        <title>The Function <m>\phi(t)</m> Automorphic</title>
 
         <p>
             It is clear that the surface <m>\Phi</m> admits an enumerably infinite group of
@@ -939,19 +935,18 @@
             The proof that the transformations <xref ref="osgood-1913-eq-7-2" text="custom">(2)</xref> are linear depends essentially
             on the following
         </p>
-        <!-- Original: Lemma (unnumbered), p. 157 -->
-        <lemma xml:id="osgood-1913-lemma-series">
-            <statement>
-                <p>
-                    The series
-                    <!-- Original: (3) of § 7 -->
-                    <md number="yes" xml:id="osgood-1913-eq-7-3">
-                        \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{(n)}]^2
-                    </md>
-                    converges.
-                </p>
-            </statement>
-        </lemma>
+        <!-- Original: "Lemma." (unnumbered, small capitals), statement in italics, p. 157 -->
+        <paragraphs xml:id="osgood-1913-lemma-series">
+            <title>Lemma</title>
+            <p>
+                <em>The series</em>
+                <!-- Original: (3) of § 7 -->
+                <md number="yes" xml:id="osgood-1913-eq-7-3">
+                    \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{(n)}]^2
+                </md>
+                <em>converges.</em>
+            </p>
+        </paragraphs>
         <p>
             The proof of this lemma depends in turn on a theorem relating to the
             amount of deformation in certain conformal maps (<em>Verzerrungssatz</em>, Koebe),
@@ -1083,6 +1078,7 @@
             </md>
             we have
             <!-- Original: (1) of § 9 -->
+            <!-- As printed: the second term in the braces, |χ′ₙ(z₂)|, has no exponent 2 -->
             <md number="yes" xml:id="osgood-1913-eq-9-1">
                 l_n^2 \leqq \frac{1}{2} \int_0^l \int_0^l \bigl\{ \lvert \chi_n'(z_1)\rvert^2 + \lvert \chi_n'(z_2)\rvert \bigr\} \lvert dz_1\rvert \cdot \lvert dz_2\rvert.
             </md>
@@ -1116,6 +1112,8 @@
             <md>
                 l_n^2 \leqq \frac{M^2 l^2}{f_1} f_n.
             </md>
+        </p>
+        <p>
             But
             <md>
                 \sum_{n=1}^{\infty} f_n,
@@ -1138,7 +1136,7 @@
 
     <!-- Original: § 10 -->
     <section xml:id="osgood-1913-section-completion">
-        <title>Completion of the Proof that <m>\varphi(t)</m> is Automorphic</title>
+        <title>Completion of the Proof that <m>\phi(t)</m> is Automorphic</title>
 
         <p>
             Let
@@ -1228,7 +1226,7 @@
                 l_k^{\prime(n)} \lt G l_k^{(n)},
             </md>
             <!-- page 162 (PDF 164) -->
-            where <m>l_k^{\prime(n)}</m> denotes the length of the image of <m>l_k^{(n)}</m>, and <m>G</m> is a constant. Hence
+            where <m>l_k^{\prime(n)}</m> denotes the length of the image of <m>l_k^{(n)}</m><!-- As printed: "the image of l_k^(n)" (one expects the curve C_k^(n)) -->, and <m>G</m> is a constant. Hence
             <!-- Original: (4) of § 10 -->
             <md number="yes" xml:id="osgood-1913-eq-10-4">
                 \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{\prime(n)}]^2
