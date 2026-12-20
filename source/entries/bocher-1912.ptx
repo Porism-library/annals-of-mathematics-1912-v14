@@ -1,7 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bocher-1912" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>A Simple Proof of a Fundamental Theorem in the Theory of Integral Equations</title>
+    <author>Maxime Bôcher</author>
+
+    <!-- page 84 (PDF 86) -->
+    <!-- The footnote * of the printed title is hung on the first word of the text: PreTeXt allows no footnote in a title. -->
     <p>
-        Not yet transcribed (printed pages 84-85).
+        Let<fn xml:id="bocher-1912-fn-presented">Presented to the American Mathematical Society December 28, 1910.</fn>
+        <m>\varphi_1(x), \cdots, \varphi_n(x)</m> be functions of the real variable <m>x</m> which throughout
+        the interval
+        <!-- The label I is printed at the left margin of this display. -->
+        <md>
+            I \qquad\qquad a \leqq x \leqq b
+        </md>
+        are continuous, or, more generally, whose absolute values together with
+        their squares are integrable. These functions, and the others with which
+        we shall deal, need not be real, and we will indicate the conjugate imaginary
+        function by a dash placed above the symbol for the function.
+    </p>
+    <p>
+        The <m>n</m>-rowed determinant in which the element in the <m>i</m>th row and <m>j</m>th
+        column is
+        <md>
+            \int_a^b \varphi_i(x)\overline{\varphi}_j(x)dx
+        </md>
+        we call the Gramian of <m>\varphi_1, \cdots, \varphi_n</m> and denote it by <m>G(\varphi_1, \cdots, \varphi_n)</m>. It has
+        the property<fn xml:id="bocher-1912-fn-fischer">Cf. E. Fischer, <pubtitle>Archiv der Mathematik und Physik</pubtitle>, third series, vol. 13 (1908), p. 32, or
+        Kowalewski, <pubtitle>Einführung in die Determinantentheorie</pubtitle>, p. 333.</fn>
+        of being always real and positive except when <m>\varphi_1, \cdots, \varphi_n</m> are
+        linearly dependent,<fn xml:id="bocher-1912-fn-dependent">We say that <m>\varphi_1, \cdots, \varphi_n</m> are linearly dependent when and only when there exist <m>n</m> constants
+        <m>c_1, \cdots, c_n</m> not all zero such that <m>c_1\varphi_1 + \cdots + c_n\varphi_n</m> vanishes at all points of <m>I</m> except perhaps at
+        the points of a set of content zero.</fn>
+        in which case it is equal to zero.
+    </p>
+    <p>
+        Let us denote by <m>G_{\phi}</m> the <m>(n + 1)</m>-rowed determinant obtained by bordering
+        <m>G</m> on the right by the column <m>\varphi_1, \cdots, \varphi_n, 0</m> and at the bottom by the
+        row <m>\overline{\varphi}_1, \cdots, \varphi_n, 0</m><!-- As printed: the bar is over φ₁ only; one expects \overline{\varphi}_n as well. -->. If we expand this determinant according to the elements
+        of the last column, it takes the form of the sum of <m>n</m> determinants of the
+        <m>n</m>th order each of which differs from <m>G(\varphi_1, \cdots, \varphi_n)</m> only in having the
+        integral signs omitted from the elements of one row and in having its sign
+        reversed. Consequently the integral of each of these determinants is
+        <m>- G(\varphi_1, \cdots, \varphi_n)</m>, and we have the formula
+        <!-- Original: (1) -->
+        <md number="yes" xml:id="bocher-1912-eq-1">
+            \int_a^b G_{\phi}dx = - nG(\varphi_1, \cdots, \varphi_n).
+        </md>
+    </p>
+    <p>
+        Suppose now that <m>\varphi_1, \cdots, \varphi_n</m> form a set of linearly independent
+        continuous solutions of the integral equation
+        <!-- Original: (2) -->
+        <md number="yes" xml:id="bocher-1912-eq-2">
+            u(x) = \int_a^b K(x, \xi)u(\xi)d\xi,
+        </md>
+        <!-- page 85 (PDF 87) -->
+        where <m>|K|</m> and <m>|K^2|</m> are integrable functions of the two independent variables
+        <m>(x, \xi)</m> so long as <m>x</m> and <m>\xi</m> both lie in <m>I</m>. The inequality
+        <md>
+            G[\varphi_1(\xi), \cdots, \varphi_n(\xi), \overline{K}(x, \xi)] \geqq 0
+        </md>
+        may be written as follows when we remember that the <m>\varphi</m>'s are solutions of
+        <xref ref="bocher-1912-eq-2"/>:
+        <md>
+            G(\varphi_1, \cdots, \varphi_n) \int_a^b K(x, \xi)\overline{K}(x, \xi)d\xi + G_{\phi} \geqq 0.
+        </md>
+        Consequently, if we integrate with regard to <m>x</m> from <m>a</m> to <m>b</m>, make use of
+        <xref ref="bocher-1912-eq-1"/>, and throw out the positive factor <m>G(\varphi_1, \cdots, \varphi_n)</m>, we get:
+        <!-- Original: (3) -->
+        <md number="yes" xml:id="bocher-1912-eq-3">
+            n \leqq \int_a^b \int_a^b |K(x, \xi)|^2 d\xi\, dx.
+        </md>
+    </p>
+    <p>
+        Thus we have proved the theorem<fn xml:id="bocher-1912-fn-schur">For another proof of this theorem see I. Schur, <pubtitle>Mathematische Annalen</pubtitle>, vol. 66 (1909), p. 508.</fn>
+    </p>
+    <!-- Original: unnumbered theorem, printed in italics without a heading -->
+    <theorem xml:id="bocher-1912-theorem">
+        <statement>
+            <p>
+                If <m>|K|</m> and its square are integrable functions of <m>(x, \xi)</m>, the number <m>n</m> of
+                linearly independent continuous solutions of <xref ref="bocher-1912-eq-2"/> is limited by <xref ref="bocher-1912-eq-3"/>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        The possibility of immediate extension to any number of variables is
+        obvious.
+    </p>
+    <!-- Dateline, printed on two lines, the place in small capitals. -->
+    <p>
+        Buntenbock im Harz, July, 1910.
     </p>
 </chapter>
