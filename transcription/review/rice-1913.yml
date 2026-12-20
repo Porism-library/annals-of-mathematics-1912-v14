@@ -1,0 +1,57 @@
+entry: rice-1913
+decisions:
+  - pdf_page: 141
+    where: "article title, final period"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The period is printed, but every title in the book drops a closing period, as headings do (entry notes, item 9)."
+  - pdf_page: 141
+    where: "footnote * (Muir), quoted article title"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "<q> changed to <articletitle>, with the printed comma kept inside, as conventions.md requires."
+  - pdf_page: 141
+    where: "display (1), and its two citations on PDF 143"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Every entry in the book writes printed equation numbers as number=\"yes\" with an <!-- Original: (n) --> comment and xrefs. The chapter prefix comes from the book-wide numbering, not from this entry."
+  - pdf_page: 142
+    where: "footnote * (Ramus), quoted article title"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "<q> changed to <articletitle>. The printed period stays inside it, as it sits inside the quotation marks on the page."
+  - pdf_page: 142
+    where: "footnote * (Ramus), 'hoven'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page clearly prints 'hoven', which is a misprint for Danish 'Loven'. It is kept as printed, and the <!-- As printed --> comment the conventions require has been added. The notes already list it."
+  - pdf_page: 142
+    where: "footnote * (Ramus), accent on 'Brōker'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "At 300 dpi the mark over the o is one short smeared bar. It could be a macron, two fused dots (ö) or a worn tilde, and the shape does not decide which. Danish has 'Brøker'. It is left as ō, with an <!-- As printed --> comment added (that comment is part of the 'hoven' fix in the same footnote). A person must choose ō or ö, ideally from a better scan."
+  - pdf_page: 143
+    where: "display labelled (A); display labelled (B) and 'equation (B)' on PDF 144"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "PreTeXt cannot print an arbitrary letter label on a display: the mrow tag attribute allows only a fixed set of symbols. With number=\"yes\", (A) and (B) build as the 2nd and 3rd chapter numbers, and the letters survive only in comments. Choosing how to show lettered labels (numbered with a comment, or unnumbered with custom xref text) is a book-wide rule for a person to decide."
+  - pdf_page: 143
+    where: "display for a < 0, third row of the first continuant, mark after b"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "In the zoom it is a tiny light speck, smaller and thinner than the comma type, inside a determinant where no punctuation belongs. It is a blemish, as the entry notes say."
+  - pdf_page: 143
+    where: "display (B), continued fraction"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page uses the old continued-fraction notation: each bar covers only 2|a|, and the + sits on the denominator line after it. That means b/(2|a| + b/(2|a| + ...)). Writing \\frac{b}{2|a|} + \\frac{b}{2|a|} + would print as a plain sum and change the meaning. \\frac{b}{2|a|+} keeps the printed notation. Only the exact position of the + under the bar differs, which is typography."
+summary: "Three fixes, all in the two footnotes: articletitle in both, and an 'As printed' comment on the misprint 'hoven' (one was also added for 'Brōker'). Two questions are left for a person: the accent on 'Brōker', and how to show the letter labels (A) and (B), which PreTeXt cannot print as letters. The other findings matched the scan or the book's practice."

@@ -1,0 +1,69 @@
+entry: gronwall-1912
+decisions:
+  - pdf_page: 74
+    where: "Article title footnote * (Presented to the American Mathematical Society …)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does put the * on the title. PreTeXt allows no footnote in a title, so the footnote opens § 1, and an XML comment already records where the mark stands."
+  - pdf_page: 74
+    where: "Section headings §1.–§4. built with automatic numbering"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Section numbering is done by the book-wide PreTeXt build, not by this entry. The printed § N is kept in source comments, and § references use xref with the printed text as the conventions require."
+  - pdf_page: 74
+    where: "Equation numbers (1), (2), … built with the chapter prefix"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The number format is a book-wide build setting. The entry's numbered displays and xrefs are correct, and the bare numbers match the print."
+  - pdf_page: 76
+    where: "Schwarz footnote, 'See p. 107 of this paper'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "p. 107 is a page of Schwarz's paper in Journ. f. Math., not a page of this volume, so there is nothing to link to. It stays plain text."
+  - pdf_page: 78
+    where: "§ 3, second proof: the seven double-bar ≦ signs (|x| ≦ R, |f_2(x)| ≦ K, |1/f_2(x)| ≦ 1/K)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints ⋜ (two bars above the <). conventions.md (Signs) names Gronwall PDF 78 and rules \\leqq with no new macro. All seven \\eqqlt are now \\leqq."
+  - pdf_page: 78
+    where: "Blumenthal footnote, 'pp. 214–215'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "These are pages of Blumenthal's paper in Bull. Soc. Math. de France, not of this volume, so there is no xref target."
+  - pdf_page: 79
+    where: "§ 4, pole-limit display '(ν = 1, 2, ⋯ n)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page does leave out the comma before n. The reading stays as printed, with an <!-- As printed --> comment added beside the display as the conventions require."
+  - pdf_page: 79
+    where: "§ 4, primary-factor display E(x; a_νλ, a_νλ'; c_ν, c_ν') = …, numbered (15)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    note: "The page prints no number here, but the text and the footnote cite this display as (15). Leaving it unnumbered would break those xrefs and shift every later number ((16), (17), …) away from the print. An XML comment already records that the number is not printed."
+  - pdf_page: 79
+    where: "§ 4, lettered displays (15a), (16a), (15b) on PDF 79, (16b) on PDF 80, (21a) on PDF 81"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "The page prints the labels (15a), (16a), (15b), (16b) and (21a) to the left of these displays. PreTeXt cannot give a display an arbitrary lettered number, and the conventions do not say how to handle this. For now the displays are unnumbered and each label is kept in an XML comment. Someone must decide on a book-wide rule: keep them as they are, or show the label some other way (for example as text in the display)."
+  - pdf_page: 80
+    where: "§ 4, display |f_1(x)| = K for |x| = R after (17), numbered (18)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    note: "Same case as (15). The page prints no number, but PDF 81 cites the display as (18), and the number keeps that xref and the later numbers in line with the print. The XML comment already records it."
+  - pdf_page: 81
+    where: "§ 4, '(corresponding to x = c)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints c with no subscript ν. The reading stays as printed, with an <!-- As printed --> comment added."
+summary: "I checked every finding on the page images. I fixed the seven ⋜ signs (now \\leqq, as conventions.md rules) and added As-printed comments for two misprints that are on the page. The other findings ask for things PreTeXt or the book-wide build decides, or are xrefs to pages of external papers, so I rejected them. The lettered labels (15a)–(21a) stay a question for a book-wide decision."
