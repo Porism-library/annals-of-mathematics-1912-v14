@@ -1,7 +1,326 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="miller-1913" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Groups which Contain an Abelian Subgroup of Prime Index</title>
-    <p>
-        Not yet transcribed (printed pages 95-100).
-    </p>
+    <author>G. A. Miller</author>
+
+    <!-- page 95 (PDF 97) -->
+    <!-- Original: § 1 -->
+    <section xml:id="miller-1913-section-introduction">
+        <title>Introduction</title>
+
+        <p>
+            A necessary and sufficient condition that an abelian group contains a
+            subgroup of index <m>p</m>, <m>p</m> being a prime number, is that the order of this
+            group is divisible by <m>p</m>. In what follows we shall therefore assume that
+            the group <m>G</m> under consideration is non-abelian, and we shall use the symbol
+            <m>H</m> to represent an abelian subgroup of index <m>p</m> contained in <m>G</m>. From the
+            fact that every subgroup of prime index in any group is maximal, it results
+            that <m>H</m> is a maximal subgroup of <m>G</m>. If <m>H</m> is non-invariant any two
+            conjugates of <m>H</m> must therefore generate <m>G</m>, and the common operators of
+            these two conjugates must constitute the central of <m>G</m>. In fact, it is evident
+            that the common operators of any two conjugate abelian maximal
+            subgroups<!-- Original: footnote * --><fn>It should be observed that an abelian maximal subgroup is also a maximal abelian subgroup
+            but the converse is not necessarily true.</fn> must always constitute the central of a group, but the central is
+            not necessarily contained in two such subgroups.
+        </p>
+        <p>
+            Every subgroup of index <m>\rho</m> under any group includes <m>1/\rho'</m>, <m>\rho' \leqq \rho</m>,
+            of the operators of every other subgroup of this group. We proceed to
+            prove that <m>\rho' \lt \rho</m> whenever the two subgroups in question are conjugate
+            and to deduce a few results from this theorem. Suppose that <m>K_1</m>, <m>K_2</m>
+            are two conjugate subgroups of index <m>n</m> under the group <m>K</m>, and let <m>K_0</m>
+            represent the subgroup formed by all the common operators of <m>K_1</m> and
+            <m>K_2</m>. Since the index <m>n'</m> of <m>K_0</m> under <m>K_1</m> cannot exceed <m>n</m>, it is only necessary
+            to prove that we arrive at an absurdity by assuming <m>n' = n</m>. If <m>n'</m> were
+            equal to <m>n</m> all the operators of <m>K</m> could be represented in the form <m>s_1s_2</m>,
+            where <m>s_1</m> represents any operator of <m>K_1</m>, and <m>s_2</m> represents any operator of
+            <m>K_2</m>. It results therefore that all the conjugates of <m>K_1</m> would be transforms
+            of <m>K_1</m> under <m>K_2</m>. This is impossible since the operators of <m>K_2</m> cannot
+            transform <m>K_1</m> into <m>K_2</m>. It has therefore been proved that <m>n' \lt n</m>. That is,
+        </p>
+        <!-- Original: unnumbered theorem, set in italics inside the paragraph, page 95 (PDF 97) -->
+        <theorem xml:id="miller-1913-theorem-conjugate-index">
+            <statement>
+                <p>
+                    the index of the subgroup formed by the common operators of two conjugate
+                    subgroups, under either of these subgroups, is always smaller than the index
+                    of one of these two conjugate subgroups under the entire group.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            From the theorem which has just been quoted it is very easy to derive
+            the known theorem that every subgroup of index <m>p</m> in a group of order <m>p^m</m>
+            <!-- page 96 (PDF 98) -->
+            is invariant. If such a subgroup were not invariant there would be two
+            conjugate subgroups of this order. The common operators of these
+            subgroups would constitute a subgroup whose index would be less than <m>p</m>
+            under each of these conjugate subgroups. As this index must also be a
+            divisor of <m>p^{m-1}</m> it must be unity. That is, the two subgroups in question
+            must be identical, and hence every subgroup of index <m>p</m> in a group of order
+            <m>p^m</m> is invariant. This theorem is also known to be a special case of the
+            following theorem. In a group of order <m>p^m</m> every non-invariant subgroup
+            is transformed into itself by at least <m>p</m> of its conjugates.<!-- Original: footnote * --><fn><pubtitle>American Journal of Mathematics</pubtitle>, vol. 23 (1901), p. 173.</fn>
+        </p>
+        <p>
+            The theorem in italics includes also the well known theorem that a
+            subgroup of index 2 is necessarily invariant. If there were two conjugate
+            subgroups of this index their common operators would constitute a subgroup
+            whose index under each of these two conjugate subgroups would be less
+            than 2, and hence this index would be unity. It is also evident that two
+            conjugate subgroups of index 3 must always have exactly half their
+            operators in common, and these common operators constitute an invariant
+            subgroup of the entire group.
+        </p>
+        <p>
+            It results directly from the properties of a direct product that the index
+            of the subgroup formed by the common operators of two invariant
+            subgroups, under either of these subgroups, is <em>not</em> always smaller than the index
+            of one of these subgroups under the entire group. In fact, if a group <m>G</m>
+            contains two invariant subgroups <m>G_1</m>, <m>G_2</m> of the same prime index <m>p</m>, all the
+            common operators of <m>G_1</m>, <m>G_2</m> constitute an invariant subgroup <m>G_0</m> of <m>G</m>,
+            since all the common operators of any two invariant subgroups constitute
+            an invariant subgroup. As <m>p</m> divides the orders of all the operators of <m>G</m>
+            which are not contained in <m>G_0</m>, we have proved the theorem:
+        </p>
+        <!-- Original: unnumbered theorem, set in italics inside the paragraph, page 96 (PDF 98) -->
+        <theorem xml:id="miller-1913-theorem-invariant-common">
+            <statement>
+                <p>
+                    The common operators of two invariant subgroups of the same prime index <m>p</m> constitute an
+                    invariant subgroup of index <m>p</m> under each of these two invariant subgroups.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="miller-1913-section-non-invariant">
+        <title>Groups in which an abelian subgroup of prime index is non-invariant</title>
+
+        <p>
+            Since <m>H</m> is a non-invariant subgroup of index <m>p</m> under <m>G</m> the central of
+            <m>G</m> must be a subgroup of <m>H</m> whose index under <m>H</m> is less than <m>p</m> and <m>p \gt 2</m>.
+            Hence the <m>p</m> conjugates of <m>H</m> are transformed under <m>G</m> according to the
+            metacyclic group of order <m>p(p - 1)</m> or according to an invariant subgroup
+            of this group. This transformation group is evidently simply isomorphic
+            with the central quotient group of <m>G</m>, and hence it follows that the index of
+            the central of <m>G</m> under <m>H</m> is a divisor of <m>p - 1</m>. If <m>i</m> represents this index,
+            the order of the cental quotient group of <m>G</m> is <m>ip</m>, and it is evident that any
+            possible isomorphism between the group of order <m>ip</m> contained in the
+            <!-- page 97 (PDF 99) -->
+            metacyclic group of order <m>p(p - 1)</m> and any abelian group whatever will result
+            in a group which involves an abelian non-invariant subgroup of index <m>p</m>.
+            It should be observed that direct products are to be included among these
+            possible isomorphisms. We proceed to prove that, conversely, every
+            possible group which involves non-invariant abelian subgroups of index <m>p</m>
+            can be obtained by establishing such an isomorphism.
+        </p>
+        <p>
+            To prove this theorem we may first observe that each of the Sylow
+            subgroups of <m>G</m> is abelian and that the independent generators of the
+            Sylow subgroup of order <m>p^m</m> may be so selected that all except one of them
+            are in the central of <m>G</m>. The one which is not in this central is of order <m>p</m>
+            and generates the commutator subgroup of <m>G</m>. In fact, if <m>s</m> is any operator
+            of <m>G</m> which is not in the abelian group generated by the central of <m>G</m> and
+            the Sylow subgroup of order <m>p^m</m>, it follows that <m>s</m> transforms a cyclic subgroup
+            of the Sylow subgroup of order <m>p^m</m> into itself, since the number of the cyclic
+            subgroups of order <m>p^\alpha</m>, in any group of order <m>p^m</m>, which do not have their
+            generators in a given non-cyclic subgroup of order <m>p^{m-1}</m> is always a multiple
+            of <m>p</m>, <m>p \gt 2</m>.<!-- Original: footnote * --><fn><pubtitle>Proceedings of the London Mathematical Society</pubtitle>, series 2, vol. 2 (1905), p. 142.</fn> Since the order of <m>s</m> is prime to <m>p</m> and since the <m>p</m>th powers
+            of the generators of the cyclic subgroup of order <m>p^\alpha</m> which <m>s</m> transforms into
+            itself are invariant, it results that <m>\alpha = 1</m> and that this cyclic subgroup is
+            the commutator subgroup of <m>G</m>, as was observed above.
+        </p>
+        <p>
+            From the preceding paragraph it follows that whenever the order of <m>G</m>
+            is divisible by <m>p^m</m>, <m>m \gt 1</m>, <m>G</m> must be a direct product of an abelian group
+            of order <m>p^{m-1}</m> and of some other factor group. It also results that all the
+            Sylow subgroups of <m>G</m> whose orders are prime to <m>ip</m>, if such Sylow subgroups
+            exist in <m>G</m>, are <em>proper factors</em> of <m>G</m>: that is, <m>G</m> is the direct product of these
+            factor groups and of some other subgroup. Hence it results that
+        </p>
+        <!-- Original: unnumbered theorem, set in italics inside the paragraph (its first G is roman), page 97 (PDF 99) -->
+        <theorem xml:id="miller-1913-theorem-construction">
+            <statement>
+                <p>
+                    <m>G</m> may be constructed by establishing an isomorphism between an abelian group and the
+                    group of order <m>ip</m> contained in the metacyclic group of order <m>p(p - 1)</m>, whenever
+                    <m>G</m> contains a non-invariant abelian subgroup of index <m>p</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            It has been observed that <m>G</m> is divisible whenever any one of its Sylow
+            subgroups is contained entirely in its central, and also when the order of
+            <m>G</m> is divisible by <m>p^2</m>. Suppose that <m>G</m> does not satisfy either of these two
+            conditions. Hence <m>G</m> may be obtained by establishing an isomorphism
+            between an abelian group <m>G_1</m>, whose order does not involve any factor which
+            is prime to <m>i</m>, and the invariant subgroup <m>G_2</m> of order <m>ip</m> contained in the
+            metacyclic group of order <m>p(p - 1)</m>. It is also clear that <m>G_1</m> is cyclic
+            whenever <m>G</m> is indivisible since the Sylow subgroups of <m>G_2</m> are cyclic. Moreover,
+            <m>G</m> cannot be indivisible when <m>G</m> involves the direct product of any Sylow
+            subgroup of <m>G_1</m> and a Sylow subgroup of <m>G_2</m>, or when the order of a Sylow
+            subgroup of <m>G_1</m> is equal to or less than the order of the corresponding
+            <!-- page 98 (PDF 100) -->
+            Sylow subgroup of <m>G_2</m> and the isomorphism between these Sylow subgroups
+            is <m>\alpha</m>, <m>\beta</m>, where <m>\alpha \gt 1</m>. Hence we are led to the following theorem:
+        </p>
+        <!-- Original: unnumbered theorem, set in italics inside the paragraph, page 98 (PDF 100) -->
+        <theorem xml:id="miller-1913-theorem-indivisible">
+            <statement>
+                <p>
+                    In order
+                    that an indivisible group <m>G</m> involves a non-invariant subgroup of index <m>p</m>, it
+                    is necessary and sufficient that the following three conditions are satisfied:
+                    <m>G</m> may be constructed by establishing an isomorphism, between a group <m>G_2</m> of
+                    order <m>ip</m>, <m>i \gt 1</m>, contained in the metacyclic group of order <m>p(p - 1)</m> and a
+                    cyclic group <m>G_1</m> whose order involves no prime factors except those of <m>i</m>; in this
+                    isomorphism there is a <m>(1, \alpha)</m> correspondence between the operators of two
+                    Sylow subgroups contained in <m>G_1</m> and <m>G_2</m> respectively, whenever the order of the
+                    Sylow subgroup of <m>G_1</m> does not exceed the order of the corresponding Sylow
+                    subgroup of <m>G_2</m>; the isomorphism between two Sylow subgroups of <m>G_1</m> and <m>G_2</m>
+                    respectively is not a direct product unless the former of these subgroups is the
+                    identity.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="miller-1913-section-invariant">
+        <title>Groups in which an abelian subgroup of prime index is invariant</title>
+
+        <p>
+            It results from the preceding section that <m>G</m> cannot involve both an
+            invariant and also a non-invariant abelian subgroup of the same prime
+            index. From the theorem proved at the end of the
+            <xref ref="miller-1913-section-introduction" text="custom">Introduction</xref> it follows
+            that the non-abelian group <m>G</m> contains exactly <m>p + 1</m> abelian subgroups of
+            prime index <m>p</m> whenever it contains more than one such subgroup. When
+            <m>G</m> contains <m>p + 1</m> such subgroups the central quotient group of <m>G</m> is the
+            non-cyclic group of order <m>p^2</m>, and the common operators of these <m>p + 1</m>
+            invariant abelian subgroups constitute the central of <m>G</m>. As <m>H</m> is the direct
+            product of its Sylow subgroups,
+        </p>
+        <!-- Original: unnumbered theorem, set in italics inside the paragraph, page 98 (PDF 100) -->
+        <theorem xml:id="miller-1913-theorem-several-invariant">
+            <statement>
+                <p>
+                    <m>G</m> is the direct product of an abelian group
+                    whose order is prime to <m>p</m> and of a non-abelian group of order <m>p^m</m>, <m>m \gt 2</m>,
+                    whenever <m>G</m> contains more than one invariant abelian subgroup of index <m>p</m>.
+                    This non-abelian group of order <m>p^m</m> contains exactly <m>p + 1</m> abelian subgroups
+                    of order <m>p^{m-1}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            As every direct product of an abelian group and of a non-abelian group
+            of order <m>p^m</m> which contains more than one abelian subgroup of order <m>p^{m-1}</m>,
+            evidently constitutes a non-abelian group involving more than one abelian
+            subgroup of index <m>p</m>, it results that a necessary and sufficient condition that
+            a non-abelian group contains more than one abelian invariant subgroup of
+            index <m>p</m> is that it satisfies the conditions imposed on <m>G</m> in the theorem of the
+            preceding paragraph. It also results from this theorem and from those of
+            the preceding section that every non-abelian group which contains more
+            than one abelian subgroup of index <m>p</m> has a commutator subgroup of order
+            <m>p</m>, and these abelian subgroups are invariant or non-invariant as the
+            commutators of order <m>p</m> are invariant or non-invariant under the entire group.
+            As a very elementary illustration of this theorem it may be observed that
+            the dihedral group of order <m>2p</m> contains non-invariant commutators of
+            order <m>p</m> and hence its abelian subgroups of index <m>p</m> are non-invariant.
+        </p>
+        <!-- page 99 (PDF 101) -->
+        <p>
+            In what follows we shall assume that <m>H</m> is cyclic and we shall first consider
+            the case when <m>p = 2</m>. It will be convenient to assume that the order <m>h</m>
+            of <m>H</m> is written in the form
+            <md>
+                <mrow>h = 2^{\alpha_0}p_1^{\alpha_1}p_2^{\alpha_2} \cdots p_\lambda^{\alpha_\lambda},</mrow>
+            </md>
+            where <m>p_1</m>, <m>p_2</m>, <m>\cdots</m>, <m>p_\lambda</m> are distinct odd prime numbers and all the exponents
+            <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\cdots</m>, <m>\alpha_\lambda</m> exceed 0. Since the group of isomorphisms of the cyclic
+            group of order <m>p^m</m>, <m>p \gt 2</m>, involves one and only one operator of order 2
+            it results that the number of possible non-abelian <m>G</m>'s, when <m>\alpha_0 = 0</m>, is given
+            by the formula
+            <md>
+                <mrow>\lambda + \frac{\lambda(\lambda - 1)}{2!} + \frac{\lambda(\lambda - 1)(\lambda - 2)}{3!} + \cdots + \lambda + 1 = (1 + 1)^\lambda - 1 = 2^\lambda - 1.</mrow>
+            </md>
+            It may be observed that the number of these groups depends only on <m>\lambda</m>
+            and not upon the values of <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\cdots</m>, <m>\alpha_\lambda</m>. The formula follows directly
+            from the fact that the operator of order 2 which must be adjoined to <m>H</m> to
+            generate <m>G</m> may transform the Sylow subgroups of <m>H</m> in as many different
+            ways as the integer expressed by this formula.
+        </p>
+        <p>
+            When <m>\alpha_0 = 1</m>, <m>H</m> involves an operator of order 2 which is invariant under
+            <m>G</m> and may be either dihedral or dicyclic. There are therefore just twice
+            as many possible groups in this case as in the case which has just been
+            considered. That is, the number of possible non-abelian groups when
+            <m>\alpha_0 = 1</m> is given by the formula <m>2^{\lambda+1} - 2</m>. When <m>\alpha_0 = 2</m> the group of
+            isomorphism of the Sylow subgroup of order 4 in <m>H</m> involves also one operator
+            of order 2, and hence the number of possible non-abelian groups in this
+            case is <m>2^{\lambda+2} - 2</m>.
+        </p>
+        <p>
+            It remains to consider the case when <m>\alpha_0 \geqq 3</m>. In this case we have to
+            add to the groups just considered those which result when the operators
+            of the Sylow subgroup of order <m>2^{\alpha_0}</m> in <m>H</m> are transformed either into their
+            <m>2^{\alpha_0-1} - 1</m> or into their <m>2^{\alpha_0-1} + 1</m> powers. That is, we have to add twice the
+            number of the possible groups when <m>\alpha_0 = 0</m>, including the case when the
+            group is abelian. Hence the possible number of non-abelian groups in this
+            case is given by the formula
+            <md>
+                <mrow>2^{\lambda+2} - 2 + 2^{\lambda+1}.</mrow>
+            </md>
+        </p>
+        <p>
+            As the number of the possible abelian groups which contain a cyclic
+            subgroup of order <m>h</m> is 2 when <m>h</m> is even and only one when <m>h</m> is odd we have
+            established the following theorem, which includes abelian groups:
+        </p>
+        <!-- Original: unnumbered theorem, set in italics inside the paragraph, pages 99-100 (PDF 101-102) -->
+        <theorem xml:id="miller-1913-theorem-order-2h">
+            <statement>
+                <p>
+                    If <m>\lambda</m>
+                    represents the number of the distinct odd prime factors of the order <m>h</m> of a cyclic
+                    group <m>H</m>, there are exactly <m>2^\lambda</m> groups of order <m>2h</m> which include <m>H</m> whenever <m>h</m> is
+                    an odd number, and there are exactly <m>2^{\lambda+1}</m> such groups when <m>h</m> is the double
+                    of an odd number. When <m>h</m> is divisible by 4 but not by 8 the number of these
+                    <!-- page 100 (PDF 102) -->
+                    possible groups is <m>2^{\lambda+2}</m>, and this number is <m>3 \cdot 2^{\lambda+1}</m> when <m>h</m> is divisible by 8.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Although this theorem was developed under the assumption that <m>\lambda \gt 0</m>
+            it is clearly true also when <m>\lambda = 0</m>. It may be observed that the number
+            of these distinct groups increases rapidly with the number of the distinct
+            prime factors of the order of the given cyclic group. For instance, there
+            are 24 distinct groups of order 240 which include a common cyclic subgroup
+            of order 120.
+        </p>
+        <p>
+            When the prime index <m>p</m> of the invariant cyclic subgroup <m>H</m> contained
+            in the non-abelian group <m>G</m> is odd, it follows that either <m>p^2</m> divides <m>h</m> or that
+            <m>p</m> divides at least one of the numbers <m>p_1 - 1</m>, <m>p_2 - 1</m>, <m>\cdots</m>, <m>p_\lambda - 1</m>. If
+            <m>p^2</m> divides <m>h</m>, we let <m>\gamma - 1</m> represent the number of the numbers <m>p_1 - 1</m>,
+            <m>p_2 - 1</m>, <m>\cdots</m>, <m>p_\lambda - 1</m> that are divisible by <m>p</m>, and, if <m>p^2</m> does not divide <m>h</m>,
+            we let <m>\gamma</m> represent this number. As the group of isomorphisms of the
+            cyclic group of order <m>p^m</m> is cyclic and of order <m>p^{m-1}(p - 1)</m>, while the group
+            of isomorphisms of the cyclic group of order <m>2^m</m> is of order <m>2^{m-1}</m>, it is easy to
+            see that the number of the distinct possible non-abelian groups of order <m>hp</m>
+            which include <m>H</m> is given by the following formula:
+            <md>
+                <mrow>\gamma + \frac{1}{2!}(p - 1)\gamma(\gamma - 1) + \frac{1}{3!}(p - 1)^2\gamma(\gamma - 1)(\gamma - 2) + \cdots + (p - 1)^{\gamma-1}.</mrow>
+            </md>
+            If we combine this formula with the theorem of the preceding paragraph
+            and observe that the number of abelian groups of order <m>hp</m>, which include
+            <m>H</m>, is 2 or 1 according as <m>h</m> is or is not divisible by <m>p</m>, we obtain the total
+            number of the groups of order <m>hp</m> which include the cyclic group <m>H</m> as an
+            invariant subgroup of prime index.
+        </p>
+    </section>
 </chapter>
