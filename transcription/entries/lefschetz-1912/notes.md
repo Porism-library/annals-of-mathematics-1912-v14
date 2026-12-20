@@ -79,3 +79,32 @@ chapter-prefixed numbers; the three references to them ("the equations (1) and (
 ## Unreadable
 
 Nothing.
+
+## After the AI review (20 December)
+
+Two reviews (Claude, Codex) of commit 0dc0a9e. Claude found nothing. Codex raised five minor
+points; each was checked on the scan (PDF 49, 51, 52). The scan confirms none of them as an error,
+so the source is unchanged.
+
+### Fixes
+
+None needed.
+
+### Points for the reviewer
+
+- Closing place and date (PDF 52, checked on the scan): the page sets "Lincoln, Nebr.," and
+  "November 28, 1911." on two lines, the second indented, the place in small capitals. The
+  transcription has one `conclusion` paragraph with an XML comment recording the two-line,
+  small-capital layout. PreTeXt has no line break or `sc` inside `p`. Splitting it into two
+  paragraphs would claim two paragraphs. A volume-wide rule for datelines would settle this;
+  it is listed under "Conventions to add" above.
+- φ: the article has no φ, so there is no `\phi` / `\varphi` mix to report.
+
+### Not changed
+
+- Poncelet footnote, "T. 1, § 568." (PDF 49): a plain-text reference to another work, not an xref.
+- Basset, "p. 111" (PDF 51): a plain-text reference to another work, not an xref.
+- Rowe, "Vol. 12, p. 309." (PDF 51): a plain-text reference to another work, not an xref.
+- Rowe's title (PDF 51, checked on the scan): false alarm. It is already `<articletitle>`, which
+  prints its own quotation marks, with the printed comma kept inside as on the page. No `<q>`
+  should be added.
