@@ -1,0 +1,153 @@
+entry: brand-1913
+decisions:
+  - pdf_page: 103
+    where: "article title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The final period of a display heading is typographic; PreTeXt titles do not carry it."
+  - pdf_page: 103
+    where: "footnotes with quoted titles: Riesz, Schmidt (103), Lebesgue (104), Fischer (111), Weyl, Plancherel (112), Byerly (116), Pell (119)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Comma printed inside the quotation marks; moved inside articletitle in all eight places, as conventions.md requires. (Gram's title on PDF 116 is not quoted and stays plain.)"
+  - pdf_page: 103
+    where: "footnote †, Riesz title 'Systeme integrierbare Funktionen'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Kept as printed; added the As printed comment (the real title reads 'Untersuchungen über Systeme integrierbarer Funktionen')."
+  - pdf_page: 104
+    where: "equation and theorem numbering (chapter prefix)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The chapter prefix comes from the publication's numbering settings, outside this entry; nothing in the entry file can change it. The block-counter part is settled by the paragraphs decision below."
+  - pdf_page: 104
+    where: "plain-text locators to (I) and to Riesz l. c.: PDF 104 (§ 1, § 2), 106 (p. 171), 107 (p. 171), 108 (p. 173), 109 (§ 9), 111 (§ 5 of (I)), 113 (pp. 179, 180; equation (30) of (I)), 117 (p. 182), 119 (§ 7)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "These point into other works ((I) is the Bôcher–Brand paper of an earlier volume; l. c. is Riesz). The xref rule covers sections of the same article only; there is no target to link to."
+  - pdf_page: 105
+    where: "§ 2, proof of Theorem 1, '∫ξξ = ∫|ξ|² = 0'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Misprint kept as printed; added the As printed comment the conventions require."
+  - pdf_page: 108
+    where: "footnote to (12), 'to prove the THEOREM:'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page sets the word in small capitals, not italic; <em>theorem</em> → <sc>theorem</sc>."
+  - pdf_page: 108
+    where: "§ 3, 'We now inquire' after (13)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The line starts flush left after display (13) (unlike the indented 'Let us now write'); joined to the preceding paragraph, per conventions."
+  - pdf_page: 110
+    where: "§ 4, 'a_nn = √G_{n−1}/G_n'; PDF 111, (17) and (18)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Short radical with no overline in all three places. Read literally, the volume rule (radicand = the single symbol after the sign) gives \\sqrt{G_{n-1}}/G_n and \\sqrt{G_{n-1}}G_n, which are mathematically wrong (cf. (16), which has an overline over the whole quotient). Left as the whole expression; a person must decide whether the short-radical rule applies to these multi-symbol radicands."
+  - pdf_page: 111
+    where: "§ 5, footnote on the article number '5.*'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt cannot attach a footnote to an untitled section's number; it hangs on the first words and the comment records it."
+  - pdf_page: 111
+    where: "unnumbered 'Definition.' (PDF 111, 115, 118) and 'Corollary.' (PDF 113)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "Changed to paragraphs titled Definition / Corollary (same xml:ids), as conventions.md requires, so they no longer take block numbers and the printed Theorems 8–15 keep their numbers. The Corollary text, italic on the page, was wrapped in <em> like the Definitions."
+  - pdf_page: 119
+    where: "§ 8, Pell's theorem (run-in italic statement after 'Pell:')"
+    reviewers: []
+    severity: meaning
+    verdict: fixed
+    note: "It was a <theorem> block, which takes a number too, so the printed Theorem 15 would build as Theorem 16. The page runs it on in italic after 'Pell:*' in the same paragraph; it is now <em> inside that paragraph."
+  - pdf_page: 111
+    where: "footnotes with two printed paragraphs: Fischer (111), Theorem 8 footnote (112), Gram/Byerly (116)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A PreTeXt fn cannot hold several paragraphs; the text is all there."
+  - pdf_page: 112
+    where: "§ 5, (22) '= φψ'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Misprint kept as printed; added the As printed comment."
+  - pdf_page: 113
+    where: "footnote to Theorem 9, displayed '∫φᵢφ̄ⱼ + ∫φᵢφⱼ = 0 (i ≠ j)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The footnote sets the equation on its own line, but a PreTeXt fn cannot hold a display; inline m is the closest form."
+  - pdf_page: 113
+    where: "footnote to Theorem 9, second integral '∫φᵢφⱼ'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "No bar visible on the page; the real part needs ∫φ̄ᵢφⱼ. Kept as printed; added the As printed comment."
+  - pdf_page: 114
+    where: "§ 6, series '|∫ψₙη|²/∫|ψₙ|²' after 'positive or zero terms'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    note: "At 150 dpi the bars around ∫ψₙη are too faint to see, here and in the norm display above. Kept with bars, as the sense and the same expression in (30), (31) require. Someone should check the bars on a sharper scan."
+  - pdf_page: 115
+    where: "§ 6, 'The corollary to Theorem 9'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed words are reproduced exactly. Linking the plain word 'corollary' is optional, and no rule asks for it."
+  - pdf_page: 115
+    where: "display (30)′"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt cannot number a display (30)′. A comment records it, and the § 9 reference uses the printed label."
+  - pdf_page: 116
+    where: "Theorem 12 heading footnote '12.†'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt cannot hang a footnote on a theorem's heading; it sits on the first word, as the comment records."
+  - pdf_page: 116
+    where: "§ 7, 'Thus θ̄ − σₙ'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "σ unbarred here and barred later in the paragraph. Kept as printed; added the As printed comment."
+  - pdf_page: 119
+    where: "Pell theorem, 'a system of function'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Kept as printed; added the As printed comment."
+  - pdf_page: 120
+    where: "Corollary 1 and Corollary 2 after Theorem 15"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "As corollary blocks they would build with numbers from the shared counter, not the printed 1 and 2. Now paragraphs titled 'Corollary 1' and 'Corollary 2' (same xml:ids), with the italic statements in <em>. This applies the spirit of the Theorem-numbers rule to numbered corollaries; the reviewer may want to confirm it."
+  - pdf_page: 120
+    where: "Corollaries 1 and 2, 'Π|φₙ|²'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The integral sign of Theorem 15 is missing on the page. Kept as printed; added an As printed comment in each corollary."
+  - pdf_page: 120
+    where: "closing 'University of Cincinnati, March, 1912.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Added the XML comment recording the small capitals and the two-line layout, as conventions.md requires."
+summary: "The transcription was accurate symbol by symbol. The fixes are convention and markup: unnumbered Definitions/Corollary and the unlabelled Pell theorem no longer take block numbers, so the printed Theorems 8–15 keep their numbers; commas moved inside articletitle; As printed comments added for the misprints; one small-caps word and one flush-left paragraph corrected. Two questions remain: the short radicals on PDF 110–111 and the faint absolute-value bars on PDF 114."
