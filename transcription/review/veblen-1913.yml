@@ -1,0 +1,93 @@
+entry: veblen-1913
+decisions:
+  - pdf_page: 165
+    where: "Article title footnote *, hung on the opening words of § 1"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The * is on the title, as the comments already say. PreTeXt allows no footnote in a title, so it is hung on the first words of the text. bocher-1912 does the same."
+  - pdf_page: 165
+    where: "Introduction and the eight other centred headings (unnumbered in print)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The scan confirms the nine headings are unnumbered. Whether sections are numbered is set in the book's publication file, not in this entry. The entry keeps the printed article numbers 1–19 exactly, and notes.md already records the difference. If unnumbered sections are wanted, that is a book-wide decision on the publication settings."
+  - pdf_page: 165
+    where: "Equation tags (1)–(9): chapter prefix from the numbering settings"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The prefix comes from the book's publication file (equation numbering level), which this entry cannot change. The sequence 1–9 matches the print, and notes.md records the prefix. Changing it is a book-wide decision."
+  - pdf_page: 166
+    where: "§ 1, end: \"and do not satisfy the duality theorem.*\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Confirmed on the page: * follows both \"theorem.\" and \"modulo 2.\", and the page has a single * footnote. The transcription attaches the footnote to the second mark (its text is about the modular equations of § 2) and leaves out the first mark, with a comment. A person must decide whether to show the orphan mark, for example as a literal asterisk, or accept the comment. Neither the conventions nor PreTeXt covers a footnote mark with no footnote."
+  - pdf_page: 166
+    where: "§ 2, end of second paragraph: \"the relations (3) and (4)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed as transcribed. The relations just stated are (4) and (5). Added the As-printed comment; notes.md already lists it."
+  - pdf_page: 168
+    where: "§ 6, first sentence: \"On page 87 of this volume of the Annals\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "\"page 87\" is now <xref ref=\"veblen-1912\" text=\"custom\">, like the pp. 86–94 references. A comment records page 87 = PDF 89. notes.md, which this job cannot write to, still describes the old XREF comment."
+  - pdf_page: 168
+    where: "§ 6, matrices and diagram side by side; figure with empty caption"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The scan shows the diagram to the right of the matrices. The transcription keeps the content (a display of both matrices, then the cropped diagram with a description) and records the layout in a comment. An empty caption is the skill's practice for an uncaptioned picture. The side-by-side layout is typography."
+  - pdf_page: 169
+    where: "§ 9, \"x_l^{n−?}'s\" in the list of cells about an x_i^{n−3}"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    note: "At 300 dpi only a dot follows the minus sign; the figure is broken in the print. Before, the transcription had an empty x_l^{n-}. It now reads x_l^{n-2}, the only figure the argument admits (cells x^n, x^{n−1}, x^{n−2} about an x^{n−3}), and the UNREADABLE comment is kept. A person with a better copy of the volume should confirm the 2."
+  - pdf_page: 169
+    where: "§ 9, footnote †: \"(Dehn and Heegard)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "\"Heegard\" is printed. Added the As-printed comment; notes.md already lists it."
+  - pdf_page: 172
+    where: "§ 12: \"the last column must be equal to the sum of the first α₀ − 1 columns\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed as transcribed. Adding the equations (X_{0,1}) adds the α₀ rows, so the sense is \"row(s)\", an authors' slip. Kept, with an As-printed comment. notes.md has no line for it, and this job cannot write to that file: one should be added under \"What looks wrong in the original\"."
+  - pdf_page: 172
+    where: "§ 12, last line: \"which is the same as (5), § 1.\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "\"§ 1\" is printed, but (5) stands in § 2. Kept, with the xref to § 1 as printed, and an As-printed comment added. notes.md already lists it."
+  - pdf_page: 177
+    where: "§ 16, last sentence: \"the discussion in § 18\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "\"§ 18\" is printed (page and OCR). The duality for one-sided manifolds is proved in § 19. Kept as printed, with an As-printed comment. notes.md needs a line for this (not writable here)."
+  - pdf_page: 178
+    where: "§ 17: \"introduced during the subdivision of C_n\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The zoom shows C_n with no bar, but that is correct, not a misprint: the vertices are introduced while C_n itself is being subdivided into C̄_n. No comment is needed. The line in notes.md that calls it a misprint should be dropped."
+  - pdf_page: 178
+    where: "§ 18, last line: \"same vertices of C_n\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoom shows no bar. The cells meant are those of C̄_n, so this is a probable slip. Kept as printed, with an As-printed comment."
+  - pdf_page: 180
+    where: "§ 19, display after \"from Equations (6), § 12, we have at once\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed as transcribed. Equations (6) give R_i = α_i − ρ_{i−1,i} − ρ_{i,i+1} + 1, and both lines lack the + 1. Kept, with an As-printed comment after the display; notes.md needs a line for it. The mark after ρ_{i,i+1} is too small at this resolution to tell a comma from a full stop, so the comma stays."
+summary: "15 findings: 8 fixed (one page reference made an xref; seven confirmed misprints or slips given As-printed comments), 5 rejected (two book-wide numbering settings, the title footnote, the figure layout, and a C_n that is correct as printed), 2 questions (the orphan footnote mark on PDF 166, and the broken superscript on PDF 169, now read as n−2). notes.md, which this job cannot write to, needs new misprint lines for PDF 172 \"column\", PDF 177 \"§ 18\", PDF 178 §18 C_n and PDF 180, and the § 17 C_n line should be dropped."
