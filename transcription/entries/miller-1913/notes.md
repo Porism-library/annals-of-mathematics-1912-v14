@@ -84,3 +84,31 @@ errors.  The page prints the right words.
 ## Unreadable
 
 Nothing.
+
+## After the AI review (20 December)
+
+Two reviews (Claude, Codex).  Every finding was checked on the scan.  Nothing in the
+text needed fixing, so `source/entries/miller-1913.ptx` is unchanged.
+
+### Fixes
+
+None.
+
+### Points for the reviewer
+
+- **⋜ and ⋝ (PDF 97 "ρ′ ⋜ ρ", PDF 101 "α₀ ⋝ 3"; checked on the scan).**  The Claude
+  review is right about the shape: both signs have the double bar *above* the < or >
+  (U+22DC, U+22DD), not below it as in ≦ and ≧.  conventions.md writes relation signs by
+  shape, but amssymb and MathJax have no macro for these two signs.  The options are to
+  keep `\leqq`/`\geqq` (same meaning, recorded here) or to write
+  `\mathrel{\unicode{x22DC}}` / `\mathrel{\unicode{x22DD}}` (MathJax only; it breaks the
+  LaTeX build unless a macro is defined).  They are left as `\leqq`/`\geqq` until you rule
+  on this.  The sign may be an ordinary ≦ set upside down.  If it is, it is a misprint to
+  keep as printed, which argues for the Unicode form.
+
+### Not changed
+
+- **"the preceding section" (PDF 100, twice; Codex).**  This is a false alarm.  The page
+  prints no "§ 2", only the words "the preceding section", and the volume's xref rule
+  covers printed "§ N" references only.  The words are left as plain prose, like "the
+  preceding paragraph" elsewhere in the article.
