@@ -18,6 +18,7 @@
 
     <!-- Original: Theorem I -->
     <theorem xml:id="hildebrandt-1912-theorem-one">
+        <title>I</title>
         <statement>
             <p>
                 Suppose a double sequence of numbers <m>x_{np}</m> <m>(n = 1, 2, \cdots;</m>
@@ -78,6 +79,7 @@
 
     <!-- Original: Theorem II -->
     <theorem xml:id="hildebrandt-1912-theorem-two">
+        <title>II</title>
         <statement>
             <p>
                 Suppose <m>m > 0</m>, <m>\sum_p |x_{np}|^m</m> convergent for every <m>n</m>, and

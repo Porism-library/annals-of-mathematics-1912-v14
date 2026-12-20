@@ -411,8 +411,8 @@
                 <p>
                     Consider the functions
                     <!-- Original: (1) of § 4 -->
-                    <md number="yes" xml:id="osgood-1913-eq-4-1">
-                        t = f(z)
+                    <md xml:id="osgood-1913-eq-4-1">
+                        t = f(z) \tag{1}
                     </md>
                     which map a given circle <m>\lvert z\rvert \lt \rho</m> on single-leaved regions <m>S</m> not containing
                     the point <m>t = \infty</m> in their interior (though it may lie on the boundary), and
@@ -459,8 +459,8 @@
             </md>
             Hence the interior of the fixed circle
             <!-- Original: (2) of § 4 -->
-            <md number="yes" xml:id="osgood-1913-eq-4-2">
-                \lvert t\rvert \leqq \frac{\rho}{\mathfrak{f}}
+            <md xml:id="osgood-1913-eq-4-2">
+                \lvert t\rvert \leqq \frac{\rho}{\mathfrak{f}} \tag{2}
             </md>
             is mapped by each of the functions <xref ref="osgood-1913-eq-4-1" text="custom">(1)</xref> on a region <m>\Sigma</m> of the <m>z</m>-plane.
         </p>
@@ -472,8 +472,8 @@
             </md>
             and hence the fixed circle
             <!-- Original: (3) of § 4 -->
-            <md number="yes" xml:id="osgood-1913-eq-4-3">
-                \lvert z\rvert \leqq \frac{\rho}{\mathfrak{f}^2}
+            <md xml:id="osgood-1913-eq-4-3">
+                \lvert z\rvert \leqq \frac{\rho}{\mathfrak{f}^2} \tag{3}
             </md>
             is mapped by each of the functions <xref ref="osgood-1913-eq-4-1" text="custom">(1)</xref> on a regon<!-- As printed: "regon" (for "region") --> of the <m>t</m>-plane lying in
             the fixed circle <xref ref="osgood-1913-eq-4-2" text="custom">(2)</xref>. Thus the first part of the theorem is established.
@@ -481,8 +481,8 @@
         <p>
             To prove the second part, represent <m>f'(z)</m> in the circle
             <!-- Original: (4) of § 4 -->
-            <md number="yes" xml:id="osgood-1913-eq-4-4">
-                \lvert z\rvert \leqq \frac{\rho}{2\mathfrak{f}^2}
+            <md xml:id="osgood-1913-eq-4-4">
+                \lvert z\rvert \leqq \frac{\rho}{2\mathfrak{f}^2} \tag{4}
             </md>
             by the integral:
             <md>
@@ -638,16 +638,16 @@
             From the set of functions <m>f_n(x)</m> it is possible to choose a set which we will
             denote by
             <!-- Original: (1) of § 5 -->
-            <md number="yes" xml:id="osgood-1913-eq-5-1">
-                f_{1,1}(x), \quad f_{1,2}(x), \quad \cdots,
+            <md xml:id="osgood-1913-eq-5-1">
+                f_{1,1}(x), \quad f_{1,2}(x), \quad \cdots, \tag{1}
             </md>
             and which converge for the value of the argument <m>x = a_1</m>.
         </p>
         <p>
             From the set <xref ref="osgood-1913-eq-5-1" text="custom">(1)</xref> of functions we can now select a set
             <!-- Original: (2) of § 5 -->
-            <md number="yes" xml:id="osgood-1913-eq-5-2">
-                f_{2,1}(x), \quad f_{2,2}(x), \quad \cdots
+            <md xml:id="osgood-1913-eq-5-2">
+                f_{2,1}(x), \quad f_{2,2}(x), \quad \cdots \tag{2}
             </md>
             <!-- page 153 (PDF 155) -->
             which converge for <m>x = a_2</m>. From this set is selected a set converging for
@@ -664,8 +664,8 @@
             each of the points <m>a_1</m>, <m>a_2</m>, <m>\cdots</m>. For example, it would suffice to choose the
             functions of the principal diagonal of the array:
             <!-- Original: (3) of § 5 -->
-            <md number="yes" xml:id="osgood-1913-eq-5-3">
-                f_{1,1}(x), \quad f_{2,2}(x), \quad \cdots.
+            <md xml:id="osgood-1913-eq-5-3">
+                f_{1,1}(x), \quad f_{2,2}(x), \quad \cdots. \tag{3}
             </md>
         </p>
         <p>
@@ -784,8 +784,8 @@
                 and apply the foregoing theorem to <m>u_n(x, y)</m>, <m>\Phi_2</m> and <m>\Phi_1</m> being taken as the
                 regions <m>S</m> and <m>\Sigma</m>. We are thus led to a first set of functions
                 <!-- Original: (4) of § 5 -->
-                <md number="yes" xml:id="osgood-1913-eq-5-4">
-                    f_{1,1}(z), \quad f_{1,2}(z), \quad \cdots,
+                <md xml:id="osgood-1913-eq-5-4">
+                    f_{1,1}(z), \quad f_{1,2}(z), \quad \cdots, \tag{4}
                 </md>
                 converging uniformly in <m>\Phi_1</m>.
             </p>
@@ -794,8 +794,8 @@
                 functions the sct<!-- As printed: "sct" (for "set"); the middle letter shows no crossbar --> <xref ref="osgood-1913-eq-5-4" text="custom">(4)</xref> (exclusive of <m>f_3(z)</m> if it occurs there) and as our regions <m>S</m>
                 and <m>\Sigma</m> the regions <m>\Phi_3</m> and <m>\Phi_2</m>. We are thus led to a second set of functions
                 <!-- Original: (5) of § 5 -->
-                <md number="yes" xml:id="osgood-1913-eq-5-5">
-                    f_{2,1}(z), \quad f_{2,2}(z), \quad \cdots,
+                <md xml:id="osgood-1913-eq-5-5">
+                    f_{2,1}(z), \quad f_{2,2}(z), \quad \cdots, \tag{5}
                 </md>
                 converging uniformly in <m>\Phi_2</m>.
             </p>
@@ -903,14 +903,14 @@
             <!-- page 157 (PDF 159) -->
             in order that the boundary may lie in the finite region of the plane. Let
             <!-- Original: (1) of § 7 -->
-            <md number="yes" xml:id="osgood-1913-eq-7-1">
-                \varphi\left(\frac{1}{x}\right) = \omega(x); \quad \text{then} \quad z = \omega(x),
+            <md xml:id="osgood-1913-eq-7-1">
+                \varphi\left(\frac{1}{x}\right) = \omega(x); \quad \text{then} \quad z = \omega(x), \tag{1}
             </md>
             and let the transformations of <m>\mathbf{T}</m> into itself corresponding to those above
             mentioned be denoted by
             <!-- Original: (2) of § 7 -->
-            <md number="yes" xml:id="osgood-1913-eq-7-2">
-                x' = \chi_n(x) \qquad\qquad n = 1, 2, \cdots.
+            <md xml:id="osgood-1913-eq-7-2">
+                x' = \chi_n(x) \qquad\qquad n = 1, 2, \cdots. \tag{2}
             </md>
         </p>
         <p>
@@ -941,8 +941,8 @@
             <p>
                 <em>The series</em>
                 <!-- Original: (3) of § 7 -->
-                <md number="yes" xml:id="osgood-1913-eq-7-3">
-                    \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{(n)}]^2
+                <md xml:id="osgood-1913-eq-7-3">
+                    \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{(n)}]^2 \tag{3}
                 </md>
                 <em>converges.</em>
             </p>
@@ -998,13 +998,13 @@
             set of functions of the above class, <m>f_1(z)</m>, <m>f_2(z)</m>, <m>\cdots</m>, together with their
             related functions
             <!-- Original: (1) of § 8 -->
-            <md number="yes" xml:id="osgood-1913-eq-8-1">
-                F_n(z) = \frac{f_n(z) - f_n(0)}{f_n'(0)},
+            <md xml:id="osgood-1913-eq-8-1">
+                F_n(z) = \frac{f_n(z) - f_n(0)}{f_n'(0)}, \tag{1}
             </md>
             and a set of points <m>z_1</m>, <m>z_2</m>, <m>\cdots</m> in <m>\Sigma</m>, such that
             <!-- Original: (2) of § 8 -->
-            <md number="yes" xml:id="osgood-1913-eq-8-2">
-                \lvert F_n'(z_n)\rvert \lt \epsilon \qquad\qquad n \geqq m.
+            <md xml:id="osgood-1913-eq-8-2">
+                \lvert F_n'(z_n)\rvert \lt \epsilon \qquad\qquad n \geqq m. \tag{2}
             </md>
             The points <m>z_n</m> have at least one point of condensation in <m>\Sigma</m>, and it will
             be convenient to take them as having but one, <m>\lim\limits_{n=\infty} z_n = \bar{z}</m>.
@@ -1035,13 +1035,13 @@
         <p>
             Since <m>F_{n_i}'(z)</m> converges uniformly in <m>\Sigma</m>, we have
             <!-- Original: (3) of § 8 -->
-            <md number="yes" xml:id="osgood-1913-eq-8-3">
-                \lvert F_{n_i}'(z_{n_i}) - F'(z_{n_i})\rvert \lt \epsilon, \qquad\qquad i \geqq \mu.
+            <md xml:id="osgood-1913-eq-8-3">
+                \lvert F_{n_i}'(z_{n_i}) - F'(z_{n_i})\rvert \lt \epsilon, \qquad\qquad i \geqq \mu. \tag{3}
             </md>
             Moreover, from the continuity of <m>F'(z)</m> it follows that
             <!-- Original: (4) of § 8 -->
-            <md number="yes" xml:id="osgood-1913-eq-8-4">
-                \lvert F'(z_{n_i}) - F'(\bar{z})\rvert \lt \epsilon, \qquad\qquad i \geqq \mu'.
+            <md xml:id="osgood-1913-eq-8-4">
+                \lvert F'(z_{n_i}) - F'(\bar{z})\rvert \lt \epsilon, \qquad\qquad i \geqq \mu'. \tag{4}
             </md>
             Combining <xref ref="osgood-1913-eq-8-2" text="custom">(2)</xref>, written for <m>n = n_i</m>, with <xref ref="osgood-1913-eq-8-3" text="custom">(3)</xref> and <xref ref="osgood-1913-eq-8-4" text="custom">(4)</xref>, we get
             <md>
@@ -1079,8 +1079,8 @@
             we have
             <!-- Original: (1) of § 9 -->
             <!-- As printed: the second term in the braces, |χ′ₙ(z₂)|, has no exponent 2 -->
-            <md number="yes" xml:id="osgood-1913-eq-9-1">
-                l_n^2 \leqq \frac{1}{2} \int_0^l \int_0^l \bigl\{ \lvert \chi_n'(z_1)\rvert^2 + \lvert \chi_n'(z_2)\rvert \bigr\} \lvert dz_1\rvert \cdot \lvert dz_2\rvert.
+            <md xml:id="osgood-1913-eq-9-1">
+                l_n^2 \leqq \frac{1}{2} \int_0^l \int_0^l \bigl\{ \lvert \chi_n'(z_1)\rvert^2 + \lvert \chi_n'(z_2)\rvert \bigr\} \lvert dz_1\rvert \cdot \lvert dz_2\rvert. \tag{1}
             </md>
         </p>
         <p>
@@ -1141,19 +1141,19 @@
         <p>
             Let
             <!-- Original: (1) of § 10 -->
-            <md number="yes" xml:id="osgood-1913-eq-10-1">
-                x' = \chi(x)
+            <md xml:id="osgood-1913-eq-10-1">
+                x' = \chi(x) \tag{1}
             </md>
             be an arbitrary transformation of the group <xref ref="osgood-1913-eq-7-2" text="custom">(2), § 7</xref>, and let
             <!-- Original: (2) of § 10 -->
-            <md number="yes" xml:id="osgood-1913-eq-10-2">
-                x'' = L(x')
+            <md xml:id="osgood-1913-eq-10-2">
+                x'' = L(x') \tag{2}
             </md>
             be a linear transformation that carries the point <m>x' = \chi(\infty)</m> back to the
             point <m>x'' = \infty</m>. Let
             <!-- Original: (3) of § 10 -->
-            <md number="yes" xml:id="osgood-1913-eq-10-3">
-                y = f(x) = L[\chi(x)].
+            <md xml:id="osgood-1913-eq-10-3">
+                y = f(x) = L[\chi(x)]. \tag{3}
             </md>
             Then <m>f(x)</m> has a pole of the first order in the point <m>x = \infty</m>, and is analytic
             everywhere else in <m>\mathbf{T}</m>.
@@ -1228,8 +1228,8 @@
             <!-- page 162 (PDF 164) -->
             where <m>l_k^{\prime(n)}</m> denotes the length of the image of <m>l_k^{(n)}</m><!-- As printed: "the image of l_k^(n)" (one expects the curve C_k^(n)) -->, and <m>G</m> is a constant. Hence
             <!-- Original: (4) of § 10 -->
-            <md number="yes" xml:id="osgood-1913-eq-10-4">
-                \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{\prime(n)}]^2
+            <md xml:id="osgood-1913-eq-10-4">
+                \sum_{n=1}^{\infty} \sum_{k=1}^{N} [l_k^{\prime(n)}]^2 \tag{4}
             </md>
             is a convergent series.
         </p>

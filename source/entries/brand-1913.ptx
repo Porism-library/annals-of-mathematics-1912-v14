@@ -780,9 +780,9 @@
                 \text{norm } \xi_1 = \text{norm } \eta - \sum_{n=1}^{\infty} \frac{\left|\int\psi_n\eta\right|^2}{\int|\psi_n|^2}.
             </md>
             Referring to <xref ref="brand-1913-eq-6"/> we see that we may also write
-            <!-- Original: (30)′ — PreTeXt cannot number an equation (30)′; it is left unnumbered, and the reference to it in article 9 is an xref with the printed label. -->
+            <!-- Original: (30)′, written with \tag* (book convention "Printed numbers"); the reference to it in article 9 is an xref with the printed label. -->
             <md xml:id="brand-1913-eq-30prime">
-                \text{norm } \xi_1 = \lim_{n=\infty} \frac{G(\eta,\ \varphi_1,\ \cdots,\ \varphi_n)}{G(\varphi_1,\ \cdots,\ \varphi_n)}.
+                \text{norm } \xi_1 = \lim_{n=\infty} \frac{G(\eta,\ \varphi_1,\ \cdots,\ \varphi_n)}{G(\varphi_1,\ \cdots,\ \varphi_n)}. \tag*{(30)'}
             </md>
         </p>
 

@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Project manifest for the PreTeXt-CLI: "pretext build web" and "pretext build print". -->
+<!-- porism.numbering="article": a journal volume, each article numbered as printed     -->
+<!-- (see xsl/porism-html.xsl and transcription/conventions.md, "Printed numbers").      -->
 <project ptx-version="2">
     <targets>
-        <target name="web" format="html" xsl="porism-html.xsl"/>
-        <target name="print" format="pdf"/>
+        <target name="web" format="html" xsl="porism-html.xsl">
+            <stringparams porism.numbering="article"/>
+        </target>
+        <target name="print" format="pdf" xsl="porism-latex.xsl">
+            <stringparams porism.numbering="article"/>
+        </target>
     </targets>
 </project>
