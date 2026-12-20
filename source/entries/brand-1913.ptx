@@ -346,7 +346,7 @@
         </theorem>
 
         <p>
-            To obtain a formula for norm <m>\xi_0</m> we form <m>\int\xi_0\bar{\xi}_0</m> from <xref ref="brand-1913-eq-9"/>:<fn xml:id="brand-1913-fn-bordered">As in (I), p. 173, footnote, we may use <xref ref="brand-1913-eq-12"/> to prove the <sc>theorem</sc>:<em>If the Gramian of essentially linearly independent functions of the class <m>\Omega</m> is bordered by constants, which do not all vanish, so as to form a bordered Gramian of the type of that in <xref ref="brand-1913-eq-12"/>, this bordered Gramian is negative.</em></fn>
+            To obtain a formula for norm <m>\xi_0</m> we form <m>\int\xi_0\bar{\xi}_0</m> from <xref ref="brand-1913-eq-9"/>:<fn xml:id="brand-1913-fn-bordered">As in (I), p. 173, footnote, we may use <xref ref="brand-1913-eq-12"/> to prove the theorem<!-- "theorem" is printed in small capitals; PreTeXt allows no sc in a footnote. -->:<em>If the Gramian of essentially linearly independent functions of the class <m>\Omega</m> is bordered by constants, which do not all vanish, so as to form a bordered Gramian of the type of that in <xref ref="brand-1913-eq-12"/>, this bordered Gramian is negative.</em></fn>
             <!-- Original: (12) -->
             <md number="yes" xml:id="brand-1913-eq-12">
                 \text{norm } \xi_0 = -\frac{\begin{vmatrix}
