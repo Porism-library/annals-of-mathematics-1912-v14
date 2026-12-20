@@ -109,3 +109,10 @@ The one printed reference to a section, "(§ 7)" on PDF 136, is
 
 - `./scan pagetext` fails with FileNotFoundError for `transcription/original.txt`.
 - `transcription/pages/` holds only page-001 to page-124, and page-124.png is empty.
+
+## After the AI review (19 December)
+
+Claude and Codex each reviewed this entry. These are the fixes from their findings, each checked on the scan.
+
+- PDF 131: "To show that the remaining factors …" begins flush left, so it continues the paragraph before it; the two paragraphs are now one.
+- PDF 122 and 125: the cited book titles in "Chrystal's Algebra" and "Weber's Algebra" are `pubtitle`, like *Traité des Substitutions* (the print sets all three in roman).

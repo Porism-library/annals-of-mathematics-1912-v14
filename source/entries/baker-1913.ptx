@@ -99,7 +99,7 @@
             The most convenient method of determining the proper approximation
             is the Newton parallelogram. It may happen that a determination of the
             branch to a higher order is necessary, the details being worked out as in
-            Chrystal's Algebra, vol. II, p. 383.
+            Chrystal's <pubtitle>Algebra</pubtitle>, vol. II, p. 383.
         </p>
     </section>
 
@@ -235,7 +235,7 @@
             </md>
             The first is a locus of two pairs of equal roots, the second of three equal
             roots. The origin is a singular point at which four roots are equal.
-            (Weber's Algebra, I, 249.) There are no other singularities.
+            (Weber's <pubtitle>Algebra</pubtitle>, I, 249.) There are no other singularities.
         </p>
         <p>
             To show that the corresponding cycles occur, we choose for the first
@@ -639,8 +639,6 @@
             a real curve of the general type of a lemniscate, and it is easy to see that
             two different double transpositions occur and that the monodromie group
             contains <m>G_4</m>. The cycles occur here when <m>\kappa = \pm 4</m>, that is, <m>\kappa = \pm \lambda</m>.
-        </p>
-        <p>
             To show that the remaining factors of the discriminant contribute nothing
             further, we remark that
             <md>
