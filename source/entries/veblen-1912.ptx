@@ -1,7 +1,490 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="veblen-1912" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>An Application of Modular Equations in Analysis Situs</title>
-    <p>
-        Not yet transcribed (printed pages 86-94).
-    </p>
+    <author>Oswald Veblen</author>
+
+    <!-- page 86 (PDF 88) -->
+    <!-- Original: 1. -->
+    <section xml:id="veblen-1912-section-1">
+        <title/>
+
+        <p>
+            <!-- The footnote * of the original is on the title; PreTeXt allows none there, so it hangs on the first words of article 1. -->
+            By a map<!-- Original: footnote * on the title --><fn>Read before the American Mathematical Society, April 27, 1912.</fn> we mean a set of <m>\alpha_2</m> simply connected regions (countries)
+            covering the surface of a sphere and bounded by <m>\alpha_1</m> simple arcs (edges)
+            joining <m>\alpha_0</m> distinct points (vertices). No two regions have a point in
+            common, no two arcs intersect.
+        </p>
+        <p>
+            For all known maps it is possible to assign to each region one of four
+            colors in such a way that any two regions having an edge in common are
+            differently colored. Whether or not this is true for all maps is still unknown
+            in spite of the investigations of a considerable number of mathematicians.<!-- Original: footnote † --><fn>A fairly complete set of references is to be found in the article on <articletitle>Analysis Situs</articletitle> in the
+            <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, III, AB 3, p. 177. The most recent paper on
+            the subject, <articletitle>On the Reducibility of Maps</articletitle> by G. D. Birkhoff will appear in the <pubtitle>American
+            Journal of Mathematics</pubtitle>, Vol. 35 (1913).</fn>
+            It is therefore perhaps not without interest to show how the problem can be
+            stated in terms of linear equations in a finite field.
+        </p>
+        <p>
+            These equations turn out to be of service in describing the elementary
+            properties of the map. In particular they supply us with an easy proof of
+            Euler's formula. We shall first outline the discussion of these equations
+            as they arise in the field of integers reduced modulo two and then show how
+            they connect with the four-color problem when the field is extended to
+            include certain Galois imaginaries.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="veblen-1912-section-2">
+        <title/>
+
+        <p>
+            A map can be fully described by means of two matrices.<!-- Original: footnote ‡ --><fn>These matrices are identical on interchanging rows and columns with those employed by
+            Poincaré, <pubtitle>Proceedings of the London Mathematical Society</pubtitle>, vol. 32, 1900, p. 277, if the <m>+</m> and <m>-</m>
+            signs used by the latter are omitted. The <m>+</m> and <m>-</m> signs are clearly not essential to the determination of a manifold.</fn> To do
+            this, the vertices are numbered in an arbitrary way from 1 to <m>\alpha_0</m>, the edges
+            from 1 to <m>\alpha_1</m>, and the countries from 1 to <m>\alpha_2</m>. In the first matrix the rows
+            correspond to the vertices and the columns to the edges. A <q>1</q> appears
+            as the element of the <m>i</m>th row and <m>j</m>th column if the <m>i</m>th vertex is on the <m>j</m>th
+            edge; and a <q>0</q> appears as the element of the <m>i</m>th row and <m>j</m>th column if
+            the <m>i</m>th vertex is not on the <m>j</m>th edge. We shall denote this matrix by <m>A</m>;
+            it has <m>\alpha_0</m> rows and <m>\alpha_1</m> columns. In the second matrix the rows correspond
+            to the edges and the columns to the countries. The element of the <m>i</m>th
+            <!-- page 87 (PDF 89) -->
+            row and <m>j</m>th column is 1 if the <m>i</m>th edge is on the <m>j</m>th region and <q>0</q> if
+            not. We shall call this matrix <m>B</m>; it has <m>\alpha_1</m> rows and <m>\alpha_2</m> columns.
+        </p>
+        <p>
+            For the map obtained by projecting an inscribed tetrahedron from one
+            of its interior points to the surface of a sphere the matrixes <m>A</m> and <m>B</m> are
+            respectively (cf. <xref ref="veblen-1912-figure-tetrahedron" text="custom">Fig. 1</xref>):
+            <md>
+                A = \begin{pmatrix}
+                1 \amp 1 \amp 1 \amp 0 \amp 0 \amp 0 \\
+                0 \amp 1 \amp 0 \amp 1 \amp 1 \amp 0 \\
+                1 \amp 0 \amp 0 \amp 1 \amp 0 \amp 1 \\
+                0 \amp 0 \amp 1 \amp 0 \amp 1 \amp 1
+                \end{pmatrix}, \qquad
+                B = \begin{pmatrix}
+                0 \amp 1 \amp 0 \amp 1 \\
+                0 \amp 0 \amp 1 \amp 1 \\
+                0 \amp 1 \amp 1 \amp 0 \\
+                1 \amp 0 \amp 0 \amp 1 \\
+                1 \amp 0 \amp 1 \amp 0 \\
+                1 \amp 1 \amp 0 \amp 0
+                \end{pmatrix}.
+            </md>
+        </p>
+        <!-- Original: Fig. 1 -->
+        <figure xml:id="veblen-1912-figure-tetrahedron">
+            <caption/>
+            <image source="veblen-1912-figure-1" width="40%">
+                <description><p>
+                    A triangle with vertices V sub 3 at the lower left, V sub 4 at the lower right and V sub 1 at the top,
+                    and a point V sub 2 inside it, each vertex drawn as a small circle. Six edges are labelled:
+                    x sub 1 from V sub 1 to V sub 3, x sub 2 from V sub 1 to V sub 2, x sub 3 from V sub 1 to V sub 4,
+                    x sub 4 from V sub 2 to V sub 3, x sub 5 from V sub 2 to V sub 4, and x sub 6 from V sub 3 to V sub 4.
+                    The four triangular regions, the outer one included, are the countries of the map.
+                </p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="veblen-1912-section-3">
+        <title/>
+
+        <p>
+            With these matrices may be associated four sets of linear homogeneous
+            equations. In each case the variables and coefficients are regarded as
+            integers reduced modulo two. In other words, let us add according to the
+            rules <m>1 + 1 = 0</m>, <m>1 + 0 = 1</m>, <m>0 + 1 = 1</m>, <m>0 + 0 = 0</m>; and multiply according
+            to the rules <m>1 \times 1 = 1</m>, <m>1 \times 0 = 0</m>, <m>0 \times 1 = 1</m><!-- As printed: 0 × 1 = 1 (for 0 × 1 = 0) -->, <m>0 \times 0 = 0</m>. All
+            the formal laws of elementary algebra are satisfied by this field.
+        </p>
+        <p>
+            In the first set the equations correspond to the rows of the matrix <m>A</m>.
+            There is one variable for each edge of the map and one equation,
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="veblen-1912-equation-vertex">
+                x_a + x_b + x_c + \cdots = 0
+            </md>
+            for each vertex, the variables in the equation representing the edges which
+            meet at the corresponding vertex. A solution of this system of equations
+            represents a way of labelling the edges of the map with 0's and 1's so that
+            there shall be an even number of 1's on the edges at each vertex. <em>The
+            edges labelled with 1's in this manner form a number of closed circuits no two
+            of which have an edge in common.</em> For let us start with an arbitrary edge
+            labelled 1 and describe a path among the edges labelled 1. Whenever
+            <!-- page 88 (PDF 90) -->
+            there is an edge by which this path approaches a vertex, since the number
+            of 1-edges at this vertex is even, there is a 1-edge by which the path can go
+            away. Hence the path may be continued till it intersects itself. A
+            portion of the path then forms a closed circuit. If this be removed there
+            are still an even number of 1-edges at each vertex. Another circuit may
+            be removed and so on till all the 1-edges are accounted for.
+        </p>
+        <p>
+            If <m>(x_1, x_2, \cdots, x_\alpha)</m> and <m>(x_1', x_2', \cdots, x_\alpha')</m> are solutions of the equations
+            <xref ref="veblen-1912-equation-vertex"/> it is clear that <m>(x_1 + x_1', x_2 + x_2', \cdots, x_{\alpha_1} + x_{\alpha_2}')</m><!-- As printed: last coordinate x_{α₁} + x_{α₂}′ (for x_{α₁} + x_{α₁}′) --> is also a solution.
+            The boundary of each of the <m>\alpha_2</m> countries of the map is represented by a
+            solution in which each edge of the boundary is marked with a 1 and each
+            other edge with a 0. One such solution is supplied by each column of the
+            matrix <m>B</m>. We shall call these the <em>fundamental solutions</em>. The solution
+            representing any circuit whatever may be expressed linearly in terms of
+            these <m>\alpha_2</m> fundamental solutions. In fact, the circuit divides the surface
+            of the sphere into two parts, and the solution representing the circuit is
+            expressible as the sum of the solutions corresponding to the countries in
+            one of these parts.
+        </p>
+        <p>
+            The sum of the <m>\alpha_2</m> fundamental solutions is <m>(0, 0, \cdots, 0)</m> because each
+            edge appears on the boundary of two and only two countries. These
+            solutions cannot be subject to any other linear homogeneous relation because
+            the coefficients of such a relation could be only 0 or 1, and hence the relation
+            would merely state that the sum of a certain subset of solutions would be
+            <m>(0, 0, \cdots, 0)</m>. This is impossible because any subset of the <m>\alpha_2</m> countries
+            has at least one country with an edge not on any other country of the subset.
+            Hence <em>the number of linearly independent solutions of the equations</em> <xref ref="veblen-1912-equation-vertex"/> <em>is
+            <m>\alpha_2 - 1</m>, and the total number of solutions is <m>2^{\alpha_2 - 1}</m>.</em>
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="veblen-1912-section-4">
+        <title/>
+
+        <p>
+            A second set of equations is determined by the columns of the first
+            matrix. In these equations the variables correspond to the vertices of the
+            map and there is one equation
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="veblen-1912-equation-edge-vertices">
+                v_a + v_b = 0
+            </md>
+            for each edge, <m>v_a</m> and <m>v_b</m> being the vertices at the ends of the edge. The only
+            possible solutions are such that all the variables are equal. For if <m>v_a</m> is
+            given, <m>v_b</m> must be equal to <m>v_a</m>; if <m>v_c</m> is connected with <m>v_b</m> by an edge, <m>v_c</m> is also
+            equal to <m>v_a</m>, and so on. Since there is a path along the edges joining any
+            vertex to any other it follows by this argument that all the variables are
+            equal to <m>v_a</m>. Hence the only solutions of the equations are <m>(0, 0, \cdots, 0)</m>
+            and <m>(1, 1, \cdots, 1)</m>. There are <m>\alpha_0</m> variables. Hence the number of the <m>\alpha_1</m>
+            equations which are linearly independent must be <m>\alpha_0 - 1</m>. <em>Hence the rank
+            of the matrix <m>A</m> is <m>\alpha_0 - 1</m>.</em>
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="veblen-1912-section-5">
+        <title/>
+
+        <p>
+            Let us return a moment to the first set of equations. Here there
+            <!-- page 89 (PDF 91) -->
+            were <m>\alpha_0</m> equations among <m>\alpha_1</m> variables and there were <m>\alpha_2 - 1</m> solutions.
+            The rank of the matrix <m>A</m> has just been seen to be <m>\alpha_0 - 1</m> so that the number
+            of linearly independent equations is <m>\alpha_0 - 1</m>. Hence
+            <md>
+                \alpha_1 - (\alpha_0 - 1) = \alpha_2 - 1,
+            </md>
+            or
+            <md>
+                \alpha_0 - \alpha_1 + \alpha_2 = 2,
+            </md>
+            which is the well-known Euler's formula.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="veblen-1912-section-6">
+        <title/>
+
+        <p>
+            The third set of equations may be read from the rows of the matrix
+            <m>B</m>. The variables correspond to the countries and for each edge there is
+            an equation of the form
+            <!-- Original: (3) -->
+            <md number="yes" xml:id="veblen-1912-equation-edge-countries">
+                y_a + y_b = 0,
+            </md>
+            where <m>y_a</m> and <m>y_b</m> correspond to the countries meeting in the edge in question.
+            These equations are entirely analogous to the equations <xref ref="veblen-1912-equation-edge-vertices"/>. In fact if
+            a point (the capital of the country, as Mr. Bennett suggests calling it)
+            be introduced in each region and the points in abutting regions be joined
+            by non intersecting arcs, there is obtained a map (of <m>\alpha_2</m> points, <m>\alpha_1</m> edges and
+            <m>\alpha_0</m> regions) dual to the first map and interchanging the rôles of the matrices
+            <m>A</m> and <m>B</m>. The only solutions of the equations <xref ref="veblen-1912-equation-edge-countries"/> are, by precisely the
+            argument used for the equations <xref ref="veblen-1912-equation-edge-vertices"/>, <m>(0, 0, \cdots, 0)</m> and <m>(1, 1, \cdots, 1)</m>.
+            Hence the rank of <m>B</m> is <m>\alpha_2 - 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="veblen-1912-section-7">
+        <title/>
+
+        <p>
+            The fourth set of equations correspond<!-- As printed: "correspond" --> to the columns of the matrix
+            <m>B</m>. The variables correspond to the edges of the map and for each country
+            there is an equation of the form
+            <!-- Original: (4) -->
+            <md number="yes" xml:id="veblen-1912-equation-country">
+                e_a + e_b + \cdots = 0,
+            </md>
+            where <m>e_a</m>, <m>e_b</m>, <m>\cdots</m> are the edges of the region. Just as in the case of the
+            equations <xref ref="veblen-1912-equation-vertex"/>, a solution represents a system of circuits among the regions
+            of the map. A circuit is a set of distinct countries <m>r_1, r_2, \cdots, r_n</m> and
+            distinct edges <m>e_1, e_2, \cdots, e_n</m> such that <m>r_1</m> and <m>r_2</m> meet along <m>e_1</m>, <m>r_2</m> and <m>r_3</m>
+            meet along <m>e_2</m>, <m>\cdots</m>, <m>r_n</m> and <m>r_1</m> meet along <m>e_n</m>. A circuit is <em>simple</em> if no subset
+            of its edges and regions form a circuit. To distinguish a simple circuit
+            composed of edges and regions from an ordinary circuit which is composed
+            of edges and vertices we may call the former a <em>cycle</em>. The set of all edges
+            and regions meeting at a vertex form a cycle which we shall call <em>fundamental</em>.
+            The solutions which correspond to fundamental cycles are given
+            by the rows of Matrix <m>A</m> of which <m>\alpha_0 - 1</m> are linearly independent.
+            Since the rank of <m>B</m> is <m>\alpha_2 - 1</m> and the number of variables in the
+            equations <xref ref="veblen-1912-equation-country"/> is <m>\alpha_1</m>, the number of linearly independent solutions is
+            <!-- page 90 (PDF 92) -->
+            <m>\alpha_1 - \alpha_2 + 1</m>, which by Euler's formula is <m>\alpha_0 - 1</m>. Hence the <m>\alpha_0</m> fundamental
+            cycles furnish a set of solutions of <xref ref="veblen-1912-equation-country"/> in terms of which all the
+            solutions are expressible; and these fundamental solutions satisfy one linear
+            homogeneous relation.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="veblen-1912-section-8">
+        <title/>
+
+        <p>
+            Turning to the four color problem, let us suppose the field <m>GF(2)</m>,
+            consisting of 0 and 1 combined modulo two, to be extended by the Galois
+            imaginaries satisfying the relations <m>i^2 + i + 1 = 0</m>. The extended field
+            <m>GF(2^2)</m> has four elements, <m>0</m>, <m>1</m>, <m>i</m>, <m>i + 1</m> which we may use to denote the
+            four colors. Two elements <m>\alpha</m>, <m>\beta</m> of this field are equal if and only if <m>\alpha+\beta=0</m>.
+            <em>Hence a solution of the four color problem consists in finding a set of values
+            <m>(y_1, y_2, \cdots, y_{\alpha_2})</m> which satisfies none of the equations</em> <xref ref="veblen-1912-equation-edge-countries"/> <em>corresponding to the
+            rows of the matrix <m>B</m>.</em>
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="veblen-1912-section-9">
+        <title/>
+
+        <p>
+            The set of values <m>(y_1, y_2, \cdots, y_{\alpha_2})</m> may be regarded as a point in a
+            finite projective space of <m>\alpha_2 - 1</m> dimensions<!-- Original: footnote * --><fn>Cf. Veblen and Bussey, <pubtitle>Transactions of the American Mathematical Society</pubtitle>, vol. 7 (1906),
+            p. 240.</fn> provided we exclude the set
+            <m>(0, 0, 0, \cdots, 0)</m> and regard <m>(ky_1, ky_2, \cdots ky_{\alpha_2})</m><!-- As printed: no comma after the dots --> as the same as <m>(y_1, y_2, \cdots, y_{\alpha_2})</m>.
+            Each of the equations <xref ref="veblen-1912-equation-edge-countries"/> then represents an <m>(\alpha_2 - 2)</m>-space. If the variables
+            <m>y_1</m><!-- As printed: y₁ (for yᵢ) --> range only over the <m>GF(2)</m> there will be <m>2^{\alpha_2} - 1</m> points in the <m>(\alpha_2 - 1)</m>
+            space. If the variables range over the <m>GF(2^2)</m> there will be <m>(4^{\alpha_2} - 1)/3</m>
+            such points. The first space is included in the second and the points of
+            the second space not included in the first may be regarded as <em>imaginary</em>
+            with respect to the first space.
+        </p>
+        <p>
+            In general, there can be no real point which satisfies none of the
+            equations <xref ref="veblen-1912-equation-edge-countries"/> for such a point would represent a coloring of the map by
+            two colors, which is impossible whenever an odd number of regions meet
+            at any vertex. Hence, in general, every real point lies on at least one of
+            the <m>(\alpha_2 - 2)</m>-spaces.
+        </p>
+        <p>
+            An imaginary point can be written in the form <m>(y_1 + iy_1', y_2 + iy_2', \cdots, y_{\alpha_2}+iy_{\alpha_2}')</m>
+            where <m>(y_1, y_2, \cdots, y_{\alpha_2})</m> and <m>(y_1', y_2', \cdots, y_{\alpha_2}')</m> are real. Hence
+            every imaginary point is on a real line. No imaginary point can be on
+            two real lines because two such lines if they intersect at all have a real
+            point in common. But if <m>(y_1 + iy_1', y_2 + iy_2', \cdots, y_{\alpha_2} + iy_{\alpha_2}')</m> satisfies
+            one of the equations <xref ref="veblen-1912-equation-edge-countries"/>, so must <m>(y_1, y_2, \cdots, y_{\alpha_2})</m> and <m>(y_1', y_2', \cdots, y_{\alpha_2}')</m>,
+            and conversely. Hence a solution of the four color problem is given <em>by
+            each real line which does not lie on any of the <m>(\alpha_2 - 2)</m> spaces which are represented
+            by equations</em> <xref ref="veblen-1912-equation-edge-countries"/>.
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="veblen-1912-section-10">
+        <title/>
+
+        <p>
+            If a point of the real <m>(\alpha_2 - 1)</m>-space does not satisfy any of the
+            equations <xref ref="veblen-1912-equation-edge-countries"/> corresponding to the edges in a cycle (cf. <xref ref="veblen-1912-section-7" text="custom">§7</xref>) the countries
+            in the cycle must be assigned alternately the values 0 and 1. This is
+            impossible in a cycle containing an odd number of regions. Hence <em>every
+            <!-- page 91 (PDF 93) -->
+            real point <m>(y_1, y_2, \cdots, y_{\alpha_2})</m> lies in at least one <m>(\alpha_2 - 2)</m>-space corresponding to
+            an edge of each odd cycle in the map.</em>
+        </p>
+        <p>
+            If the equations corresponding to the edges in a cycle be added, each
+            variable enters twice in the sum. Hence the sum vanishes. In other
+            words, the equations corresponding to the edges in the cycle satisfy a linear
+            relation. If any subset of these equations be added it is clear from the
+            definition of a cycle that there is at least one variable which enters only
+            once in the sum, and hence the sum does not vanish. Hence the equations
+            corresponding to the edges in a cycle satisfy only one linear relation. A
+            set of <m>n</m> <m>(\alpha_2 - 2)</m>-spaces in an <m>(\alpha_2 - 1)</m>-space would in general meet in an
+            <m>(\alpha_2 - n - 1)</m>-space. But the <m>(\alpha_2 - 2)</m> spaces corresponding to the edges
+            in a cycle satisfy one linear relation and therefore meet in an <m>(\alpha_2 - n)</m>-space.
+            Let us denote by <m>S^c_{\alpha_2 - n}</m> the <m>(\alpha_2 - n)</m>-space thus determined by a cycle <m>C_n</m>
+            of <m>n</m> regions.
+        </p>
+        <p>
+            Any point of <m>S^c_{\alpha_2 - n}</m> must satisfy all the equations corresponding to edges
+            of <m>C_n</m>. Hence, if <m>n</m> is odd, a line joining any point of <m>S^c_{\alpha_2 - n}</m> to any point
+            whatever must lie in at least one of the <m>(\alpha_2 - 2)</m>-spaces corresponding to
+            the edges in <m>C_n</m>. Therefore a line which furnishes a solution of the four
+            color problem cannot pass through any point of the <m>S^c_{\alpha_2 - n}</m> corresponding to
+            any odd chain <m>C_n</m>. In order that it be possible to color the map it is necessary
+            that there be at least one point <m>(y_1, y_2, \cdots, y_{\alpha_2})</m> not on any <m>S^c_{\alpha_2 - n}</m> for
+            which <m>n</m> is odd.
+        </p>
+        <p>
+            This condition is also sufficient. For suppose we have a point <m>(y_1, y_2, \cdots, y_{\alpha_2})</m>
+            not on any <m>S^c_{\alpha_2 - n}</m> corresponding to an odd value of <m>n</m>. The
+            countries are accordingly all labelled 0 or 1, and every cycle consisting
+            entirely of 0's or entirely of 1's contains an even number of countries.
+            The map breaks up into a finite number of connected portions, each of
+            which is entirely composed of 0-countries and entirely bounded by 1-countries
+            or entirely composed of 1-countries and entirely bounded by
+            0-countries. Consider all the 0-countries of a given connected set. They
+            can be reached from an arbitrary 0-country, <m>r_1</m>, by paths which do not pass
+            through vertices and go only through 0-countries. The paths from <m>r_1</m>
+            to any other country <m>r_2</m> of this set cross always an odd or always an even
+            number of edges; for if not, on cancelling the common edges of two paths
+            from <m>r_1</m> to <m>r_2</m> there would remain at least one odd cycles<!-- As printed: "cycles" --> of 0-countries.
+            Let us color white the country <m>r_1</m> and all countries of the set connected with
+            it which are reached by crossing an even number of edges and let us color
+            black all countries of the set which are reached by crossing an odd number of
+            edges. No two white countries are adjacent nor are any two black countries.
+            Treat all the connected sets of 0-countries in this fashion. Treat all the
+            connected sets of 1-countries similarly with the colors red and yellow. The
+            <!-- page 92 (PDF 94) -->
+            result is a solution of the four color problem. Hence the existence of a
+            point <m>(y_1, y_2, \cdots, y_{\alpha_2})</m> not on any <m>S^c_{\alpha_2 - n}</m> for which <m>n</m> is odd implies a solution
+            of the four color problem.
+        </p>
+        <p>
+            The four color problem has now been reduced to the following form.
+            In a finite projective space of <m>(\alpha_2 - 1)</m> dimensions with three points on a
+            line there are a certain number of spaces <m>S^c_{\alpha_2 - n}</m> of dimensionality <m>\alpha_2 - n</m>,
+            one for each odd cycle <m>C_n</m>. They all have one point in common (<xref ref="veblen-1912-section-6" text="custom">§6</xref>).
+            <em>The map can be colored in four colors if and only if there exists a point not on
+            any of these <m>S^c_{\alpha_2 - n}</m>'s. There are as many distinct ways of coloring the map
+            (aside from permutations of the colors) as there are real lines in the <m>(\alpha_2 - 1)</m>-space
+            which do not meet any <m>S^c_{\alpha_2 - n}</m> (<m>n</m>, odd).</em>
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="veblen-1912-section-11">
+        <title/>
+
+        <p>
+            Another set of equations associated with the map problem arises
+            as follows. If <m>y_i</m> and <m>y_j</m> are two variables which appear in the same one of
+            the equations <xref ref="veblen-1912-equation-edge-countries"/>, i. e., which correspond to adjacent regions, let us denote
+            <m>y_i + y_j</m> by a new variable <m>x_k</m>. There will be one <m>x_k</m> for each of the equations
+            <xref ref="veblen-1912-equation-edge-countries"/>, i. e., for each edge of the map. The condition that none of the equations
+            <xref ref="veblen-1912-equation-edge-countries"/> be satisfied now takes the form
+            <!-- Original: (5) -->
+            <md number="yes" xml:id="veblen-1912-equation-nonzero">
+                x_k \neq 0 \quad (k = 1, 2, \cdots, \alpha_1).
+            </md>
+        </p>
+        <p>
+            The set of all <m>x</m>'s corresponding to the edges meeting at a vertex of the
+            map is a sum of pairs of <m>y</m>'s in which each <m>y</m> appears twice. Hence if the
+            <m>x</m>'s meeting at a vertex be <m>x_a</m>, <m>x_b</m>, <m>x_c</m>, <m>\cdots</m>, they must satisfy the equation,
+            <!-- Original: (6) -->
+            <md number="yes" xml:id="veblen-1912-equation-vertex-x">
+                x_a + x_b + x_c + \cdots = 0.
+            </md>
+            These equations are evidently the same as <xref ref="veblen-1912-equation-vertex"/>, <xref ref="veblen-1912-section-3" text="custom">§3</xref>. In other words, <em>it is
+            necessary in order to solve the problem to find a solution of the equations</em> <xref ref="veblen-1912-equation-vertex"/>
+            <em>in which none of the variables vanishes.</em>
+        </p>
+        <p>
+            This is also sufficient. For any equation of the form <xref ref="veblen-1912-equation-vertex-x"/> in which <m>x_a</m>,
+            <m>x_b</m>, <m>\cdots</m> are the edges which appear in a cycle is linearly dependent on the
+            equations <xref ref="veblen-1912-equation-vertex"/>. (It is in fact the sum of the equations <xref ref="veblen-1912-equation-vertex"/> corresponding to
+            vertices in one of the two parts into which the surface of the sphere is
+            divided by the cycle.) Hence a solution of the equations <xref ref="veblen-1912-equation-vertex"/> is such that
+            the sum of the marks on the edges of any cycle is zero. Suppose this solution
+            labels all the edges of the map with marks different from 0. If now
+            the mark 0 be assigned to an arbitrary region and the other regions be
+            marked according to the rule that the sum of the marks of two adjacent
+            countries shall be equal to the mark of the edge separating them, a unique
+            mark is assigned to each country; otherwise the edges of some cycle would
+            have a sum different from zero. Since the marks of no two adjacent
+            countries are alike, this determines a coloring in four colors.
+        </p>
+    </section>
+
+    <!-- page 93 (PDF 95) -->
+    <!-- Original: 12. -->
+    <section xml:id="veblen-1912-section-12">
+        <title/>
+
+        <p>
+            It is well known that the four color problem may be reduced to the
+            problem of coloring a map in which three edges meet at each vertex. In
+            this case the equations <xref ref="veblen-1912-equation-vertex"/> discussed in <xref ref="veblen-1912-section-11" text="custom">§11</xref> have only three turns<!-- As printed: "turns" (for "terms") --> each.
+            This form of the equations was found by Mr. A. A. Bennett by a method
+            different from the above. Mr. Bennett however did not regard the variables
+            as marks of a Galois Field.
+        </p>
+        <p>
+            From the equations <xref ref="veblen-1912-equation-vertex"/> in this form can be derived the set of equations
+            modulo three discovered by Heawood.<!-- Original: footnote * --><fn><pubtitle>Quarterly Journal of Pure and Applied Mathematics</pubtitle>, vol. 29 (1898), p. 270.</fn> In any solution of <xref ref="veblen-1912-equation-vertex"/> the three
+            values of the variables <m>x_a</m>, <m>x_b</m>, <m>x_c</m> corresponding to the edges which meet at
+            any vertex must be <m>1</m>, <m>i</m> and <m>i^2</m> in some order, for this is the only way of
+            satisfying
+            <md>
+                x_a + x_b + x_c = 0
+            </md>
+            by values different from zero. An arbitrary sense on the sphere having
+            been chosen as positive, the three marks on the edges at any vertex follow
+            one another in the positive sense either in the cyclic order <m>1</m>, <m>i</m>, <m>i^2</m> or the
+            cyclic order <m>1</m>, <m>i^2</m>, <m>i</m>. In the first case each mark is obtained from its predecessor
+            by multiplying by <m>i</m>, in the second case by multiplying by <m>i^2</m>.
+            Thus by properly distributing the marks <m>i</m>,<!-- As printed: stray comma --> and <m>i^2</m> at the vertices the marks
+            of all edges are determined as soon as the mark on one edge is given. For
+            if the mark <m>\alpha</m> on an edge, <m>e</m>, is given and <m>\beta</m> is the mark at one of its vertices,
+            <m>v</m>, then the mark on the edge following <m>e</m> in the positive cyclic order at <m>v</m>
+            is <m>\alpha\beta</m> and the mark on the other edge is <m>\alpha\beta^2</m>. In order that this process
+            assign a unique mark to each edge, the product of the <m>i</m>'s and <m>i^2</m>'s multiplied
+            in while describing any closed circuit must be unity.
+        </p>
+        <p>
+            It is necessary and, in view of the simple connectivity of the sphere,
+            sufficient that this condition be satisfied for the boundary of each country
+            in the map. In view of the identity,
+            <md>
+                i^3 = 1,
+            </md>
+            this means that the sum of the exponents of the <m>i</m>'s at the vertices of any
+            country must be divisible by three. Hence if <m>z_1, z_2, \cdots, z_k</m> are the exponents
+            at the vertices of any country they must satisfy the relation,
+            <md>
+                z_1 + z_2 + \cdots + z_k = 0 \qquad (\text{mod. } 3).
+            </md>
+            The <m>\alpha_2</m> countries give rise to <m>\alpha_2</m> equations of this form among <m>\alpha_0</m> variables
+            representing the vertices of the map. These are Heawood's equations.
+            The matrix of the coefficients of the equations is the matrix analogous to
+            <m>A</m> and <m>B</m> representing the incidence relations of the vertices and countries
+            of the map.
+        </p>
+        <!-- page 94 (PDF 96) -->
+        <p>
+            To solve the four color problem it is necessary and sufficient to find a
+            solution of these equations in which none of the variables vanish. The
+            variables may be interpreted as coördinates of points in a finite projective
+            space of <m>\alpha_0</m>-dimensions in which there are four points on every line.
+        </p>
+    </section>
 </chapter>

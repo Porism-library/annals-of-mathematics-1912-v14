@@ -1,0 +1,81 @@
+entry: veblen-1912
+decisions:
+  - pdf_page: 88
+    where: "title footnote *, hung on the opening words of § 1"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The footnote text matches the scan. PreTeXt allows no footnote in a chapter title, so it sits on the first words of § 1, and an XML comment records where it was printed."
+  - pdf_page: 88
+    where: "§ 1, footnote †, the quoted titles “Analysis Situs” and “On the Reducibility of Maps”"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Both are quoted article titles, and conventions.md says they are articletitle. Changed <q> to <articletitle> (no comma is printed inside either)."
+  - pdf_page: 88
+    where: "numbered articles 1.–12. (sections with empty titles)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt numbers the sections itself, and the chapter prefix comes from the book's publication settings. Each section has an 'Original: N.' comment. Changing this would mean a book-wide setting, not an edit to this entry."
+  - pdf_page: 89
+    where: "equation numbers (1)–(6) and their references"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The chapter prefix on numbered md and xref comes from PreTeXt's numbering under the book's settings. Each display has an 'Original: (n)' comment. This entry cannot change it."
+  - pdf_page: 89
+    where: "§ 3, multiplication rule 0 × 1 = 1"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 0 × 1 = 1, and the transcription keeps it. Added the '<!-- As printed -->' comment that conventions.md requires."
+  - pdf_page: 89
+    where: "§ 3, display (1), first subscript"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "The mark is damaged, but the subscripts that follow (b, c) and the identical display (6) on PDF 94 make it x_a. The transcription already has x_a."
+  - pdf_page: 90
+    where: "§ 3, last coordinate of the sum tuple x_{α₁} + x_{α₂}′"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi the second subscript digit is a 2, so the misprint is really there and is kept. Added the As printed comment."
+  - pdf_page: 91
+    where: "§ 7, 'The fourth set of equations correspond'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed 'correspond', which is kept. Added the As printed comment."
+  - pdf_page: 92
+    where: "§ 9, (ky₁, ky₂, ⋯ ky_{α₂}), no comma after the dots"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The scan has no comma after the dots, and the transcription matches. Added the As printed comment."
+  - pdf_page: 92
+    where: "§ 9, 'If the variables y₁ range only over the GF(2)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The subscript is printed as 1, which is kept. Added the As printed comment."
+  - pdf_page: 93
+    where: "§ 10, 'at least one odd cycles of 0-countries'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed 'cycles', which is kept. Added the As printed comment."
+  - pdf_page: 95
+    where: "§ 12, 'have only three turns each'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed 'turns' (for 'terms'), which is kept. Added the As printed comment."
+  - pdf_page: 95
+    where: "§ 12, 'the marks i, and i² at the vertices'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The stray comma is printed, and it is kept. Added the As printed comment."
+summary: "The transcription matched the scan everywhere. I added the '<!-- As printed -->' comments the conventions require beside the eight misprints it keeps, and changed the two quoted article titles in footnote † to articletitle. I rejected the numbering and footnote-placement findings (PreTeXt and book-wide settings) and the damaged subscript in (1), which the context settles as x_a."

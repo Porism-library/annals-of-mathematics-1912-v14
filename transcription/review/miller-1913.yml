@@ -1,0 +1,33 @@
+entry: miller-1913
+decisions:
+  - pdf_page: 98
+    where: "§ 2, first paragraph, \"the order of the cental quotient group of G is ip\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The scan prints \"cental\" (a misprint for \"central\"). It is kept as printed, and the <!-- As printed --> comment the conventions require has been added. notes.md already records it."
+  - pdf_page: 100
+    where: "§ 3, opening sentence, \"It results from the preceding section\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The conventions call for an xref only where the page prints \"§ N\". Here the page prints the plain words \"the preceding section\", so they stay plain text."
+  - pdf_page: 100
+    where: "§ 3, paragraph \"As every direct product\", \"from those of the preceding section\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Same as above: the page has plain words and no printed § reference, so no xref."
+  - pdf_page: 101
+    where: "§ 3, display for α₀ = 0, \"+ ⋯ + λ + 1 = (1 + 1)^λ − 1 = 2^λ − 1\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is not a misprint. The sum is C(λ,1)+…+C(λ,λ), and its last two terms are C(λ,λ−1)=λ and C(λ,λ)=1, which add up to 2^λ−1. The transcription matches the scan, so no comment is needed."
+  - pdf_page: 102
+    where: "Theorem (pp. 99–100), \"this number is 3.2^{λ+1}\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The zoom shows a low multiplication point between 3 and 2^{λ+1}. In this place it can only mean multiplication: 3·2^{λ+1} groups. A baseline period in the mathematics would read as the decimal 3.2. \\cdot is the plain rendering of the printed multiplication point, and the conventions do not ask for the dot's height to be kept."
+summary: "I added the missing As-printed comment for the misprint \"cental\" (PDF 98). The other four findings were rejected: no printed § reference calls for an xref, the λ display is correct as printed, and \\cdot renders the printed multiplication point. I checked an OCR reading of \"preceeding\" on PDF 99 on the scan: it reads \"preceding\", as transcribed."
