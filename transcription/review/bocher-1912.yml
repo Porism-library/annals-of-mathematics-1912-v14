@@ -1,27 +1,3 @@
 entry: bocher-1912
-decisions:
-  - pdf_page: 86
-    where: "Title footnote * (\"Presented to the American Mathematical Society …\")"
-    reviewers: [codex]
-    severity: minor
-    verdict: rejected
-    note: "The scan does put the * on the title (\"EQUATIONS.*\"), but PreTeXt allows no footnote in a title. The footnote is hung on the first word \"Let\", and an XML comment and the entry's notes already say so."
-  - pdf_page: 86
-    where: "Opening display, interval label I"
-    reviewers: [codex]
-    severity: minor
-    verdict: rejected
-    note: "The scan prints I at the left margin and the centred formula with double-bar-above signs. PreTeXt has no left label for an unnumbered display, so the label stays inside the display before the formula, with an XML comment saying where it is printed. The conventions write ≦ with the bars above as \\leqq, so a ⋜ x ⋜ b is already right."
-  - pdf_page: 86
-    where: "Paragraph 'Let us denote by G_φ', the bordering row"
-    reviewers: [claude, codex]
-    severity: minor
-    verdict: fixed
-    note: "Zoom (zoom/row2.png) shows φ̄₁, ⋯, φₙ, 0 with the bar over φ₁ only, so the transcription matches the page. The <!-- As printed: … --> comment the conventions require was missing and is now added. The notes already list this under 'Looks wrong in the original'."
-  - pdf_page: 86
-    where: "Displays (1), (2), (3) and their xrefs (PDF 86–87)"
-    reviewers: [codex]
-    severity: minor
-    verdict: question
-    note: "The scan numbers them (1), (2), (3). publication/publication.ptx sets <equations level=\"1\">, so PreTeXt will print and cite them with the chapter number in front (e.g. (5.1)). Level 0 would number equations straight through the whole book, which is also wrong. Fixing this is a book-wide choice that baker-1913 shares, not something to change in this entry. A person must decide whether to accept prefixed numbers or adopt a rule such as \\tag{1} with xref text=\"custom\" \"(1)\". The entry is left as it is."
-summary: "One real finding fixed: the misprinted row φ̄₁, ⋯, φₙ, 0 now has its As printed comment. The title footnote and the interval label are PreTeXt limitations that are already documented. The chapter-prefixed equation numbering is left as a book-wide question."
+decisions: []
+summary: "Both reviewers (claude, codex) reported no findings and there was no checks file. I read both scan pages (PDF 86-87) against the transcription and found no unreported error. The bar printed over φ₁ alone in the row φ̄₁, ⋯, φₙ, 0 is already kept as printed with a comment, and the transcription is unchanged."

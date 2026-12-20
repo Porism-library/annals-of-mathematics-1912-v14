@@ -36,7 +36,8 @@
     <p>
         Let us denote by <m>G_{\phi}</m> the <m>(n + 1)</m>-rowed determinant obtained by bordering
         <m>G</m> on the right by the column <m>\varphi_1, \cdots, \varphi_n, 0</m> and at the bottom by the
-        row <m>\overline{\varphi}_1, \cdots, \varphi_n, 0</m><!-- As printed: the bar is over φ₁ only; one expects \overline{\varphi}_n as well. -->. If we expand this determinant according to the elements
+        <!-- As printed: the bar stands over φ₁ only; the conjugates φ̄₁, ⋯, φ̄ₙ are presumably meant, so φₙ lacks its bar. -->
+        row <m>\overline{\varphi}_1, \cdots, \varphi_n, 0</m>. If we expand this determinant according to the elements
         of the last column, it takes the form of the sum of <m>n</m> determinants of the
         <m>n</m>th order each of which differs from <m>G(\varphi_1, \cdots, \varphi_n)</m> only in having the
         integral signs omitted from the elements of one row and in having its sign
