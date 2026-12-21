@@ -65,23 +65,23 @@ figures:
   emch-1912-figure-3:
     entry: emch-1912
     original: Fig. 3, printed on page 67 (PDF 69)
-    status: crop
-    jobs: 2
+    status: redrawn
+    jobs: 3
     last_try:
       date: '2026-12-21'
       worker: porism-worker 0.1.0
       agent: Claude Code 2.1.332
       model: claude-opus-5-5
-      agent_runs: 4
-      cost_usd: 6.16
+      agent_runs: 1
+      cost_usd: 1.26
     review:
-      findings: 6
-      must_fix: 1
+      findings: 2
+      must_fix: 0
     match:
-      scan_ink_matched: 0.882
-      redraw_ink_matched: 0.971
+      scan_ink_matched: 0.917
+      redraw_ink_matched: 0.977
       renderer: rsvg-convert
-    note: "Labels, circles, conics, line styles and annotations largely match the scan. The clearest error is the small open dot on the right of the cubic's loop: it sits beside the heavy curve, not on it. A is also slightly off the ray T through P and A prime. Several other findings are low-confidence: the ./fig zoom tool could not run because shell access was denied, so they come from the overlay at reduced size."
+    note: I checked every line, circle, point and label in the scan and found each one in the redraw with the right dash style, crossings and label placement; the annotations agree with the text. The only differences are a small sideways shift of part of curve C's left arc and some faceting of the heavy cubic around the P′–A′ loop.
   emch-1912-figure-4:
     entry: emch-1912
     original: Fig. 4, printed on page 69 (PDF 71)
