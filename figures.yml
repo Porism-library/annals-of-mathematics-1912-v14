@@ -2,7 +2,7 @@
 # Written by porism-worker's figures job; the catalog reads it.  A figure is settled
 # when it is redrawn, or after 2 jobs without a redraw that passed its review.
 count: 14
-settled: 11
+settled: 14
 figures:
   dodd-1913-figure-1:
     entry: dodd-1913
@@ -45,41 +45,43 @@ figures:
   emch-1912-figure-2:
     entry: emch-1912
     original: Fig. 2, printed on page 63 (PDF 65)
-    status: crop
-    jobs: 1
+    status: redrawn
+    jobs: 2
     last_try:
       date: '2026-12-21'
       worker: porism-worker 0.1.0
       agent: Claude Code 2.1.332
       model: claude-opus-5-5
       agent_runs: 4
-      cost_usd: 2.73
+      cost_usd: 2.29
     review:
-      findings: 3
-      must_fix: 2
+      findings: 0
+      must_fix: 0
     match:
-      scan_ink_matched: 0.844
-      redraw_ink_matched: 0.426
-    note: The quadrangle, the diagonal points, P, P' and the rays from P match the scan well. But the scan has two converging broken lines between B2 and B3, apparently the ray P'B3 as well as the side B2B3, and the redraw merges them into one, so P' has no ray to B3. The line P'B1 is also drawn dotted where the scan shows short dashes.
+      scan_ink_matched: 0.937
+      redraw_ink_matched: 0.907
+      renderer: rsvg-convert
+    note: All points, the six full lines and nine broken lines match the scan within about a unit (checked at y = 480 and at B1, B2, B3, P, P'), with the same dash and dot styles, heavy strokes, incidences and labels; the blue in the overlay comes only from faint scan ink. The annotations correctly describe the figure.
   emch-1912-figure-3:
     entry: emch-1912
     original: Fig. 3, printed on page 67 (PDF 69)
     status: crop
-    jobs: 1
+    jobs: 2
     last_try:
       date: '2026-12-21'
       worker: porism-worker 0.1.0
       agent: Claude Code 2.1.332
       model: claude-opus-5-5
       agent_runs: 4
-      cost_usd: 7.76
+      cost_usd: 6.16
     review:
-      findings: 7
-      must_fix: 4
+      findings: 6
+      must_fix: 1
     match:
-      scan_ink_matched: 0.914
-      redraw_ink_matched: 0.748
-    note: 'The redraw has most parts in place, but near H and A2 it is wrong. The upper-left Q1 branch is joined to the wrong pieces: it hooks down to A2 instead of running on to the cubic and B3. The thin line P–A2 and the short tangent beside the cubic above P are missing. The Q1-left annotation contradicts the drawing, and one annotation points to an element that does not exist.'
+      scan_ink_matched: 0.882
+      redraw_ink_matched: 0.971
+      renderer: rsvg-convert
+    note: "Labels, circles, conics, line styles and annotations largely match the scan. The clearest error is the small open dot on the right of the cubic's loop: it sits beside the heavy curve, not on it. A is also slightly off the ray T through P and A prime. Several other findings are low-confidence: the ./fig zoom tool could not run because shell access was denied, so they come from the overlay at reduced size."
   emch-1912-figure-4:
     entry: emch-1912
     original: Fig. 4, printed on page 69 (PDF 71)
@@ -102,22 +104,23 @@ figures:
   emch-1912-figure-5:
     entry: emch-1912
     original: Fig. 5, printed on page 70 (PDF 72) between "on the real axis" and "OA_1 · OA_2"
-    status: crop
-    jobs: 1
+    status: redrawn
+    jobs: 2
     last_try:
       date: '2026-12-21'
       worker: porism-worker 0.1.0
       agent: Claude Code 2.1.332
       model: claude-opus-5-5
       agent_runs: 4
-      cost_usd: 4.0
+      cost_usd: 4.05
     review:
       findings: 3
-      must_fix: 2
+      must_fix: 0
     match:
-      scan_ink_matched: 0.93
-      redraw_ink_matched: 0.749
-    note: 'Most of the redraw matches the scan closely: the cubic, the axes, the dotted circle, m with its arrow, the construction lines and the labels. However, it adds a dashed B4-D line that the print lacks. The only dashed line reaching D is the one from O, which passes just below B4. The redraw also leaves out the small open circle on the oval near (505, 510).'
+      scan_ink_matched: 0.92
+      redraw_ink_matched: 0.93
+      renderer: rsvg-convert
+    note: "Every line, point, dot, arrowhead and label of the scan is in the redraw, in the right place and with the same crossings (m through P, D'' on the line from O to D', the dots on the axis and on the construction lines). Only small differences in shape and marker style remain: a corner at D'', slight kinks in the branch, and single instead of double rings."
   miles-1912-figure-1:
     entry: miles-1912
     original: Fig. 1
