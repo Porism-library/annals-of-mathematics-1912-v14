@@ -1,0 +1,9 @@
+figure: osgood-1913-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of sigma-label (and, more weakly, of the sigma curve)"
+    scan_shows: "Σ is the region of the z-plane that the circle |t| < ρ/𝔣 maps onto. It is the whole inside of the wavy curve, so it contains z = 0 and the inner circle. The letter Σ is printed in the band between the inner circle and the wavy curve."
+    redraw_shows: "The sigma-label annotation says 'the region between the circles bounded by the wavy curve'. That reads as an annulus between the circles rather than the inside of the wavy curve. The figure-level annotation ('the circle ... inside Sigma') has it right, so the two contradict each other. Suggested wording: 'The label Sigma, for the region enclosed by the wavy curve.'"
+    confidence: medium
+summary: "The redraw matches the scan closely: all three left-hand curves, the boundary of S with its inward corner, the circle in the t-plane, the dotted radii (including the gap under ρ/𝔣²), the dashed segment d ending at the corner, and every label. The only finding is one annotation that describes Σ as the region between the circles instead of the inside of the wavy curve."

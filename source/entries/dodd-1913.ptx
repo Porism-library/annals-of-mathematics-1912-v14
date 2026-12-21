@@ -230,7 +230,8 @@
         <!-- Original: unlabelled figure, page 189, set to the right of the text -->
         <figure xml:id="dodd-1913-figure-strip-annulus">
             <caption/>
-            <image source="dodd-1913-figure-1" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/dodd-1913-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Axes X and Y crossing at the origin. A strip S between two parallel lines of slope minus one
@@ -239,6 +240,56 @@
                         A circle C of radius r is centred at the origin.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="dodd-1913-figure-1-diagram">
+                    <diagram dimensions="(458,358)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,458,358)">
+                        <definition>O=(190,110.8)</definition>
+                        <definition>K=(261.5,183.5)</definition>
+                        <line at="x-axis" endpoints="((51,112.6),(397,108.1))" thickness="2.5"/>
+                        <line at="y-axis" endpoints="((188.5,15.6),(193.1,313))" thickness="2.5"/>
+                        <polygon at="strip-upper" points="((40.6,280.6),(140,173.2),(264.5,41.9))" stroke="black" thickness="2.5"/>
+                        <polygon at="strip-lower" points="((32.5,269.5),(130,165.5),(258.1,30.6))" stroke="black" thickness="2.5"/>
+                        <ellipse at="circle-C" center="O" axes="(70,72)" stroke="black" thickness="2.5"/>
+                        <line at="radius" endpoints="(O,(125.5,136.5))" thickness="2"/>
+                        <group at="annulus">
+                          <ellipse at="annulus-outer" center="K" axes="(106,109.7)" stroke="black" thickness="3"/>
+                          <ellipse at="annulus-inner" center="K" axes="(93,96.4)" stroke="black" thickness="3"/>
+                        </group>
+                        <label at="label-X" anchor="(406,109.4)" alignment="c" scale="1.35"><m>X</m></label>
+                        <label at="label-Y" anchor="(196,326)" alignment="c" scale="1.35"><m>Y</m></label>
+                        <label at="label-S" anchor="(56,221)" alignment="c" scale="1.35"><m>S</m></label>
+                        <label at="label-A" anchor="(305.6,307.5)" alignment="c" scale="1.35"><m>A</m></label>
+                        <label at="label-C" anchor="(128.8,40)" alignment="c" scale="1.35"><m>C</m></label>
+                        <label at="label-r" anchor="(143.8,116)" alignment="c" scale="1.35"><m>r</m></label>
+                        <label at="label-T1" anchor="(209,128)" alignment="c" scale="1.35"><m>T_1</m></label>
+                        <label at="label-T2" anchor="(172,92)" alignment="c" scale="1.35"><m>T_2</m></label>
+                        <label at="label-center" anchor="(261,189)" alignment="c" scale="1.35"><m>(a,a)</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The X and Y axes crossing at the origin; the strip S between two parallel lines of slope minus one on either side of the origin; the annulus A, two concentric circles centred at the point a comma a; and the circle C of radius r centred at the origin.">
+                          <annotation ref="x-axis" text="The X axis, horizontal through the origin."/>
+                          <annotation ref="y-axis" text="The Y axis, vertical through the origin."/>
+                          <annotation ref="strip-upper" text="The upper boundary line of the strip S, of slope minus one, above and to the right of the origin."/>
+                          <annotation ref="strip-lower" text="The lower boundary line of the strip S, parallel to the upper one, below and to the left of the origin."/>
+                          <annotation ref="circle-C" text="The circle C, centred at the origin."/>
+                          <annotation ref="radius" text="The radius r of the circle C, drawn from the origin up and to the left."/>
+                          <annotation ref="annulus" text="The annular region A, bounded by two concentric circles centred at a comma a.">
+                            <annotation ref="annulus-outer" text="The outer circle of the annulus A."/>
+                            <annotation ref="annulus-inner" text="The inner circle of the annulus A."/>
+                          </annotation>
+                          <annotation ref="label-X" text="The label X at the right end of the X axis."/>
+                          <annotation ref="label-Y" text="The label Y at the top of the Y axis."/>
+                          <annotation ref="label-S" text="The label S, beside the strip at upper left."/>
+                          <annotation ref="label-A" text="The label A, above the annulus at upper right."/>
+                          <annotation ref="label-C" text="The label C, beside the circle C at lower left."/>
+                          <annotation ref="label-r" text="The label r, beside the radius of C."/>
+                          <annotation ref="label-T1" text="The label T sub 1, just above and right of the origin, where the annulus meets the strip."/>
+                          <annotation ref="label-T2" text="The label T sub 2, just below and left of the origin."/>
+                          <annotation ref="label-center" text="The label a comma a, at the centre of the annulus."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

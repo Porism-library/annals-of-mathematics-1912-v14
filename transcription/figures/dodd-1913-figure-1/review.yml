@@ -1,0 +1,15 @@
+figure: dodd-1913-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of label-T2 (and of the annulus)"
+    scan_shows: "T1 and T2 are both points where the annulus touches the strip: T1 where the inner circle touches the upper boundary line, T2 where the outer circle touches the lower boundary line (the transcription's description: 'touches the strip at the points T1 and T2')."
+    redraw_shows: "The T1 annotation says it is where the annulus meets the strip, but the T2 annotation says only 'just below and left of the origin', so a screen-reader user is not told that T2 is the second point of contact. The geometry itself is right: the inner circle is tangent to the upper line near (192, 118) and the outer circle is tangent to the lower line near (183, 109)."
+    confidence: high
+  - kind: style
+    severity: minor
+    where: "lower (left) boundary line of the strip S, from (32, 270) to (258, 31)"
+    scan_shows: "The lower boundary line is printed lighter and slightly thinner than the upper one along its whole length. Between circle C and the origin, around x = 150 to 180, it is very faint. This is probably uneven inking, not a deliberate difference."
+    redraw_shows: "Both boundary lines are drawn at the same weight (2.5)."
+    confidence: low
+summary: "Faithful. Every line, circle, end point and label matches the scan within a line's width, and so do the tangencies: the inner circle touches the upper line at T1 and the outer circle touches the lower line at T2. The only issues are a T2 annotation that doesn't say T2 is a contact point and a doubtful weight difference in the scan. The small dot below the strip's lower end, near (266, 26), looks like a printing speck and was rightly left out."

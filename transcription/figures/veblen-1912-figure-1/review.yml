@@ -1,0 +1,15 @@
+figure: veblen-1912-figure-1
+findings:
+  - kind: label
+    severity: minor
+    where: "labels x1 (240,242), x2 (366,257), x4 (219,88), x5 (431,80)"
+    scan_shows: "Each edge label sits astride its edge, as in the redraw, but the heavy bold-italic x stays legible where the line runs through it."
+    redraw_shows: "The edge's 3-unit stroke runs straight through the thin italic x, so in redraw.png the x of x1, x2 and x4 is partly hidden (x1 reads almost like ')1'). The placement matches the scan; only legibility suffers. A white backing behind the labels, or nudging them a few units off the line, would fix it."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "label x6, near (306,25)"
+    scan_shows: "The x of x6 sits on the base line (y about 31) at x about 297, with only the subscript 6 below the line."
+    redraw_shows: "The whole of x6 is set just below the base line, a few units lower and to the right of the scan's."
+    confidence: medium
+summary: "Faithful redraw: four vertex circles, six straight edges and all ten labels (V1–V4, x1–x6) match the scan in place, topology and labelling, and they agree with matrix A. The only findings are minor: the lines overstrike the thin italic x labels, and x6 sits slightly low."

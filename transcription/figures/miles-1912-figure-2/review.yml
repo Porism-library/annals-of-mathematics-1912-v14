@@ -1,0 +1,9 @@
+figure: miles-1912-figure-2
+findings:
+  - kind: annotation
+    severity: minor
+    where: "figure-level annotation"
+    scan_shows: "The square T_2/T_3 sits directly on T_1. The square T_2n/T_2n+1 stands apart above it, with a gap that stands for the squares left out in between."
+    redraw_shows: "The annotation says 'two squares of side pi stacked above it' and does not mention the gap or that the upper square is the general nth one. The square-n annotation does give its corner coordinates."
+    confidence: low
+summary: "Every line, the diagonals, the axes with their arrows, MN with its arrowhead at N, all corner labels, and the labels T_1, T_2, T_3, T_2n, T_2n+1, M and N match the scan in place and topology. The only finding is a minor wording gap in the figure-level annotation."

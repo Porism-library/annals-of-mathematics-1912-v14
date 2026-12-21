@@ -1,0 +1,15 @@
+figure: miles-1912-figure-5
+findings:
+  - kind: place
+    severity: minor
+    where: "the solid right boundary of region II, near y = 500-520 (x about 907) and again near y = 800 (x about 922)"
+    scan_shows: "The right boundary bends smoothly and evenly from (pi/2, pi/2) down to (pi/2, -pi/2), bowing inward, with no corners."
+    redraw_shows: "The spline has a slight visible change of direction near y = 510, just below where it is nearest the beta axis, and the upper part from (pi/2, pi/2) to about y = 800 is almost straight before it bends. It still lies on the scan's line within about a line's width."
+    confidence: medium
+  - kind: missing
+    severity: minor
+    where: "corners (-pi/2, -pi/2) at (376, 349) and (pi/2, -pi/2) at (945, 351)"
+    scan_shows: "A small dark blob where the lines meet at each of these corners. It may be a printed dot like the one at (-pi/2, pi/2), but it may just be ink where several lines converge."
+    redraw_shows: "A dot only at (-pi/2, pi/2); the other corners are plain line junctions."
+    confidence: low
+summary: "Every line, curve, dashed curve, label and crossing of the scan is present and in place, and the annotations match the figure. The only differences are a slight kink in the right boundary of region II and possible faint junction dots at the two lower corners."

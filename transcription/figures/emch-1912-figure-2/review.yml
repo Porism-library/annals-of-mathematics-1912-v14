@@ -1,0 +1,21 @@
+figure: emch-1912-figure-2
+findings:
+  - kind: missing
+    severity: must-fix
+    where: "between B2 (447,674) and B3 (627,863), clearest at x = 455-530, y = 690-765"
+    scan_shows: "Two separate faint broken lines run up from the B2 area toward B3. They are about 6-10 units apart near x = 470 and come together only at about x = 535, y = 770, from where one dash-dotted stroke goes on to B3. The upper-left row has slope about 1.0. Extended down, it passes about 10 units above B2 (near (447,685)) and lines up with P' (391,630), so it reads as the ray P'B3: the third ray from P', which the text says meets the other two at P'. The lower row runs through B2, as the side B2B3."
+    redraw_shows: "Only one line, b3-b2, from B2 to B3: dotted for the first ~140 units, then dash-dotted. P' is joined only to B1 and B2. Nothing joins P' to B3."
+    confidence: medium
+  - kind: annotation
+    severity: must-fix
+    where: "figure annotation and rays-pp group"
+    scan_shows: "P' joined to all three diagonal points (P'B1, P'B2 and the P'B3 line described above)."
+    redraw_shows: "The figure annotation says P prime is 'joined to the diagonal points', but the redraw joins it to B1 and B2 only. Once the P'B3 line is added, the rays-pp annotations need an entry for it, and the b3-b2 entry needs to stay distinct from it."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "the line P' B1, e.g. x = 440-470, y = 400-520"
+    scan_shows: "Short dashes, each about 5-7 units long, every 12-15 units. This is about as dashed as P B2, and clearly dashes rather than dots."
+    redraw_shows: "Dots 2.5 units long every 10 units, so it reads as a dotted line, lighter and finer than the scan's."
+    confidence: medium
+summary: "The quadrangle, the diagonal points, P, P' and the rays from P match the scan well. But the scan has two converging broken lines between B2 and B3, apparently the ray P'B3 as well as the side B2B3, and the redraw merges them into one, so P' has no ray to B3. The line P'B1 is also drawn dotted where the scan shows short dashes."

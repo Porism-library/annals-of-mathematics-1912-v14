@@ -61,8 +61,62 @@
         <!-- Original: Fig. 1 -->
         <figure xml:id="miles-1912-figure-cycloid-arc">
             <caption/>
-            <image source="miles-1912-figure-1" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/miles-1912-figure-1.pdf, which stays beside it. -->
                 <description><p>An arc of a cycloid, concave upward, below a horizontal line. Points A and B lie on the arc, A to the left and lower. The tangent at A runs down to the right with an arrow; the tangent at B runs up to the right with an arrow; the two tangents meet below the arc at C. The chord AB is drawn and extended to the right until it crosses the horizontal line, where it ends in an arrow. The angle alpha is marked at A between the tangent and the chord, the angle beta at B between the chord and the tangent, and the angle delta at C between the two tangents.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="miles-1912-figure-1-diagram">
+                    <diagram dimensions="(1021,367)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1021,367)">
+                        <definition>A=(324.4,194.8)</definition>
+                        <definition>B=(694.5,263.6)</definition>
+                        <definition>C=(570.2,64)</definition>
+                        <line at="base-line" endpoints="((28,320),(981,308))" thickness="4.5"/>
+                        <line at="tangent-A" endpoints="((27,353),(646,25))" thickness="4.5"/>
+                        <polygon at="tangent-A-arrow" points="((654,21),(643.9,32.0),(639.3,23.2))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <line at="tangent-B" endpoints="((545,23.5),(754,358))" thickness="4.5"/>
+                        <polygon at="tangent-B-arrow" points="((759,366),(747.4,356.8),(755.8,351.5))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <line at="chord" endpoints="((287.5,188),(978,316.3))" thickness="4.5"/>
+                        <polygon at="chord-arrow" points="((987,318),(972.3,320.3),(974.2,310.5))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <spline at="cycloid" stroke="black" thickness="4" points="((224,319),(226.2,310),(229,300),(233,290),(237.8,280),(243,270),(249.2,260),(256.8,250),(265.5,240),(275.2,230),(299.5,210.8),A,(350,184),(375,175),(400,169.5),(425,165.2),(450,162.5),(475,162.5),(500,165),(525,168.8),(550,174),(575,181.8),(600,192),(625,204.8),(650,221.5),(675,242.5),B,(703,290),(706,300),(708,310))"/>
+                        <arc at="alpha-arc" center="A" radius="29" range="(-28,8)" degrees="yes" stroke="black" thickness="2"/>
+                        <polygon at="alpha-arrow" points="((352.9,200.1),(357.0,194.8),(351.1,193.7))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <arc at="beta-arc" center="B" radius="26" range="(10.5,52)" degrees="yes" stroke="black" thickness="2"/>
+                        <polygon at="beta-arrow" points="((708.3,285.6),(715.0,284.9),(711.8,279.9))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <arc at="delta-arc" center="C" radius="28" range="(-28,52)" degrees="yes" stroke="black" thickness="2"/>
+                        <polygon at="delta-arrow" points="((585.0,87.7),(591.7,87.0),(588.5,82.0))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <label at="label-A" anchor="(321,176)" alignment="c" scale="1.5"><m>A</m></label>
+                        <label at="label-B" anchor="(707.5,248)" alignment="c" scale="1.5"><m>B</m></label>
+                        <label at="label-C" anchor="(575,37.5)" alignment="c" scale="1.5"><m>C</m></label>
+                        <label at="label-alpha" anchor="(376,192.5)" alignment="c" scale="1.5"><m>\alpha</m></label>
+                        <label at="label-beta" anchor="(734,289.5)" alignment="c" scale="1.5"><m>\beta</m></label>
+                        <label at="label-delta" anchor="(608,74)" alignment="c" scale="1.5"><m>\delta</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="An arc of a cycloid, concave upward, hanging below a horizontal line, with points A and B on it, the tangents at A and B meeting at C below the arc, and the chord A B extended to the right.">
+                          <annotation ref="base-line" text="The horizontal line above the arc; the arc meets it at both of its ends."/>
+                          <annotation ref="cycloid" text="The arc of the cycloid, falling from the horizontal line on the left, passing through A, reaching its lowest point between A and B, and rising through B back to the horizontal line."/>
+                          <annotation ref="tangent-A" text="The tangent at A, running down to the right through A and C."/>
+                          <annotation ref="tangent-A-arrow" text="The arrowhead at the lower right end of the tangent at A."/>
+                          <annotation ref="tangent-B" text="The tangent at B, running up to the right through C and B and crossing the horizontal line."/>
+                          <annotation ref="tangent-B-arrow" text="The arrowhead at the upper end of the tangent at B."/>
+                          <annotation ref="chord" text="The chord A B, extended to the right past B until it reaches the horizontal line."/>
+                          <annotation ref="chord-arrow" text="The arrowhead at the right end of the extended chord, on the horizontal line."/>
+                          <annotation ref="alpha-arc" text="The angle alpha at A, from the tangent at A to the chord."/>
+                          <annotation ref="alpha-arrow" text="The small arrowhead of the angle alpha, at the chord."/>
+                          <annotation ref="beta-arc" text="The angle beta at B, from the chord to the tangent at B."/>
+                          <annotation ref="beta-arrow" text="The small arrowhead of the angle beta, at the tangent at B."/>
+                          <annotation ref="delta-arc" text="The angle delta at C, between the two tangents."/>
+                          <annotation ref="delta-arrow" text="The small arrowhead of the angle delta, at the tangent at B."/>
+                          <annotation ref="label-A" text="The label A, below the point A."/>
+                          <annotation ref="label-B" text="The label B, below and right of the point B."/>
+                          <annotation ref="label-C" text="The label C, below the point C."/>
+                          <annotation ref="label-alpha" text="The label alpha, to the right of the angle at A."/>
+                          <annotation ref="label-beta" text="The label beta, above the chord, right of the angle at B."/>
+                          <annotation ref="label-delta" text="The label delta, to the right of the angle at C."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </introduction>
@@ -138,8 +192,69 @@
         <!-- Original: Fig. 2 -->
         <figure xml:id="miles-1912-figure-uv-plane">
             <caption/>
-            <image source="miles-1912-figure-2" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/miles-1912-figure-2.pdf, which stays beside it. -->
                 <description><p>The uv-plane, u horizontal and v vertical. Shapes of side pi are stacked in the strip from u = minus pi over 2 to u = pi over 2. The lowest, from v = minus pi over 2 to pi over 2, is only a triangle, labelled T sub 1: the upper-left half of that square, bounded by the left side, the top side and the diagonal; the lower-right half is not drawn. Its corners (minus pi over 2, minus pi over 2) and (pi over 2, pi over 2) are labelled; two parallel lines at 45 degrees cross it, one from a point M on the left side to a point N on the top side, with an arrow at N. The next square, cut by its diagonal from lower left to upper right, holds T sub 2 (upper left) and T sub 3 (lower right), with corner (pi over 2, 3 pi over 2). After a gap, a square from (minus pi over 2, (2n minus 1) pi over 2) to (pi over 2, (2n plus 1) pi over 2) holds T sub 2n (upper left) and T sub 2n plus 1 (lower right).</p></description>
+                <prefigure xmlns="https://prefigure.org" label="miles-1912-figure-2-diagram">
+                    <diagram dimensions="(688,1333)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,688,1333)">
+                        <definition>A1=(93,94)</definition>
+                        <definition>B1=(93,427)</definition>
+                        <definition>C1=(428,427)</definition>
+                        <definition>C2=(428.5,774.5)</definition>
+                        <definition>B2=(93.8,774.5)</definition>
+                        <definition>A3=(95,856.5)</definition>
+                        <definition>C3=(429.3,856.5)</definition>
+                        <definition>D3=(429.5,1207)</definition>
+                        <definition>B3=(95,1207)</definition>
+                        <definition>M=(92.5,150)</definition>
+                        <definition>N=(370,427)</definition>
+
+                        <line at="u-axis" endpoints="((50,257),(645,255.2))" thickness="5.5"/>
+                        <polygon at="u-arrow" points="((656,255),(642,262.5),(645,255.2),(642,247.5))" closed="yes" stroke="black" fill="black" thickness="1"/>
+                        <line at="v-axis" endpoints="((257,17),(260.6,1300))" thickness="5.5"/>
+                        <polygon at="v-arrow" points="((261,1311),(267,1297),(260.6,1300),(255,1297))" closed="yes" stroke="black" fill="black" thickness="1"/>
+                        <label anchor="(668,255)" alignment="c" scale="1.5"><m>u</m></label>
+                        <label anchor="(243,1302)" alignment="c" scale="1.5"><m>v</m></label>
+
+                        <polygon at="T1-border" points="(A1,B1,C1)" closed="yes" stroke="black" thickness="4"/>
+                        <line at="MN" endpoints="(M,(362,419))" thickness="4"/>
+                        <polygon at="N-arrow" points="(N,(354,418),(362,419),(361,411))" closed="yes" stroke="black" fill="black" thickness="1"/>
+                        <label anchor="M" alignment="w" offset="(-6,0)" scale="1.5"><m>M</m></label>
+                        <label anchor="(378,446)" alignment="c" scale="1.5"><m>N</m></label>
+
+                        <polygon at="square-2" points="(B1,C1,C2,B2)" closed="yes" stroke="black" thickness="4"/>
+                        <line at="diagonal-2" endpoints="(B1,C2)" thickness="4"/>
+
+                        <polygon at="square-n" points="(A3,C3,D3,B3)" closed="yes" stroke="black" thickness="4"/>
+                        <line at="diagonal-n" endpoints="(A3,D3)" thickness="4"/>
+
+                        <label anchor="(176,343)" alignment="c" scale="1.6"><m>T_1</m></label>
+                        <label anchor="(177,640)" alignment="c" scale="1.6"><m>T_2</m></label>
+                        <label anchor="(345,550)" alignment="c" scale="1.6"><m>T_3</m></label>
+                        <label anchor="(188,1067)" alignment="c" scale="1.6"><m>T_{2n}</m></label>
+                        <label anchor="(335,960)" alignment="c" scale="1.6"><m>T_{2n+1}</m></label>
+
+                        <label anchor="(115,63)" alignment="c" scale="1.15"><m>\left(-\dfrac{\pi}{2},-\dfrac{\pi}{2}\right)</m></label>
+                        <label anchor="(489,425)" alignment="c" scale="1.15"><m>\left(\dfrac{\pi}{2},\dfrac{\pi}{2}\right)</m></label>
+                        <label anchor="(500,772)" alignment="c" scale="1.15"><m>\left(\dfrac{\pi}{2},3\dfrac{\pi}{2}\right)</m></label>
+                        <label anchor="(133,830)" alignment="c" scale="1.15"><m>\left(-\dfrac{\pi}{2},(2n-1)\dfrac{\pi}{2}\right)</m></label>
+                        <label anchor="(532,1203)" alignment="c" scale="1.15"><m>\left(\dfrac{\pi}{2},(2n+1)\dfrac{\pi}{2}\right)</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Fig. 2: the u v plane, with the triangle T one and two squares of side pi stacked above it in the strip from u equals minus pi over 2 to u equals pi over 2, each square cut by its diagonal.">
+                          <annotation ref="u-axis" text="The u axis, horizontal, with an arrow to the right."/>
+                          <annotation ref="v-axis" text="The v axis, vertical, with an arrow upward."/>
+                          <annotation ref="T1-border" text="The triangle T one, from the corner minus pi over 2, minus pi over 2 up the left side to v equals pi over 2, along the top to the corner pi over 2, pi over 2, and back down the diagonal."/>
+                          <annotation ref="MN" text="The line M N, v minus u equals delta, parallel to the diagonal, from M on the left side of T one to N on its top side, with an arrow at N."/>
+                          <annotation ref="square-2" text="The square from v equals pi over 2 to v equals 3 pi over 2, with upper right corner pi over 2, 3 pi over 2."/>
+                          <annotation ref="diagonal-2" text="Its diagonal from lower left to upper right, with T two above it and T three below."/>
+                          <annotation ref="square-n" text="The square from the corner minus pi over 2, 2 n minus 1 times pi over 2, to the corner pi over 2, 2 n plus 1 times pi over 2."/>
+                          <annotation ref="diagonal-n" text="Its diagonal from lower left to upper right, with T sub 2 n above it and T sub 2 n plus 1 below."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -201,8 +316,61 @@
         <!-- Original: Fig. 3 -->
         <figure xml:id="miles-1912-figure-region-one">
             <caption/>
-            <image source="miles-1912-figure-3" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/miles-1912-figure-3.pdf, which stays beside it. -->
                 <description><p>The alpha beta plane, first quadrant, alpha horizontal and beta vertical. A pointed oval region labelled I runs from the origin to the point (pi over 2, pi over 2) at the upper right, bounded by two curves: the upper one leaves the origin steeply and flattens towards (pi over 2, pi over 2); the lower one leaves the origin at a shallow slope and rises steeply at the end. A short segment with an arrow joins a point M prime on the lower curve to a point N prime on the upper curve, perpendicular to the diagonal.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="miles-1912-figure-3-diagram">
+                    <diagram dimensions="(812,742)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,812,742)">
+                        <definition>O=(58.5,39.2)</definition>
+                        <definition>Np=(135,197)</definition>
+                        <definition>Mp=(215,117)</definition>
+                        <definition>C1=(620,611.8)</definition>
+                        <definition>C2=(630,602)</definition>
+
+                        <line at="alpha-axis" endpoints="(O,(733,40))" thickness="6"/>
+                        <polygon at="alpha-head" points="((745,40.5),(731,49),(731,32))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <line at="beta-axis" endpoints="(O,(64.2,718))" thickness="6"/>
+                        <polygon at="beta-head" points="((64.4,731),(56.5,716),(72.5,716))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <label at="label-alpha" scale="1.9" anchor="(757,43)" alignment="c"><m>\alpha</m></label>
+                        <label at="label-beta" scale="1.9" anchor="(43,711)" alignment="c"><m>\beta</m></label>
+
+                        <spline at="upper-curve" stroke="black" thickness="4"
+                          points="(O,(66,60),(85,100),(105,140),Np,(158,240),(181,280),(205,320),(228.5,360),(257.5,400),(289,440),(328,480),(372,520),(428.5,560),(466,580),(500,593.5),(540,604),(580,610.5),C1)"/>
+                        <path at="corner" start="C1" stroke="black" thickness="4">
+                          <cubic-bezier controls="((626,612),(630,610),C2)"/>
+                        </path>
+                        <spline at="lower-curve" stroke="black" thickness="4"
+                          points="(O,(104.5,60),(146.5,80),(186,100),Mp,(260,140.8),(300,163.8),(340,188.8),(380,215.8),(420,245),(460,278),(500,316.5),(540,362.8),(580,422),(600,462),(614.8,500),(624.8,540),(629.5,580),C2)"/>
+                        <label at="corner-label" scale="1.9" anchor="(689,614)" alignment="c"><m>\left(\frac{\pi}{2},\frac{\pi}{2}\right)</m></label>
+
+                        <line at="segment-MN" endpoints="(Mp,(142,190))" thickness="3.5"/>
+                        <polygon at="arrowhead" points="(Np,(148,193),(139,184))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <label at="label-N" scale="1.9" anchor="(123,209)" alignment="c"><m>N'</m></label>
+                        <label at="label-M" scale="1.9" anchor="(235,107.5)" alignment="c"><m>M'</m></label>
+                        <label at="label-I" scale="1.9" anchor="(382,370)" alignment="c"><m>I</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The alpha beta plane, alpha horizontal and beta vertical, with the region I, a pointed oval from the origin to the point pi over 2, pi over 2, and a segment M prime N prime across it.">
+                          <annotation ref="alpha-axis" text="The alpha axis, horizontal, with an arrowhead at the right, labelled alpha."/>
+                          <annotation ref="alpha-head" text="The arrowhead at the right end of the alpha axis."/>
+                          <annotation ref="label-alpha" text="The label alpha, right of the alpha axis's arrowhead."/>
+                          <annotation ref="beta-axis" text="The beta axis, vertical, with an arrowhead at the top, labelled beta."/>
+                          <annotation ref="beta-head" text="The arrowhead at the top of the beta axis."/>
+                          <annotation ref="label-beta" text="The label beta, left of the beta axis's arrowhead."/>
+                          <annotation ref="arrowhead" text="The arrowhead at N prime, pointing from M prime to N prime."/>
+                          <annotation ref="upper-curve" text="The upper boundary of the region I, leaving the origin steeply, passing through N prime, and flattening towards the point pi over 2, pi over 2."/>
+                          <annotation ref="corner" text="The rounded corner of the region at the point pi over 2, pi over 2, where the two boundary curves meet."/>
+                          <annotation ref="lower-curve" text="The lower boundary of the region I, leaving the origin at a shallow slope, passing through M prime, and rising steeply to the point pi over 2, pi over 2."/>
+                          <annotation ref="corner-label" text="The label pi over 2, pi over 2 at the upper right corner of the region."/>
+                          <annotation ref="segment-MN" text="The segment M prime N prime, one of the parallel lines described by the image of a line M N of the triangle T one, with an arrowhead at N prime on the upper curve."/>
+                          <annotation ref="label-N" text="The label N prime, at the arrow's end on the upper curve."/>
+                          <annotation ref="label-M" text="The label M prime, at the segment's start on the lower curve."/>
+                          <annotation ref="label-I" text="The label I, inside the region."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -405,8 +573,59 @@
             <!-- Original: Fig. 4 -->
             <figure xml:id="miles-1912-figure-arc-one-cusp">
                 <caption/>
-                <image source="miles-1912-figure-4" width="90%">
+                <image width="90%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/miles-1912-figure-4.pdf, which stays beside it. -->
                     <description><p>Two arches of a cycloid hanging below a horizontal line, meeting at a cusp on the line. Point A is on the left part of the first arch, point B on the right part of the second arch. The tangent at A runs down to the right with an arrow; the tangent at B runs up steeply to the right with an arrow; the chord AB is drawn and extended to the right. The angle alpha is marked at A between the tangent and the chord, and the angle beta at B.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="miles-1912-figure-4-diagram">
+                        <diagram dimensions="(1483,400)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1483,400)">
+                            <definition>A=(285,203)</definition>
+                            <definition>B=(1182.3,291.4)</definition>
+                            <definition>C=(701,310)</definition>
+
+                            <line at="base" endpoints="((30,314.6),(1442,305.2))" thickness="5.5"/>
+
+                            <spline at="arch-one" stroke="black" thickness="3.5"
+                              points="((211,311),(214,300),(220.8,280),(231,260),(246,240),A,(325,186.5),(350,177.5),(375,169.8),(400,164),(450,159.2),(500,162.8),(550,174),(600,194.2),(625,209.8),(650,229.8),(669.5,250),(684.5,270),(694.8,290),C)"/>
+                            <spline at="arch-two" stroke="black" thickness="3.5"
+                              points="(C,(704.5,300),(711,280),(720,260),(732.8,240),(749.2,220),(772.5,200),(800,182.5),(850,163.5),(900,155.2),(925,153.8),(950,154.5),(1000,161.5),(1050,175.5),(1075,186),(1100,198.8),(1125,215.5),(1150,239.5),(1167,265),B,(1188,307))"/>
+
+                            <line at="tangent-a" endpoints="((73,341),(562,20.5))" thickness="4.5"/>
+                            <polygon at="arrow-a" points="((572,14),(563.0,25.9),(557.6,17.5))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                            <line at="tangent-b" endpoints="((1076,15),(1206,359))" thickness="4.5"/>
+                            <polygon at="arrow-b" points="((1210,370),(1200.4,358.7),(1209.8,355.1))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                            <line at="chord" endpoints="((240,197.6),(1440,316.7))" thickness="3.5"/>
+                            <polygon at="arrow-chord" points="((1451,317.8),(1436.6,321.4),(1437.6,311.4))" closed="yes" fill="black" stroke="black" thickness="1"/>
+
+                            <arc at="angle-alpha" center="A" radius="34" range="(-22,5.7)" degrees="yes" stroke="black" thickness="2"/>
+                            <arc at="angle-beta" center="B" radius="29" range="(5.7,68.9)" degrees="yes" stroke="black" thickness="2"/>
+
+                            <label at="label-a" anchor="(276,185)" alignment="c"><m>A</m></label>
+                            <label at="label-alpha" anchor="(345,192.5)" alignment="c"><m>\alpha</m></label>
+                            <label at="label-b" anchor="(1194,275)" alignment="c"><m>B</m></label>
+                            <label at="label-beta" anchor="(1224,325)" alignment="c"><m>\beta</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Two arches of a cycloid hanging below a horizontal line and meeting at a cusp on it, with a point A on the first arch and a point B on the second, the tangents at A and B, and the chord A B extended to the right.">
+                              <annotation ref="base" text="The horizontal line on which the cycloid's cusps lie."/>
+                              <annotation ref="arch-one" text="The first arch of the cycloid, from the line down through A and up to the cusp."/>
+                              <annotation ref="arch-two" text="The second arch of the cycloid, from the cusp down and up again through B to the line."/>
+                              <annotation ref="tangent-a" text="The tangent at A, running down to the right and ending in an arrow."/>
+                              <annotation ref="tangent-b" text="The tangent at B, running steeply up to the right and ending in an arrow above the line."/>
+                              <annotation ref="arrow-a" text="The arrowhead at the lower end of the tangent at A."/>
+                              <annotation ref="arrow-b" text="The arrowhead at the upper end of the tangent at B."/>
+                              <annotation ref="arrow-chord" text="The arrowhead at the right end of the extended chord."/>
+                              <annotation ref="chord" text="The chord A B, extended to the right beyond B and ending in an arrow."/>
+                              <annotation ref="angle-alpha" text="A small arc at A marking the angle alpha between the chord and the arch."/>
+                              <annotation ref="angle-beta" text="A small arc at B marking the angle beta between the chord and the tangent at B."/>
+                              <annotation ref="label-a" text="The label A, below and left of the point A."/>
+                              <annotation ref="label-alpha" text="The label alpha, to the right of A between the chord and the tangent."/>
+                              <annotation ref="label-b" text="The label B, just below and right of the point B."/>
+                              <annotation ref="label-beta" text="The label beta, above the line, right of the tangent at B."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -570,8 +789,149 @@
             <!-- Original: Fig. 5 -->
             <figure xml:id="miles-1912-figure-regions-two-three">
                 <caption/>
-                <image source="miles-1912-figure-5" width="60%">
+                <image width="60%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/miles-1912-figure-5.pdf, which stays beside it. -->
                     <description><p>The alpha beta plane with both axes. Labelled points: (minus pi, 0) on the negative alpha-axis, (0, minus pi) on the negative beta-axis, and the four corners (minus pi over 2, pi over 2), (pi over 2, pi over 2), (pi over 2, minus pi over 2), (minus pi over 2, minus pi over 2). A straight line joins (minus pi over 2, pi over 2) to (pi over 2, minus pi over 2) through the origin. Region II, in the upper right, is bounded by this diagonal, a curve sagging slightly below the line from (minus pi over 2, pi over 2) to (pi over 2, pi over 2), and a curve bowing inward from (pi over 2, pi over 2) to (pi over 2, minus pi over 2); dashed curves lie just outside these two curves. Region III, in the lower left, is bounded by the diagonal, a curve from (minus pi over 2, pi over 2) down to (minus pi over 2, minus pi over 2) bowing outward slightly, and a curve from (minus pi over 2, minus pi over 2) to (pi over 2, minus pi over 2). Further curves run from (minus pi, 0) up to (minus pi over 2, pi over 2), and from (0, minus pi) up to (pi over 2, minus pi over 2), and straight lines join (minus pi, 0) to (minus pi over 2, minus pi over 2) and on to (0, minus pi).</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="miles-1912-figure-5-diagram">
+                        <diagram dimensions="(1117,1133)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1117,1133)">
+                            <definition>O=(663,639.5)</definition>
+                            <definition>A=(97,640)</definition>
+                            <definition>B=(662.5,61)</definition>
+                            <definition>TL=(384,925.6)</definition>
+                            <definition>TR=(950,931)</definition>
+                            <definition>BR=(945,351)</definition>
+                            <definition>BL=(376.5,348.5)</definition>
+
+                            <group at="alpha-axis">
+                              <line endpoints="((23,639.4),(1074,642.8))" thickness="5"/>
+                              <polygon stroke="black" fill="black" thickness="1" closed="yes"
+                                points="((1083,643),(1068,650.5),(1072,643),(1068,635.5))"/>
+                            </group>
+                            <group at="beta-axis">
+                              <line endpoints="((662,24),(666.4,1117))" thickness="5"/>
+                              <polygon stroke="black" fill="black" thickness="1" closed="yes"
+                                points="((667.3,1130),(676.5,1110.5),(666.6,1115.5),(656,1111))"/>
+                            </group>
+
+                            <line at="diagonal" endpoints="(TL,BR)" thickness="3.5"/>
+
+                            <spline at="top-curve" stroke="black" thickness="3.5"
+                              points="(TL,(400,919.2),(450,904),(500,894.2),(550,888.2),(600,885.8),(663,887.5),(725,892.8),(800,903.2),(875,915.2),(925,925.5),TR)"/>
+                            <group at="top-dashed">
+                              <line endpoints="((390,924.4),(400,922.3))" thickness="2.5"/>
+                              <line endpoints="((406.5,921.3),(416.5,919.8))" thickness="2.5"/>
+                              <line endpoints="((423,918.9),(433,917.3))" thickness="2.5"/>
+                              <line endpoints="((439.5,916.2),(449.5,914.5))" thickness="2.5"/>
+                              <line endpoints="((456,913.4),(466,911.7))" thickness="2.5"/>
+                              <line endpoints="((472.5,910.7),(482.5,909.2))" thickness="2.5"/>
+                              <line endpoints="((489,908.4),(499,907.1))" thickness="2.5"/>
+                              <line endpoints="((505.5,906.3),(515.5,905))" thickness="2.5"/>
+                              <line endpoints="((522,904.2),(532,903))" thickness="2.5"/>
+                              <line endpoints="((538.5,902.4),(548.5,901.4))" thickness="2.5"/>
+                              <line endpoints="((555,900.9),(565,900.4))" thickness="2.5"/>
+                              <line endpoints="((571.5,900.1),(581.5,899.5))" thickness="2.5"/>
+                              <line endpoints="((588,899.2),(598,898.6))" thickness="2.5"/>
+                              <line endpoints="((604.5,898.3),(614.5,898))" thickness="2.5"/>
+                              <line endpoints="((621,897.9),(631,897.8))" thickness="2.5"/>
+                              <line endpoints="((637.5,897.7),(647.5,897.7))" thickness="2.5"/>
+                              <line endpoints="((654,897.7),(664,897.7))" thickness="2.5"/>
+                              <line endpoints="((670.5,897.7),(680.5,897.8))" thickness="2.5"/>
+                              <line endpoints="((687,897.8),(697,898))" thickness="2.5"/>
+                              <line endpoints="((703.5,898.3),(713.5,898.6))" thickness="2.5"/>
+                              <line endpoints="((720,898.7),(730,898.8))" thickness="2.5"/>
+                              <line endpoints="((736.5,898.9),(746.5,899.1))" thickness="2.5"/>
+                              <line endpoints="((753,899.2),(763,899.4))" thickness="2.5"/>
+                              <line endpoints="((769.5,899.5),(781,900))" thickness="2.5"/>
+                            </group>
+
+                            <spline at="right-curve" stroke="black" thickness="3.5"
+                              points="(TR,(942.8,900),(932.5,850),(922.2,800),(915,750),(909.8,700),(906.5,650),(905,600),(907,520),(908.5,500),(913.8,460),(922,420),(927.2,400),(934,380),BR)"/>
+                            <group at="right-dashed">
+                              <line endpoints="((925.1,805),(924.4,795))" thickness="2.5"/>
+                              <line endpoints="((924,788),(923.3,778))" thickness="2.5"/>
+                              <line endpoints="((922.7,771),(921.8,761))" thickness="2.5"/>
+                              <line endpoints="((921.2,754),(920.4,744))" thickness="2.5"/>
+                              <line endpoints="((919.8,737),(919.2,727))" thickness="2.5"/>
+                              <line endpoints="((918.8,720),(918.2,710))" thickness="2.5"/>
+                              <line endpoints="((917.8,703),(917.4,693))" thickness="2.5"/>
+                              <line endpoints="((917.1,686),(916.8,676))" thickness="2.5"/>
+                              <line endpoints="((916.6,669),(916.3,659))" thickness="2.5"/>
+                              <line endpoints="((916.3,652),(916.3,642))" thickness="2.5"/>
+                              <line endpoints="((916.3,635),(916.3,625))" thickness="2.5"/>
+                              <line endpoints="((916.4,618),(916.7,608))" thickness="2.5"/>
+                              <line endpoints="((916.9,601),(917.2,591))" thickness="2.5"/>
+                              <line endpoints="((917.4,584),(917.8,574))" thickness="2.5"/>
+                              <line endpoints="((918.2,567),(918.7,557))" thickness="2.5"/>
+                              <line endpoints="((919,550),(919.5,540))" thickness="2.5"/>
+                              <line endpoints="((920.5,533),(921.5,523))" thickness="2.5"/>
+                              <line endpoints="((922.1,516),(922.9,506))" thickness="2.5"/>
+                              <line endpoints="((923.5,499),(924.4,489))" thickness="2.5"/>
+                              <line endpoints="((925,482),(926,472))" thickness="2.5"/>
+                              <line endpoints="((926.8,465),(928.2,455))" thickness="2.5"/>
+                              <line endpoints="((929.3,448),(930.8,438))" thickness="2.5"/>
+                              <line endpoints="((931.6,431),(933,421))" thickness="2.5"/>
+                              <line endpoints="((934,414),(935.8,404))" thickness="2.5"/>
+                              <line endpoints="((936.6,397),(938.5,387))" thickness="2.5"/>
+                              <line endpoints="((939.8,380),(941.5,370))" thickness="2.5"/>
+                              <line endpoints="((942.8,363),(944.6,353))" thickness="2.5"/>
+                            </group>
+
+                            <spline at="left-curve" stroke="black" thickness="3.5"
+                              points="(TL,(370.5,875),(361.5,825),(354.8,775),(350,725),(347.2,675),(345.5,625),(346.5,575),(349.5,525),(354.2,475),(361.8,425),(371.2,375),BL)"/>
+
+                            <spline at="bottom-curve" stroke="black" thickness="3.5"
+                              points="(BL,(425,337.2),(475,328.2),(525,321.5),(575,317),(625,315),(675,314.2),(725,315.8),(775,319.8),(825,325.8),(875,333.8),(925,344.2),BR)"/>
+
+                            <spline at="upper-left-curve" stroke="black" thickness="4"
+                              points="(A,(125,661.8),(175,700),(225,744.5),(275,795),(325,852.5),(350,884),TL)"/>
+                            <spline at="lower-right-curve" stroke="black" thickness="4"
+                              points="(B,(675,76),(700,110.2),(750,171.2),(800,225),(850,272.2),(900,314),BR)"/>
+
+                            <polygon at="lower-left-lines" stroke="black" thickness="3.5" points="((92.5,640),BL,B)"/>
+
+                            <point at="dot-TL" p="TL" size="3" fill="black"/>
+
+                            <label at="label-beta" anchor="(637,1090)" alignment="c" scale="2"><m>\beta</m></label>
+                            <label at="label-alpha" anchor="(1068,622)" alignment="c" scale="2"><m>\alpha</m></label>
+                            <label at="label-A" anchor="(60,614)" alignment="c" scale="1.3"><m>(-\pi,0)</m></label>
+                            <label at="label-B" anchor="(709,50)" alignment="c" scale="1.4"><m>(0,-\pi)</m></label>
+                            <label at="label-TL" anchor="(305,920)" alignment="c" scale="2"><m>\left(-\frac{\pi}{2},\frac{\pi}{2}\right)</m></label>
+                            <label at="label-TR" anchor="(1016,924)" alignment="c" scale="2"><m>\left(\frac{\pi}{2},\frac{\pi}{2}\right)</m></label>
+                            <label at="label-BL" anchor="(294,336)" alignment="c" scale="2"><m>\left(-\frac{\pi}{2},-\frac{\pi}{2}\right)</m></label>
+                            <label at="label-BR" anchor="(1009,347)" alignment="c" scale="2"><m>\left(\frac{\pi}{2},-\frac{\pi}{2}\right)</m></label>
+                            <label at="label-II" anchor="(790,785)" alignment="c" scale="2"><m>II</m></label>
+                            <label at="label-III" anchor="(510,513)" alignment="c" scale="2"><m>III</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="The alpha beta plane with regions two and three, bounded by curves through the points minus pi over 2 comma pi over 2, pi over 2 comma pi over 2, pi over 2 comma minus pi over 2, and minus pi over 2 comma minus pi over 2.">
+                              <annotation ref="alpha-axis" text="The alpha axis, horizontal, with an arrowhead at the right."/>
+                              <annotation ref="beta-axis" text="The beta axis, vertical, with an arrowhead at the top."/>
+                              <annotation ref="diagonal" text="A straight line from minus pi over 2 comma pi over 2 through the origin to pi over 2 comma minus pi over 2, separating region two from region three."/>
+                              <annotation ref="top-curve" text="A curve sagging slightly from minus pi over 2 comma pi over 2 to pi over 2 comma pi over 2, the upper boundary of region two."/>
+                              <annotation ref="top-dashed" text="A dashed curve just above the upper boundary, from minus pi over 2 comma pi over 2, meeting the solid curve to the right of the beta axis."/>
+                              <annotation ref="right-curve" text="A curve bowing inward from pi over 2 comma pi over 2 down to pi over 2 comma minus pi over 2, the right boundary of region two."/>
+                              <annotation ref="right-dashed" text="A dashed curve just to the right of the right boundary, leaving it in the upper part and ending at pi over 2 comma minus pi over 2."/>
+                              <annotation ref="left-curve" text="A curve bowing slightly outward from minus pi over 2 comma pi over 2 down to minus pi over 2 comma minus pi over 2, the left boundary of region three."/>
+                              <annotation ref="bottom-curve" text="A curve sagging slightly from minus pi over 2 comma minus pi over 2 to pi over 2 comma minus pi over 2, the lower boundary of region three."/>
+                              <annotation ref="upper-left-curve" text="A curve rising from minus pi comma 0 to minus pi over 2 comma pi over 2."/>
+                              <annotation ref="lower-right-curve" text="A curve rising from 0 comma minus pi to pi over 2 comma minus pi over 2."/>
+                              <annotation ref="lower-left-lines" text="Straight lines from minus pi comma 0 to minus pi over 2 comma minus pi over 2 and on to 0 comma minus pi."/>
+                              <annotation ref="dot-TL" text="A dot at the point minus pi over 2 comma pi over 2."/>
+                              <annotation ref="label-beta" text="The label beta of the vertical axis."/>
+                              <annotation ref="label-alpha" text="The label alpha of the horizontal axis."/>
+                              <annotation ref="label-A" text="The label minus pi comma 0, below the point on the negative alpha axis."/>
+                              <annotation ref="label-B" text="The label 0 comma minus pi, to the right of the point on the negative beta axis."/>
+                              <annotation ref="label-TL" text="The label minus pi over 2 comma pi over 2."/>
+                              <annotation ref="label-TR" text="The label pi over 2 comma pi over 2."/>
+                              <annotation ref="label-BL" text="The label minus pi over 2 comma minus pi over 2."/>
+                              <annotation ref="label-BR" text="The label pi over 2 comma minus pi over 2."/>
+                              <annotation ref="label-II" text="The label two, in region two."/>
+                              <annotation ref="label-III" text="The label three, in region three."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

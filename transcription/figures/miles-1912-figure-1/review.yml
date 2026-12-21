@@ -1,0 +1,9 @@
+figure: miles-1912-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "chord-arrow annotation; right end of the chord, near x = 935-987"
+    scan_shows: "The extended chord crosses the horizontal line near x = 935 and goes on about 50 units past the crossing. Its arrowhead (near x = 985, y = 318) sits just above the right end of the horizontal line, which also continues to about x = 980."
+    redraw_shows: "The drawing matches the scan. The annotation says the arrowhead is 'on the horizontal line' (and the chord annotation says it is extended 'until it reaches the horizontal line'). That suggests the chord stops where it meets the line, but it actually crosses the line and ends a little beyond it."
+    confidence: low
+summary: "The redraw matches the scan closely: all lines, the cycloid arc, the arrowheads, the three angle arcs (with arrowheads at the same ends), and the labels A, B, C, alpha, beta, delta, all in place and with the same crossings. The only finding is a small imprecision in how the annotations describe the end of the extended chord."

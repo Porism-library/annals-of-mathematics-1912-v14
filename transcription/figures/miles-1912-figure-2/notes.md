@@ -1,0 +1,7 @@
+# miles-1912 Fig. 2: notes
+
+- Crop is 688 x 1333. Measurements came from `sample 20` on columns and rows, with zooms at N, at the corner (-π/2,-π/2), at both axis arrowheads and at the u-axis's left end.
+- Axes: the u axis runs at y≈257→255 from x=50 to an arrow tip at (656,255). The v axis leans slightly, from (257,17) to a tip at (261,1311). Both are about 5.5 wide. The box lines and diagonals are about 4 wide.
+- Lowest shape: triangle T₁ only. Its corners are (93,94), (93,427) and (428,427). The two sides of the lower-right half are not drawn, as the description says. Square 2 runs from y=427 to y=774.5 with x from 93 to 428.5. Square n runs from y=856.5 to y=1207 with x from 95 to 429.5. The left edges lean slightly to the right going up, as printed. Each diagonal joins its square's lower-left and upper-right corners.
+- Line MN: it is parallel to the diagonal (v−u≈57), as the text's v−u=δ requires. It runs from M=(92.5,150) on the left side to the arrow tip N=(370,427) on the top side. I drew the arrowheads (MN, u, v) as small filled polygons sized from the zooms, because the `arrows` attribute produced no visible head in the redraw.
+- Labels: the coordinate labels are set as display fractions to match the printed size of π/2. The top-right label reads "(π/2, (2n+1) π/2)". A small stray mark under its last fraction looks like a printing speck, and I left it out. The italic u and v at the arrow tips are worn but readable.

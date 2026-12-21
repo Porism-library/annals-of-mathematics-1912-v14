@@ -1,0 +1,15 @@
+figure: emch-1912-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "circle R2, its left arc inside R1, from Y1 through M to X1 (x about 705-830, y 215-500)"
+    scan_shows: "R2 is drawn in two weights. The arc outside R1 (Y1 over the top, through Z, round to X1) is heavy. The arc inside R1, through M, is a thin line, about as thin as the rays and as R1's own arc between Y1 and X1, so the lens between the circles has two equally thin sides."
+    redraw_shows: "R2 is one heavy stroke all round (thickness 4), so its inner arc through M is as heavy as its outer arc and visibly heavier than R1's inner arc (thickness 2.5) beside it."
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "circle R1, left side at x about 83, y about 412-414, and lower left at the 215 degree join (about x 150, y 197)"
+    scan_shows: "R1 is one smooth closed curve with no breaks or jogs."
+    redraw_shows: "R1 is built from arcs with two different centres and radii ((460.7,416.7) r 377.2 and (460,414) r 377.8). At 180 degrees the ends miss each other by about 1.3 units across and 2 units up, which leaves a small visible step in the left side of the circle. At 215 degrees the stroke thickness changes suddenly from 4 to 3.2, which also shows as a small jog."
+    confidence: medium
+summary: "Every point, line, circle and label is present and in place, the crossings match the scan, and the annotations are correct. Two style faults: R2's inner arc is heavy where the scan draws it thin, and R1 has a small step where two of its arcs with different centres meet."
