@@ -193,11 +193,85 @@
         <!-- Original: Fig. 1, printed on page 61 (PDF 63) between the display and the word "results" -->
         <figure xml:id="emch-1912-figure-1">
             <caption/>
-            <image source="emch-1912-figure-1" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/emch-1912-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     A large circle R sub 1 through the points X and Y at its top and bottom, and a smaller circle R sub 2 through Y sub 1, Z and X sub 1, the two circles crossing.
                     The triangle X Y Z with the segment Z sub 1 Z across the middle through M; rays labelled p sub 1, p sub 2, q sub 1, q sub 2 join the points.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="emch-1912-figure-1-diagram">
+                    <diagram dimensions="(1100,867)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1100,867)">
+                        <definition>X=(472.5,793.8)</definition>
+                        <definition>Y=(456.3,35.6)</definition>
+                        <definition>Z=(1017.5,346.9)</definition>
+                        <definition>X1=(779.4,214.4)</definition>
+                        <definition>Y1=(828.1,502.5)</definition>
+                        <definition>Z1=(461.3,353.1)</definition>
+                        <definition>M=(706.3,350.6)</definition>
+
+                        <group at="R1">
+                          <arc center="(460.7,416.7)" radius="377.2" range="(13.1,180.7)" degrees="yes" stroke="black" thickness="4"/>
+                          <arc center="(460,414)" radius="377.8" range="(180,215)" degrees="yes" stroke="black" thickness="4"/>
+                          <arc center="(460,414)" radius="377.8" range="(215,270)" degrees="yes" stroke="black" thickness="3.2"/>
+                          <arc center="(460,414)" radius="377.8" range="(270,373.5)" degrees="yes" stroke="black" thickness="2.5"/>
+                        </group>
+                        <circle at="R2" center="(861.5,349)" radius="157" stroke="black" thickness="4"/>
+
+                        <group at="lines">
+                          <polygon at="XY" points="(X,Z1,Y)" stroke="black" thickness="2"/>
+                          <line at="Z1Z" endpoints="(Z1,Z)" thickness="2.5"/>
+                          <line at="p1" endpoints="(X,X1)" thickness="2"/>
+                          <line at="q1" endpoints="(Y,Y1)" thickness="2"/>
+                          <line at="q2" endpoints="(X,Z)" thickness="2.2"/>
+                          <line at="p2" endpoints="(Y,Z)" thickness="2"/>
+                        </group>
+
+                        <group at="points">
+                          <circle center="X" radius="5.2" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Y" radius="4.8" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="Z" radius="4.8" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="X1" radius="4.5" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="Z1" radius="4.5" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="M" radius="4.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Y1" radius="10.2" stroke="black" fill="white" thickness="3.5"/>
+                          <circle center="Y1" radius="5.5" stroke="black" fill="white" thickness="2"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(473.8,816)" alignment="c"><m>X</m></label>
+                          <label anchor="(456,12)" alignment="c"><m>Y</m></label>
+                          <label anchor="(1040,348.8)" alignment="c"><m>Z</m></label>
+                          <label anchor="(787,195)" alignment="c"><m>X_1</m></label>
+                          <label anchor="(850,524)" alignment="c"><m>Y_1</m></label>
+                          <label anchor="(443,351)" alignment="c"><m>Z_1</m></label>
+                          <label anchor="(676,362)" alignment="c"><m>M</m></label>
+                          <label anchor="(78,536)" alignment="c"><m>R_1</m></label>
+                          <label anchor="(980,488)" alignment="c"><m>R_2</m></label>
+                          <label anchor="(620,560)" alignment="c"><m>p_1</m></label>
+                          <label anchor="(595,136)" alignment="c"><m>p_2</m></label>
+                          <label anchor="(564,208)" alignment="c"><m>q_1</m></label>
+                          <label anchor="(685,645)" alignment="c"><m>q_2</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two crossing circles R one and R two, the triangle X Y Z with its three altitudes meeting at M, and the rays p one, p two, q one, q two.">
+                          <annotation ref="R1" text="The large circle R one, through X at the top, Y at the bottom, Y one and X one."/>
+                          <annotation ref="R2" text="The smaller circle R two, through Y one, Z, X one and M; it crosses R one at Y one and X one."/>
+                          <annotation ref="lines" text="The sides and altitudes of the triangle X Y Z.">
+                            <annotation ref="XY" text="The side X Y, from X down through Z one to Y."/>
+                            <annotation ref="Z1Z" text="The altitude from Z, the segment from Z one through M to Z."/>
+                            <annotation ref="p1" text="The ray p one, the altitude from X through M to X one."/>
+                            <annotation ref="q1" text="The ray q one, the altitude from Y through M to Y one."/>
+                            <annotation ref="q2" text="The ray q two, the side X Z through Y one."/>
+                            <annotation ref="p2" text="The ray p two, the side Y Z through X one."/>
+                          </annotation>
+                          <annotation ref="points" text="Small open circles mark X, Y, Z, X one, Z one and M; a double circle marks Y one."/>
+                          <annotation ref="labels" text="The labels of the points, circles and rays."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -678,11 +752,156 @@
         <!-- Original: Fig. 4, printed on page 69 (PDF 71) -->
         <figure xml:id="emch-1912-figure-4">
             <caption/>
-            <image source="emch-1912-figure-4" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/emch-1912-figure-4.pdf, which stays beside it. -->
                 <description><p>
                     The cubic for P at infinity (labelled P equals infinity at the top), a heavy curve through A sub 2, B sub 3 and A sub 1 on the horizontal axis, symmetric about B sub 3, with the asymptote m.
                     Circles S sub 1, S sub 2, C, T prime and K; points A, A prime, sigma sub 1, sigma sub 2; the ray T parallel to m.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="emch-1912-figure-4-diagram">
+                    <diagram dimensions="(883,942)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,883,942)">
+                        <definition>A=(381.9,618)</definition>
+                        <definition>Ap=(501.5,369.3)</definition>
+                        <definition>App=(730.3,244.8)</definition>
+                        <definition>A2=(413,429)</definition>
+                        <definition>B3=(556.5,431)</definition>
+                        <definition>A1=(701,432.5)</definition>
+                        <definition>s1=(554.5,550)</definition>
+                        <definition>s2=(308,428.7)</definition>
+
+                        <!-- broken lines: start points and unit directions (the dashes are drawn segment by segment) -->
+                        <definition>Pm=(352.5,867)</definition>
+                        <definition>um=((754.5,7)-Pm)/949.6</definition>
+                        <definition>Pt=(282,833)</definition>
+                        <definition>ut=((666.5,7)-Pt)/911.1</definition>
+                        <definition>P1=(197,594.7)</definition>
+                        <definition>u1=((830,307.4)-P1)/695.1</definition>
+                        <definition>u2=((719,257)-A)/493.9</definition>
+                        <definition>u3=(s1-s2)/274.7</definition>
+
+                        <!-- axes -->
+                        <line at="x-axis" endpoints="((61.8,424.5),(853,434.5))" thickness="1.5"/>
+                        <line at="y-axis" endpoints="((552.7,873),(558.5,7))" thickness="1.1"/>
+
+                        <!-- circles -->
+                        <circle at="S1" center="s1" radius="187" stroke="black" thickness="1.4"/>
+                        <circle at="S2" center="(308.5,427.5)" radius="203.5" stroke="black" thickness="1.8"/>
+                        <circle at="C" center="(556,430.5)" radius="256.5" stroke="black" thickness="1.4"/>
+                        <group at="K">
+                          <repeat parameter="k=0..99">
+                            <arc center="(556,430)" radius="145" range="(k*3.6,k*3.6+2.4)" degrees="yes" stroke="black" thickness="1.4"/>
+                          </repeat>
+                        </group>
+                        <group at="T-prime">
+                          <arc center="(430.1,488)" radius="138.7" range="(-24.3,301)" degrees="yes" stroke="black" thickness="1.4"/>
+                          <repeat parameter="k=0..11">
+                            <arc center="(430.1,488)" radius="138.7" range="(-59+k*2.9,-57.8+k*2.9)" degrees="yes" stroke="black" thickness="1.3"/>
+                          </repeat>
+                        </group>
+
+                        <!-- tangents parallel to m at A2 and A1, and line through B3 -->
+                        <line at="tangent-A2" endpoints="((300.3,665),(510.5,220))" thickness="1.1"/>
+                        <line at="tangent-A1" endpoints="((606.6,634),(782,253.3))" thickness="1.1"/>
+                        <line at="line-B3" endpoints="((643.5,623.5),(470,234.5))" thickness="1.1"/>
+
+                        <!-- asymptote m: dot, gap, long dash, gap -->
+                        <group at="m">
+                          <repeat parameter="k=0..20">
+                            <line endpoints="(Pm+(k*44)*um,Pm+(k*44+2)*um)" thickness="1.3"/>
+                            <line endpoints="(Pm+(k*44+7)*um,Pm+(k*44+39)*um)" thickness="1.3"/>
+                          </repeat>
+                          <line endpoints="(Pm+924*um,Pm+926*um)" thickness="1.3"/>
+                          <line endpoints="(Pm+931*um,Pm+949.6*um)" thickness="1.3"/>
+                        </group>
+
+                        <!-- ray T: short dashes -->
+                        <group at="T">
+                          <repeat parameter="k=0..82">
+                            <line endpoints="(Pt+(k*11)*ut,Pt+(k*11+5)*ut)" thickness="1.2"/>
+                          </repeat>
+                        </group>
+
+                        <!-- dashed lines -->
+                        <group at="dashed-lines">
+                          <line endpoints="((164.4,609.4),(197,594.7))" thickness="2.8"/>
+                          <repeat parameter="k=0..72">
+                            <line endpoints="(P1+(k*9.5)*u1,P1+(k*9.5+5)*u1)" thickness="1.3"/>
+                          </repeat>
+                          <repeat parameter="k=0..61">
+                            <line endpoints="(A+(k*8)*u2,A+(k*8+3)*u2)" thickness="1.3"/>
+                          </repeat>
+                          <repeat parameter="k=0..28">
+                            <line endpoints="(s2+(k*9.5)*u3,s2+(k*9.5+5)*u3)" thickness="1.3"/>
+                          </repeat>
+                        </group>
+
+                        <!-- the cubic -->
+                        <spline at="cubic" stroke="black" thickness="3.5"
+                          points="((319,838),(333,800),(347.2,760),(359.5,720),(369.8,680),(376,650),A,(385.8,580),(389.5,540),(394.8,500),(400.5,470),(405.5,447),A2,(425,408),(450,384),(475,372),Ap,(525,380),(545,405),B3,(570,462),(600,490.2),(625,494.5),(650,487.5),(675,469),A1,(708.5,410),(713,385),(719,350),(722.5,320),(725.8,280),App,(735,200),(743.8,160),(751.8,130),(760.8,100),(771.2,70),(782.5,40),(787,29))"/>
+
+                        <!-- brace and P = infinity -->
+                        <path at="brace" start="(272.5,845)" stroke="black" thickness="2.2">
+                          <cubic-bezier controls="((285,855),(300,856),(307.5,868))"/>
+                          <cubic-bezier controls="((312,866),(330,874),(347.5,875))"/>
+                        </path>
+                        <label at="P-label" anchor="(287.5,880)" alignment="c"><m>P=\infty</m></label>
+
+                        <!-- points -->
+                        <group at="points">
+                          <circle center="A2" radius="5" stroke="black" thickness="1.6"/>
+                          <point p="A2" size="2.5" fill="white"/>
+                          <circle center="A1" radius="5" stroke="black" thickness="1.6"/>
+                          <point p="A1" size="2.5" fill="white"/>
+                          <circle center="B3" radius="5.5" stroke="black" thickness="1.6"/>
+                          <point p="B3" size="3" fill="black"/>
+                          <point p="A" size="2.2" fill="white"/>
+                          <point p="Ap" size="2.2" fill="white"/>
+                          <point p="App" size="2.2" fill="white"/>
+                          <point p="s1" size="2.2" fill="white"/>
+                          <point p="s2" size="2.2" fill="white"/>
+                        </group>
+
+                        <!-- labels -->
+                        <label at="label-A" anchor="(363.5,636.4)" alignment="c"><m>A</m></label>
+                        <label at="label-Ap" anchor="(501.7,345)" alignment="c"><m>A</m></label>
+                        <label at="label-App" anchor="(757,242)" alignment="c"><m>A''</m></label>
+                        <label at="label-A2" anchor="(447,443)" alignment="c"><m>A_2</m></label>
+                        <label at="label-B3" anchor="(588,443)" alignment="c"><m>B_3</m></label>
+                        <label at="label-A1" anchor="(730,443)" alignment="c"><m>A_1</m></label>
+                        <label at="label-s1" anchor="(575,550)" alignment="c"><m>\sigma_1</m></label>
+                        <label at="label-s2" anchor="(321,447)" alignment="c"><m>\sigma_2</m></label>
+                        <label at="label-K" anchor="(352,464)" alignment="c"><m>K</m></label>
+                        <label at="label-S1" anchor="(676.5,721.4)" alignment="c"><m>S_1</m></label>
+                        <label at="label-S2" anchor="(242.4,256.7)" alignment="c"><m>S_2</m></label>
+                        <label at="label-C" anchor="(806,537.3)" alignment="c"><m>C</m></label>
+                        <label at="label-Tp" anchor="(523.5,624)" alignment="c"><m>T'</m></label>
+                        <label at="label-T" anchor="(647,89)" alignment="c"><m>T</m></label>
+                        <label at="label-m" anchor="(400,815.5)" alignment="c"><m>m</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The circular cubic for P at infinity: a heavy serpentine curve through A sub 2, B sub 3 and A sub 1 on the horizontal axis, symmetric about B sub 3, with its asymptote m, and the circles and lines of its construction.">
+                          <annotation ref="x-axis" text="The horizontal coordinate axis, carrying sigma sub 2, A sub 2, B sub 3 and A sub 1."/>
+                          <annotation ref="y-axis" text="The vertical coordinate axis through B sub 3, carrying sigma sub 1."/>
+                          <annotation ref="cubic" text="The cubic, drawn heavy: from the top it falls through A to A sub 2, dips through the lower point A to B sub 3, its point of inflexion, rises over a hump to A sub 1, and falls through A double prime toward the bottom; it is symmetric about B sub 3."/>
+                          <annotation ref="m" text="The asymptote m, a dash-dot line of long dashes through B sub 3, falling from upper left to lower right."/>
+                          <annotation ref="T" text="The ray T, a line of short dashes parallel to m, through the two points A of the cubic."/>
+                          <annotation ref="tangent-A2" text="The tangent to the cubic at A sub 2, parallel to the asymptote m."/>
+                          <annotation ref="tangent-A1" text="The tangent to the cubic at A sub 1, parallel to the asymptote m."/>
+                          <annotation ref="line-B3" text="A straight line through B sub 3 rising to the right."/>
+                          <annotation ref="S1" text="The circle S sub 1 with center sigma sub 1 and radius sigma sub 1 A sub 2; it passes through A sub 2, A sub 1 and both points A."/>
+                          <annotation ref="S2" text="The circle S sub 2 about sigma sub 2, through the two points A of tangency."/>
+                          <annotation ref="C" text="The large circle C about B sub 3, through the upper point A and A double prime."/>
+                          <annotation ref="K" text="A dashed circle about B sub 3 through A sub 2 and A sub 1."/>
+                          <annotation ref="T-prime" text="The circle T prime through the two points A, tangent to the cubic at B sub 3; its arc from the lower A to B sub 3 is dotted."/>
+                          <annotation ref="dashed-lines" text="Broken construction lines: the dashed line sigma sub 2 sigma sub 1, perpendicular to m, labelled K; a dotted line from the upper A through B sub 3 toward A double prime; and a dashed line through B sub 3 from upper left to lower right, starting with a short heavy stroke."/>
+                          <annotation ref="brace" text="A brace over the upper ends of T and m, under the legend P equals infinity."/>
+                          <annotation ref="P-label" text="The legend P equals infinity."/>
+                          <annotation ref="points" text="Small open circles at A, the lower A, A double prime, sigma sub 1 and sigma sub 2; ringed points at A sub 2 and A sub 1; a ringed black point at B sub 3."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>

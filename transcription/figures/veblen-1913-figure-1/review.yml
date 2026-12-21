@@ -1,0 +1,9 @@
+figure: veblen-1913-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "the rising line, from just below x_2^0 (x ~ 260, y ~ 240) up to about x ~ 330, y ~ 450 (the lower part of the edge x_3^1)"
+    scan_shows: "This stretch of the rising line prints noticeably fainter and thinner than the other lines (the overlay is blue here). It looks like ink fading or wear in the printing, not a deliberately lighter line: the same line is full weight above y ~ 450 and below y ~ 200."
+    redraw_shows: "The whole line is drawn at the same full weight as the other two lines."
+    confidence: low
+summary: "Faithful: the three lines, the three open-circle vertices, their positions and crossings, and all 19 labels (characters, sub- and superscripts, sides) match the scan, and the annotations are correct. The only difference is a faint stretch of the rising line in the scan, which is most likely print wear."

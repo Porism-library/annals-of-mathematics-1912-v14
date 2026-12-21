@@ -1,0 +1,45 @@
+figure: emch-1912-figure-3
+findings:
+  - kind: topology
+    severity: must-fix
+    where: "upper-left branch of Q1 (Q1-left), between x = 500 and x = 650, y = 680 to 730"
+    scan_shows: "The straight upper-left arm of Q1 keeps going down and to the right past about (505,730) and crosses circle S1 near (516,724). It goes on through (537,712) and (557,705), meets the heavy cubic's arc just right of H near (565,701), then runs as a thin line just under that arc to B3. It does not turn down towards A2."
+    redraw_shows: "The Q1-left spline turns sharply at about (505,712) and runs down beside circle S1 (within about 3 to 5 units of it) to A2. From A2 it goes on to the lower-left end at (205,267). The piece from (516,724) to the cubic and on to B3 is missing, and the hook down to A2 doubles S1."
+    confidence: medium
+  - kind: missing
+    severity: must-fix
+    where: "a thin straight line from P to A2, through about (589,826), (572,788) and (542,716)"
+    scan_shows: "A thin solid straight line runs from P down and to the left to A2. It is distinct from the heavy stroke and dashed line from P towards H, which lie about 15 to 25 units to its right, and from circle S1, which lies to its left."
+    redraw_shows: "No line from P to A2. The nearest strokes are the dashed PH line (about 12 to 20 units to the right, and ending at (518,593), not at A2) and the Q1-left hook."
+    confidence: medium
+  - kind: missing
+    severity: must-fix
+    where: "just left of the cubic above P, from about (556,1007) to (588,950)"
+    scan_shows: "A short thin straight line beside the heavy cubic, about 15 units to its left at the top. It starts at (556,1007) and runs down into the cubic near (588,950), just above P. It looks like the tangent at P that the text mentions."
+    redraw_shows: "Only the heavy cubic. The thin line is absent."
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "circle S1, upper-left arc from A2 to about (640,815)"
+    scan_shows: "The arc runs through about (510,710), (535,749), (565,779) and (640,815), about 205 to 213 units from the redraw's centre (689.7,607.5)."
+    redraw_shows: "Radius 203.6, so the upper-left part of the arc lies about 3 to 9 units inside the scan's."
+    confidence: low
+  - kind: annotation
+    severity: must-fix
+    where: "annotation for Q1-left"
+    scan_shows: "(The annotation should describe the drawn branch.)"
+    redraw_shows: "The annotation says the branch 'comes down to B sub 3 and goes on to the lower right', but the drawn Q1-left goes from the upper left to A2 and then to the lower left. It never reaches B3 or the lower right. Annotation and drawing contradict each other."
+    confidence: high
+  - kind: annotation
+    severity: minor
+    where: "annotation ref=\"Q1-lower\""
+    scan_shows: "(n/a)"
+    redraw_shows: "One annotation refers to an element 'Q1-lower', but no element with that name exists in the diagram. The lower-left line is part of the Q1-left spline."
+    confidence: high
+  - kind: annotation
+    severity: minor
+    where: "annotation for circle C, 'through H prime'"
+    scan_shows: "C passes through or very near H'."
+    redraw_shows: "With centre (770,566.6) and radius 363, C passes about 7 units outside H' (454.5,402), so H' does not quite sit on it."
+    confidence: low
+summary: "The redraw has most parts in place, but near H and A2 it is wrong. The upper-left Q1 branch is joined to the wrong pieces: it hooks down to A2 instead of running on to the cubic and B3. The thin line P–A2 and the short tangent beside the cubic above P are missing. The Q1-left annotation contradicts the drawing, and one annotation points to an element that does not exist."

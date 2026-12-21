@@ -1,0 +1,271 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 14
+settled: 11
+figures:
+  dodd-1913-figure-1:
+    entry: dodd-1913
+    original: unlabelled figure, page 189, set to the right of the text
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.84
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.971
+      redraw_ink_matched: 0.974
+    note: "Faithful. Every line, circle, end point and label matches the scan within a line's width, and so do the tangencies: the inner circle touches the upper line at T1 and the outer circle touches the lower line at T2. The only issues are a T2 annotation that doesn't say T2 is a contact point and a doubtful weight difference in the scan. The small dot below the strip's lower end, near (266, 26), looks like a printing speck and was rightly left out."
+  emch-1912-figure-1:
+    entry: emch-1912
+    original: Fig. 1, printed on page 61 (PDF 63) between the display and the word "results"
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.92
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.929
+      redraw_ink_matched: 0.908
+    note: "Every point, line, circle and label is present and in place, the crossings match the scan, and the annotations are correct. Two style faults: R2's inner arc is heavy where the scan draws it thin, and R1 has a small step where two of its arcs with different centres meet."
+  emch-1912-figure-2:
+    entry: emch-1912
+    original: Fig. 2, printed on page 63 (PDF 65)
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.73
+    review:
+      findings: 3
+      must_fix: 2
+    match:
+      scan_ink_matched: 0.844
+      redraw_ink_matched: 0.426
+    note: The quadrangle, the diagonal points, P, P' and the rays from P match the scan well. But the scan has two converging broken lines between B2 and B3, apparently the ray P'B3 as well as the side B2B3, and the redraw merges them into one, so P' has no ray to B3. The line P'B1 is also drawn dotted where the scan shows short dashes.
+  emch-1912-figure-3:
+    entry: emch-1912
+    original: Fig. 3, printed on page 67 (PDF 69)
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 7.76
+    review:
+      findings: 7
+      must_fix: 4
+    match:
+      scan_ink_matched: 0.914
+      redraw_ink_matched: 0.748
+    note: 'The redraw has most parts in place, but near H and A2 it is wrong. The upper-left Q1 branch is joined to the wrong pieces: it hooks down to A2 instead of running on to the cubic and B3. The thin line P–A2 and the short tangent beside the cubic above P are missing. The Q1-left annotation contradicts the drawing, and one annotation points to an element that does not exist.'
+  emch-1912-figure-4:
+    entry: emch-1912
+    original: Fig. 4, printed on page 69 (PDF 71)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 4.7
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.965
+      redraw_ink_matched: 0.889
+    note: Every part of the scan (the cubic, five circles, axes, tangents, the broken lines m, T and the others, brace, point marks, labels) is in the redraw in the same place, style and crossings, and the annotations match. The blue along thin lines in the overlay comes from the scan's pale grey ink, not from a shift.
+  emch-1912-figure-5:
+    entry: emch-1912
+    original: Fig. 5, printed on page 70 (PDF 72) between "on the real axis" and "OA_1 · OA_2"
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 4.0
+    review:
+      findings: 3
+      must_fix: 2
+    match:
+      scan_ink_matched: 0.93
+      redraw_ink_matched: 0.749
+    note: 'Most of the redraw matches the scan closely: the cubic, the axes, the dotted circle, m with its arrow, the construction lines and the labels. However, it adds a dashed B4-D line that the print lacks. The only dashed line reaching D is the one from O, which passes just below B4. The redraw also leaves out the small open circle on the oval near (505, 510).'
+  miles-1912-figure-1:
+    entry: miles-1912
+    original: Fig. 1
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.07
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.999
+      redraw_ink_matched: 1.0
+    note: 'The redraw matches the scan closely: all lines, the cycloid arc, the arrowheads, the three angle arcs (with arrowheads at the same ends), and the labels A, B, C, alpha, beta, delta, all in place and with the same crossings. The only finding is a small imprecision in how the annotations describe the end of the extended chord.'
+  miles-1912-figure-2:
+    entry: miles-1912
+    original: Fig. 2
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.08
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.909
+      redraw_ink_matched: 0.975
+    note: Every line, the diagonals, the axes with their arrows, MN with its arrowhead at N, all corner labels, and the labels T_1, T_2, T_3, T_2n, T_2n+1, M and N match the scan in place and topology. The only finding is a minor wording gap in the figure-level annotation.
+  miles-1912-figure-3:
+    entry: miles-1912
+    original: Fig. 3
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.96
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.981
+      redraw_ink_matched: 0.997
+    note: "The redraw matches the scan everywhere I checked: the axes and their arrowheads, both boundary curves (their shape, where they meet at the origin and at the nearly sharp corner at (pi/2, pi/2)), the segment from M' to N' (perpendicular to the diagonal, with its arrowhead touching the upper curve at N'), and the labels alpha, beta, I, M', N' and (pi/2, pi/2). The overlay is black along every line, and the annotations describe the figure correctly in the text's terms."
+  miles-1912-figure-4:
+    entry: miles-1912
+    original: Fig. 4
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.16
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.992
+      redraw_ink_matched: 1.0
+    note: 'The redraw has every part of the scan in the right place: the base line, both cycloid arches meeting at the cusp at x ≈ 701, both tangents and the extended chord with their three arrowheads. Point B sits on the second arch, and the alpha and beta arcs span the same lines as in the scan (alpha from the chord down to the arch, beta from the chord up across the base line to the tangent). The labels A, alpha, B and beta are within a few units of the printed ones, and the annotations match the drawin'
+  miles-1912-figure-5:
+    entry: miles-1912
+    original: Fig. 5
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 3.25
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.955
+      redraw_ink_matched: 0.961
+    note: Every line, curve, dashed curve, label and crossing of the scan is present and in place, and the annotations match the figure. The only differences are a slight kink in the right boundary of region II and possible faint junction dots at the two lower corners.
+  osgood-1913-figure-1:
+    entry: osgood-1913
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.78
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.973
+      redraw_ink_matched: 0.996
+    note: 'The redraw matches the scan closely: all three left-hand curves, the boundary of S with its inward corner, the circle in the t-plane, the dotted radii (including the gap under ρ/𝔣²), the dashed segment d ending at the corner, and every label. The only finding is one annotation that describes Σ as the region between the circles instead of the inside of the wavy curve.'
+  veblen-1912-figure-1:
+    entry: veblen-1912
+    original: Fig. 1
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.63
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.918
+      redraw_ink_matched: 0.994
+    note: 'Faithful redraw: four vertex circles, six straight edges and all ten labels (V1–V4, x1–x6) match the scan in place, topology and labelling, and they agree with matrix A. The only findings are minor: the lines overstrike the thin italic x labels, and x6 sits slightly low.'
+  veblen-1913-figure-1:
+    entry: veblen-1913
+    original: unlabelled, uncaptioned diagram beside the matrices, PDF 168
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-21'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.87
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.823
+      redraw_ink_matched: 0.906
+    note: 'Faithful: the three lines, the three open-circle vertices, their positions and crossings, and all 19 labels (characters, sub- and superscripts, sides) match the scan, and the annotations are correct. The only difference is a faint stretch of the rising line in the scan, which is most likely print wear.'

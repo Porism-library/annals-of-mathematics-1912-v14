@@ -1,0 +1,151 @@
+<diagram dimensions="(850,917)" margins="(0,0,0,0)">
+  <coordinates bbox="(0,0,850,917)">
+    <definition>A1=(310.6,364.4)</definition>
+    <definition>A2=(519,688.7)</definition>
+    <definition>A3=(502.2,801.2)</definition>
+    <definition>A4=(81,602.5)</definition>
+    <definition>B1=(621.3,40)</definition>
+    <definition>B2=(446.9,674.4)</definition>
+    <definition>B3=(626.9,863)</definition>
+    <definition>P=(726.2,308.1)</definition>
+    <definition>Pp=(391.3,630)</definition>
+    <definition>u31=(B1-B3)/823.02</definition>
+    <definition>up1=(B1-P)/287.9</definition>
+    <definition>up2=(B2-P)/460.6</definition>
+    <definition>up3=(B3-P)/563.7</definition>
+    <definition>uq1=(B1-Pp)/633.2</definition>
+    <definition>uq2=(B2-Pp)/71.15</definition>
+    <definition>u21=(B1-B2)/657.9</definition>
+    <definition>u23=(B3-B2)/260.7</definition>
+
+    <group at="quadrangle">
+      <line at="a4-b3" endpoints="(A4,A3)" thickness="3"/>
+      <line endpoints="(A3,B3)" thickness="2"/>
+      <line at="a4-b1" endpoints="(A4,B1)" thickness="2.5"/>
+      <line at="a4-a2" endpoints="(A4,A2)" thickness="1.5"/>
+      <line at="a1-a3" endpoints="(A1,A3)" thickness="1.2"/>
+      <line at="a1-b3" endpoints="(A1,B3)" thickness="1.2"/>
+      <line at="a3-b1" endpoints="(A3,B1)" thickness="1.2"/>
+      <group at="b3-b1">
+        <repeat parameter="k=0..19">
+          <line endpoints="(B3+(42*k)*u31,B3+(42*k+28)*u31)" thickness="1.3"/>
+        </repeat>
+        <repeat parameter="k=0..18">
+          <line endpoints="(B3+(42*k+34)*u31,B3+(42*k+36)*u31)" thickness="1.3"/>
+        </repeat>
+      </group>
+    </group>
+
+    <group at="rays-p">
+      <group at="p-b1">
+        <repeat parameter="k=0..24">
+          <line endpoints="(P+(11*k+12)*up1,P+(11*k+17)*up1)" thickness="1.6"/>
+        </repeat>
+      </group>
+      <group at="p-b2">
+        <repeat parameter="k=0..44">
+          <line endpoints="(P+(10*k+12)*up2,P+(10*k+15)*up2)" thickness="1.2"/>
+        </repeat>
+      </group>
+      <group at="p-b3">
+        <repeat parameter="k=0..49">
+          <line endpoints="(P+(11*k+12)*up3,P+(11*k+17)*up3)" thickness="1.6"/>
+        </repeat>
+      </group>
+    </group>
+
+    <group at="rays-pp">
+      <group at="pp-b1">
+        <repeat parameter="k=0..61">
+          <line endpoints="(Pp+(10*k+9)*uq1,Pp+(10*k+11.5)*uq1)" thickness="1.3"/>
+        </repeat>
+      </group>
+      <group at="b2-b1">
+        <repeat parameter="k=0..21">
+          <line endpoints="(B2+(30*k+6)*u21,B2+(30*k+24)*u21)" thickness="1.2"/>
+        </repeat>
+        <repeat parameter="k=0..20">
+          <line endpoints="(B2+(30*k+29)*u21,B2+(30*k+31)*u21)" thickness="1.2"/>
+        </repeat>
+      </group>
+      <group at="b3-b2">
+        <repeat parameter="k=0..14">
+          <line endpoints="(B2+(9*k+7)*u23,B2+(9*k+9)*u23)" thickness="1.2"/>
+        </repeat>
+        <repeat parameter="k=0..6">
+          <line endpoints="(B2+(18*k+143)*u23,B2+(18*k+151)*u23)" thickness="1.6"/>
+        </repeat>
+        <repeat parameter="k=0..5">
+          <line endpoints="(B2+(18*k+155)*u23,B2+(18*k+157)*u23)" thickness="1.6"/>
+        </repeat>
+      </group>
+      <group at="pp-b2">
+        <repeat parameter="k=0..6">
+          <line endpoints="(Pp+(8*k+9)*uq2,Pp+(8*k+11)*uq2)" thickness="1.2"/>
+        </repeat>
+      </group>
+    </group>
+
+    <group at="points">
+      <circle center="A1" radius="9.5" stroke="black" thickness="2" fill="white"/>
+      <point p="A1" size="5.5" fill="black"/>
+      <circle center="A2" radius="9.5" stroke="black" thickness="2" fill="white"/>
+      <point p="A2" size="5.5" fill="black"/>
+      <circle center="A3" radius="9.5" stroke="black" thickness="2" fill="white"/>
+      <point p="A3" size="5.5" fill="black"/>
+      <circle center="A4" radius="9.5" stroke="black" thickness="2" fill="white"/>
+      <point p="A4" size="5.5" fill="black"/>
+      <circle at="b1-dot" center="B1" radius="5" stroke="black" thickness="2" fill="white"/>
+      <circle at="b2-dot" center="B2" radius="5" stroke="black" thickness="1.5" fill="white"/>
+      <circle at="b3-dot" center="B3" radius="5" stroke="black" thickness="1.5" fill="white"/>
+      <circle at="p-dot" center="P" radius="10" stroke="black" thickness="1.5" fill="white"/>
+      <circle center="P" radius="5" stroke="black" thickness="1"/>
+      <circle at="pp-dot" center="Pp" radius="8" stroke="black" thickness="1.2" fill="white"/>
+      <circle center="Pp" radius="4" stroke="black" thickness="1"/>
+    </group>
+
+    <group at="labels">
+      <label anchor="(55,600)" alignment="c"><m>A_4</m></label>
+      <label anchor="(292,341)" alignment="c"><m>A_1</m></label>
+      <label anchor="(504,825)" alignment="c"><m>A_3</m></label>
+      <label anchor="(551,683)" alignment="c"><m>A_2</m></label>
+      <label anchor="(429,686)" alignment="c"><m>B_2</m></label>
+      <label anchor="(654,855)" alignment="c"><m>B_3</m></label>
+      <label anchor="(648,35)" alignment="c"><m>B_1</m></label>
+      <label anchor="(752,302)" alignment="c"><m>P</m></label>
+      <label anchor="(364,630)" alignment="c"><m>P'</m></label>
+    </group>
+  </coordinates>
+  <annotations>
+    <annotation ref="figure" text="The quadrangle A one, A two, A three, A four with its diagonal points B one at the bottom, B two near A two, and B three at the top; a point P at the right and its corresponding point P prime near B two, joined to the diagonal points.">
+      <annotation ref="quadrangle" text="The sides of the quadrangle, extended to the diagonal points.">
+        <annotation ref="a4-b3" text="The heavy side A four A three, extended to B three."/>
+        <annotation ref="a4-b1" text="The heavy side A four A one, extended to B one."/>
+        <annotation ref="a4-a2" text="The side A four A two, passing through B two."/>
+        <annotation ref="a1-a3" text="The side A one A three, passing through B two."/>
+        <annotation ref="a1-b3" text="The side A one A two, extended to B three."/>
+        <annotation ref="a3-b1" text="The side A three A two, extended to B one."/>
+        <annotation ref="b3-b1" text="The dash-dotted side B three B one of the diagonal triangle."/>
+      </annotation>
+      <annotation ref="rays-p" text="Dashed lines joining P to the diagonal points.">
+        <annotation ref="p-b1" text="The dashed line P B one."/>
+        <annotation ref="p-b2" text="The dashed line P B two."/>
+        <annotation ref="p-b3" text="The dashed line P B three."/>
+      </annotation>
+      <annotation ref="rays-pp" text="Dotted and dash-dotted lines joining the diagonal points toward P prime.">
+        <annotation ref="pp-b1" text="The dotted line P prime B one."/>
+        <annotation ref="b2-b1" text="The dash-dotted line B two B one."/>
+        <annotation ref="b3-b2" text="The dash-dotted line from B three down to B two."/>
+        <annotation ref="pp-b2" text="The short dotted line P prime B two."/>
+      </annotation>
+      <annotation ref="points" text="The vertices A one to A four drawn as black dots in rings; the diagonal points B one, B two, B three as small open circles; P and P prime as double open circles.">
+        <annotation ref="b1-dot" text="The diagonal point B one."/>
+        <annotation ref="b2-dot" text="The diagonal point B two."/>
+        <annotation ref="b3-dot" text="The diagonal point B three."/>
+        <annotation ref="p-dot" text="The point P."/>
+        <annotation ref="pp-dot" text="The point P prime."/>
+      </annotation>
+      <annotation ref="labels" text="Labels A one to A four, B one to B three, P and P prime beside their points."/>
+    </annotation>
+  </annotations>
+</diagram>

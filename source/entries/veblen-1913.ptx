@@ -230,7 +230,8 @@
             <!-- Original: unlabelled, uncaptioned diagram beside the matrices, PDF 168 -->
             <figure xml:id="veblen-1913-figure-projective-plane">
                 <caption/>
-                <image source="veblen-1913-figure-1" width="45%">
+                <image width="45%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/veblen-1913-figure-1.pdf, which stays beside it. -->
                     <description><p>
                         The real projective plane divided by three straight lines into four
                         triangles. Two lines cross at the top at the vertex x sub 1 superscript 0;
@@ -245,6 +246,80 @@
                         x sub 3 the regions to the right and left, each appearing on both sides
                         of the picture.
                     </p></description>
+                    <prefigure xmlns="https://prefigure.org" label="veblen-1913-figure-1-diagram">
+                        <diagram dimensions="(875,850)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,875,850)">
+                            <definition>V1=(426.2,592.5)</definition>
+                            <definition>V2=(274,273.6)</definition>
+                            <definition>V3=(586.5,272.8)</definition>
+                            <definition>LA0=(150.9,11)</definition>
+                            <definition>LA1=(543.9,835)</definition>
+                            <definition>LB0=(304.7,836)</definition>
+                            <definition>LB1=(715.8,9)</definition>
+                            <definition>H0=(8,274.2)</definition>
+                            <definition>H1=(861,272.2)</definition>
+
+                            <line at="line-horizontal" endpoints="(H0,H1)" thickness="3"/>
+                            <polygon at="line-rising" points="(LA0,V2,V1,LA1)" stroke="black" thickness="3"/>
+                            <polygon at="line-falling" points="(LB0,V1,V3,LB1)" stroke="black" thickness="3"/>
+
+                            <circle at="vertex-one" center="V1" radius="7.5" stroke="black" fill="white" thickness="3"/>
+                            <circle at="vertex-two" center="V2" radius="7.5" stroke="black" fill="white" thickness="3"/>
+                            <circle at="vertex-three" center="V3" radius="7.5" stroke="black" fill="white" thickness="3"/>
+
+                            <label at="label-v1" anchor="(451,593)" alignment="c"><m>x_1^0</m></label>
+                            <label at="label-v2" anchor="(284,251)" alignment="c"><m>x_2^0</m></label>
+                            <label at="label-v3" anchor="(618,251)" alignment="c"><m>x_3^0</m></label>
+
+                            <label at="label-e1" anchor="(432,251)" alignment="c"><m>x_1^1</m></label>
+                            <label at="label-e2" anchor="(517,459)" alignment="c"><m>x_2^1</m></label>
+                            <label at="label-e3" anchor="(332,456)" alignment="c"><m>x_3^1</m></label>
+                            <label at="label-e4-left" anchor="(38,295)" alignment="c"><m>x_4^1</m></label>
+                            <label at="label-e4-right" anchor="(752,251)" alignment="c"><m>x_4^1</m></label>
+                            <label at="label-e5-top" anchor="(355,785)" alignment="c"><m>x_5^1</m></label>
+                            <label at="label-e5-bottom" anchor="(708,101)" alignment="c"><m>x_5^1</m></label>
+                            <label at="label-e6-top" anchor="(541,787)" alignment="c"><m>x_6^1</m></label>
+                            <label at="label-e6-bottom" anchor="(153,98)" alignment="c"><m>x_6^1</m></label>
+
+                            <label at="label-f1" anchor="(429,377)" alignment="c"><m>x_1^2</m></label>
+                            <label at="label-f2-right" anchor="(623,459)" alignment="c"><m>x_2^2</m></label>
+                            <label at="label-f2-left" anchor="(112,172)" alignment="c"><m>x_2^2</m></label>
+                            <label at="label-f3-left" anchor="(221,459)" alignment="c"><m>x_3^2</m></label>
+                            <label at="label-f3-right" anchor="(801,161)" alignment="c"><m>x_3^2</m></label>
+                            <label at="label-f4-top" anchor="(429,719)" alignment="c"><m>x_4^2</m></label>
+                            <label at="label-f4-bottom" anchor="(432,95)" alignment="c"><m>x_4^2</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="The real projective plane divided by three straight lines into four triangles. Two slanting lines cross at the top vertex x sub 1 superscript 0, and a horizontal line meets them at the vertices x sub 2 superscript 0 on the left and x sub 3 superscript 0 on the right. Edges and regions that run off the picture reappear on the opposite side.">
+                              <annotation ref="line-horizontal" text="The horizontal line, through the vertices x sub 2 superscript 0 and x sub 3 superscript 0."/>
+                              <annotation ref="line-rising" text="The line rising from lower left to upper right, through x sub 2 superscript 0 and x sub 1 superscript 0."/>
+                              <annotation ref="line-falling" text="The line falling from upper left to lower right, through x sub 1 superscript 0 and x sub 3 superscript 0."/>
+                              <annotation ref="vertex-one" text="The vertex x sub 1 superscript 0, a small open circle where the two slanting lines cross."/>
+                              <annotation ref="vertex-two" text="The vertex x sub 2 superscript 0, a small open circle where the rising line meets the horizontal line."/>
+                              <annotation ref="vertex-three" text="The vertex x sub 3 superscript 0, a small open circle where the falling line meets the horizontal line."/>
+                              <annotation ref="label-v1" text="Label x sub 1 superscript 0, to the right of the top vertex."/>
+                              <annotation ref="label-v2" text="Label x sub 2 superscript 0, below the left vertex."/>
+                              <annotation ref="label-v3" text="Label x sub 3 superscript 0, below the right vertex."/>
+                              <annotation ref="label-e1" text="Label x sub 1 superscript 1, below the bottom side of the central triangle."/>
+                              <annotation ref="label-e2" text="Label x sub 2 superscript 1, on the right side of the central triangle."/>
+                              <annotation ref="label-e3" text="Label x sub 3 superscript 1, on the left side of the central triangle."/>
+                              <annotation ref="label-e4-left" text="Label x sub 4 superscript 1, above the left outer piece of the horizontal line."/>
+                              <annotation ref="label-e4-right" text="Label x sub 4 superscript 1, below the right outer piece of the horizontal line."/>
+                              <annotation ref="label-e5-top" text="Label x sub 5 superscript 1, at the upper end of the falling line above the top vertex."/>
+                              <annotation ref="label-e5-bottom" text="Label x sub 5 superscript 1, at the lower end of the falling line below the right vertex."/>
+                              <annotation ref="label-e6-top" text="Label x sub 6 superscript 1, at the upper end of the rising line above the top vertex."/>
+                              <annotation ref="label-e6-bottom" text="Label x sub 6 superscript 1, at the lower end of the rising line below the left vertex."/>
+                              <annotation ref="label-f1" text="Label x sub 1 superscript 2, inside the central triangle."/>
+                              <annotation ref="label-f2-right" text="Label x sub 2 superscript 2, in the region to the right of the central triangle."/>
+                              <annotation ref="label-f2-left" text="Label x sub 2 superscript 2, in the lower left region, where the region x sub 2 superscript 2 appears a second time."/>
+                              <annotation ref="label-f3-left" text="Label x sub 3 superscript 2, in the region to the left of the central triangle."/>
+                              <annotation ref="label-f3-right" text="Label x sub 3 superscript 2, in the lower right region, where the region x sub 3 superscript 2 appears a second time."/>
+                              <annotation ref="label-f4-top" text="Label x sub 4 superscript 2, in the region above the top vertex."/>
+                              <annotation ref="label-f4-bottom" text="Label x sub 4 superscript 2, in the region below the horizontal line, between the two slanting lines."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

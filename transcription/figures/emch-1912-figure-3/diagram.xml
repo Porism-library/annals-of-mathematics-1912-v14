@@ -1,0 +1,256 @@
+<diagram dimensions="(1208,1400)" margins="(0,0,0,0)">
+  <coordinates bbox="(0,0,1208,1400)">
+    <definition>P=(616.5,890)</definition>
+    <definition>Pp=(776.5,566.5)</definition>
+    <definition>A=(675,820)</definition>
+    <definition>Ap=(892,584.5)</definition>
+    <definition>A1=(818.5,775)</definition>
+    <definition>A2=(486.5,594.1)</definition>
+    <definition>B3=(650,683)</definition>
+    <definition>H=(547,680.5)</definition>
+    <definition>Hp=(454.5,402)</definition>
+    <definition>E=(737,805)</definition>
+    <definition>U=(894.6,697.5)</definition>
+    <definition>V=(884,1301)</definition>
+    <definition>W=(86,656)</definition>
+    <definition>G=(371.7,1205)</definition>
+    <definition>Kq=(769.3,516.7)</definition>
+    <definition>Kh=(565,560)</definition>
+    <definition>PH1=(599.6,836)</definition>
+
+    <!-- axes -->
+    <line at="x-axis" endpoints="((207,75.2),(499.5,75.2))" thickness="2"/>
+    <line at="y-axis" endpoints="((300.4,0.5),(300.4,276))" thickness="2"/>
+
+    <!-- solid circles -->
+    <circle at="circle-K" center="P" radius="194" stroke="black" thickness="2"/>
+    <circle at="circle-S1" center="(689.7,607.5)" radius="203.6" stroke="black" thickness="2"/>
+    <circle at="circle-S2" center="(917.8,832.3)" radius="249.7" stroke="black" thickness="2.5"/>
+    <circle at="circle-L" center="(765,809)" radius="171.5" stroke="black" thickness="2"/>
+    <circle at="circle-PA2Pp" center="(643.4,701.9)" radius="190" stroke="black" thickness="2"/>
+
+    <!-- dashed circles, drawn as separate dashes -->
+    <group at="circle-Tp">
+      <repeat parameter="k=0..99">
+        <arc center="(812,722)" radius="160" range="(3.6*k,3.6*k+2.35)" degrees="yes" stroke="black" thickness="1.5"/>
+      </repeat>
+    </group>
+    <group at="circle-M">
+      <repeat parameter="k=0..107">
+        <arc center="(535.5,552.7)" radius="171" range="(3.3333*k,3.3333*k+2.2)" degrees="yes" stroke="black" thickness="1.5"/>
+      </repeat>
+    </group>
+    <group at="circle-C">
+      <repeat parameter="k=0..50">
+        <arc center="(770,566.6)" radius="363" range="(7.0588*k,7.0588*k+4.7)" degrees="yes" stroke="black" thickness="2"/>
+        <arc center="(770,566.6)" radius="363" range="(7.0588*k+5.35,7.0588*k+5.85)" degrees="yes" stroke="black" thickness="2"/>
+      </repeat>
+    </group>
+
+    <spline at="curve-PPp" stroke="black" thickness="2" N="600" points="((727.8,1303.6),(692,1250),(665.2,1200),(644.5,1150),(629,1100),(618.8,1050),(613.5,1000),(612,950),P,(634.5,800),(677.5,700),(743.8,600),Pp,(860,500),(948.5,450),(1021.5,425),(1075.7,415.4))"/>
+
+    <!-- the cubic -->
+    <spline at="cubic" stroke="black" thickness="4" N="3000" points="((504.5,1350),(517.5,1250),(535.8,1150),(558.5,1050),(587.5,950),P,(647.5,847),A,E,A1,(861,735),U,(908,656),(906,619),Ap,(875,565.5),(850,553.2),(825,551.2),(800,555),Pp,(737.5,598.5),(681,654.7),B3,(625,702.5),(597,708.7),(568.75,705.3),H,(521,646),A2,(471,550),(459.5,500),(453.5,450),Hp,(458,350),(466.5,300),(479.5,250),(495.8,200),(513.2,150),(529,100),(542.8,50),(554,0))"/>
+
+    <!-- hyperbola Q1 -->
+    <spline at="Q1-left" stroke="black" thickness="2" N="1500" points="((175.3,1118.3),(300,986.5),(407.5,870),(456.3,809),(487.5,767.5),(500,736),(505,712),(502,695),(496.3,680),(487.5,637.5),A2,(468.7,575),(423.7,507.5),(376.5,450),(286,350),(205.5,267))"/>
+    <spline at="Q1-right" stroke="black" thickness="2" N="1500" points="((1100,1109),(1000,1005),(950,950),(925,920.5),(895,882),(850,825),A1,(801,728),(794.4,700),(795,660),(800,637),(809.5,612.7),(822,593.5),(839.8,564.6),(874,523.3),(925,463),(1000,383),(1062.5,310.5))"/>
+    <line at="line-Pp-down" endpoints="(Pp,(929,488))" thickness="1.5"/>
+
+    <!-- Q2 and q2 -->
+    <spline at="Q2-upper" stroke="black" thickness="1.5" N="500" points="((673,1367),(673.8,1250),(680,1130.6),(694,1040.7),(701,979),(709.5,933.8),(743,750),Pp)"/>
+    <spline at="Q2-left" stroke="black" thickness="1.5" N="400" points="(W,(311,640.7),(382.5,628.3),(420,620),(476,601),A2)"/>
+    <definition>q2u=(Kq-V)/79</definition>
+    <group at="q2">
+      <repeat parameter="k=0..78">
+        <line endpoints="(V+k*q2u,V+(k+0.65)*q2u)" thickness="1.5"/>
+      </repeat>
+    </group>
+
+    <!-- dashed straight lines, drawn as separate dashes -->
+    <definition>LB0=(86,682)</definition>
+    <definition>LBu=((1193,687)-LB0)/111</definition>
+    <group at="line-B3">
+      <repeat parameter="k=0..110">
+        <line endpoints="(LB0+k*LBu,LB0+(k+0.65)*LBu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <line at="stub-1" endpoints="((52.5,682),(86,682))" thickness="2"/>
+    <line at="stub-2" endpoints="((55,655),(86,656))" thickness="2"/>
+
+    <definition>WA2u=((470,575)-W)/39</definition>
+    <group at="line-W-A2">
+      <repeat parameter="k=0..38">
+        <line endpoints="(W+k*WA2u,W+(k+0.65)*WA2u)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>WVu=(V-W)/103</definition>
+    <group at="line-WV">
+      <repeat parameter="k=0..102">
+        <line endpoints="(W+k*WVu,W+(k+0.65)*WVu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>WPu=(P-W)/58</definition>
+    <group at="line-WP">
+      <repeat parameter="k=0..57">
+        <line endpoints="(W+k*WPu,W+(k+0.65)*WPu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>VAu=(A-V)/52</definition>
+    <group at="line-VA">
+      <repeat parameter="k=0..51">
+        <line endpoints="(V+k*VAu,V+(k+0.65)*VAu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>LA0=(144,411)</definition>
+    <definition>LAu=((1135,949)-LA0)/113</definition>
+    <group at="line-A2">
+      <repeat parameter="k=0..112">
+        <line endpoints="(LA0+k*LAu,LA0+(k+0.65)*LAu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>Lm0=(441.2,1353)</definition>
+    <definition>Lmu=((651.5,15)-Lm0)/30</definition>
+    <group at="line-m">
+      <repeat parameter="k=0..29">
+        <line endpoints="(Lm0+k*Lmu,Lm0+(k+0.667)*Lmu)" thickness="2"/>
+        <line endpoints="(Lm0+(k+0.76)*Lmu,Lm0+(k+0.83)*Lmu)" thickness="2"/>
+      </repeat>
+    </group>
+    <definition>Lv0=(647.5,1370)</definition>
+    <definition>Lvu=((657.5,5)-Lv0)/137</definition>
+    <group at="line-vert">
+      <repeat parameter="k=0..136">
+        <line endpoints="(Lv0+k*Lvu,Lv0+(k+0.65)*Lvu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>Lr0=(539.5,1364)</definition>
+    <definition>Lru=((758,22)-Lr0)/136</definition>
+    <group at="ray-PB3">
+      <repeat parameter="k=0..135">
+        <line endpoints="(Lr0+k*Lru,Lr0+(k+0.65)*Lru)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>LGu=((905.5,197)-G)/114</definition>
+    <group at="line-GB3">
+      <repeat parameter="k=0..113">
+        <line endpoints="(G+k*LGu,G+(k+0.65)*LGu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>LTu=(Ap-P)/41</definition>
+    <group at="ray-T">
+      <repeat parameter="k=0..40">
+        <line endpoints="(P+k*LTu,P+(k+0.65)*LTu)" thickness="1.5"/>
+      </repeat>
+    </group>
+
+    <!-- construction lines in the middle -->
+    <line at="line-PH-heavy" endpoints="(P,PH1)" thickness="3"/>
+    <definition>LPHu=((518,593)-PH1)/26</definition>
+    <group at="line-PH">
+      <repeat parameter="k=0..25">
+        <line endpoints="(PH1+k*LPHu,PH1+(k+0.65)*LPHu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>LBKu=(Kh-B3)/15</definition>
+    <group at="line-B3-Kh">
+      <repeat parameter="k=0..14">
+        <line endpoints="(B3+k*LBKu,B3+(k+0.65)*LBKu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <definition>LK0=(532,568)</definition>
+    <definition>LKu=(Kq-LK0)/24</definition>
+    <group at="line-to-Kq">
+      <repeat parameter="k=0..23">
+        <line endpoints="(LK0+k*LKu,LK0+(k+0.65)*LKu)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <line at="line-HPp" endpoints="(H,Pp)" thickness="1"/>
+
+    <spline at="line-thin-bottom" stroke="black" thickness="1.5" N="400" points="((557,595),(567.5,536),(577.25,485.6),(595,428.8),(605,396),(625,237.5),(633.75,5))"/>
+    <spline at="line-A1-right" stroke="black" thickness="1.5" N="300" points="(A1,(962.5,738.8),(1093.7,723.8),(1178,720.8))"/>
+
+    <!-- points -->
+    <point p="P" size="5" fill="black"/>
+    <point p="Pp" size="5" fill="black"/>
+    <point p="A1" size="5" fill="black"/>
+    <point p="A2" size="5" fill="black"/>
+    <point p="B3" size="5" fill="black"/>
+    <point p="H" size="5" fill="black"/>
+    <point p="A" size="3" fill="white"/>
+    <point p="E" size="3" fill="white"/>
+    <point p="Ap" size="3" fill="white"/>
+    <point p="Hp" size="3" fill="white"/>
+    <point p="U" size="3" fill="white"/>
+    <point p="V" size="2" fill="black"/>
+    <point p="W" size="2" fill="black"/>
+    <point p="G" size="2" fill="black"/>
+
+    <!-- labels -->
+    <label anchor="(594,896.6)" alignment="c"><m>P</m></label>
+    <label anchor="(673,795.3)" alignment="c"><m>A</m></label>
+    <label anchor="(741.7,777)" alignment="c"><m>E</m></label>
+    <label anchor="(855,774.4)" alignment="c"><m>A_1</m></label>
+    <label anchor="(461,590)" alignment="c"><m>A_2</m></label>
+    <label anchor="(805,573.8)" alignment="c"><m>P'</m></label>
+    <label anchor="(906,566)" alignment="c"><m>A'</m></label>
+    <label anchor="(633.4,660.3)" alignment="c"><m>B_3</m></label>
+    <label anchor="(566,660.3)" alignment="c"><m>H</m></label>
+    <label anchor="(423.7,391.3)" alignment="c"><m>H'</m></label>
+    <label anchor="(537.5,396)" alignment="c"><m>M</m></label>
+    <label anchor="(841.6,440)" alignment="c"><m>S_1</m></label>
+    <label anchor="(1188,848)" alignment="c"><m>S_2</m></label>
+    <label anchor="(1128,459)" alignment="c"><m>C</m></label>
+    <label anchor="(724,1074)" alignment="c"><m>K</m></label>
+    <label anchor="(881.5,962)" alignment="c"><m>L</m></label>
+    <label anchor="(984,771)" alignment="c"><m>T'</m></label>
+    <label anchor="(867,634)" alignment="c"><m>T</m></label>
+    <label anchor="(258,1062.5)" alignment="c"><m>Q_1</m></label>
+    <label anchor="(1103.6,1074)" alignment="c"><m>Q_1</m></label>
+    <label anchor="(691,1331)" alignment="c"><m>Q_2</m></label>
+    <label anchor="(316.8,650)" alignment="c"><m>Q_2</m></label>
+    <label anchor="(890,1182.5)" alignment="c"><m>q_2</m></label>
+    <label anchor="(434.6,1270)" alignment="c"><m>m</m></label>
+    <label anchor="(318.4,266)" alignment="c"><m>Y</m></label>
+    <label anchor="(288,88.2)" alignment="c"><m>O</m></label>
+    <label anchor="(464.6,90.5)" alignment="c"><m>X</m></label>
+  </coordinates>
+  <annotations>
+    <annotation ref="figure" text="The circular cubic, drawn heavy, with the circles K, L, M, C, S one, S two and T prime, the two branches of the hyperbola Q one, the curves Q two, and the lines q two, m and the ray T, many dashed construction lines, and the axes X and Y through O at the lower left.">
+      <annotation ref="cubic" text="The circular cubic, a heavy curve that comes down from the top through P, A, E and A one, loops round through A prime and P prime, then runs through B sub 3, H, A two and H prime and on to the bottom."/>
+      <annotation ref="circle-K" text="The circle K, with centre P."/>
+      <annotation ref="circle-S1" text="The circle S one, through A two and A prime."/>
+      <annotation ref="circle-S2" text="The circle S two, the large circle at the right, through A prime."/>
+      <annotation ref="circle-L" text="The circle L."/>
+      <annotation ref="circle-PA2Pp" text="A circle through P, A two and P prime."/>
+      <annotation ref="circle-Tp" text="The dashed circle T prime, through P prime and A prime."/>
+      <annotation ref="circle-C" text="The large dash-dotted circle C, round P prime and through H prime."/>
+      <annotation ref="circle-M" text="The dashed circle M, through H prime."/>
+      <annotation ref="curve-PPp" text="A curve coming down from the top, through P and P prime, and out to the lower right."/>
+      <annotation ref="Q1-left" text="The upper left branch of Q one, which comes down to B sub 3 and goes on to the lower right."/>
+      <annotation ref="Q1-right" text="The upper right branch of Q one, coming down to A one and bending where it crosses the circle L."/>
+      <annotation ref="Q1-lower" text="A line from the lower left up to A two."/>
+      <annotation ref="Q2-upper" text="The curve Q two, coming down from the top."/>
+      <annotation ref="Q2-left" text="The curve Q two at the left, from the far left point to A two."/>
+      <annotation ref="q2" text="The dashed line q two, from the upper right point down through P prime to a corner just below it."/>
+      <annotation ref="line-m" text="The dash-dotted asymptote m, through H, parallel to the ray through P and B sub 3."/>
+      <annotation ref="ray-PB3" text="The dashed ray through P and B sub 3."/>
+      <annotation ref="ray-T" text="The dashed ray T, through P, A and A prime."/>
+      <annotation ref="line-B3" text="A horizontal dashed line through B sub 3."/>
+      <annotation ref="line-WV" text="A dashed line from the far left point to the upper right point."/>
+      <annotation ref="line-WP" text="A dashed line from the far left point to P."/>
+      <annotation ref="line-W-A2" text="A dashed line from the far left point towards A two."/>
+      <annotation ref="line-VA" text="A dashed line from the upper right point to A."/>
+      <annotation ref="line-A2" text="A long dashed line through A two and B sub 3."/>
+      <annotation ref="line-GB3" text="A dashed line from a point at the upper left, through B sub 3, to the bottom."/>
+      <annotation ref="line-vert" text="A nearly vertical dashed line through B sub 3."/>
+      <annotation ref="line-PH-heavy" text="A short heavy stroke from P down towards H."/>
+      <annotation ref="line-PH" text="The dashed continuation of the line from P through H."/>
+      <annotation ref="line-B3-Kh" text="A short dashed line from B sub 3 down to the left."/>
+      <annotation ref="line-to-Kq" text="A dashed line below H and B sub 3, running right to meet q two below P prime."/>
+      <annotation ref="line-HPp" text="A thin line from H to P prime."/>
+      <annotation ref="x-axis" text="The X axis."/>
+      <annotation ref="y-axis" text="The Y axis."/>
+    </annotation>
+  </annotations>
+</diagram>

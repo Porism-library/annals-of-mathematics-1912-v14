@@ -1,0 +1,6 @@
+Fig. 1 (Veblen 1912, p. 87): a triangle V1 V3 V4 with interior vertex V2 joined to all three; six straight edges x1–x6, vertices drawn as small open circles.
+
+- Vertex circle centres from 8x zooms: V1 (379.6,426.8), V2 (351.3,145), V3 (70.6,32.3), V4 (511.8,29.8); outer diameter about 18–20 units, so radius 8.5 with a 2.5-unit stroke. Edges are drawn centre to centre, with the white-filled circles on top.
+- Edge stroke about 3 units, from `./fig sample 50` run lengths (4 units on the near-horizontal base, 6 units on the 52° edge x1). Column samples agree with the centre-to-centre lines (e.g. x1 at x=100 → y≈69.8, x4 at x=150 → y≈63.8). The base x6 falls slightly to the right (y 32 → 30), and the redraw keeps that.
+- The edge–vertex incidences follow the transcription's description and match matrix A in the text (x1: V1V3, x2: V1V2, x3: V1V4, x4: V2V3, x5: V2V4, x6: V3V4).
+- Labels: the scan prints bold V and x with subscripts. The V3 subscript is worn into a blob, but it is 3 by elimination and the description gives it. The x5 subscript is partly lost in the stroke of edge x5. The labels are set in PreFigure's default type, which is smaller and lighter than the scan's bold, so they cover the scan's labels only roughly.

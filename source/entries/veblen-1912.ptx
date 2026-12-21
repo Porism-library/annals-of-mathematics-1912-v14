@@ -80,7 +80,8 @@
         <!-- Original: Fig. 1 -->
         <figure xml:id="veblen-1912-figure-tetrahedron">
             <caption/>
-            <image source="veblen-1912-figure-1" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/veblen-1912-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     A triangle with vertices V sub 3 at the lower left, V sub 4 at the lower right and V sub 1 at the top,
                     and a point V sub 2 inside it, each vertex drawn as a small circle. Six edges are labelled:
@@ -88,6 +89,54 @@
                     x sub 4 from V sub 2 to V sub 3, x sub 5 from V sub 2 to V sub 4, and x sub 6 from V sub 3 to V sub 4.
                     The four triangular regions, the outer one included, are the countries of the map.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="veblen-1912-figure-1-diagram">
+                    <diagram dimensions="(583,479)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,583,479)">
+                        <definition>V1=(379.6,426.8)</definition>
+                        <definition>V2=(351.3,145)</definition>
+                        <definition>V3=(70.6,32.3)</definition>
+                        <definition>V4=(511.8,29.8)</definition>
+
+                        <line at="x-one" endpoints="(V1,V3)" thickness="3"/>
+                        <line at="x-two" endpoints="(V1,V2)" thickness="3"/>
+                        <line at="x-three" endpoints="(V1,V4)" thickness="3"/>
+                        <line at="x-four" endpoints="(V2,V3)" thickness="3"/>
+                        <line at="x-five" endpoints="(V2,V4)" thickness="3"/>
+                        <line at="x-six" endpoints="(V3,V4)" thickness="3"/>
+
+                        <circle at="v-one" center="V1" radius="8.5" stroke="black" fill="white" thickness="2.5"/>
+                        <circle at="v-two" center="V2" radius="8.5" stroke="black" fill="white" thickness="2.5"/>
+                        <circle at="v-three" center="V3" radius="8.5" stroke="black" fill="white" thickness="2.5"/>
+                        <circle at="v-four" center="V4" radius="8.5" stroke="black" fill="white" thickness="2.5"/>
+
+                        <label at="label-v-one" anchor="(383,448)" alignment="c"><m>V_1</m></label>
+                        <label at="label-v-two" anchor="(326,155)" alignment="c"><m>V_2</m></label>
+                        <label at="label-v-three" anchor="(47,33)" alignment="c"><m>V_3</m></label>
+                        <label at="label-v-four" anchor="(540,30)" alignment="c"><m>V_4</m></label>
+
+                        <label at="label-x-one" anchor="(240,242)" alignment="c"><m>x_1</m></label>
+                        <label at="label-x-two" anchor="(366,257)" alignment="c"><m>x_2</m></label>
+                        <label at="label-x-three" anchor="(447,240)" alignment="c"><m>x_3</m></label>
+                        <label at="label-x-four" anchor="(219,88)" alignment="c"><m>x_4</m></label>
+                        <label at="label-x-five" anchor="(431,80)" alignment="c"><m>x_5</m></label>
+                        <label at="label-x-six" anchor="(306,25)" alignment="c"><m>x_6</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The map of an inscribed tetrahedron projected to the sphere: a triangle with vertices V one at the top, V three at the lower left and V four at the lower right, and a vertex V two inside it joined to all three, giving six edges x one to x six and four countries, the outer region included. Each vertex is drawn as a small circle.">
+                          <annotation ref="v-one" text="Vertex V one, at the top, on edges x one, x two and x three."/>
+                          <annotation ref="v-two" text="Vertex V two, inside the triangle, on edges x two, x four and x five."/>
+                          <annotation ref="v-three" text="Vertex V three, at the lower left, on edges x one, x four and x six."/>
+                          <annotation ref="v-four" text="Vertex V four, at the lower right, on edges x three, x five and x six."/>
+                          <annotation ref="x-one" text="Edge x one, from V one to V three, the left side of the triangle."/>
+                          <annotation ref="x-two" text="Edge x two, from V one down to V two."/>
+                          <annotation ref="x-three" text="Edge x three, from V one to V four, the right side of the triangle."/>
+                          <annotation ref="x-four" text="Edge x four, from V two to V three."/>
+                          <annotation ref="x-five" text="Edge x five, from V two to V four."/>
+                          <annotation ref="x-six" text="Edge x six, from V three to V four, the base of the triangle."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>

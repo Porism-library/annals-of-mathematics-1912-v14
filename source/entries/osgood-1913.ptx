@@ -436,7 +436,8 @@
         <figure xml:id="osgood-1913-figure-circles">
             <!-- Original: unlabelled, uncaptioned figure, p. 149 -->
             <caption></caption>
-            <image source="osgood-1913-figure-1" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/osgood-1913-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     Two panels. Left: three nested closed curves about the point z = 0: an inner
                     circle of radius rho over f-squared (Koebe's constant f, in Fraktur), a wavy
@@ -446,6 +447,108 @@
                     the circle, and a dotted segment d runs from t = 0 to the nearest point of the
                     boundary of S.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="osgood-1913-figure-1-diagram">
+                    <diagram dimensions="(1358,692)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1358,692)">
+                        <definition>Z0=(228.5,304)</definition>
+                        <definition>T0=(973,313.5)</definition>
+                        <definition>D=(1147,474)</definition>
+
+                        <!-- left panel: z-plane -->
+                        <circle at="outer-circle" center="Z0" radius="174" stroke="black" thickness="5"/>
+                        <circle at="inner-circle" center="Z0" radius="71.5" stroke="black" thickness="4"/>
+                        <spline at="sigma" closed="yes" stroke="black" thickness="4" points="((346.8,300),(339,340),(335,380),(323.8,400),(298,420),(270,426.2),(240,420),(200,405.5),(160,398.8),(130,390),(110,373.5),(96.5,350),(89,310),(92.2,270),(103.5,240),(123.5,210),(146.2,190),(175,175),(210,164.8),(240,169.5),(266.5,180),(290,192.2),(320,203.2),(344,210),(356.8,220),(366.8,240),(366.5,260),(356.2,280),(346.8,300))"/>
+                        <group at="inner-radius">
+                          <line endpoints="((227,304.2),(230.5,304.2))" thickness="3.5"/>
+                          <line endpoints="((236.5,304.2),(240,304.2))" thickness="3.5"/>
+                          <line endpoints="((246,304.2),(249.5,304.2))" thickness="3.5"/>
+                          <line endpoints="((255.5,304.2),(259,304.2))" thickness="3.5"/>
+                          <line endpoints="((265,304.2),(268.5,304.2))" thickness="3.5"/>
+                          <line endpoints="((274.5,304.2),(278,304.2))" thickness="3.5"/>
+                          <line endpoints="((284,304.2),(287.5,304.2))" thickness="3.5"/>
+                          <line endpoints="((293.5,304.2),(297,304.2))" thickness="3.5"/>
+                        </group>
+                        <group at="outer-radius">
+                          <line endpoints="((334,304.2),(338,304.2))" thickness="3.5"/>
+                          <line endpoints="((346,304.2),(350,304.2))" thickness="3.5"/>
+                          <line endpoints="((358,304.2),(362,304.2))" thickness="3.5"/>
+                          <line endpoints="((370,304.2),(374,304.2))" thickness="3.5"/>
+                          <line endpoints="((382,304.2),(386.5,304.2))" thickness="3.5"/>
+                          <line endpoints="((394,304.2),(401,304.2))" thickness="3.5"/>
+                        </group>
+                        <label at="z-label" anchor="(248,288)" alignment="c"><m>\Large z{=}0</m></label>
+                        <label at="inner-radius-label" anchor="(317,305)" alignment="c"><m>\large\dfrac{\rho}{\mathfrak{f}^2}</m></label>
+                        <label at="outer-radius-label" anchor="(416,300)" alignment="c"><m>\Large\rho</m></label>
+                        <label at="sigma-label" anchor="(222,212)" alignment="c"><m>\Large\Sigma</m></label>
+
+                        <!-- right panel: t-plane -->
+                        <spline at="region-S-upper" stroke="black" thickness="5" points="((732,0),(689.5,30),(656.8,70),(633,110),(615.5,150),(602.5,190),(593.5,230),(587.5,270),(587.5,310),(593.5,350),(607,390),(627.2,430),(652,470),(684.8,510),(725.5,550),(773,590),(832,630),(900,660),(980,672),(1050,656.8),(1100,618.5),(1122.5,580),(1132.2,540),(1135,505),D)"/>
+                        <spline at="region-S-lower" stroke="black" thickness="5" points="(D,(1177,450),(1219.2,420),(1259.2,390),(1281.5,360),(1292.8,330),(1295,300),(1290.5,260),(1280.5,220),(1264,180),(1241.5,140),(1210,100),(1164,60),(1104.5,20),(1069,0))"/>
+                        <circle at="t-circle" center="(971.5,312.3)" radius="138.2" stroke="black" thickness="4"/>
+                        <group at="t-radius">
+                          <line endpoints="((978,314),(984,314))" thickness="3.5"/>
+                          <line endpoints="((990,314),(996,314))" thickness="3.5"/>
+                          <line endpoints="((1002,314),(1008,314))" thickness="3.5"/>
+                          <line endpoints="((1014,314),(1020,314))" thickness="3.5"/>
+                          <line endpoints="((1026,314),(1032,314))" thickness="3.5"/>
+                          <line endpoints="((1038,314),(1044,314))" thickness="3.5"/>
+                          <line endpoints="((1050,314),(1056,314))" thickness="3.5"/>
+                          <line endpoints="((1062,314),(1068,314))" thickness="3.5"/>
+                          <line endpoints="((1074,314),(1080,314))" thickness="3.5"/>
+                          <line endpoints="((1086,314),(1092,314))" thickness="3.5"/>
+                          <line endpoints="((1098,314),(1109,314))" thickness="3.5"/>
+                        </group>
+                        <group at="distance-d">
+                          <line endpoints="(T0,(980.3,320.3))" thickness="3.5"/>
+                          <line endpoints="((984.8,324.3),(989.2,328.4))" thickness="3.5"/>
+                          <line endpoints="((993.6,332.5),(998,336.6))" thickness="3.5"/>
+                          <line endpoints="((1002.4,340.6),(1006.8,344.7))" thickness="3.5"/>
+                          <line endpoints="((1011.2,348.8),(1015.6,352.9))" thickness="3.5"/>
+                          <line endpoints="((1020,356.9),(1024.4,361))" thickness="3.5"/>
+                          <line endpoints="((1028.9,365),(1033.3,369.1))" thickness="3.5"/>
+                          <line endpoints="((1037.7,373.2),(1042.1,377.3))" thickness="3.5"/>
+                          <line endpoints="((1046.5,381.3),(1050.9,385.4))" thickness="3.5"/>
+                          <line endpoints="((1055.3,389.4),(1059.7,393.5))" thickness="3.5"/>
+                          <line endpoints="((1064.1,397.6),(1068.5,401.7))" thickness="3.5"/>
+                          <line endpoints="((1073,405.7),(1077.4,409.8))" thickness="3.5"/>
+                          <line endpoints="((1081.8,413.8),(1086.2,417.9))" thickness="3.5"/>
+                          <line endpoints="((1090.6,422),(1095,426.1))" thickness="3.5"/>
+                          <line endpoints="((1099.4,430.1),(1103.8,434.2))" thickness="3.5"/>
+                          <line endpoints="((1108.2,438.3),(1112.6,442.4))" thickness="3.5"/>
+                          <line endpoints="((1117.1,446.4),(1121.5,450.5))" thickness="3.5"/>
+                          <line endpoints="((1125.9,454.5),(1130.3,458.6))" thickness="3.5"/>
+                          <line endpoints="((1134.7,462.7),(1139.1,466.8))" thickness="3.5"/>
+                          <line endpoints="((1143.5,470.8),D)" thickness="3.5"/>
+                        </group>
+                        <label at="S-label" anchor="(962,577)" alignment="c"><m>\Large S</m></label>
+                        <label at="d-label" anchor="(1083,440)" alignment="c"><m>\Large d</m></label>
+                        <label at="t-label" anchor="(1000,288)" alignment="c"><m>\Large t{=}0</m></label>
+                        <label at="t-radius-label" anchor="(1122,311)" alignment="c"><m>\large\dfrac{\rho}{\mathfrak{f}}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two panels. On the left, in the z-plane, the circle of radius rho about z equals 0, the region Sigma inside it, and the circle of radius rho over f squared inside Sigma. On the right, in the t-plane, a region S containing the circle of radius rho over f about t equals 0, with the distance d from t equals 0 to the boundary of S.">
+                          <annotation ref="outer-circle" text="The outer circle, absolute value of z equals rho, about z equals 0."/>
+                          <annotation ref="inner-circle" text="The inner circle, absolute value of z equals rho over f squared, about z equals 0."/>
+                          <annotation ref="sigma" text="The wavy closed boundary of the region Sigma, lying between the two circles."/>
+                          <annotation ref="inner-radius" text="A dotted radius from z equals 0 to the inner circle, marked rho over f squared."/>
+                          <annotation ref="outer-radius" text="A dotted segment continuing the radius out to the outer circle, marked rho."/>
+                          <annotation ref="z-label" text="The centre, labelled z equals 0."/>
+                          <annotation ref="inner-radius-label" text="The label rho over f squared, the radius of the inner circle."/>
+                          <annotation ref="outer-radius-label" text="The label rho, the radius of the outer circle."/>
+                          <annotation ref="sigma-label" text="The label Sigma, for the region between the circles bounded by the wavy curve."/>
+                          <annotation ref="region-S-upper" text="The boundary of the region S, from the bottom left up over the top to a sharp inward corner at the right."/>
+                          <annotation ref="region-S-lower" text="The boundary of the region S, from the corner down around the right side to the bottom."/>
+                          <annotation ref="t-circle" text="The circle, absolute value of t equals rho over f, about t equals 0, inside S."/>
+                          <annotation ref="t-radius" text="A dashed radius from t equals 0 to the circle, marked rho over f."/>
+                          <annotation ref="distance-d" text="A dashed segment d from t equals 0 to the nearest point of the boundary of S, the corner, crossing the circle."/>
+                          <annotation ref="S-label" text="The label S, for the region."/>
+                          <annotation ref="d-label" text="The label d, beside the dashed segment beyond the circle."/>
+                          <annotation ref="t-label" text="The centre, labelled t equals 0."/>
+                          <annotation ref="t-radius-label" text="The label rho over f, the radius of the circle in the t-plane."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

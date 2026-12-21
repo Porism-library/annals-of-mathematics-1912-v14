@@ -1,0 +1,163 @@
+<diagram dimensions="(875,1088)" margins="(0,0,0,0)">
+  <coordinates bbox="(0,0,875,1088)">
+    <definition>O=(335,426.5)</definition>
+    <definition>M1=(123,427)</definition>
+    <definition>A1=(455.5,426.5)</definition>
+    <definition>U1=(547,425.5)</definition>
+    <definition>A2=(703.5,425.5)</definition>
+    <definition>A3=(335.5,690)</definition>
+    <definition>A4=(336,254)</definition>
+    <definition>B2=(292.5,428.5)</definition>
+    <definition>B3=(497.5,330)</definition>
+    <definition>B4=(537.5,546)</definition>
+    <definition>D=(680,596)</definition>
+    <definition>Dp=(543,322)</definition>
+    <definition>Dpp=(441,372.5)</definition>
+    <definition>P=(367,365)</definition>
+
+    <!-- real axis: heavy outside, light between -->
+    <line at="axis" endpoints="((61,426.5),(843,424.5))" thickness="1.5"/>
+    <line endpoints="((61,426.5),(290,426.5))" thickness="3"/>
+    <line endpoints="(A2,(843,424.5))" thickness="3"/>
+    <!-- imaginary axis -->
+    <line at="vaxis" endpoints="((335,157),(335,814))" thickness="1"/>
+    <!-- unit circle, dotted -->
+    <group at="circle">
+      <repeat parameter="k=0..105">
+        <arc center="O" radius="213" range="(k*3.4,k*3.4+1.4)" degrees="yes" stroke="black" thickness="1.5"/>
+      </repeat>
+    </group>
+
+    <!-- cubic: unbounded branch -->
+    <spline at="branch" points="((646.5,1031),(627.5,1000),(590.2,950),(545.2,900),(492.8,850),(433,800),(380.5,750),(359.8,725),(345,705),A3,(327.8,675),(316.5,650),(304,600),(300.2,550),(305.2,500),(313.2,475),(323.5,450),O,(350.8,400),(362.2,375),P,(366.8,350),(362.5,325),(356.2,300),(346.5,275),A4,(312.5,212.5),(282.5,152.5),(204,7))" stroke="black" thickness="3.5"/>
+    <spline points="(A4,(312.5,212.5),(282.5,152.5),(204,7))" stroke="black" thickness="5"/>
+    <!-- cubic: oval -->
+    <spline at="oval" closed="yes" points="(A1,(465,450),(480,475),(501,500),(520.5,525),B4,(576,575),(625,593),D,(708,580),(725.6,542.5),(729,500),(720,460),A2,(686,400),(662.8,375),(632.8,350),(600,333.5),Dp,B3,(475,340),(457.5,352.5),Dpp,(447.5,405),A1)" stroke="black" thickness="3.5"/>
+
+    <!-- construction lines -->
+    <line at="a3a2" endpoints="(A3,A2)" thickness="1.2"/>
+    <line endpoints="((437,618),(479,588))" thickness="3"/>
+    <line at="a3b3" endpoints="(A3,B3)" thickness="1.2"/>
+    <line at="a4a2" endpoints="(A4,A2)" thickness="1.2"/>
+    <line at="pb3" endpoints="(P,(615,296))" thickness="1.2"/>
+    <line at="pb4" endpoints="(P,(602,619))" thickness="1.2"/>
+    <line at="a3par" endpoints="((279,582),(391,806))" thickness="1"/>
+    <line at="a4line" endpoints="(A4,(506,511))" thickness="1"/>
+    <line at="tanA2" endpoints="((648,322.6),(761,534))" thickness="2"/>
+    <!-- m, dash-dot; dashes drawn as separate segments -->
+    <definition>M0=(183.5,7)</definition>
+    <definition>M9=(691,1012.5)</definition>
+    <definition>um=normalize(M9-M0)</definition>
+    <group at="m">
+      <repeat parameter="k=0..22">
+        <line endpoints="(M0+k*48*um,M0+(k*48+28)*um)" thickness="1.2"/>
+        <line endpoints="(M0+(k*48+36)*um,M0+(k*48+38)*um)" thickness="1.5"/>
+      </repeat>
+      <line endpoints="(M0+1104*um,M9)" thickness="1.2"/>
+    </group>
+    <group at="arrow">
+      <line endpoints="((677.5,953),(688,971))" thickness="1.5"/>
+      <polygon points="((695.5,989),(686.5,980.5),(698.5,974))" closed="yes" fill="black" stroke="black" thickness="1"/>
+    </group>
+
+    <!-- dashed construction lines: dash 5, period 13 -->
+    <definition>DD=(768,765)</definition>
+    <definition>BB=(655,800.5)</definition>
+    <definition>uod=normalize(D-O)</definition>
+    <definition>uodp=normalize(Dp-O)</definition>
+    <definition>ub4d=normalize(D-B4)</definition>
+    <definition>uddp=normalize(DD-Dp)</definition>
+    <definition>ub4p=normalize(BB-B4)</definition>
+    <group at="od">
+      <repeat parameter="k=0..29">
+        <line endpoints="(O+k*13*uod,O+(k*13+5)*uod)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <group at="odp">
+      <repeat parameter="k=0..17">
+        <line endpoints="(O+k*13*uodp,O+(k*13+5)*uodp)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <group at="b4d">
+      <repeat parameter="k=0..11">
+        <line endpoints="(B4+k*13*ub4d,B4+(k*13+5)*ub4d)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <group at="ddp">
+      <repeat parameter="k=0..37">
+        <line endpoints="(Dp+k*13*uddp,Dp+(k*13+5)*uddp)" thickness="1.5"/>
+      </repeat>
+    </group>
+    <group at="b4par">
+      <repeat parameter="k=0..21">
+        <line endpoints="(B4+k*13*ub4p,B4+(k*13+5)*ub4p)" thickness="1.5"/>
+      </repeat>
+    </group>
+
+    <!-- points -->
+    <point at="pt-O" p="O" size="5" fill="white"/>
+    <point p="A1" size="4" fill="white"/>
+    <point p="A2" size="5" fill="white"/>
+    <point p="A3" size="5" fill="white"/>
+    <point p="A4" size="5" fill="white"/>
+    <point p="B3" size="5" fill="white"/>
+    <point p="B4" size="5" fill="white"/>
+    <point p="P" size="5" fill="white"/>
+    <point p="D" size="3" fill="white"/>
+    <point p="Dp" size="3" fill="white"/>
+    <point p="Dpp" size="3" fill="white"/>
+    <point p="M1" size="3.5" fill="white"/>
+    <point p="U1" size="3.5" fill="white"/>
+    <point p="B2" size="2" fill="black"/>
+    <point p="(433.5,474.4)" size="1.8" fill="black"/>
+    <point p="(595.6,425)" size="1.8" fill="black"/>
+    <point p="(625,481)" size="1.8" fill="black"/>
+    <point p="(479,588)" size="2" fill="black"/>
+    <point p="(398.5,427.5)" size="1.8" fill="black"/>
+    <point p="(396,396)" size="1.8" fill="black"/>
+    <point p="(406,355)" size="1.8" fill="black"/>
+    <point p="(430.5,377.5)" size="1.8" fill="black"/>
+
+    <!-- labels -->
+    <label anchor="(107,439)" alignment="c"><m>-1</m></label>
+    <label anchor="(283,443)" alignment="c"><m>B_2</m></label>
+    <label anchor="(301,445)" alignment="c"><m>O</m></label>
+    <label anchor="(484,437)" alignment="c"><m>A_1</m></label>
+    <label anchor="(563,439)" alignment="c"><m>+1</m></label>
+    <label anchor="(731,437)" alignment="c"><m>A_2</m></label>
+    <label anchor="(314,694)" alignment="c"><m>A_3</m></label>
+    <label anchor="(361,244)" alignment="c"><m>A_4</m></label>
+    <label anchor="(515,349)" alignment="c"><m>B_3</m></label>
+    <label anchor="(568,546)" alignment="c"><m>B_4</m></label>
+    <label anchor="(704,607)" alignment="c"><m>D</m></label>
+    <label anchor="(547,302)" alignment="c"><m>D'</m></label>
+    <label anchor="(467,383)" alignment="c"><m>D''</m></label>
+    <label anchor="(344,369)" alignment="c"><m>P</m></label>
+    <label anchor="(710,1009)" alignment="c"><m>P</m></label>
+    <label anchor="(552,789)" alignment="c"><m>m</m></label>
+  </coordinates>
+  <annotations>
+    <annotation ref="figure" text="An invariant circular cubic through A one, A two, A three, A four, with the real axis, the unit circle about O, the line m towards the point P at infinity, and the construction taking D to D prime and D double prime.">
+      <annotation ref="axis" text="The real axis, through minus 1, B sub 2, O, A sub 1, plus 1 and A sub 2."/>
+      <annotation ref="vaxis" text="The vertical axis through O, A sub 3 and A sub 4."/>
+      <annotation ref="circle" text="The dotted unit circle about O, through minus 1 and plus 1."/>
+      <annotation ref="branch" text="The unbounded branch of the cubic, through A sub 3, O, P and A sub 4."/>
+      <annotation ref="oval" text="The oval of the cubic, through A sub 1, B sub 4, D, A sub 2, D prime, B sub 3 and D double prime."/>
+      <annotation ref="a3a2" text="The line A sub 3 A sub 2, through B sub 4."/>
+      <annotation ref="a3b3" text="The line A sub 3 A sub 1, continued to B sub 3."/>
+      <annotation ref="a4a2" text="The line A sub 4 A sub 2, through B sub 3."/>
+      <annotation ref="pb3" text="A line from P through B sub 3."/>
+      <annotation ref="pb4" text="A line from P through B sub 4."/>
+      <annotation ref="a3par" text="A line through A sub 3 in the direction of m."/>
+      <annotation ref="a4line" text="A line from A sub 4 up to the oval."/>
+      <annotation ref="tanA2" text="The tangent to the oval at A sub 2."/>
+      <annotation ref="m" text="The dash-dotted line m, with an arrow towards the point P at infinity."/>
+      <annotation ref="od" text="Dashed line from O to D."/>
+      <annotation ref="odp" text="Dashed line from O through D double prime to D prime."/>
+      <annotation ref="b4d" text="Dashed line from B sub 4 to D."/>
+      <annotation ref="ddp" text="Dashed line through D and D prime, parallel to m, towards P."/>
+      <annotation ref="b4par" text="Dashed line through B sub 4 parallel to m."/>
+      <annotation ref="pt-O" text="The origin O, on the cubic."/>
+    </annotation>
+  </annotations>
+</diagram>
