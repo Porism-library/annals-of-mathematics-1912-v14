@@ -425,11 +425,111 @@
         <!-- Original: Fig. 2, printed on page 63 (PDF 65) -->
         <figure xml:id="emch-1912-figure-2">
             <caption/>
-            <image source="emch-1912-figure-2" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/emch-1912-figure-2.pdf, which stays beside it. -->
                 <description><p>
                     The quadrangle A sub 1, A sub 2, A sub 3, A sub 4 with its diagonal points B sub 1 (at the bottom), B sub 2 (near A sub 2) and B sub 3 (at the top).
                     A point P at the right and its corresponding point P prime near B sub 2, with full and dotted lines joining them to the diagonal points.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="emch-1912-figure-2-diagram">
+                    <diagram dimensions="(850,917)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,850,917)">
+                        <definition>A1=(310.3,364.4)</definition>
+                        <definition>A2=(519.4,688.5)</definition>
+                        <definition>A3=(502.8,801.5)</definition>
+                        <definition>A4=(81.3,602.5)</definition>
+                        <definition>B1=(622.3,40.2)</definition>
+                        <definition>B2=(446.3,674.4)</definition>
+                        <definition>B3=(626.6,863.1)</definition>
+                        <definition>P=(725.6,308.1)</definition>
+                        <definition>Pp=(390.6,629.4)</definition>
+
+                        <!-- sides of the quadrangle, full lines -->
+                        <line at="A4-B3" endpoints="(A4,B3)" thickness="3.5"/>
+                        <line at="A4-B1" endpoints="(A4,B1)" thickness="2.5"/>
+                        <line at="A4-A2" endpoints="(A4,A2)" thickness="2"/>
+                        <line at="A1-A3" endpoints="(A1,A3)" thickness="1.5"/>
+                        <line at="A1-B3" endpoints="(A1,B3)" thickness="1.5"/>
+                        <line at="A3-B1" endpoints="(A3,B1)" thickness="1.5"/>
+
+                        <!-- construction lines -->
+                        <line at="B3-B1" endpoints="(B3,B1)" thickness="1.5" dash="22 6 2 6"/>
+                        <line at="B2-B1" endpoints="(B2,B1)" thickness="1.5" dash="22 6 2 6"/>
+                        <line at="B3-B2" endpoints="(B3,B2)" thickness="1.5" dash="14 5 2 5"/>
+                        <line at="B2-Pp" endpoints="(B2,Pp)" thickness="1.5" dash="4 4"/>
+                        <line at="Pp-B3" endpoints="(Pp,B3)" thickness="1.2" dash="2 6"/>
+                        <line at="Pp-B1" endpoints="(Pp,B1)" thickness="1.5" dash="5 5"/>
+                        <line at="P-B1" endpoints="(P,B1)" thickness="1.5" dash="6 5"/>
+                        <line at="P-B2" endpoints="(P,B2)" thickness="1.5" dash="5 5"/>
+                        <line at="P-B3" endpoints="(P,B3)" thickness="1.5" dash="8 6"/>
+
+                        <!-- points -->
+                        <group at="vertices">
+                          <circle center="A1" radius="10" stroke="black" fill="white" thickness="2"/>
+                          <circle center="A2" radius="10" stroke="black" fill="white" thickness="1.5"/>
+                          <circle center="A3" radius="10" stroke="black" fill="white" thickness="2"/>
+                          <circle center="A4" radius="10" stroke="black" fill="white" thickness="2"/>
+                          <circle center="A1" radius="6" stroke="black" fill="black"/>
+                          <circle center="A2" radius="6" stroke="black" fill="black"/>
+                          <circle center="A3" radius="6" stroke="black" fill="black"/>
+                          <circle center="A4" radius="6" stroke="black" fill="black"/>
+                        </group>
+                        <group at="diagonal-points">
+                          <circle center="B1" radius="5" stroke="black" fill="white" thickness="2"/>
+                          <circle center="B2" radius="5" stroke="black" fill="white" thickness="1.5"/>
+                          <circle center="B3" radius="5" stroke="black" fill="white" thickness="2"/>
+                        </group>
+                        <group at="P-points">
+                          <circle center="P" radius="9" stroke="black" fill="white" thickness="1.5"/>
+                          <circle center="P" radius="4.5" stroke="black" thickness="1.5"/>
+                          <circle center="Pp" radius="9" stroke="black" fill="white" thickness="1.5"/>
+                          <circle center="Pp" radius="4.5" stroke="black" thickness="1.5"/>
+                        </group>
+
+                        <!-- labels -->
+                        <label at="label-A1" anchor="(292,345)" alignment="c"><m>A_1</m></label>
+                        <label at="label-A2" anchor="(549,686)" alignment="c"><m>A_2</m></label>
+                        <label at="label-A3" anchor="(505,824)" alignment="c"><m>A_3</m></label>
+                        <label at="label-A4" anchor="(50,604)" alignment="c"><m>A_4</m></label>
+                        <label at="label-B1" anchor="(648,38)" alignment="c"><m>B_1</m></label>
+                        <label at="label-B2" anchor="(432,689)" alignment="c"><m>B_2</m></label>
+                        <label at="label-B3" anchor="(652,858)" alignment="c"><m>B_3</m></label>
+                        <label at="label-P" anchor="(749,304)" alignment="c"><m>P</m></label>
+                        <label at="label-Pp" anchor="(369,631)" alignment="c"><m>P'</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The complete quadrangle A one, A two, A three, A four with its diagonal points B one at the bottom, B two near A two, and B three at the top; a point P at the right and its corresponding point P prime near B two, each joined to all three diagonal points by broken lines.">
+                          <annotation ref="A4-B3" text="The full line from A four through A three to the diagonal point B three, drawn heavy."/>
+                          <annotation ref="A4-B1" text="The full line from A four through A one to the diagonal point B one."/>
+                          <annotation ref="A4-A2" text="The full line from A four to A two, passing through the diagonal point B two."/>
+                          <annotation ref="A1-A3" text="The full line from A one to A three, passing through the diagonal point B two."/>
+                          <annotation ref="A1-B3" text="The full line from A one through A two to the diagonal point B three."/>
+                          <annotation ref="A3-B1" text="The full line from A three through A two to the diagonal point B one."/>
+                          <annotation ref="B3-B1" text="The dash-dot side B three B one of the diagonal triangle."/>
+                          <annotation ref="B2-B1" text="The dash-dot side B two B one of the diagonal triangle."/>
+                          <annotation ref="B3-B2" text="The dash-dot side B three B two of the diagonal triangle."/>
+                          <annotation ref="B2-Pp" text="A short dotted line from B two to P prime."/>
+                          <annotation ref="Pp-B3" text="A fine dotted line from P prime to B three, passing just above B two."/>
+                          <annotation ref="Pp-B1" text="The dashed line from P prime to B one."/>
+                          <annotation ref="P-B1" text="The dashed line P B one."/>
+                          <annotation ref="P-B2" text="The dashed line P B two."/>
+                          <annotation ref="P-B3" text="The dashed line P B three."/>
+                          <annotation ref="vertices" text="The vertices A one, A two, A three, A four, each a black dot in a ring."/>
+                          <annotation ref="diagonal-points" text="The diagonal points B one, B two, B three, small open circles."/>
+                          <annotation ref="P-points" text="The corresponding points P and P prime, each a pair of concentric open circles."/>
+                          <annotation ref="label-A1" text="A one"/>
+                          <annotation ref="label-A2" text="A two"/>
+                          <annotation ref="label-A3" text="A three"/>
+                          <annotation ref="label-A4" text="A four"/>
+                          <annotation ref="label-B1" text="B one"/>
+                          <annotation ref="label-B2" text="B two"/>
+                          <annotation ref="label-B3" text="B three"/>
+                          <annotation ref="label-P" text="P"/>
+                          <annotation ref="label-Pp" text="P prime"/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -981,12 +1081,139 @@
         <!-- Original: Fig. 5, printed on page 70 (PDF 72) between "on the real axis" and "OA_1 · OA_2" -->
         <figure xml:id="emch-1912-figure-5">
             <caption/>
-            <image source="emch-1912-figure-5" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/emch-1912-figure-5.pdf, which stays beside it. -->
                 <description><p>
                     A horizontal axis through the points minus 1, B sub 2 and O, A sub 1, plus 1 and A sub 2, with a dotted circle about O and a vertical axis through A sub 3 and A sub 4.
                     A cubic drawn heavy, with an oval through A sub 1, B sub 4, D, A sub 2, B sub 3 and D prime and an unbounded branch through A sub 3 and A sub 4;
                     the dashed line m, a line towards P at the top, the points D double prime and P, and construction lines.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="emch-1912-figure-5-diagram">
+                    <diagram dimensions="(875,1088)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,875,1088)">
+                        <definition>O=(336,426.3)</definition>
+                        <definition>Mone=(124,426.5)</definition>
+                        <definition>One=(548,425.5)</definition>
+                        <definition>A1=(455,426.3)</definition>
+                        <definition>A2=(703,425.5)</definition>
+                        <definition>A3=(335.5,690.6)</definition>
+                        <definition>A4=(335.3,254.7)</definition>
+                        <definition>B2=(293,429.4)</definition>
+                        <definition>B3=(497.4,330.5)</definition>
+                        <definition>B4=(537.5,546.5)</definition>
+                        <definition>D=(681,596.5)</definition>
+                        <definition>Dp=(542,321.3)</definition>
+                        <definition>Dpp=(441.5,371)</definition>
+                        <definition>P=(366.4,365.6)</definition>
+
+                        <line at="axis" endpoints="((61,426.5),(843,424.5))" thickness="2.5"/>
+                        <circle at="circle" center="O" radius="212" stroke="black" thickness="2" dash="5 6"/>
+                        <line at="ordinate" endpoints="((336,158),(336,809))" thickness="0.8"/>
+
+                        <spline at="branch" stroke="black" thickness="4.5" points="((203,4),(227,50),(253,100),(280,150),(308,200),A4,(344.5,270),(352,290),(361.8,320),P,(354,392),(343.5,412),O,(326,445),(316,470),(308.2,490),(301.5,520),(300,550),(301.5,580),(308,620),(320.8,660),A3,(355,720),(390.5,760),(433.2,800),(480.5,840),(525.8,880),(564.2,920),(598,960),(627.5,1000),(646.5,1031))"/>
+                        <spline at="oval" stroke="black" thickness="4.5" closed="yes" points="(A1,(465,450),(481,480),(500,505),B4,(567,570),(609,590),(645,598),D,(713,570),(727,540),(729,510),(724,480),(712,445),A2,(686,400),(657,370),(616,340),(575,324),Dp,B3,(470,342),(448,360),Dpp,(443,395),(448,415),A1)"/>
+
+                        <line at="m" endpoints="((184.7,7),(691.5,1012))" thickness="1.5" dash="28 6 2 6"/>
+                        <line at="toward-P" endpoints="((676,952),(689,985))" thickness="1.5" arrows="1"/>
+                        <line at="line-D" endpoints="((770,768),Dp)" thickness="2" dash="6 5"/>
+                        <line at="line-B4" endpoints="((656,802),B4)" thickness="2" dash="6 5"/>
+                        <line at="line-O-D" endpoints="(O,D)" thickness="1.5" dash="4 6"/>
+                        <line at="line-O-Dp" endpoints="(O,Dp)" thickness="1.5" dash="4 6"/>
+                        <line at="line-A3-par" endpoints="((279,579),(393,806))" thickness="1"/>
+                        <line at="tangent-A2" endpoints="((649,323),(760,534))" thickness="2.5"/>
+                        <line at="line-P-B4" endpoints="(P,(602,619))" thickness="1"/>
+                        <line at="line-e" endpoints="((368,302),B4)" thickness="1"/>
+                        <line at="line-A1-par" endpoints="((419,354),(503,528))" thickness="1"/>
+                        <line at="line-A1-B3" endpoints="(A1,B3)" thickness="1"/>
+
+                        <line at="line-A3-A2" endpoints="(A3,A2)" thickness="1"/>
+                        <line at="line-A3-A2-heavy" endpoints="((436,618),(479,587))" thickness="3"/>
+                        <line at="line-A3-A1" endpoints="(A3,A1)" thickness="1"/>
+                        <line at="line-A4-A2" endpoints="(A4,A2)" thickness="1"/>
+                        <line at="line-P-B3" endpoints="(P,(615,296))" thickness="1"/>
+
+                        <point at="dot-1" p="(433.5,474.4)" size="2" fill="black"/>
+                        <point at="dot-2" p="(406.3,355)" size="2" fill="black"/>
+                        <point at="dot-3" p="(479,587)" size="2" fill="black"/>
+                        <point at="dot-4" p="(595,425.3)" size="1.5" fill="black"/>
+                        <point at="dot-5" p="(397.5,426.4)" size="1.5" fill="black"/>
+                        <point at="dot-6" p="(423,426.3)" size="1.5" fill="black"/>
+                        <point at="pt-O" p="O" size="4" fill="white"/>
+                        <point at="pt-mone" p="Mone" size="3.5" fill="white"/>
+                        <point at="pt-one" p="One" size="3.5" fill="white"/>
+                        <point at="pt-A1" p="A1" size="4" fill="white"/>
+                        <point at="pt-A2" p="A2" size="4" fill="white"/>
+                        <point at="pt-A3" p="A3" size="4" fill="white"/>
+                        <point at="pt-A4" p="A4" size="4" fill="white"/>
+                        <point at="pt-B2" p="B2" size="2" fill="black"/>
+                        <point at="pt-B3" p="B3" size="4" fill="white"/>
+                        <point at="pt-B4" p="B4" size="4" fill="white"/>
+                        <point at="pt-D" p="D" size="3" fill="white"/>
+                        <point at="pt-Dp" p="Dp" size="3" fill="white"/>
+                        <point at="pt-Dpp" p="Dpp" size="3" fill="white"/>
+                        <point at="pt-P" p="P" size="4" fill="white"/>
+                        <point at="pt-oval-ring" p="(505,510)" size="2.5" fill="white"/>
+
+                        <label at="lab-mone" anchor="(108,445)" alignment="c"><m>-1</m></label>
+                        <label at="lab-B2" anchor="(282,445)" alignment="c"><m>B_2</m></label>
+                        <label at="lab-O" anchor="(311,445)" alignment="c"><m>O</m></label>
+                        <label at="lab-A1" anchor="(490,442)" alignment="c"><m>A_1</m></label>
+                        <label at="lab-one" anchor="(567,442)" alignment="c"><m>+1</m></label>
+                        <label at="lab-A2" anchor="(734,439)" alignment="c"><m>A_2</m></label>
+                        <label at="lab-A3" anchor="(305,700)" alignment="c"><m>A_3</m></label>
+                        <label at="lab-A4" anchor="(366,247)" alignment="c"><m>A_4</m></label>
+                        <label at="lab-B3" anchor="(514,351)" alignment="c"><m>B_3</m></label>
+                        <label at="lab-B4" anchor="(571,548)" alignment="c"><m>B_4</m></label>
+                        <label at="lab-D" anchor="(706,608)" alignment="c"><m>D</m></label>
+                        <label at="lab-Dp" anchor="(542,298)" alignment="c"><m>D'</m></label>
+                        <label at="lab-Dpp" anchor="(462,381)" alignment="c"><m>D''</m></label>
+                        <label at="lab-P" anchor="(345,372)" alignment="c"><m>P</m></label>
+                        <label at="lab-Ptop" anchor="(711,1010)" alignment="c"><m>P</m></label>
+                        <label at="lab-m" anchor="(551,789)" alignment="c"><m>m</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="An invariant circular cubic for the inversion z prime equals one over z: a horizontal real axis through minus 1, O, A sub 1, plus 1 and A sub 2, the dotted unit circle about O, the cubic drawn heavy as an oval and an unbounded branch, the dash-dot line m, and construction lines through the points A, B, D, D prime, D double prime and P.">
+                          <annotation ref="axis" text="The real axis, through minus 1, B sub 2, O, A sub 1, plus 1 and A sub 2."/>
+                          <annotation ref="circle" text="The dotted unit circle about O, through minus 1 and plus 1."/>
+                          <annotation ref="ordinate" text="A thin vertical line through O, A sub 3 and A sub 4."/>
+                          <annotation ref="branch" text="The unbounded branch of the cubic, drawn heavy, rising from the bottom through A sub 4, P, O and A sub 3 and leaving at the top right."/>
+                          <annotation ref="oval" text="The oval of the cubic, drawn heavy, through A sub 1, B sub 4, D, A sub 2, D prime, B sub 3 and D double prime."/>
+                          <annotation ref="m" text="The dash-dot line m, running from lower left to upper right."/>
+                          <annotation ref="toward-P" text="A short line with an arrowhead pointing up towards P, at the top, parallel to m."/>
+                          <annotation ref="line-D" text="A dashed line through D and D prime, parallel to m."/>
+                          <annotation ref="line-B4" text="A dashed line ending at B sub 4, coming from the upper right."/>
+                          <annotation ref="line-O-D" text="A dotted line from O to D."/>
+                          <annotation ref="line-O-Dp" text="A dotted line from O through D double prime to D prime."/>
+                          <annotation ref="line-A3-par" text="A thin line through A sub 3, parallel to m."/>
+                          <annotation ref="tangent-A2" text="A line through A sub 2, touching the oval there."/>
+                          <annotation ref="line-P-B4" text="A thin line from P through B sub 4."/>
+                          <annotation ref="line-e" text="A thin line from below P up to B sub 4, alongside the oval."/>
+                          <annotation ref="line-A1-par" text="A thin line through A sub 1, parallel to m, from a tick on the line from P through B sub 3 up beside the oval toward B sub 4."/>
+                          <annotation ref="line-A1-B3" text="A thin line from A sub 1 to B sub 3."/>
+                          <annotation ref="line-A3-A2" text="A thin line from A sub 3 through B sub 4 to A sub 2."/>
+                          <annotation ref="line-A3-A2-heavy" text="A short heavier piece of the line from A sub 3 to B sub 4."/>
+                          <annotation ref="line-A3-A1" text="A thin line from A sub 3 to A sub 1."/>
+                          <annotation ref="line-A4-A2" text="A thin line from A sub 4 through B sub 3 to A sub 2."/>
+                          <annotation ref="line-P-B3" text="A thin line from P through B sub 3, continuing past D prime."/>
+                          <annotation ref="pt-O" text="The point O."/>
+                          <annotation ref="pt-mone" text="The point minus 1."/>
+                          <annotation ref="pt-one" text="The point plus 1."/>
+                          <annotation ref="pt-A1" text="The point A sub 1."/>
+                          <annotation ref="pt-A2" text="The point A sub 2."/>
+                          <annotation ref="pt-A3" text="The point A sub 3."/>
+                          <annotation ref="pt-A4" text="The point A sub 4."/>
+                          <annotation ref="pt-B2" text="The point B sub 2, a dot on the axis."/>
+                          <annotation ref="pt-B3" text="The point B sub 3."/>
+                          <annotation ref="pt-B4" text="The point B sub 4."/>
+                          <annotation ref="pt-D" text="The point D."/>
+                          <annotation ref="pt-Dp" text="The point D prime."/>
+                          <annotation ref="pt-Dpp" text="The point D double prime."/>
+                          <annotation ref="pt-P" text="The point P."/>
+                          <annotation ref="pt-oval-ring" text="A small unlabelled open point on the oval between A sub 1 and B sub 4."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

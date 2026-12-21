@@ -1,41 +1,19 @@
-# emch-1912 Fig. 5: notes
+# emch-1912-figure-5 — notes
 
-The crop is 875 x 1088 units. I traced the cubic's two heavy branches from row and column
-samples, roughly every 25 units. The unbounded branch runs through A3, O, P and A4, and
-its tail below A4 is drawn heavier. The oval runs through A1, B4, D, A2, D', B3 and D''.
-I took the points (open rings) and the faint grey construction lines from zooms, because
-they are too light for `./fig sample` to detect.
+Measured from the 875 x 1088 crop with `./fig sample` (columns and rows, steps of 25 and 10) and zooms of each region.
 
-What the drawing and the text settle:
-- O, D'' and D' are collinear, so one dashed line runs from O through D'' to D'. That
-  matches the text: "by an E with O as a center, D is transformed to D''" and "J with O
-  as center, D' to D''".
-- The dashed line D–D' is parallel to m (slope about 2), towards the point P at infinity.
-- B4 lies on the line A3–A2, B3 on A4–A2, and A3, A1, B3 lie on one line.
-- The dotted unit circle has centre O and radius 213, through −1 and +1.
-- m is a dash-dot line ending beside the top label P. The arrowhead is on a separate short
-  stroke just to the right of m, as printed.
+- Axis at y ≈ 426.5 on the left, falling to 424.5 on the right (the slight tilt is kept), from x 61 to 843.
+- Unit circle: centre O (336, 426.3); radius 212 from −1 (x ≈ 123) and +1 (x ≈ 548), so both lie on the circle and on the axis.
+- Points (the small open rings): A1 (455, 426), A2 (703, 425.5), A3 (335.5, 690.6), A4 (335.3, 254.7), B3 (497.4, 330.5), B4 (537.5, 546.5), D (681, 596.5), D′ (542, 321.3), D″ (441.5, 371), P (366.4, 365.6). B2 is a solid dot just above the axis at (293, 429).
+- Heavy cubic: I traced it from the row samples, with knots every 20–40 units. The branch runs through O as one smooth curve: it comes down from A3, goes through O, then P and A4.
+- Collinearities I checked against the measurements and then drew exactly: A3–B4–A2, A4–B3–A2, A3–A1, P–B3 (extended past D′), O–D (dotted), and O–D″–D′ (dotted). The line through D and D′ is dashed and parallel to m. So is the thin line through A3, and the tangent at A2 is close to parallel. These fit the text: D′ comes from D by a J with centre P∞, and D″ from D′ by a J with centre O.
+- m is dash-dot, from (185, 7) to (691.5, 1012). The short arrowed segment below the upper "P" points along m's direction.
 
-Revision after review:
-- The renderer drew `dash` and `arrows` solid, or left them out. The broken lines are now
-  drawn as separate segments, one `repeat` each. The dotted circle is 106 arcs: 1.4° drawn
-  in every 3.4°, which is about 5 units of dash in a 12.5-unit period, as measured near −1.
-  The five dashed construction lines have a 5-unit dash every 13 units. m repeats a
-  28-unit dash, an 8-unit gap, a 2-unit dot and a 10-unit gap. The arrowhead near the top
-  P is a filled triangle measured from a zoom, tip (695.5,989), on a short shaft.
-- Added four small black dots at crossings between P and A1: (398.5,427.5), (396,396),
-  (406,355), (430.5,377.5). Some of the scan's blobs there may be ink at crossings or
-  fragments of the dashed O–D'' line, so these dots are uncertain.
-- The dash phase (where each dash starts) does not match the scan dash for dash.
-
-Unresolved:
-- Near B4 and between A1 and B4 the scan has several faint strokes running close beside
-  the heavy oval: possibly a doubled line or tangents to the oval. I could not tell them
-  apart and left them out.
-- The lower point labelled P has a worn glyph. The transcription's description names P,
-  so I set it as P.
-- The A3 label's subscript is barely visible.
-- I added only some of the small filled dots at line intersections, the ones I could see
-  clearly. Others may be missing.
-- The short heavy stroke on A3–A2 near (437–479, 588–618) is drawn as a thicker segment.
-  Its purpose is not stated in the text.
+Unsettled:
+- The A3 label prints only "A". Its subscript is worn away, and I set it as A₃ from the text. The B₂ subscript is also nearly gone.
+- The label by the lower point reads as "P". Its bowl is worn, so the letter is uncertain.
+- The centre (around x 370–500, y 300–500) has several faint construction lines that are hard to tell apart. I drew P–B4, a line from about (368, 302) to B4 alongside the oval, and A1–B3.
+- After review: a thin line with m's slope (about 2) runs from a tick on the P–B3 line at about (419, 354), through A1, and up beside the oval's upper-left side to about (503, 528). Zooms confirm it, and it is now drawn. Its ends are measured. The text does not say what the line is.
+- On the oval at about (505, 510) there is a small white ring with a dark rim, like the open point marks. I drew it as a small unlabelled open point. It might only be a break in the ink where the thin lines cross the oval. A few small intersection dots are drawn where I could see them clearly, and I may have missed others.
+- Several lines are very faint in the scan and show up as blue in the overlay: m's upper part, the vertical through O, and the line through A3 parallel to m. I kept them because they are visible in the zooms.
+- I did not match the dash phases of the dashed and dotted lines to the engraving.

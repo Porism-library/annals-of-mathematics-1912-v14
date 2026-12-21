@@ -1,21 +1,21 @@
 figure: emch-1912-figure-5
 findings:
-  - kind: extra
-    severity: must-fix
-    where: "dashed line from B4 (537.5, 546) to D (680, 596), group b4d"
-    scan_shows: "Only one dashed line reaches D from the lower left: the dashed line from O (it passes the dot at (433.5, 474.4), crosses the oval near (505, 510), goes just below B4 (about y = 535 at x = 537) and through (587, 549) and (662, 586) to D, with slope about 0.49 = slope of OD). No dashed line starts at B4 and runs to D; the zoom of x 530-690, y 520-610 shows a single row of dashes."
-    redraw_shows: "Two dashed lines converge on D: the O-D line (od) and an extra B4-D line (b4d), which makes B4, D look joined by a construction line that the print does not have."
-    confidence: high
-  - kind: annotation
-    severity: must-fix
-    where: "annotation ref b4d"
-    scan_shows: "No line from B4 to D."
-    redraw_shows: "Annotation 'Dashed line from B sub 4 to D.' describes the extra line; it should go with the line."
-    confidence: high
-  - kind: missing
+  - kind: place
     severity: minor
-    where: "on the oval at about (505.5, 510), between A1 and B4, where the dashed O-D line and the thin line from A4 meet the oval"
-    scan_shows: "A small open circle marked on the heavy oval, the same kind as the markers at D, D' and D''."
-    redraw_shows: "No point marker there; the line a4line just ends on the oval at (506, 511)."
+    where: "the oval at D double prime, near (441, 371)"
+    scan_shows: "The oval comes down the left side from A1, rounds a tight but smooth bend at D'' and then runs down-right to B3."
+    redraw_shows: "The spline turns at D'' with a visible corner (the points (443,395), D'', (448,360) make a sharp turn) instead of a rounded bend."
     confidence: medium
-summary: "Most of the redraw matches the scan closely: the cubic, the axes, the dotted circle, m with its arrow, the construction lines and the labels. However, it adds a dashed B4-D line that the print lacks. The only dashed line reaching D is the one from O, which passes just below B4. The redraw also leaves out the small open circle on the oval near (505, 510)."
+  - kind: place
+    severity: minor
+    where: "the unbounded branch between O and P, near (354, 392), and just above A4, near (340, 262)"
+    scan_shows: "The branch runs smoothly from O down to P and from P down to A4."
+    redraw_shows: "Small visible kinks in the heavy branch just above P and just above A4, where the spline points are close together and change direction."
+    confidence: low
+  - kind: style
+    severity: minor
+    where: "the marked points O, A1, A2, A3, A4, B3, B4, P"
+    scan_shows: "These points are drawn as small double rings (a circle within a circle)."
+    redraw_shows: "Single open circles."
+    confidence: low
+summary: "Every line, point, dot, arrowhead and label of the scan is in the redraw, in the right place and with the same crossings (m through P, D'' on the line from O to D', the dots on the axis and on the construction lines). Only small differences in shape and marker style remain: a corner at D'', slight kinks in the branch, and single instead of double rings."

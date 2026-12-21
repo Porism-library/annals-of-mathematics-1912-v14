@@ -1,37 +1,51 @@
-# emch-1912-figure-3: notes on the redraw
+# emch-1912-figure-3 (Fig. 3, p. 67)
 
-The crop is 1208 x 1400 units. After the last build, 91% of the scan's ink lies within 3 units of the redraw, and 75% of the redraw's ink lies within 3 units of the scan. Many of the scan's lines are pale grey (Q1, S1, the construction lines). The overlay seems not to count them as ink, so they show blue even where the zooms put the redraw on top of them.
+The crop is 1208 x 1400 units. Last build: 88% of the scan's ink lies within 3 units of the redraw, and 97% of the redraw's ink lies within 3 units of the scan.
 
-## Dashes
-- The PNG preview ignores `stroke-dasharray`: even `dash="60 60"` came out solid. So every dashed line and circle is now drawn as separate segments or arcs, using `<repeat>`, inside a `<group>` that carries the old `at` name.
-- Short dashes: about 6.5 on and 3.5 off, for q2, m's neighbours, the rays, T′ and M.
-- Long dash and dot, measured on m and C: a period of about 45 units, with a dash of about 30 and then a dot.
+**Measured.** I zoomed in on each marked point and took its centre:
+P (617.5,890), A (674.3,820.3), E (736.5,804.5), A1 (818.3,774.8), B3 (650.1,683.4),
+P' (776.7,566.1), A' (892.5,584.5), H (546.4,681), A2 (487.6,593.6), H' (454.4,403).
+The heavy cubic is one spline traced from row and column samples. It runs top → P → A → E → A1 →
+right loop → A' → P' → B3 → H → A2 → H' → bottom. The circles were fitted to three or four
+sampled points each:
+- K: centre P, r 194.
+- C (dash-dot): centre P', r 360. It passes through P and H'.
+- L: through P, r 170.
+- S1: centre (687,607), r 202.
+- S2: centre (920,833), r 247.
+- M (dashed): through H'.
+- T' (dashed).
+- An unlabelled circle through P and A2.
 
-## What I measured
-- Points, from zooms at 6 to 8 px per unit:
-  - P (616.5,890), P′ (776.5,566.5), A (675,820), A′ (892,584.5), A1 (818.5,775), A2 (486.5,594), B3 (650,683), H (547,680.5), H′ (454.5,402), E (737,805).
-  - An unlabelled small open circle at (894.6,697.5).
-- Circles: fitted through three or more measured points. K is centred on P, as the text says. C's centre is about 6 units from P′.
-- The cubic's splines were drawn with too few points, which made the corners at A, at A1 and on the bottom of the loop. They now have N set high. The loop bottom is re-traced from column samples: (800,555), (825,551), (850,553), (875,565.5).
-- Q1 is redrawn as a hyperbola of two branches, with asymptote slopes of about ±1.06. Some of my earlier trace was wrong.
-  - Left branch: straight from (175,1118) to about (425,852), as the zoom shows. It then turns at about (505,712), passes through A2, and runs off to the lower left to (205,267). The earlier drawing had this lower part as a separate line.
-  - The part I used to draw from about (440,810) to B3 is circle K, not Q1, so it is gone.
-  - Right branch: from (1100,1109), slope about 1.1, bending where it crosses L to about 1.3–1.6 down to A1. It then turns at about (794,670) and runs out to the lower right through (840,565) and (874,523) to (1062,310).
-- New construction lines from the zooms:
-  - A short heavy stroke from P toward H, to (599.6,836). From there a dashed line runs on through H to about (518,593).
-  - A dashed line from B3 to a corner at (565,560).
-  - q2, extended dashed below P′ to a corner at (769.3,516.7).
-  - A dashed line from (532,568) to that corner.
-  - A thin line from H to P′.
+Q1 and Q2 are each traced as two hyperbola branches. Q1 passes through A1 and A2. Q2 comes in from
+the left through A2 and turns down to the bottom; it also comes down from the top through A1 and
+runs off to the right. Their vertices suggest both are centred near B3. q2 is a dashed curve from
+the dot at the upper right through A1 and P'. The asymptote m is a straight dash-dot line through H,
+which the text fixes.
 
-## What the text fixed
-- The asymptote m is parallel to the ray through P and B3, and passes through H.
-- The ray through P and B3 is drawn exactly through those two points.
-- The ray T is drawn from P to A′. It misses the measured A by a few units.
+**From the text.** H is placed on m. A and A' are placed on the ray T from P; in the scan they lie
+within about 5 units of a straight line, and T is drawn as that line.
 
-## Not settled
-- **Middle construction lines.** The middle, around P, H, B3 and P′, still has more short dashed and dotted lines than are drawn: part of the fan from P, the lattice under H and B3, and several dashes below B3 and P′. I drew only those whose two ends I could identify.
-- **Left branch of Q1 near A2.** Between about y 710 and A2, it runs within a few units of circle S1, and I could not separate the two.
-- **Earlier line from B3 to (1062,310).** There used to be a line from B3 through (700,646) and (850,534) to (1062,310). I dropped it because column samples did not confirm it. The right branch of Q1 now covers its lower end.
-- **Q2 and q2.** Their lower parts and the curve through P and P′ are as before, traced but uncertain.
-- **The A2 label.** It is worn: only "A" can be read. It is set as A_2, after the text.
+**Not settled.**
+- Several faint dashed construction rays are left out because I could not trace them end to end.
+  They fan out of H', A2 and the region below B3. The dashed rays I could follow are drawn
+  (through P, through B3, from the far-left point, from the top-right point, H'–E and H'–H).
+- I could not identify the T' circle, the arc entering P from the top, and the medium curve leaving
+  P' to the lower right beyond tracing them. I am not sure of T''s radius to within a few units.
+- Where the A2 label sits, the scan shows only "A" (the subscript is worn); I set it as A_2 from the
+  text ("double points A1 and A2").
+- Dash patterns are approximate. The small open circle at (893,697) has no label.
+
+**After review.** I zoomed in to check each point the reviewer raised, and added these:
+- A second, finer dashed line a few units above the dashed horizontal. It runs from about
+  (712,688.5) to the open dot at (893.4,696.5). I am not sure where its left end is: near
+  B3 it runs into the heavy cubic and the other lines.
+- A thin solid line from A2 down to about (423,448.5), with a short cross-stroke at about
+  (431,467).
+- A short thin stroke under the cubic's arch, from (580,698) to (638,695.5).
+- The mark to the left of A2: a solid piece between two small dots at (417.5,558) and
+  (417.5,586). Below it, a dashed line runs down to about (421,507). Above it, the zoom shows
+  a dashed line going up and slightly to the right, through about (421,619) and (436,682), to
+  about (446,710). I drew it as a dashed spline. I am not sure whether it is one line or two,
+  or where its top end is.
+- A small vertical tick crosses both dashed horizontals at about x 744. I left it out.
