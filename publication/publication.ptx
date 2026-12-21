@@ -5,7 +5,7 @@
         <directories generated="../generated-assets"/>
     </source>
     <common>
-        <!-- One HTML page per article, not per section. -->
+        <!-- Web pages: 1 = one page per chapter (or article), 2 = one page per section. Chosen per book. -->
         <chunking level="1"/>
     </common>
     <numbering>
@@ -19,4 +19,10 @@
         <!-- A link at the foot of every page; xsl/porism-html.xsl adds the page and its entry to it. -->
         <feedback href="https://github.com/porism-library/annals-of-mathematics-1912-v14/issues/new?template=report.yml">Report a problem</feedback>
     </html>
+    <latex>
+        <page>
+            <!-- Count the running head inside the 9in text block, so it sits a full inch below the page edge. -->
+            <geometry>includehead, top=1in, bottom=1in</geometry>
+        </page>
+    </latex>
 </publication>
