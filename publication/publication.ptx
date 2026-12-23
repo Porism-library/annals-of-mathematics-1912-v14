@@ -17,6 +17,8 @@
         <footnotes level="0"/>
     </numbering>
     <html>
+        <!-- Open the site at the list of articles, not at the title page. -->
+        <index-page ref="book-annals-of-mathematics-1912-v14"/>
         <!-- A link at the foot of every page; xsl/porism-html.xsl adds the page and its entry to it. -->
         <feedback href="https://github.com/porism-library/annals-of-mathematics-1912-v14/issues/new?template=report.yml">Report a problem</feedback>
     </html>
