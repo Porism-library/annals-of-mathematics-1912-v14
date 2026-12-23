@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bateman-1912" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>A New Type of Solution of Laplace's Equation</title>
+    <author>H. Bateman</author>
     <!-- page 51 (PDF 53) -->
-    <p>By H. Bateman.</p>
     <!-- Original: 1. -->
     <p xml:id="bateman-1912-article-solutions">1. In the work of classifying solutions<!-- Original: footnote * --><fn>This work has been commenced by Levi Civita, <pubtitle>Torino Memoirs</pubtitle>, vol. XLIX (1899), pp. 105<ndash/>152. A different classification is given in Kelvin-Tait's <pubtitle>Natural Philosophy</pubtitle>.</fn> of the potential equation <m>\nabla^2 V = 0</m>, the problem of constructing solutions involving arbitrary functions deserves considerable attention.</p>
     <p>There are really two problems of this kind, but they are intimately related with one another. In the first problem the aim is to find potential functions of the form<!-- Original: footnote † --><fn>Volterra has called these functions binary potentials. <articletitle>Sopra alcuni problemi della teoria del potenziale,</articletitle> <pubtitle>Ann. Sc. Normale di Pisa</pubtitle>, 1883.</fn>
