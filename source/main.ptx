@@ -10,6 +10,14 @@
         <macros>
             \newcommand{\zerorun}[1]{\overbrace{0\ldots0}^{#1}}
         </macros>
+        <!-- PreTeXt's PDF font lacks these characters, so these lines draw them in print. The -->
+        <!-- web edition shows them as they are.                                               -->
+        <latex-image-preamble>
+            \usepackage{newunicodechar}
+            \newunicodechar{′}{\texorpdfstring{\ensuremath{{}^{\prime}}}{\string′}}
+            \newunicodechar{″}{\texorpdfstring{\ensuremath{{}^{\prime\prime}}}{\string″}}
+            \newunicodechar{‴}{\texorpdfstring{\ensuremath{{}^{\prime\prime\prime}}}{\string‴}}
+        </latex-image-preamble>
     </docinfo>
 
     <book xml:id="book-annals-of-mathematics-1912-v14">
