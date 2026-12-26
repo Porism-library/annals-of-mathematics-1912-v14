@@ -75,13 +75,13 @@ figures:
       agent_runs: 1
       cost_usd: 1.26
     review:
-      findings: 2
+      findings: 8
       must_fix: 0
     match:
-      scan_ink_matched: 0.917
-      redraw_ink_matched: 0.977
-      renderer: rsvg-convert
-    note: I checked every line, circle, point and label in the scan and found each one in the redraw with the right dash style, crossings and label placement; the annotations agree with the text. The only differences are a small sideways shift of part of curve C's left arc and some faceting of the heavy cubic around the P′–A′ loop.
+      scan_ink_matched: 0.968
+      redraw_ink_matched: 0.99
+      renderer: resvg
+    note: Corrected by hand on 2026-12-26. Q1, Q2 and several dashed lines had been joined wrongly, cut short or left out; every curve and line was refitted to the print. A blind review of the correction found 2 must-fix and 8 minor points; both must-fix points and most of the minor ones were then corrected, and the figure was not reviewed again after that.
   emch-1912-figure-4:
     entry: emch-1912
     original: Fig. 4, printed on page 69 (PDF 71)
