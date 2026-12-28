@@ -91,7 +91,7 @@
 
     <!-- The display (1) and "where m > 0, ..." are one paragraph as printed; the id names it for references to (1′). -->
     <p xml:id="hildebrandt-1912-p-extension">
-        To prove this theorem we make use of the following inequality<!-- Original: footnote * --><fn xml:id="hildebrandt-1912-fn-riesz"><!-- As printed: "Riess" (for Riesz) -->Cf. Riess, <pubtitle>Math. Ann.</pubtitle>, vol. 69 (1910), p. 455.</fn>
+        To prove this theorem we make use of the following inequality<!-- Original: footnote * --><fn xml:id="hildebrandt-1912-fn-riesz"><!-- As printed: "Riess" (for Riesz) -->Cf. Riess, <url href="https://porism-library.org/mathematische-annalen-1910-v69/riesz-1910.html#riesz-1910-sec-2" visual=""><pubtitle>Math. Ann.</pubtitle>, vol. 69 (1910), p. 455</url>.</fn>
         <!-- Original: (1) -->
         <md number="yes" xml:id="hildebrandt-1912-equation-inequality">
             \left[ \sum_{p=1}^{n} |a_p + b_p|^m \right]^k \leqq \left[ \sum_{p=1}^{n} |a_p|^m \right]^k + \left[ \sum_{p=1}^{n} |b_p|^m \right]^k,
