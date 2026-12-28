@@ -48,7 +48,7 @@
             <!-- page 102 (PDF 104) -->
             and their conjugate imaginary functions by <m>\bar{f}</m>, <m>\bar{\varphi}</m>, etc., omitting the arguments.
             All integrals shall be taken in the sense of Lebesgue, and the
-            term <em>integrable</em> shall mean integrable in this sense<fn xml:id="brand-1913-fn-lebesgue-115">Lebesgue, <pubtitle>Leçons sur l'intégration</pubtitle>, Paris (1904), p. 115. Lebesgue terms functions integrable in this sense <em>sommable</em>. See also F. Riesz, l. c., § 1.</fn> on the interval <m>(a, b)</m>.
+            term <em>integrable</em> shall mean integrable in this sense<fn xml:id="brand-1913-fn-lebesgue-115">Lebesgue, <url href="https://porism-library.org/lebesgue-integration-1904/" visual=""><pubtitle>Leçons sur l'intégration</pubtitle></url>, Paris (1904), p. 115. Lebesgue terms functions integrable in this sense <em>sommable</em>. See also F. Riesz, l. c., § 1.</fn> on the interval <m>(a, b)</m>.
             <m>\Omega</m> is the class of all such functions <m>\varphi</m> for which <m>|\varphi|^2</m> is integrable. It
             may be readily shown that if <m>|\varphi|^2</m> is integrable (we denote functions
             of the class <m>\Omega</m> by Greek letters) both <m>|\varphi|</m> and <m>\varphi</m> are integrable.<fn xml:id="brand-1913-fn-riesz-2">Cf. F. Riesz, l. c., § 2.</fn> But
