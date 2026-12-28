@@ -166,7 +166,7 @@
         </paragraphs>
 
         <p>
-            Some such restriction as that imposed upon <m>\alpha</m> is needed to avoid anommalies.<!-- As printed: "anom-malies" across a line break (PDF 190) -->
+            Some such restriction as that imposed upon <m>\alpha</m> is needed to avoid anomalies<fn xml:id="dodd-1913-corrected-1">The original prints <q>anommalies</q>, an apparent typo.</fn>.
             For example: if <m>\alpha</m> is taken equal to <m>a</m>, the probability of <m>bm</m> is
             greater than that of <m>m</m>, where <m>b</m> is any proper fraction. For <m>bm</m> will lie in
             the interval, <m>(a - \alpha, a + \alpha) = (0, 2a)</m>, whenever <m>m</m> lies in <m>(0, 2a/b)</m>.

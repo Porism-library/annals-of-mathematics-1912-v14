@@ -96,4 +96,14 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Printed as an unnumbered 'Corollary.—'. Recoded as <paragraphs> titled 'Corollary' (same xml:id), following conventions.md."
+  - pdf_page: 190
+    where: 'p. 188'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'anommalies'
+    corrected: 'anomalies'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed four things: the unnumbered Definition, Example and Corollary are now titled paragraphs, as conventions.md requires, so the theorems build with their printed numbers; and the unpaired quotation mark in the Kries footnote now has its As-printed comment. The glyph findings (a vs α at script size, faint slashes) are rejected because the full-size text and the mathematics settle them. Two questions are left for a person: 'quadraut' vs 'quadrant' on PDF 192, and 'co-ordinates' vs 'coördinates' on PDF 198."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

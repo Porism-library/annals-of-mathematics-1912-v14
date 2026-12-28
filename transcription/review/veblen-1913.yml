@@ -90,4 +90,50 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Printed as transcribed. Equations (6) give R_i = α_i − ρ_{i−1,i} − ρ_{i,i+1} + 1, and both lines lack the + 1. Kept, with an As-printed comment after the display; notes.md needs a line for it. The mark after ρ_{i,i+1} is too small at this resolution to tell a comma from a full stop, so the comma stays."
+  - pdf_page: 165
+    where: 'p. 163'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'althought'
+    corrected: 'although'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 165
+    where: 'p. 163'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'account of to'
+    corrected: 'account of'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 169
+    where: 'p. 167'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Heegard'
+    corrected: 'Heegaard'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 172
+    where: 'p. 170, (6)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\rho_{n-2, n-3}'
+    corrected: '\rho_{n-2, n-1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 178
+    where: 'p. 176'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'same vertices of <m>C_n</m>'
+    corrected: 'same vertices of <m>\bar{C}_n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "15 findings: 8 fixed (one page reference made an xref; seven confirmed misprints or slips given As-printed comments), 5 rejected (two book-wide numbering settings, the title footnote, the figure layout, and a C_n that is correct as printed), 2 questions (the orphan footnote mark on PDF 166, and the broken superscript on PDF 169, now read as n−2). notes.md, which this job cannot write to, needs new misprint lines for PDF 172 \"column\", PDF 177 \"§ 18\", PDF 178 §18 C_n and PDF 180, and the § 17 C_n line should be dropped."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -150,7 +150,7 @@
             equations. In each case the variables and coefficients are regarded as
             integers reduced modulo two. In other words, let us add according to the
             rules <m>1 + 1 = 0</m>, <m>1 + 0 = 1</m>, <m>0 + 1 = 1</m>, <m>0 + 0 = 0</m>; and multiply according
-            to the rules <m>1 \times 1 = 1</m>, <m>1 \times 0 = 0</m>, <m>0 \times 1 = 1</m><!-- As printed: 0 × 1 = 1 (for 0 × 1 = 0) -->, <m>0 \times 0 = 0</m>. All
+            to the rules <m>1 \times 1 = 1</m>, <m>1 \times 0 = 0</m>, <m>0 \times 1 = 0</m><fn xml:id="veblen-1912-corrected-1">The original prints <m>0 \times 1 = 1</m>, an apparent misprint.</fn>, <m>0 \times 0 = 0</m>. All
             the formal laws of elementary algebra are satisfied by this field.
         </p>
         <p>
@@ -177,7 +177,7 @@
         </p>
         <p>
             If <m>(x_1, x_2, \cdots, x_\alpha)</m> and <m>(x_1', x_2', \cdots, x_\alpha')</m> are solutions of the equations
-            <xref ref="veblen-1912-equation-vertex"/> it is clear that <m>(x_1 + x_1', x_2 + x_2', \cdots, x_{\alpha_1} + x_{\alpha_2}')</m><!-- As printed: last coordinate x_{α₁} + x_{α₂}′ (for x_{α₁} + x_{α₁}′) --> is also a solution.
+            <xref ref="veblen-1912-equation-vertex"/> it is clear that <m>(x_1 + x_1', x_2 + x_2', \cdots, x_{\alpha_1} + x_{\alpha_1}')</m><fn xml:id="veblen-1912-corrected-2">The original prints <m>x_{\alpha_2}'</m>, an apparent misprint.</fn> is also a solution.
             The boundary of each of the <m>\alpha_2</m> countries of the map is represented by a
             solution in which each edge of the boundary is marked with a 1 and each
             other edge with a 0. One such solution is supplied by each column of the
@@ -405,7 +405,7 @@
             through vertices and go only through 0-countries. The paths from <m>r_1</m>
             to any other country <m>r_2</m> of this set cross always an odd or always an even
             number of edges; for if not, on cancelling the common edges of two paths
-            from <m>r_1</m> to <m>r_2</m> there would remain at least one odd cycles<!-- As printed: "cycles" --> of 0-countries.
+            from <m>r_1</m> to <m>r_2</m> there would remain at least one odd cycle<fn xml:id="veblen-1912-corrected-3">The original prints <q>odd cycles</q>, an apparent typo.</fn> of 0-countries.
             Let us color white the country <m>r_1</m> and all countries of the set connected with
             it which are reached by crossing an even number of edges and let us color
             black all countries of the set which are reached by crossing an odd number of
@@ -482,7 +482,7 @@
         <p>
             It is well known that the four color problem may be reduced to the
             problem of coloring a map in which three edges meet at each vertex. In
-            this case the equations <xref ref="veblen-1912-equation-vertex"/> discussed in <xref ref="veblen-1912-section-11" text="custom">§11</xref> have only three turns<!-- As printed: "turns" (for "terms") --> each.
+            this case the equations <xref ref="veblen-1912-equation-vertex"/> discussed in <xref ref="veblen-1912-section-11" text="custom">§11</xref> have only three terms<fn xml:id="veblen-1912-corrected-4">The original prints <q>three turns</q>, an apparent typo.</fn> each.
             This form of the equations was found by Mr. A. A. Bennett by a method
             different from the above. Mr. Bennett however did not regard the variables
             as marks of a Galois Field.

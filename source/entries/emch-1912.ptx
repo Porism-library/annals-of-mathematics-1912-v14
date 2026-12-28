@@ -65,11 +65,10 @@
             <!-- Original: (3) -->
             <md number="yes" xml:id="emch-1912-equation-3">
                 \frac{\dfrac{\partial R_1}{\partial x} R_3 - \dfrac{\partial R_3}{\partial x} R_1}{R_3^2} = \frac{\dfrac{\partial R_2}{\partial y} R_4 - \dfrac{\partial R_4}{\partial y} R_2}{R_4^2},
-            </md>
+            </md><fn xml:id="emch-1912-corrected-1">The original prints no minus sign on the right, an apparent typo. Condition (2) requires it.</fn>
             <!-- Original: (4) -->
-            <!-- As printed: "=" with no minus sign; condition (2) calls for "= -" -->
             <md number="yes" xml:id="emch-1912-equation-4">
-                \frac{\dfrac{\partial R_1}{\partial y} R_3 - \dfrac{\partial R_3}{\partial y} R_1}{R_3^2} = \frac{\dfrac{\partial R_2}{\partial x} R_4 - \dfrac{\partial R_4}{\partial x} R_2}{R_4^2}.
+                \frac{\dfrac{\partial R_1}{\partial y} R_3 - \dfrac{\partial R_3}{\partial y} R_1}{R_3^2} = -\frac{\dfrac{\partial R_2}{\partial x} R_4 - \dfrac{\partial R_4}{\partial x} R_2}{R_4^2}.
             </md>
         </p>
         <p>
@@ -164,11 +163,10 @@
                 A_1 = B_2 = c_1y + c_2x + d_2.
             </md>
             Substituting these expressions in <xref ref="emch-1912-equation-8"/> and replacing <m>A_3</m> and <m>B_3</m> also by linear
-            expressions the transformation assumes the form
-            <!-- As printed: "c_1x_1" in the denominator of y' (for c_1x) -->
+            expressions the transformation assumes the form<fn xml:id="emch-1912-corrected-2">The original prints <m>c_1x_1</m>, an apparent misprint.</fn>
             <md>
                 <mrow>x' \amp = \frac{(\alpha_1x + \alpha_2y + b_1)(c_1x - c_2y + d_1) + (a_1y + a_2x + b_2)(c_1y + c_2x + d_2)}{(c_1x - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2},</mrow>
-                <mrow>y' \amp = \frac{(a_1y + a_2x + b_2)(c_1x - c_2y + d_1) - (\alpha_1x + \alpha_2y + b_1)(c_1y + c_2x + d_2)}{(c_1x_1 - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2}.</mrow>
+                <mrow>y' \amp = \frac{(a_1y + a_2x + b_2)(c_1x - c_2y + d_1) - (\alpha_1x + \alpha_2y + b_1)(c_1y + c_2x + d_2)}{(c_1x - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2}.</mrow>
             </md>
         </p>
         <p>
@@ -546,13 +544,13 @@
             </md>
             In order that this be at the same time a circular transformation, we must
             dispose of the coefficients in such a manner that <xref ref="emch-1912-equation-14"/> becomes identical
-            with <xref ref="emch-1912-equation-13"/>. This is the case, if we put
+            with <xref ref="emch-1912-equation-13"/>. This is the case, if we put<fn xml:id="emch-1912-corrected-3">The original prints <m>\delta</m>, an apparent misprint.</fn>
             <!-- As printed: "\delta = d_2" with no subscript (for \delta_1) -->
             <md>
                 \begin{array}{llll}
                 \alpha_1 = c_2, \qquad \amp \varphi_2 = b_1, \qquad \amp \alpha_2 = -c_1, \qquad \amp \varphi_1 = -b_2\\[1ex]
                 \beta_1 = c_1, \qquad \amp \gamma_2 = c_1, \qquad \amp \beta_2 = c_2, \qquad \amp \gamma_1 = -c_2\\[1ex]
-                \delta = d_2 = -a_2, \qquad \amp \epsilon_2 = d_2 = -a_2, \qquad \amp \delta_2 = -d_1 = a_1, \qquad \amp \epsilon_1 = d_1 = -a_1.
+                \delta_1 = d_2 = -a_2, \qquad \amp \epsilon_2 = d_2 = -a_2, \qquad \amp \delta_2 = -d_1 = a_1, \qquad \amp \epsilon_1 = d_1 = -a_1.
                 \end{array}
             </md>
             The conics which determine the pencil are now
@@ -693,7 +691,7 @@
             to the cubic pass through <m>B_3</m>, <m>B_1</m>, <m>B_2</m>, i. e., they have these as points of
             tangency. As <m>B_1</m> and <m>B_2</m> are the circular points at infinity, <m>P'</m> is the real
             focus or center of the cubic. The fourth (real) tangent passes through <m>P</m>
-            as the point of tangency. The direction of the real asymptoteis<!-- As printed: "asymptoteis", run together --> determined
+            as the point of tangency. The direction of the real asymptote is<fn xml:id="emch-1912-corrected-4">The original prints <q>asymptoteis</q>, an apparent typo.</fn> determined
             by the slope <m>y_1/x_1</m> or the ray through <m>P</m> and <m>B_3</m>. The equation of the asymptote
             is therefore <m>y = (y_1/x_1)x + k</m>, in which <m>k</m> is easily determined as
             <m>k = 2y_1/(x_1^2 + y_1^2)</m>. The asymptote cuts the cubic in the principal point
@@ -1054,7 +1052,7 @@
             the cubic is cut in a point <m>H'</m>, so that three points of the cubic and
             on the corresponding tangent circle are now assembled at <m>B_3</m>. This circle,
             <m>M</m> with <m>B_3H'</m> as a diameter, is therefore osculating the cubic at <m>B_3</m>, and its
-            inverse in<!-- As printed: "in"; the sense calls for "is" --> the real asymptote <m>m</m> of the cubic. The inverse <m>H</m> of <m>H'</m>,
+            inverse is the real<fn xml:id="emch-1912-corrected-5">The original prints <q>inverse in</q>, an apparent typo.</fn> asymptote <m>m</m> of the cubic. The inverse <m>H</m> of <m>H'</m>,
             through which <m>m</m> passes is called the principal point of the cubic.
         </p>
         <p>

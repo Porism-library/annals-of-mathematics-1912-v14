@@ -126,4 +126,50 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The page prints it in small capitals. Per conventions, added an XML comment recording them."
+  - pdf_page: 60
+    where: 'p. 58, (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \frac{\dfrac{\partial R_2}{\partial x}'
+    corrected: '= -\frac{\dfrac{\partial R_2}{\partial x}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 62
+    where: 'p. 60'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(c_1x_1 - c_2y + d_1)^2'
+    corrected: '(c_1x - c_2y + d_1)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 66
+    where: 'p. 64'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta = d_2 = -a_2'
+    corrected: '\delta_1 = d_2 = -a_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 68
+    where: 'p. 66'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'asymptoteis'
+    corrected: 'asymptote is'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 70
+    where: 'p. 68'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'inverse in the real'
+    corrected: 'inverse is the real'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The transcription matched the scan throughout. The fixes are As printed comments for the misprints kept on pages 60–70, articletitle for Darboux's quoted title, and the small-capitals comment on the closing line. Three questions remain: the glyph for the similarity sign (\\sim or ∾), whether the coefficient lists on PDF 62 count as misprints, and the figure numbering in the book build."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

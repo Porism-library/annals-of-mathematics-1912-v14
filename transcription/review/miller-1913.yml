@@ -30,4 +30,14 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The zoom shows a low multiplication point between 3 and 2^{λ+1}. In this place it can only mean multiplication: 3·2^{λ+1} groups. A baseline period in the mathematics would read as the decimal 3.2. \\cdot is the plain rendering of the printed multiplication point, and the conventions do not ask for the dot's height to be kept."
+  - pdf_page: 98
+    where: 'p. 96'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'cental'
+    corrected: 'central'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I added the missing As-printed comment for the misprint \"cental\" (PDF 98). The other four findings were rejected: no printed § reference calls for an xref, the λ display is correct as printed, and \\cdot renders the printed multiplication point. I checked an OCR reading of \"preceeding\" on PDF 99 on the scan: it reads \"preceding\", as transcribed."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

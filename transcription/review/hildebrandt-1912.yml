@@ -72,4 +72,23 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Added the XML comment that conventions require, recording the two-line layout and the small capitals of 'Ann Arbor, Mich.,'."
+  - pdf_page: 84
+    where: 'p. 82'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Riess'
+    corrected: 'Riesz'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 85
+    where: 'p. 83'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|x|^m'
+    corrected: '|x_p|^m'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed three things to match the conventions: the bars-above inequality signs are now \\leqq/\\geqq, the unnumbered Corollary is a paragraphs block, and the closing-line comment is added. The rest were rejected: specks and broken type on the page, or printed Roman and plain equation numbers that the chapter-level numbering cannot reproduce. Nothing is left as a question."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

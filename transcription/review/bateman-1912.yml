@@ -42,4 +42,41 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Under the closing-line convention, added a comment recording the two-line layout and the small capitals of 'Bryn Mawr College,'."
+  - pdf_page: 55
+    where: 'p. 53'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= m + K\frac{\partial\theta}{\partial z}'
+    corrected: '= n + K\frac{\partial\theta}{\partial z}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 55
+    where: 'p. 53'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\eta''(z - \zeta)'
+    corrected: 'n''(z - \zeta)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 55
+    where: 'p. 53, (11)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial\theta}{\delta z}'
+    corrected: '\frac{\partial\theta}{\partial z}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 56
+    where: 'p. 54'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\delta\theta}{\partial x}'
+    corrected: '\frac{\partial\theta}{\partial x}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Out of seven distinct findings, four were real but small. Two misprints on PDF 55 and an omitted constant on PDF 58 lacked As-printed comments, and the layout of the closing line was not recorded; all four now have XML comments, and the text is unchanged. Two findings were rejected (title case; commas already present). One book-wide question remains: the equation-numbering level in publication.ptx may make the labels differ from the printed (1)–(12)."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

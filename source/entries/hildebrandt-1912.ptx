@@ -91,7 +91,7 @@
 
     <!-- The display (1) and "where m > 0, ..." are one paragraph as printed; the id names it for references to (1′). -->
     <p xml:id="hildebrandt-1912-p-extension">
-        To prove this theorem we make use of the following inequality<!-- Original: footnote * --><fn xml:id="hildebrandt-1912-fn-riesz"><!-- As printed: "Riess" (for Riesz) -->Cf. Riess, <pubtitle>Math. Ann.</pubtitle>, vol. 69 (1910), p. 455.</fn>
+        To prove this theorem we make use of the following inequality<!-- Original: footnote * --><fn xml:id="hildebrandt-1912-fn-riesz">Cf. Riesz, <pubtitle>Math. Ann.</pubtitle>, vol. 69 (1910), p. 455.</fn><fn xml:id="hildebrandt-1912-corrected-1">The original prints <q>Riess</q>, an apparent typo.</fn>
         <!-- Original: (1) -->
         <md number="yes" xml:id="hildebrandt-1912-equation-inequality">
             \left[ \sum_{p=1}^{n} |a_p + b_p|^m \right]^k \leqq \left[ \sum_{p=1}^{n} |a_p|^m \right]^k + \left[ \sum_{p=1}^{n} |b_p|^m \right]^k,
@@ -115,11 +115,10 @@
             |x_{np} - x_p|^m \leqq (e/p_1)^{1/k}.
         </md>
         <!-- page 83 (PDF 85) -->
-        Using the inequality <xref ref="hildebrandt-1912-p-extension" text="custom"><m>(1')</m></xref> and the fact that <m>k \leqq 1</m> for every <m>m</m>, we have:
+        Using the inequality <xref ref="hildebrandt-1912-p-extension" text="custom"><m>(1')</m></xref> and the fact that <m>k \leqq 1</m> for every <m>m</m>, we have:<fn xml:id="hildebrandt-1912-corrected-2">The original prints <m>|x|^m</m>, an apparent misprint. The sum is over <m>p</m>.</fn>
         <md>
             <mrow>\left[ \sum_{p} |x_{np} - x_p|^m \right]^k \amp \leqq \sum_{p=1}^{p_1} \left[ |x_{np} - x_p|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x_{np} - x_p|^m \right]^k</mrow>
-            <!-- As printed: "|x|^m" without the subscript p in the last sum (the sense wants |x_p|^m) -->
-            <mrow>\amp \leqq e + \left[ \sum_{p=p_1}^{\infty} |x_{np}|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x|^m \right]^k \leqq 3e,</mrow>
+            <mrow>\amp \leqq e + \left[ \sum_{p=p_1}^{\infty} |x_{np}|^m \right]^k + \left[ \sum_{p=p_1}^{\infty} |x_p|^m \right]^k \leqq 3e,</mrow>
         </md>
         i. e., for every <m>e > 0</m> there exists an <m>n_e</m>, viz., the <m>n_e</m> needed for inequality
         <xref ref="hildebrandt-1912-equation-pointwise"/>, such that if <m>n \geqq n_e</m>, we have:

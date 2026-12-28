@@ -150,4 +150,104 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Added the XML comment recording the small capitals and the two-line layout, as conventions.md requires."
+  - pdf_page: 103
+    where: 'p. 101'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'integrierbare Funktionen'
+    corrected: 'integrierbarer Funktionen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: 'p. 103'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \int\xi\xi ='
+    corrected: '= \int\bar{\xi}\xi ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 106
+    where: 'p. 104, (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int\varphi_1\eta'
+    corrected: '\int\varphi_1\bar{\eta}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 107
+    where: 'p. 105, (10)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int\varphi_n\eta'
+    corrected: '\int\varphi_n\bar{\eta}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 109
+    where: 'p. 107'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|\Sigma c_1\bar{\varphi}_i|^2'
+    corrected: '|\Sigma c_i\bar{\varphi}_i|^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 109
+    where: 'p. 107'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Sigma c\bar{b}_i'
+    corrected: '\Sigma c_i\bar{b}_i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 112
+    where: 'p. 110, (22)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int\varphi_n\psi_n = \varphi\psi'
+    corrected: '\int\varphi_n\psi_n = \int\varphi\psi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 116
+    where: 'p. 114'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\bar{\theta} - \sigma_n</m>, which'
+    corrected: '<m>\bar{\theta} - \bar{\sigma}_n</m>, which'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 119
+    where: 'p. 117'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'a system of function <m>'
+    corrected: 'a system of functions <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 120
+    where: 'p. 118, Corollary 1'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the condition that <m>\Pi_{n=1}^{\infty}|\varphi_n|^2'
+    corrected: 'the condition that <m>\Pi_{n=1}^{\infty}\int|\varphi_n|^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 120
+    where: 'p. 118, Corollary 2'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'If <m>\Pi_{n=1}^{\infty}|\varphi_n|^2 = 0'
+    corrected: 'If <m>\Pi_{n=1}^{\infty}\int|\varphi_n|^2 = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The transcription was accurate symbol by symbol. The fixes are convention and markup: unnumbered Definitions/Corollary and the unlabelled Pell theorem no longer take block numbers, so the printed Theorems 8–15 keep their numbers; commas moved inside articletitle; As printed comments added for the misprints; one small-caps word and one flush-left paragraph corrected. Two questions remain: the short radicals on PDF 110–111 and the faint absolute-value bars on PDF 114."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

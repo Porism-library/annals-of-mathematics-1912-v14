@@ -102,4 +102,50 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The scan shows no comma between the two types. Added the As-printed comment."
+  - pdf_page: 8
+    where: 'p. 6'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'conjugates lines'
+    corrected: 'conjugate lines'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 11
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'by the principal'
+    corrected: 'by the principle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 12
+    where: 'p. 10'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'The intersection of <m>P''''</m>'
+    corrected: 'The intersection of <m>lP''''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 14
+    where: 'p. 12'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'invarient'
+    corrected: 'invariant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 14
+    where: 'p. 12'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '[(1, 1), (1, 1]'
+    corrected: '[(1, 1), (1, 1)]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed three journal names wrongly set in italics, two Definition heads now made titled paragraphs, a paragraph split after a display, and missing As-printed comments for seven misprints that were already faithfully kept. Rejected five structural or markup requests that PreTeXt or the conventions settle. Left one book-wide question: how to mark up the Roman-numbered properties I–XI."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

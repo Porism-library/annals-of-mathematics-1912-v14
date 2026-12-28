@@ -132,4 +132,32 @@ decisions:
     severity: minor
     verdict: fixed
     note: "III is upright inside the italic statement; written <m>\\mathrm{III}</m> so it stays upright inside the theorem."
+  - pdf_page: 22
+    where: 'p. 20'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin u\sin(u + \delta) - (n\pi'
+    corrected: '\sin\delta\sin(u + \delta) - (n\pi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 23
+    where: 'p. 21'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'amd'
+    corrected: 'and'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 23
+    where: 'p. 21'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'preceeding'
+    corrected: 'preceding'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The transcription matched the scan in every formula and table entry. Fixed: the missing 'As printed' comments beside the misprints kept as printed, three paragraphs that continue flush left after a display, two figure descriptions, and the upright III in the last theorem. The numbering and markup findings were rejected because PreTeXt cannot express them, and the stray dots are specks in the scan."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

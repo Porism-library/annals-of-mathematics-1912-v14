@@ -480,10 +480,9 @@
                 decreasing. Moreover the denominator of <m>G(u)</m> is always positive, since
                 <!-- page 20 (PDF 22) -->
                 each of its terms is positive in the given interval. The numerator, on the
-                other hand, vanishes at most once, as is seen from the formula
-                <!-- As printed: "sin u sin (u + δ)"; equation (12) has "sin δ sin (u + δ)" -->
+                other hand, vanishes at most once, as is seen from the formula<fn xml:id="miles-1912-corrected-1">The original prints <m>\sin u\sin(u + \delta)</m>, an apparent misprint. Equation (12) has it, and the next line requires it.</fn>
                 <md>
-                    <mrow>\sin u\sin(u + \delta) - (n\pi + \delta)\sin u \amp</mrow>
+                    <mrow>\sin\delta\sin(u + \delta) - (n\pi + \delta)\sin u \amp</mrow>
                     <mrow>\amp = (n\pi + \delta - \sin\delta\cos\delta)\cos u\left\{\frac{\sin^2\delta}{n\pi + \delta - \sin\delta\cos\delta} - \tan u\right\}.</mrow>
                 </md>
                 As for the limiting values of <m>G(u)</m> it is easily seen that the expression
@@ -560,14 +559,14 @@
             </theorem>
             <p>
                 In order to see if a construction is possible when <m>\alpha</m> and <m>\beta</m>, and therefore <m>\delta</m>,
-                are given, it is only necessary to find the values of <m>\alpha_1</m> amd<!-- As printed: "amd" --> <m>\alpha_2</m> from the formulæ
+                are given, it is only necessary to find the values of <m>\alpha_1</m> and<fn xml:id="miles-1912-corrected-2">The original prints <q>amd</q>, an apparent typo.</fn> <m>\alpha_2</m> from the formulæ
                 <xref ref="miles-1912-equation-tan-alpha-one-n"/> and <xref ref="miles-1912-equation-tan-alpha-two-n"/> and see if the given value of <m>\alpha</m> lies between these two.
             </p>
             <p>
                 Finally it should be noticed that when <m>\delta</m> is positive, any two points
                 <m>a</m> and <m>b</m> which can be joined by an arc containing no cusps can always be
                 joined by an arc containing <m>n</m> cusps, but not conversely. This conclusion
-                follows at once from the preceeding<!-- As printed: "preceeding" --> statements regarding the regions in
+                follows at once from the preceding<fn xml:id="miles-1912-corrected-3">The original prints <q>preceeding</q>, an apparent typo.</fn> statements regarding the regions in
                 the <m>\alpha\beta</m>-plane.
             </p>
             <!-- Original: Fig. 4 -->
