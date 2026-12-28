@@ -205,10 +205,10 @@
             <md>
                 c_{\zerorun{p-i-1}1m+n-1\zerorun{i-1}}
             </md>
-            in <xref ref="glenn-1912-equation-7"/> gives at once from the hypothesis of he theorem<!-- As printed: "he theorem" for "the theorem" -->
+            in <xref ref="glenn-1912-equation-7"/> gives at once from the hypothesis of the theorem<fn xml:id="glenn-1912-corrected-1">The original prints nothing after <m>\equiv</m>, an apparent misprint.</fn><fn xml:id="glenn-1912-corrected-2">The original prints <q>of he theorem</q>, an apparent typo.</fn>
             <md>
-                a_{\zerorun{p-i-1}1m-1\zerorun{i-1}} \equiv \ (\mathrm{mod}\ q).
-            </md><!-- As printed: nothing between the congruence sign and "(mod q)"; 0 is meant -->
+                a_{\zerorun{p-i-1}1m-1\zerorun{i-1}} \equiv 0 \ (\mathrm{mod}\ q).
+            </md>
             By examining in turn the consecutive <m>c</m>'s from
             <md>
                 c_{\zerorun{p-i}m+n\zerorun{i-1}}
@@ -644,25 +644,25 @@
 
         <!-- page 37 (PDF 39) -->
         <p>
-            Referring to the typical factor in <xref ref="glenn-1912-equation-13"/>,
+            Referring to the typical factor in <xref ref="glenn-1912-equation-13"/>,<fn xml:id="glenn-1912-corrected-3">The original prints <m>y</m>, an apparent misprint. The other terms have it.</fn>
             <!-- Original: (20) -->
             <md number="yes" xml:id="glenn-1912-equation-20">
                 \begin{aligned}
-                \amp \frac{\partial^{\alpha_i}\varphi_{0-r_i}}{\partial r_i^{\alpha_i}}x^{\alpha_i} - \alpha_i\frac{\partial^{\alpha_i-1}\varphi_{1-r_i}}{\partial r_i^{\alpha_i-1}}x^{\alpha_i-1}y + \cdots\\
+                \amp \frac{\partial^{\alpha_i}\varphi_{0-r_i}}{\partial r_i^{\alpha_i}}x^{\alpha_i} - \alpha_i\frac{\partial^{\alpha_i-1}\varphi_{1-r_i}}{\partial r_i^{\alpha_i-1}}x^{\alpha_i-1}y_i + \cdots\\
                 \amp \qquad + (-1)^k\alpha_i(\alpha_i - 1) \cdots (\alpha_i - k + 1)\frac{\partial^{\alpha_i-k}\varphi_{k-r_i}}{\partial r_i^{\alpha_i-k}}x^{\alpha_i-k}y_i^k + \cdots\\
                 \amp \qquad + (-1)^{\alpha_i}\alpha_i!\,\varphi_{\alpha_i-r_i}y_i^{\alpha_i},
                 \end{aligned}
-            </md><!-- As printed: the second term of (20) has bare y, where the other terms have y_i -->
+            </md>
             we see that every term of this binary form will always be divisible by <m>\alpha_i!</m>.
             For, the coefficients in <m>\partial^{\alpha_i-k}\varphi_{k-r_i}/\partial r_i^{\alpha_i-k}</m> that result from differentiation are,
-            when detached,
+            when detached,<fn xml:id="glenn-1912-corrected-4">The original prints <m>a_i</m>, an apparent misprint.</fn>
             <!-- Original: (21) -->
             <md number="yes" xml:id="glenn-1912-equation-21">
                 \begin{aligned}
-                [(m - k)(m - k - 1) \cdots (m - \alpha_i + 1), \cdots, (a_i - k + 2) \cdots 4.3, \amp \\
+                [(m - k)(m - k - 1) \cdots (m - \alpha_i + 1), \cdots, (\alpha_i - k + 2) \cdots 4.3, \amp \\
                 (\alpha_i - k + 1) \cdots 3.2, (\alpha_i - k) \cdots 2.1] \amp .
                 \end{aligned}
-            </md><!-- As printed: "(a_i - k + 2)" with italic a, for alpha_i -->
+            </md>
             All of these numbers are divisible by <m>(\alpha_i - k)!</m>, each being the product of
             <m>\alpha_i - k</m> consecutive integers. Hence the general term in <xref ref="glenn-1912-equation-20"/> is divisible
             by <m>\alpha_i!</m>; and this is true for <m>k = 0, 1, \cdots, \alpha_i</m>, which proves the statement.

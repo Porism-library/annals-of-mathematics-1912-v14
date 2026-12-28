@@ -1,3 +1,13 @@
 entry: bocher-1912
-decisions: []
+decisions:
+  - pdf_page: 86
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overline{\varphi}_1, \cdots, \varphi_n, 0'
+    corrected: '\overline{\varphi}_1, \cdots, \overline{\varphi}_n, 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both reviewers (claude, codex) reported no findings and there was no checks file. I read both scan pages (PDF 86-87) against the transcription and found no unreported error. The bar printed over φ₁ alone in the row φ̄₁, ⋯, φₙ, 0 is already kept as printed with a comment, and the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

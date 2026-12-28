@@ -78,4 +78,41 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The stray comma is printed, and it is kept. Added the As printed comment."
+  - pdf_page: 89
+    where: 'p. 87'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>0 \times 1 = 1</m>'
+    corrected: '<m>0 \times 1 = 0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 90
+    where: 'p. 88'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x_{\alpha_1} + x_{\alpha_2}'''
+    corrected: 'x_{\alpha_1} + x_{\alpha_1}'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 93
+    where: 'p. 91'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'one odd cycles'
+    corrected: 'one odd cycle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 95
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'three turns'
+    corrected: 'three terms'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The transcription matched the scan everywhere. I added the '<!-- As printed -->' comments the conventions require beside the eight misprints it keeps, and changed the two quoted article titles in footnote † to articletitle. I rejected the numbering and footnote-placement findings (PreTeXt and book-wide settings) and the damaged subscript in (1), which the context settles as x_a."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

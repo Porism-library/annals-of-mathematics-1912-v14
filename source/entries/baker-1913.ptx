@@ -629,7 +629,7 @@
             <md>
                 \alpha^2 + \alpha\xi^2 + \xi^4,
             </md>
-            giving two separate cycles among the infinite vaues of <m>x</m>.
+            giving two separate cycles among the infinite values<fn xml:id="baker-1913-corrected-1">The original prints <q>vaues</q>, an apparent typo.</fn> of <m>x</m>.
         </p>
         <p>
             For the special values <m>c = 0</m>, <m>\lambda = - 4</m>, the equation takes the form
@@ -895,11 +895,11 @@
                 c = \lambda\pi^2(\sigma^2 + 4), \qquad \kappa = \pi(\sigma^2 + 4),
             </md>
             and replace <m>c</m>, <m>\kappa</m> by <m>\pi</m>, <m>\lambda</m> which is a birational operation. Writing <m>x = \xi\sqrt{\lambda}</m>
-            and <m>\pi\lambda^2 = \alpha</m> we have the form
+            and <m>\pi\lambda^2 = \alpha</m> we have the form<fn xml:id="baker-1913-corrected-2">The original prints <m>\sigma + 4</m>, an apparent misprint. The other terms have this factor.</fn>
             <!-- Original: (19), one number for the two lines -->
             <md number="yes" xml:id="baker-1913-equation-cyclic-two-parameter">
                 \begin{aligned}
-                \amp 16\xi^4 + 8\alpha(1 - \alpha)(\sigma + 4)\xi^2 - 16\alpha^2(\sigma^2 + 4)\xi\\
+                \amp 16\xi^4 + 8\alpha(1 - \alpha)(\sigma^2 + 4)\xi^2 - 16\alpha^2(\sigma^2 + 4)\xi\\
                 \amp \qquad + \alpha^2(\sigma^2 + 4)[(1 + \alpha)^2(\sigma^2 + 4) - 4] = 0
                 \end{aligned}
             </md>

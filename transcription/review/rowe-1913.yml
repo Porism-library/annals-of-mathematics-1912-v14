@@ -162,4 +162,104 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Flush left after the display; joined."
+  - pdf_page: 201
+    where: 'p. 199, (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{1 - 2}'
+    corrected: '{1 \cdot 2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 203
+    where: 'p. 201, (14)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 't + bde = 0'
+    corrected: 't + \lvert bde\rvert = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 204
+    where: 'p. 202, (17)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '5e_i t + t_i,'
+    corrected: '5e_i t + f_i,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 205
+    where: 'p. 203, (22)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp \alpha'' \amp 0'' \\'
+    corrected: '\amp \alpha'' \amp 0 \\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 207
+    where: 'p. 205'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'complimentary'
+    corrected: 'complementary'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 207
+    where: 'p. 205'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>R_5^2</m>'
+    corrected: '<m>R_2^5</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 207
+    where: 'p. 205, footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ 10cdx = 0'
+    corrected: '+ 10\lvert cdx\rvert = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 208
+    where: 'p. 206, (35)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '3[abf + \lvert acd'
+    corrected: '3[\lvert abe\rvert + \lvert acd'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 208
+    where: 'p. 206, (35)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '3[ceg + \lvert def'
+    corrected: '3[\lvert ceg\rvert + \lvert def'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 209
+    where: 'p. 207'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'symmetricaly'
+    corrected: 'symmetrically'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 211
+    where: 'p. 209'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'above maner'
+    corrected: 'above manner'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The transcription was accurate. I fixed eleven paragraphs wrongly split after displays, added the required As-printed comments to the six kept misprints, and moved (20) and (27) to aligned. Rejected: the title footnote, equation numbering, unresolved page references, the speck after (24), and the dotted rows of (43). One question is open: the possible stray period in 'not. always' (PDF 207)."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

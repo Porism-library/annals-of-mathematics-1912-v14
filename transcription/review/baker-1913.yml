@@ -1,0 +1,22 @@
+entry: baker-1913
+decisions:
+  - pdf_page: 131
+    where: 'p. 129'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vaues'
+    corrected: 'values'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 135
+    where: 'p. 133, (19)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\sigma + 4)\xi^2'
+    corrected: '(\sigma^2 + 4)\xi^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+summary: "Only the corrections of apparent misprints are recorded here."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

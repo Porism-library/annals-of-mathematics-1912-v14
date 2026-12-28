@@ -18,4 +18,32 @@ decisions:
     severity: minor
     verdict: fixed
     note: "At 300 dpi the page shows a clean, slanted acute accent over the second e. It is a printed misprint, not a speck. Following the conventions' misprint rule, it is now kept as \"représents\" with an <!-- As printed --> comment. The entry has no notes section for the extra line the rule mentions, so only the comment was added."
+  - pdf_page: 45
+    where: 'p. 43'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp \cdots, \amp \epsilon_{1n} \\'
+    corrected: '\amp \cdots, \amp \epsilon_{1\mu} \\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 45
+    where: 'p. 43'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp \cdots, \amp \epsilon_{2n} \\'
+    corrected: '\amp \cdots, \amp \epsilon_{2\mu} \\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 45
+    where: 'p. 43'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp \cdots, \amp \epsilon_{\mu n}'
+    corrected: '\amp \cdots, \amp \epsilon_{\mu\mu}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings checked on the scan. The \"représents\" misprint is now kept as printed with a comment. The two title and byline findings were rejected because they concern only how the heading is set. Nothing is left open."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

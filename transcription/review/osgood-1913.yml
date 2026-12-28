@@ -162,4 +162,59 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Printed l_k^(n) (one expects the curve C_k^(n)); the notes list it as a kept misprint. Kept, and an As-printed comment added."
+  - pdf_page: 152
+    where: 'p. 150'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'regon'
+    corrected: 'region'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 155
+    where: 'p. 153'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'We are thus let'
+    corrected: 'We are thus led'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 156
+    where: 'p. 154'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'circumferene'
+    corrected: 'circumference'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 158
+    where: 'p. 156'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'goe.'
+    corrected: 'goes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 158
+    where: 'p. 156'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'analytic in <m>T</m>s'
+    corrected: 'analytic in <m>T</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 161
+    where: 'p. 159, (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lvert \chi_n''(z_2)\rvert \bigr'
+    corrected: '\lvert \chi_n''(z_2)\rvert^2 \bigr'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The fixes: three dot rows recounted (7, 9, 7), the stroked φ in the § 7 and § 10 headings changed to \\phi, the printed LEMMA turned into <paragraphs>, two flush-left continuations joined, one indented \"But\" split off, and As-printed comments added for all nine kept misprints. Rejected: four paragraph breaks that are not in the file, the figure caption, and the a₃ subscript. Open questions: the theorem, section and equation numbering need book-wide decisions."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

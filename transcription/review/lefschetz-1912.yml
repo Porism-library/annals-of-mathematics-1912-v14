@@ -60,4 +60,41 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The page prints 'Bb₁ and b₁', and the transcription has it. notes.md already lists it. I added the As printed comment."
+  - pdf_page: 49
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'points of intersection of the tangent'
+    corrected: 'points of intersection of the tangents'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 51
+    where: 'p. 49'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \theta_1{}^2 - \alpha\gamma.'
+    corrected: '= \tfrac{1}{4}\theta_1{}^2 - \alpha\gamma.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 51
+    where: 'p. 49'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'inscribed to <m>\Gamma</m>'
+    corrected: 'inscribed to <m>\Sigma</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 52
+    where: 'p. 50'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>Bb_1</m> and <m>b_1</m>,'
+    corrected: '<m>Bb_1</m> in <m>b_1</m>,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All ten distinct findings were checked on the scan. The text and mathematics already matched the page. Seven findings were about misprints kept as printed but missing their required <!-- As printed --> comment; those comments are now in the source. Three asked for xrefs to pages and sections of other works, and are rejected. Three of the newly noted misprints (PDF 49 sign, PDF 50 S + ρΣ, PDF 51 θ₁² for ¼θ₁²) still need lines in notes.md, which is outside the files I may write."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -66,4 +66,14 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The page prints c with no subscript ν. The reading stays as printed, with an <!-- As printed --> comment added."
+  - pdf_page: 81
+    where: 'p. 79'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'corresponding to <m>x = c</m>'
+    corrected: 'corresponding to <m>x = c_\nu</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I checked every finding on the page images. I fixed the seven ⋜ signs (now \\leqq, as conventions.md rules) and added As-printed comments for two misprints that are on the page. The other findings ask for things PreTeXt or the book-wide build decides, or are xrefs to pages of external papers, so I rejected them. The lettered labels (15a)–(21a) stay a question for a book-wide decision."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

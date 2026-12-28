@@ -174,4 +174,41 @@ decisions:
     severity: minor
     verdict: rejected
     note: "This is link wording that PreTeXt generates. The number matches the print once the numbering fix is in."
+  - pdf_page: 32
+    where: 'p. 30'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'of he theorem'
+    corrected: 'of the theorem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 32
+    where: 'p. 30'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\zerorun{i-1}} \equiv \ (\mathrm{mod}\ q)'
+    corrected: '\zerorun{i-1}} \equiv 0 \ (\mathrm{mod}\ q)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 39
+    where: 'p. 37, (20)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x^{\alpha_i-1}y + \cdots'
+    corrected: 'x^{\alpha_i-1}y_i + \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 39
+    where: 'p. 37, (21)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(a_i - k + 2)'
+    corrected: '(\alpha_i - k + 2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The printed theorem numbers now survive: Corollaries 1–5 are titled paragraphs and the unheaded Gauss–Eisenstein statement is a plain paragraph, so Theorems 1–8 build as printed (not yet checked by a build). Also fixed: f_{pN}, 'etc.', articletitle markup, one paragraph join, and As-printed comments for the misprints kept. The xref-wording, slash, footnote-layout and stray-dot findings are rejected. A possible comma in the Corollary 2 footnote (PDF 33) is left as a question."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
