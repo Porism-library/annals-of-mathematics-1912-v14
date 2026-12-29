@@ -30,7 +30,7 @@
             This paper is a development of a manuscript handed me by Professor
             Bôcher a year ago in which the method of proceeding for <xref ref="brand-1913-art-2" text="custom">§§ 2</xref>, <xref ref="brand-1913-art-3" text="custom">3</xref>, and the
             beginning of <xref ref="brand-1913-art-6" text="custom">§ 6</xref>, was sketched in outline. This manuscript was written
-            in June, 1910, several months before the appearance of a paper by F. Riesz<fn xml:id="brand-1913-fn-riesz"><articletitle>Systeme integrierbarer Funktionen,</articletitle> <pubtitle>Mathematische Annalen</pubtitle>, 69 (1910), p. 451, p. 469.</fn><fn xml:id="brand-1913-corrected-1">The original prints <q>integrierbare Funktionen</q>, an apparent typo.</fn>
+            in June, 1910, several months before the appearance of a paper by F. Riesz<fn xml:id="brand-1913-fn-riesz"><articletitle>Systeme integrierbarer Funktionen,</articletitle> <url href="https://porism-library.org/mathematische-annalen-1910-v69/riesz-1910.html#riesz-1910-page-451" visual=""><pubtitle>Mathematische Annalen</pubtitle>, 69 (1910), p. 451</url>, p. 469.</fn><fn xml:id="brand-1913-corrected-1">The original prints <q>integrierbare Funktionen</q>, an apparent typo.</fn>
             in which it was mentioned how Schmidt's method,<fn xml:id="brand-1913-fn-schmidt"><articletitle>Über die Auflösung linearer Gleichungen mit unendlich vielen Unbekannten,</articletitle><pubtitle>Rend. Circ. Matem. Palermo</pubtitle>, 25 (1908), pp. 53<ndash/>77.</fn> of which a modification
             is used in (I), can be applied to the problem here considered. The method
             here developed has in comparison to that suggested by Riesz<fn xml:id="brand-1913-fn-riesz-method">The method actually used by Riesz in the article above cited differs from both of these and leads to different results.</fn> all the advantages
@@ -62,7 +62,7 @@
         </p>
         <p>
             A function is said to be <em>essentially zero</em> if it differs from zero merely on a
-            point set of content<fn xml:id="brand-1913-fn-content">Content as defined by Lebesgue, <pubtitle>Leçons sur l'intégration</pubtitle>, p. 102 et seq., i. e., <em>mesure</em>.</fn> zero. The integral of a function essentially zero is,
+            point set of content<fn xml:id="brand-1913-fn-content">Content as defined by Lebesgue, <url href="https://porism-library.org/lebesgue-integration-1904/ch7-section-probleme-integration.html#ch7-page-102" visual=""><pubtitle>Leçons sur l'intégration</pubtitle>, p. 102</url> et seq., i. e., <em>mesure</em>.</fn> zero. The integral of a function essentially zero is,
             of course, zero. The <m>n</m> functions <m>f_1</m>, <m>\cdots</m>, <m>f_n</m> are said to be <em>essentially linearly
             dependent</em> in <m>(a, b)</m> if there exist <m>n</m> constants, <m>c_1</m>, <m>\cdots</m>, <m>c_n</m>, not all zero, such
             that <m>c_1f_1 + \cdots + c_nf_n</m> is essentially zero in this interval.

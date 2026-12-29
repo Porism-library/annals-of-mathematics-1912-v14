@@ -720,8 +720,8 @@
                     on differential equations, 1892; <pubtitle>Mém. Acad. Belgique</pubtitle>, 8<degree/>, vol. 47 (1892<ndash/>95). Cf. further Townsend,
                     Göttingen Dissertation, 1900, p. 34. In the form given below for harmonic functions it
                     was used in part by Hilbert, <pubtitle>Über das Dirichletsche Prinzip</pubtitle>, Festschrift, 150th anniversary of
-                    the Göttingen Academy, 1901, p. 8. Koebe refers to Ascoli, 1883; <pubtitle>Math. Annalen</pubtitle>, vol. 69 (1910),
-                    p. 71.</fn>
+                    the Göttingen Academy, 1901, p. 8. Koebe refers to Ascoli, 1883; <url href="https://porism-library.org/mathematische-annalen-1910-v69/koebe-1910.html#koebe-1910-page-71" visual=""><pubtitle>Math. Annalen</pubtitle>, vol. 69 (1910),
+                    p. 71</url>.</fn>
                 </p>
             </statement>
         </theorem>
@@ -1171,7 +1171,7 @@
             <md>
                 x' = \chi_n(x)
             </md>
-            is performed on <m>C</m>. Then we can write with Koebe<!-- Original: footnote * (p. 159) --><fn xml:id="osgood-1913-fn-koebe-p28"><pubtitle>Math. Annalen</pubtitle>, vol. 69, p. 28.</fn>
+            is performed on <m>C</m>. Then we can write with Koebe<!-- Original: footnote * (p. 159) --><fn xml:id="osgood-1913-fn-koebe-p28"><url href="https://porism-library.org/mathematische-annalen-1910-v69/koebe-1910.html#koebe-1910-page-28" visual=""><pubtitle>Math. Annalen</pubtitle>, vol. 69, p. 28</url>.</fn>
             <md>
                 l_n^2 = \int_0^l \int_0^l \lvert \chi_n'(z_1)\rvert \cdot \lvert \chi_n'(z_2)\rvert \cdot \lvert dz_1\rvert \cdot \lvert dz_2\rvert.
             </md>
