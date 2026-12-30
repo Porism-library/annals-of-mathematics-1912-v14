@@ -101,7 +101,7 @@
         observe that because of the arrangement of the submaps of <m>M</m> according to
         a decreasing number of regions we have <m>i_1 \gt i, i_2 \gt i, \cdots</m> in the above equations,
         it becomes clear that <m>\epsilon_{ij} = 0</m> for <m>i \gt j</m>. Thus the determinant of
-        this system of equations is 1 and therefore solving for <m>\sigma_1 = P(\lambda)</m> we obtain<fn xml:id="birkhoff-1912-corrected-1">The original prints <m>\epsilon_{\mu n}</m>, an apparent misprint. The determinant is of order <m>\mu</m>.</fn><fn xml:id="birkhoff-1912-corrected-2">The original prints <m>\epsilon_{2n}</m>, an apparent misprint. The determinant is of order <m>\mu</m>.</fn><fn xml:id="birkhoff-1912-corrected-3">The original prints <m>\epsilon_{1n}</m>, an apparent misprint. The determinant is of order <m>\mu</m>.</fn>
+        this system of equations is 1 and therefore solving for <m>\sigma_1 = P(\lambda)</m> we obtain<fn xml:id="birkhoff-1912-corrected-1">The original prints <m>\epsilon_{\mu n}</m>, an apparent misprint for <m>\epsilon_{\mu\mu}</m>. The determinant is of order <m>\mu</m>.</fn><fn xml:id="birkhoff-1912-corrected-2">The original prints <m>\epsilon_{2n}</m>, an apparent misprint for <m>\epsilon_{2\mu}</m>. The determinant is of order <m>\mu</m>.</fn><fn xml:id="birkhoff-1912-corrected-3">The original prints <m>\epsilon_{1n}</m>, an apparent misprint for <m>\epsilon_{1\mu}</m>. The determinant is of order <m>\mu</m>.</fn>
         <md>
             P(\lambda) = \begin{vmatrix}
             \lambda^{n_1}, \amp \epsilon_{12}, \amp \cdots, \amp \epsilon_{1\mu} \\

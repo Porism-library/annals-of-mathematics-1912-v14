@@ -578,7 +578,7 @@
             <md xml:id="osgood-1913-eq-4-3">
                 \lvert z\rvert \leqq \frac{\rho}{\mathfrak{f}^2} \tag{3}
             </md>
-            is mapped by each of the functions <xref ref="osgood-1913-eq-4-1" text="custom">(1)</xref> on a region<fn xml:id="osgood-1913-corrected-1">The original prints <q>regon</q>, an apparent typo.</fn> of the <m>t</m>-plane lying in
+            is mapped by each of the functions <xref ref="osgood-1913-eq-4-1" text="custom">(1)</xref> on a region<fn xml:id="osgood-1913-corrected-1">The original prints <q>regon</q>, an apparent typo for <q>region</q>.</fn> of the <m>t</m>-plane lying in
             the fixed circle <xref ref="osgood-1913-eq-4-2" text="custom">(2)</xref>. Thus the first part of the theorem is established.
         </p>
         <p>
@@ -757,7 +757,7 @@
             <m>x = a_3</m>, etc.
         </p>
         <p>
-            We are thus led<fn xml:id="osgood-1913-corrected-2">The original prints <q>let to</q>, an apparent typo.</fn> to a double array of functions
+            We are thus led<fn xml:id="osgood-1913-corrected-2">The original prints <q>let to</q>, an apparent typo for <q>led to</q>.</fn> to a double array of functions
             <md>
                 <mrow>\amp f_{1,1}(x), \quad f_{1,2}(x), \quad \cdots</mrow>
                 <mrow>\amp f_{2,1}(x), \quad f_{2,2}(x), \quad \cdots</mrow>
@@ -842,7 +842,7 @@
             <md>
                 u_n(x, y) = \frac{1}{2\pi} \int_0^{2\pi} U_n \frac{(a^2 - r^2)\, d\psi}{a^2 - 2ar\cos(\theta - \psi) + r^2},
             </md>
-            where <m>U_n</m> denotes the value of <m>u_n</m> on the circumference<fn xml:id="osgood-1913-corrected-3">The original prints <q>circumferene</q>, an apparent typo.</fn> of <m>C</m>, and <m>(r, \theta)</m> are
+            where <m>U_n</m> denotes the value of <m>u_n</m> on the circumference<fn xml:id="osgood-1913-corrected-3">The original prints <q>circumferene</q>, an apparent typo for <q>circumference</q>.</fn> of <m>C</m>, and <m>(r, \theta)</m> are
             the polar coördinates of a point of <m>C</m> referred to <m>(x_0, y_0)</m> as pole.
         </p>
         <p>
@@ -974,8 +974,8 @@
                 z = \varphi(t)
             </md>
             be the function defined by this map, i. e., the inverse of the function
-            <m>t = f(z)</m>. Then <m>\varphi(t)</m> is single valued in <m>T</m>, and the function <m>w</m> of <xref ref="osgood-1913-section-surfaces" text="custom">§ 1</xref> goes<fn xml:id="osgood-1913-corrected-4">The original prints <q>goe.</q>, an apparent typo.</fn>
-            over into a function <m>w = \psi(t)</m> likewise single-valued and analytic in <m>T</m>.<fn xml:id="osgood-1913-corrected-5">The original prints <q><m>T</m>s</q>, an apparent misprint. The s belongs to the word <q>goes</q> at the end of the line above.</fn>
+            <m>t = f(z)</m>. Then <m>\varphi(t)</m> is single valued in <m>T</m>, and the function <m>w</m> of <xref ref="osgood-1913-section-surfaces" text="custom">§ 1</xref> goes<fn xml:id="osgood-1913-corrected-4">The original prints <q>goe.</q>, an apparent typo for <q>goes</q>.</fn>
+            over into a function <m>w = \psi(t)</m> likewise single-valued and analytic in <m>T</m>.<fn xml:id="osgood-1913-corrected-5">The original prints <q><m>T</m>s</q>, an apparent misprint for <q><m>T</m>.</q>. The s belongs to the word <q>goes</q> at the end of the line above.</fn>
             Thus the given algebraic configuration has been uniformized, and it remains
             merely to show that the functions <m>\varphi(t)</m>, <m>\psi(t)</m> are automorphic, and that the
             boundary of <m>T</m> consists of a discrete set of points.

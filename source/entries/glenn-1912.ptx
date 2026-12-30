@@ -205,7 +205,7 @@
             <md>
                 c_{\zerorun{p-i-1}1m+n-1\zerorun{i-1}}
             </md>
-            in <xref ref="glenn-1912-equation-7"/> gives at once from the hypothesis of the theorem<fn xml:id="glenn-1912-corrected-1">The original prints nothing after <m>\equiv</m>, an apparent misprint.</fn><fn xml:id="glenn-1912-corrected-2">The original prints <q>of he theorem</q>, an apparent typo.</fn>
+            in <xref ref="glenn-1912-equation-7"/> gives at once from the hypothesis of the theorem<fn xml:id="glenn-1912-corrected-1">The original prints nothing after <m>\equiv</m>, an apparent misprint: <m>0</m> is missing.</fn><fn xml:id="glenn-1912-corrected-2">The original prints <q>of he theorem</q>, an apparent typo for <q>of the theorem</q>.</fn>
             <md>
                 a_{\zerorun{p-i-1}1m-1\zerorun{i-1}} \equiv 0 \ (\mathrm{mod}\ q).
             </md>
@@ -644,7 +644,7 @@
 
         <!-- page 37 (PDF 39) -->
         <p>
-            Referring to the typical factor in <xref ref="glenn-1912-equation-13"/>,<fn xml:id="glenn-1912-corrected-3">The original prints <m>y</m>, an apparent misprint. The other terms have it.</fn>
+            Referring to the typical factor in <xref ref="glenn-1912-equation-13"/>,<fn xml:id="glenn-1912-corrected-3">The original prints <m>y</m>, an apparent misprint for <m>y_i</m>. The other terms have it.</fn>
             <!-- Original: (20) -->
             <md number="yes" xml:id="glenn-1912-equation-20">
                 \begin{aligned}
@@ -655,7 +655,7 @@
             </md>
             we see that every term of this binary form will always be divisible by <m>\alpha_i!</m>.
             For, the coefficients in <m>\partial^{\alpha_i-k}\varphi_{k-r_i}/\partial r_i^{\alpha_i-k}</m> that result from differentiation are,
-            when detached,<fn xml:id="glenn-1912-corrected-4">The original prints <m>a_i</m>, an apparent misprint.</fn>
+            when detached,<fn xml:id="glenn-1912-corrected-4">The original prints <m>a_i</m>, an apparent misprint for <m>\alpha_i</m>.</fn>
             <!-- Original: (21) -->
             <md number="yes" xml:id="glenn-1912-equation-21">
                 \begin{aligned}

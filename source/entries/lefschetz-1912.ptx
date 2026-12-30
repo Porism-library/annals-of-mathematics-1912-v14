@@ -58,7 +58,7 @@
                 4\lambda x^2 - (\lambda y - z)^2 + \kappa[4\mu x^2 - (\mu y - z)^2] = 0
             </md>
             represents a conic going through the intersections of the two pairs of tangents.
-            Similarly a conic going through the points of intersection of the tangents<fn xml:id="lefschetz-1912-corrected-1">The original prints <q>tangent</q>, an apparent typo.</fn>
+            Similarly a conic going through the points of intersection of the tangents<fn xml:id="lefschetz-1912-corrected-1">The original prints <q>tangent</q>, an apparent typo for <q>tangents</q>.</fn>
             from the point <m>a'</m> <m>(0, 1, \lambda')</m> with the tangents from the point <m>b'</m> <m>(0, 1, \mu')</m>
             will be represented by
             <!-- Original: (2) -->
@@ -129,7 +129,7 @@
             As these four form a complete invariant system of two conics, and only
             three of them contain <m>\beta</m> and <m>(\alpha\gamma)</m>, by eliminating these two parameters we
             <!-- page 49 (PDF 51) -->
-            can obtain one and only one relation. We have:<fn xml:id="lefschetz-1912-corrected-2">The original prints <m>\theta_1{}^2</m>, an apparent misprint. The line before gives <m>\beta^2 = \tfrac{1}{4}\theta_1{}^2</m>, and the relation that follows requires it.</fn>
+            can obtain one and only one relation. We have:<fn xml:id="lefschetz-1912-corrected-2">The original prints <m>\theta_1{}^2</m>, an apparent misprint for <m>\tfrac{1}{4}\theta_1{}^2</m>. The line before gives <m>\beta^2 = \tfrac{1}{4}\theta_1{}^2</m>, and the relation that follows requires it.</fn>
             <md>
                 <mrow>4\theta_2\Delta_1 = 5\beta^2 - \alpha\gamma = \tfrac{5}{4}\theta_1{}^2 - \alpha\gamma</mrow>
                 <mrow>\frac{8\Delta_2\Delta_1{}^2}{\theta_1} = \beta^2 - \alpha\gamma = \tfrac{1}{4}\theta_1{}^2 - \alpha\gamma.</mrow>
@@ -140,7 +140,7 @@
                 \theta_1{}^3 - 4\Delta_1\theta_1\theta_2 + 8\Delta_2\Delta_1{}^2 = 0,
             </md>
             expressing the condition that there exist a quadrilateral circumscribed
-            to <m>S</m> and inscribed to <m>\Sigma</m><fn xml:id="lefschetz-1912-corrected-3">The original prints <m>\Gamma</m>, an apparent misprint. The conic has this name everywhere else.</fn>. If we put <m>(ABCD) = \sigma</m>, then <m>\sigma = m_1/m_2</m>, <m>m_1</m>
+            to <m>S</m> and inscribed to <m>\Sigma</m><fn xml:id="lefschetz-1912-corrected-3">The original prints <m>\Gamma</m>, an apparent misprint for <m>\Sigma</m>. The conic has this name everywhere else.</fn>. If we put <m>(ABCD) = \sigma</m>, then <m>\sigma = m_1/m_2</m>, <m>m_1</m>
             and <m>m_2</m> being the roots of
             <md>
                 - \alpha m^2 + 2\beta m + \gamma = 0.
@@ -227,7 +227,7 @@
             to <m>Aa_1</m> in <m>a_1</m>, going through <m>B</m> and tangent to an arbitrary line at its intersection
             with <m>AB</m>, and for this conic <m>Aa_1</m> is the only tangent from the vertices
             meeting it on the sides. Next, among the conics tangent to <m>Aa_1</m> in <m>a_1</m>,
-            and to <m>Bb_1</m> in <m>b_1</m>,<fn xml:id="lefschetz-1912-corrected-4">The original prints <q>and</q>, an apparent typo.</fn> there is one tangent to <m>AB</m> at a certain point <m>K</m>, with
+            and to <m>Bb_1</m> in <m>b_1</m>,<fn xml:id="lefschetz-1912-corrected-4">The original prints <q>and</q>, an apparent typo for <q>in</q>.</fn> there is one tangent to <m>AB</m> at a certain point <m>K</m>, with
             respect to which <m>b_1K</m> and <m>a_1K</m> will be the polars of <m>A</m> and <m>B</m>, and therefore
             again <m>Aa_1</m>, and <m>Bb_1</m> are the only tangents from the vertices which will meet
             this conic on the sides. The same is evident for conics tangent to <m>Aa_1</m>

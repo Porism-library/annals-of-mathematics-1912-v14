@@ -163,7 +163,7 @@
                 A_1 = B_2 = c_1y + c_2x + d_2.
             </md>
             Substituting these expressions in <xref ref="emch-1912-equation-8"/> and replacing <m>A_3</m> and <m>B_3</m> also by linear
-            expressions the transformation assumes the form<fn xml:id="emch-1912-corrected-2">The original prints <m>c_1x_1</m>, an apparent misprint.</fn>
+            expressions the transformation assumes the form<fn xml:id="emch-1912-corrected-2">The original prints <m>c_1x_1</m>, an apparent misprint for <m>c_1x</m>.</fn>
             <md>
                 <mrow>x' \amp = \frac{(\alpha_1x + \alpha_2y + b_1)(c_1x - c_2y + d_1) + (a_1y + a_2x + b_2)(c_1y + c_2x + d_2)}{(c_1x - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2},</mrow>
                 <mrow>y' \amp = \frac{(a_1y + a_2x + b_2)(c_1x - c_2y + d_1) - (\alpha_1x + \alpha_2y + b_1)(c_1y + c_2x + d_2)}{(c_1x - c_2y + d_1)^2 + (c_1y + c_2x + d_2)^2}.</mrow>
@@ -544,7 +544,7 @@
             </md>
             In order that this be at the same time a circular transformation, we must
             dispose of the coefficients in such a manner that <xref ref="emch-1912-equation-14"/> becomes identical
-            with <xref ref="emch-1912-equation-13"/>. This is the case, if we put<fn xml:id="emch-1912-corrected-3">The original prints <m>\delta</m>, an apparent misprint.</fn>
+            with <xref ref="emch-1912-equation-13"/>. This is the case, if we put<fn xml:id="emch-1912-corrected-3">The original prints <m>\delta</m>, an apparent misprint for <m>\delta_1</m>.</fn>
             <!-- As printed: "\delta = d_2" with no subscript (for \delta_1) -->
             <md>
                 \begin{array}{llll}
@@ -691,7 +691,7 @@
             to the cubic pass through <m>B_3</m>, <m>B_1</m>, <m>B_2</m>, i. e., they have these as points of
             tangency. As <m>B_1</m> and <m>B_2</m> are the circular points at infinity, <m>P'</m> is the real
             focus or center of the cubic. The fourth (real) tangent passes through <m>P</m>
-            as the point of tangency. The direction of the real asymptote is<fn xml:id="emch-1912-corrected-4">The original prints <q>asymptoteis</q>, an apparent typo.</fn> determined
+            as the point of tangency. The direction of the real asymptote is<fn xml:id="emch-1912-corrected-4">The original prints <q>asymptoteis</q>, an apparent typo for <q>asymptote is</q>.</fn> determined
             by the slope <m>y_1/x_1</m> or the ray through <m>P</m> and <m>B_3</m>. The equation of the asymptote
             is therefore <m>y = (y_1/x_1)x + k</m>, in which <m>k</m> is easily determined as
             <m>k = 2y_1/(x_1^2 + y_1^2)</m>. The asymptote cuts the cubic in the principal point
@@ -1052,7 +1052,7 @@
             the cubic is cut in a point <m>H'</m>, so that three points of the cubic and
             on the corresponding tangent circle are now assembled at <m>B_3</m>. This circle,
             <m>M</m> with <m>B_3H'</m> as a diameter, is therefore osculating the cubic at <m>B_3</m>, and its
-            inverse is the real<fn xml:id="emch-1912-corrected-5">The original prints <q>inverse in</q>, an apparent typo.</fn> asymptote <m>m</m> of the cubic. The inverse <m>H</m> of <m>H'</m>,
+            inverse is the real<fn xml:id="emch-1912-corrected-5">The original prints <q>inverse in</q>, an apparent typo for <q>inverse is</q>.</fn> asymptote <m>m</m> of the cubic. The inverse <m>H</m> of <m>H'</m>,
             through which <m>m</m> passes is called the principal point of the cubic.
         </p>
         <p>
