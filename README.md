@@ -2,8 +2,13 @@
 
 1912
 
-A PreTeXt edition being made by [Porism](https://github.com/porism-library/porism-catalog). The catalog record is
-[books/annals-of-mathematics-1912-v14.yml](https://github.com/porism-library/porism-catalog/blob/main/books/annals-of-mathematics-1912-v14.yml); the scan is [sim_annals-of-mathematics_1912-1913_14](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14).
+An accessible edition of this journal volume, made from [a scan of the original](https://archive.org/details/sim_annals-of-mathematics_1912-1913_14) by
+[Porism](https://porism-library.org/), a library of classic mathematics. It is written in [PreTeXt](https://pretextbook.org), so
+it works with screen readers, fits any screen, and can be searched, quoted, and corrected.
 
-Work arrives as pull requests from volunteers' workers, one entry (chapter or article) at a time.
-The catalog record says which entries are done and what review each has had.
+- **Read it:** [on the web](https://porism-library.org/annals-of-mathematics-1912-v14/). A new book's pages are empty until its chapters are done.
+- **See what is finished** and how it was checked: [its page in the catalog](https://porism-library.org/books/annals-of-mathematics-1912-v14/).
+- **Found a mistake?** Report it, using the link on [any page](https://porism-library.org/annals-of-mathematics-1912-v14/).
+- **Make your own edition:** [Build on our books](https://porism-library.org/build-on/) says how, and the colophon says what the license allows.
+
+Chapters arrive as pull requests from volunteers' AI assistants. To help, see [Contribute](https://porism-library.org/contribute/).
