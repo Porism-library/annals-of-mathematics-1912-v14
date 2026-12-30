@@ -18,7 +18,7 @@
                 A complete classification<!-- Original: footnote * on the title of the article -->
                 <fn>Read before American Mathematical Society, February 22, 1913.</fn>
                 of manifolds from the point of view of
-                analysis situs still remains to be made, although<fn xml:id="veblen-1913-corrected-1">The original prints <q>althought</q>, an apparent typo.</fn> Betti<!-- Original: footnote † --><fn><pubtitle>Annali di Matematica</pubtitle> (2), vol. 4 (1871), p. 140.</fn> and Riemann<!-- Original: footnote ‡ --><fn><pubtitle>Werke</pubtitle>, 2d edition, p. 474.</fn>
+                analysis situs still remains to be made, although<fn xml:id="veblen-1913-corrected-1">The original prints <q>althought</q>, an apparent typo for <q>although</q>.</fn> Betti<!-- Original: footnote † --><fn><pubtitle>Annali di Matematica</pubtitle> (2), vol. 4 (1871), p. 140.</fn> and Riemann<!-- Original: footnote ‡ --><fn><pubtitle>Werke</pubtitle>, 2d edition, p. 474.</fn>
                 have shown that with every <m>n</m>-dimensional manifold there may be associated
                 a set of constants
                 <md>
@@ -36,7 +36,7 @@
                     P_1, \quad P_2, \quad P_3, \quad \cdots, \quad P_{n-1}
                 </md>
                 which are invariants of <m>M_n</m>. These numbers have been called by him the
-                <q>Betti numbers</q> on account of<fn xml:id="veblen-1913-corrected-2">The original prints <q>on account of to their</q>, an apparent typo.</fn> their close resemblance to the numbers
+                <q>Betti numbers</q> on account of<fn xml:id="veblen-1913-corrected-2">The original prints <q>on account of to their</q>, an apparent typo for <q>on account of their</q>.</fn> their close resemblance to the numbers
                 <m>B_i</m> of Betti and Riemann. Poincaré has also used the matrices in deriving
                 his <em>coefficients of torsion</em> as well as in discussing the <em>fundamental group</em> of
                 a manifold. The numbers <m>P_i</m> determined by a given <em>two-sided</em> manifold
@@ -415,7 +415,7 @@
                 singularity at the apex, and complexes such as the one obtained by partitioning
                 the surface of an anchor ring into cells, selecting a point <m>P</m> not
                 on the 3-space of the anchor ring and erecting upon each cell of the anchor
-                ring as base a pyramid with <m>P</m> as apex.<!-- Original: footnote † --><fn><pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, III, <em>A</em>, <em>B</em>, 3 (Dehn and Heegaard), p. 183.</fn><fn xml:id="veblen-1913-corrected-3">The original prints <q>Heegard</q>, an apparent typo.</fn>
+                ring as base a pyramid with <m>P</m> as apex.<!-- Original: footnote † --><fn><pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, III, <em>A</em>, <em>B</em>, 3 (Dehn and Heegaard), p. 183.</fn><fn xml:id="veblen-1913-corrected-3">The original prints <q>Heegard</q>, an apparent typo for <q>Heegaard</q>.</fn>
             </p>
         </paragraphs>
 
@@ -573,7 +573,7 @@
                 </md>
             </p>
             <p>
-                In all, we have the following relations:<fn xml:id="veblen-1913-corrected-4">The original prints <m>\rho_{n-2, n-3}</m>, an apparent misprint. The next line has it.</fn>
+                In all, we have the following relations:<fn xml:id="veblen-1913-corrected-4">The original prints <m>\rho_{n-2, n-3}</m>, an apparent misprint for <m>\rho_{n-2, n-1}</m>. The next line has it.</fn>
                 <!-- Original: (6), one number for the whole system -->
                 <md number="yes" xml:id="veblen-1913-eq-6">
                     \begin{aligned}
@@ -973,7 +973,7 @@
                 made to correspond the one-cell <m>V_i V_j</m> of <m>S</m>; to every 2-cell <m>x_i^0 x_j^0 x_k^0</m>, the 2-cell
                 <m>V_i V_j V_k</m>; and so on. Moreover, no two cells of <m>\bar{C}_n</m> are made to correspond
                 to the same cell of <m>S</m>, otherwise the boundaries of both would include the
-                same vertices of <m>\bar{C}_n</m><fn xml:id="veblen-1913-corrected-5">The original prints <m>C_n</m> without a bar, an apparent misprint. The cells are those of <m>\bar{C}_n</m>.</fn>, which we proved to be impossible.
+                same vertices of <m>\bar{C}_n</m><fn xml:id="veblen-1913-corrected-5">The original prints <m>C_n</m> without a bar, an apparent misprint for <m>\bar{C}_n</m>. The cells are those of <m>\bar{C}_n</m>.</fn>, which we proved to be impossible.
             </p>
             <!-- page 177 (PDF 179) -->
             <p>

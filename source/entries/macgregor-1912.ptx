@@ -443,7 +443,7 @@
                 conjugate with respect to the invariant three-chain and the projectivities
                 on <m>AD</m> and <m>BC</m> are elliptic. But this condition alone is not sufficient to
                 characterize the collineation. To do this it is necessary to consider the
-                projectivities on a pair of conjugate lines<fn xml:id="macgregor-1912-corrected-1">The original prints <q>conjugates lines</q>, an apparent typo.</fn>, such as <m>AB</m> and <m>CD</m>. Let <m>P</m>
+                projectivities on a pair of conjugate lines<fn xml:id="macgregor-1912-corrected-1">The original prints <q>conjugates lines</q>, an apparent typo for <q>conjugate lines</q>.</fn>, such as <m>AB</m> and <m>CD</m>. Let <m>P</m>
                 be any point of the invariant three-chain not on an invariant plane. Pass
                 a plane through <m>P</m> and <m>CD</m> meeting <m>AB</m> in <m>X</m>, and a plane through <m>P</m> and
                 <m>AB</m> meeting <m>CD</m> in <m>Y</m>. These two planes, being conjugate with respect
@@ -774,7 +774,7 @@
                 projectivity in the plane <m>\beta</m> is of the second type and that in <m>\alpha</m> of the third
                 type. Three of the roots of the characteristic equation coincide so that all
                 the roots are real. Any invariant three-chain therefore contains <m>A</m> and <m>B</m>,
-                and by the principle<fn xml:id="macgregor-1912-corrected-2">The original prints <q>principal of duality</q>, an apparent typo.</fn> of duality a planar chain on <m>\alpha</m>, and one on <m>\beta</m>.
+                and by the principle<fn xml:id="macgregor-1912-corrected-2">The original prints <q>principal of duality</q>, an apparent typo for <q>principle of duality</q>.</fn> of duality a planar chain on <m>\alpha</m>, and one on <m>\beta</m>.
             </p>
             <!-- Original: unnumbered theorem, page 9 -->
             <theorem>
@@ -827,7 +827,7 @@
                 invariant (B). Now <m>PP' = PQ</m> is transformed into <m>P'Q'</m>. The linear
                 chain of planes on <m>l</m> in <m>\mathfrak{C}^3</m> is invariant, since it contains <m>\alpha</m> and a pair of
                 homologous planes. Hence the plane <m>lP'</m> is transformed into <m>lP''</m>, a plane
-                of <m>\mathfrak{C}^3</m>. The intersection of <m>lP''</m><fn xml:id="macgregor-1912-corrected-3">The original prints <m>P''</m>, an apparent misprint. The plane has just been named.</fn> and <m>P'Q'</m> is the point <m>P''</m> into which <m>P'</m> is
+                of <m>\mathfrak{C}^3</m>. The intersection of <m>lP''</m><fn xml:id="macgregor-1912-corrected-3">The original prints <m>P''</m>, an apparent misprint for <m>lP''</m>. The plane has just been named.</fn> and <m>P'Q'</m> is the point <m>P''</m> into which <m>P'</m> is
                 transformed and is a point of <m>\mathfrak{C}^3</m>. Therefore <m>\mathfrak{C}^3</m> is invariant and it is the
                 only invariant three-chain through <m>P</m>, since every such three-chain must
                 contain <m>P'</m>, <m>Q</m>, <m>Q'</m> and therefore the planar chain on <m>\alpha</m>. This is sufficient
@@ -1003,7 +1003,7 @@
                 along the invariant lines are all of the first type, and the two-dimensional
                 transformations in all the invariant planes are homologies.
                 It can easily be proved that the projectivity on any invariant line which
-                is not pointwise invariant<fn xml:id="macgregor-1912-corrected-4">The original prints <q>invarient</q>, an apparent typo.</fn>, is projective with the projectivity on any other
+                is not pointwise invariant<fn xml:id="macgregor-1912-corrected-4">The original prints <q>invarient</q>, an apparent typo for <q>invariant</q>.</fn>, is projective with the projectivity on any other
                 such line. So if the projectivity on one such invariant line is hyperbolic
                 (elliptic) then the projectivity on every other such line is hyperbolic
                 (elliptic).
@@ -1012,7 +1012,7 @@
             <theorem>
                 <statement>
                     <p>
-                        The necessary and sufficient condition that a collineation of Type [(1, 1), (1, 1)]<fn xml:id="macgregor-1912-corrected-5">The original prints <q>[(1, 1), (1, 1]</q>, an apparent typo.</fn>
+                        The necessary and sufficient condition that a collineation of Type [(1, 1), (1, 1)]<fn xml:id="macgregor-1912-corrected-5">The original prints <q>[(1, 1), (1, 1]</q>, an apparent typo for <q>[(1, 1), (1, 1)]</q>.</fn>
                         leave invariant a three-chain containing an invariant point is that the projectivity
                         on an invariant line, not <m>l</m> or <m>m</m>, be hyperbolic, and that it leave invariant
                         a three-chain not containing an invariant point, is that the projectivity

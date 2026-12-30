@@ -68,11 +68,11 @@
     and let <m>w</m> be defined by the equation
     <!-- Original: (10) -->
     <md xml:id="bateman-1912-equation-10" number="yes">w = l(x - \xi) + m(y - \eta) + n(z - \zeta).</md></p>
-    <p>Differentiating we find that<fn xml:id="bateman-1912-corrected-1">The original prints <m>m</m> in the third equation, an apparent misprint. It is the coefficient of <m>z</m> in (10).</fn>
+    <p>Differentiating we find that<fn xml:id="bateman-1912-corrected-1">The original prints <m>m</m> in the third equation, an apparent misprint for <m>n</m>. It is the coefficient of <m>z</m> in (10).</fn>
     <md>\frac{\partial w}{\partial x} = l + K\frac{\partial\theta}{\partial x},\quad \frac{\partial w}{\partial y} = m + K\frac{\partial\theta}{\partial y},\quad \frac{\partial w}{\partial z} = n + K\frac{\partial\theta}{\partial z}</md>
-    where<fn xml:id="bateman-1912-corrected-2">The original prints <m>\eta'</m>, an apparent misprint. It comes from (10) by differentiation.</fn>
+    where<fn xml:id="bateman-1912-corrected-2">The original prints <m>\eta'</m>, an apparent misprint for <m>n'</m>. It comes from (10) by differentiation.</fn>
     <md>K =l'(x - \xi) + m'(y - \eta) + n'(z - \zeta).</md>
-    These equations combined with <xref ref="bateman-1912-equation-4"/> and <xref ref="bateman-1912-equation-9"/> give<fn xml:id="bateman-1912-corrected-3">The original prints <m>\delta z</m>, an apparent misprint.</fn>
+    These equations combined with <xref ref="bateman-1912-equation-4"/> and <xref ref="bateman-1912-equation-9"/> give<fn xml:id="bateman-1912-corrected-3">The original prints <m>\delta z</m>, an apparent misprint for <m>\partial z</m>.</fn>
     <!-- Original: (11) -->
     <md xml:id="bateman-1912-equation-11" number="yes">\left(\frac{\partial w}{\partial x}\right)^2 + \left(\frac{\partial w}{\partial y}\right)^2 + \left(\frac{\partial w}{\partial z}\right)^2 = 2K\left[l\frac{\partial\theta}{\partial x} + m\frac{\partial\theta}{\partial y} + n\frac{\partial\theta}{\partial z}\right].</md></p>
     <p>The second derivatives of <m>w</m> are given by formulæ of the type
@@ -85,7 +85,7 @@
     Differentiating we find that
     <md>1 - \xi'\frac{\partial\theta}{\partial x} = M\frac{\partial^2\theta}{\partial x^2} + \left(\xi' + L\frac{\partial\theta}{\partial x}\right)\frac{\partial\theta}{\partial x}</md>
     <!-- page 54 (PDF 56) -->
-    and two similar equations with the same coefficient <m>L</m>. Adding these we get<fn xml:id="bateman-1912-corrected-4">The original prints <m>\delta\theta</m>, an apparent misprint.</fn>
+    and two similar equations with the same coefficient <m>L</m>. Adding these we get<fn xml:id="bateman-1912-corrected-4">The original prints <m>\delta\theta</m>, an apparent misprint for <m>\partial\theta</m>.</fn>
     <md>3 - 2\left(\xi'\frac{\partial\theta}{\partial x} + \eta'\frac{\partial\theta}{\partial y} + \zeta'\frac{\partial\theta}{\partial z}\right) = M\nabla^2\theta.</md>
     But the equations
     <md>x - \xi = M\frac{\partial\theta}{\partial x}</md>

@@ -419,7 +419,7 @@
             <md>
                 y = i\frac{c_\nu - x}{c_\nu + x};
             </md>
-            then in the vicinity of <m>y = 0</m> (corresponding to <m>x = c_\nu</m><fn xml:id="gronwall-1912-corrected-1">The original prints <m>c</m> without the subscript, an apparent misprint.</fn>) we have
+            then in the vicinity of <m>y = 0</m> (corresponding to <m>x = c_\nu</m><fn xml:id="gronwall-1912-corrected-1">The original prints <m>c</m> without the subscript, an apparent misprint for <m>c_\nu</m>.</fn>) we have
             <md>
                 \log f_2(x) = l_\nu \log\left(\frac{- 2c_\nu y}{y + i}\right) + \sum_{\lambda=1}^{\infty} \frac{B_{\nu\lambda} + iC_{\nu\lambda}}{y^\lambda} + \sum_{\lambda=0}^{\infty} (\bar{B}_{\nu\lambda} + i\bar{C}_{\nu\lambda})y^\lambda,
             </md>

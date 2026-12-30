@@ -39,7 +39,7 @@
 
         <p>
             Let the parametric equations of the rational curve of order <m>n</m> in space
-            of <m>d</m> dimensions which we call <m>R_d^n</m> be written<fn xml:id="rowe-1913-corrected-1">The original prints <m>1 - 2</m>, an apparent misprint. It is the binomial coefficient.</fn>
+            of <m>d</m> dimensions which we call <m>R_d^n</m> be written<fn xml:id="rowe-1913-corrected-1">The original prints <m>1 - 2</m>, an apparent misprint for <m>1 \cdot 2</m>. It is the binomial coefficient.</fn>
             <!-- Original: (1) -->
             <md number="yes" xml:id="rowe-1913-equation-parametric">
                 x_i = a_i t^n + nb_i t^{n-1} + \frac{n(n - 1)}{1 \cdot 2} c_i t^{n-2} \cdots; \qquad i = 0, 1, 2, 3, \cdots d;
@@ -164,7 +164,7 @@
                 \lvert abd\rvert t^3 + [\lvert abe\rvert + \lvert acd\rvert]t^2 + [\lvert ace\rvert + \lvert bcd\rvert]t + \lvert bce\rvert = 0; \tag{13'}
             </md>
             the other two cubics of <xref ref="rowe-1913-equation-quartic-matrix"/> can be written out without actual calculation
-            because of their symmetry with respect to <xref ref="rowe-1913-equation-cubic-ten-reduced" text="custom">(13′)</xref> and <xref ref="rowe-1913-equation-cubic-nine-reduced" text="custom">(12′)</xref>; they are<fn xml:id="rowe-1913-corrected-2">The original prints <m>bde</m> without bars, an apparent misprint. The other coefficients are determinants.</fn>
+            because of their symmetry with respect to <xref ref="rowe-1913-equation-cubic-ten-reduced" text="custom">(13′)</xref> and <xref ref="rowe-1913-equation-cubic-nine-reduced" text="custom">(12′)</xref>; they are<fn xml:id="rowe-1913-corrected-2">The original prints <m>bde</m> without bars, an apparent misprint for <m>\lvert bde\rvert</m>. The other coefficients are determinants.</fn>
             <!-- Original: (14) -->
             <md xml:id="rowe-1913-equation-cubic-third">
                 \lvert acd\rvert t^3 + [\lvert ace\rvert + \lvert bcd\rvert]t^2 + [\lvert ade\rvert + \lvert bce\rvert]t + \lvert bde\rvert = 0, \tag{14}
@@ -199,7 +199,7 @@
         <title>The Special Case of the <m>R_2^5</m></title>
 
         <p>
-            From equations <xref ref="rowe-1913-equation-parametric"/> and <xref ref="rowe-1913-equation-symbolic"/> the <m>R_2^5</m> may be written<fn xml:id="rowe-1913-corrected-3">The original prints <m>t_i</m>, an apparent misprint. It is the last coefficient.</fn>
+            From equations <xref ref="rowe-1913-equation-parametric"/> and <xref ref="rowe-1913-equation-symbolic"/> the <m>R_2^5</m> may be written<fn xml:id="rowe-1913-corrected-3">The original prints <m>t_i</m>, an apparent misprint for <m>f_i</m>. It is the last coefficient.</fn>
             <!-- Original: (17) -->
             <md xml:id="rowe-1913-equation-quintic-parametric">
                 x_i = a_i t^5 + 5b_i t^4 + 10c_i t^3 + 10d_i t^2 + 5e_i t + f_i, \qquad i = 0, 1, 2, \tag{17}
@@ -249,7 +249,7 @@
             <!-- page 203 (PDF 205) -->
             If these four equations are multiplied by <m>t</m> the four equations so obtained
             together with the four of <xref ref="rowe-1913-equation-four-sextics" text="custom">(21)</xref> form 8 septemics whose determinant equated
-            to zero is the required condition. Hence the undulation of the <m>R_2^5</m> of <xref ref="rowe-1913-equation-quintic-parametric" text="custom">(17)</xref> is<fn xml:id="rowe-1913-corrected-4">The original prints <m>0'</m>, an apparent misprint.</fn>
+            to zero is the required condition. Hence the undulation of the <m>R_2^5</m> of <xref ref="rowe-1913-equation-quintic-parametric" text="custom">(17)</xref> is<fn xml:id="rowe-1913-corrected-4">The original prints <m>0'</m>, an apparent misprint for <m>0</m>.</fn>
             <!-- Original: (22).  Each row of the 8 by 8 determinant is printed on two staggered lines; here one row per line. -->
             <md xml:id="rowe-1913-equation-quintic-undulation">
                 \begin{vmatrix}
@@ -332,7 +332,7 @@
             determinants of the matrix <xref ref="rowe-1913-equation-apolar-matrix" text="custom">(25)</xref>; to obtain the combinants of the three
             binary quintics which symmetrically represent the <m>R_2^5</m> <em>in terms of the three-rowed
             determinants of</em> <xref ref="rowe-1913-equation-coefficient-matrix" text="custom">(26)</xref>, it is only necessary to make the substitution of
-            complementary<fn xml:id="rowe-1913-corrected-5">The original prints <q>complimentary</q>, an apparent typo.</fn> determinants, i. e., for <m>\lvert \alpha_0\, \beta_1\, \gamma_2\rvert</m> substitute <m>\lvert def\rvert</m>, for
+            complementary<fn xml:id="rowe-1913-corrected-5">The original prints <q>complimentary</q>, an apparent typo for <q>complementary</q>.</fn> determinants, i. e., for <m>\lvert \alpha_0\, \beta_1\, \gamma_2\rvert</m> substitute <m>\lvert def\rvert</m>, for
             <m>\lvert \alpha_2\, \beta_3\, \gamma_5\rvert</m> substitute <m>\lvert abe\rvert</m>, etc., after which allowance can be made for
             binomial coefficients, the exact substitution being illustrated in what
             follows. Since this method holds for any three binary quintics it must
@@ -340,7 +340,7 @@
             <m>R_2^5</m> is given in terms of the determinants of the matrix <xref ref="rowe-1913-equation-coefficient-matrix" text="custom">(26)</xref> <em>it may be looked
             upon as a combinant of the three binary forms</em> <xref ref="rowe-1913-equation-quintic-parametric" text="custom">(17)</xref>; by substituting <m>\lvert def\rvert</m>
             for <m>\lvert abc\rvert</m>, <m>\lvert bce\rvert</m> for <m>\lvert adf\rvert</m>, etc., we obtain the same combinant of the three
-            binary quintics which symmetrically represent the <m>R_2^5</m><fn xml:id="rowe-1913-corrected-6">The original prints <m>R_5^2</m>, an apparent misprint.</fn> <em>written without
+            binary quintics which symmetrically represent the <m>R_2^5</m><fn xml:id="rowe-1913-corrected-6">The original prints <m>R_5^2</m>, an apparent misprint for <m>R_2^5</m>.</fn> <em>written without
             binomial coefficients</em>; hence by allowing for these coefficients the same combinants
             of the three binary quintics which symmetrically represent the
             <m>R_2^5</m> of <xref ref="rowe-1913-equation-quintic-parametric" text="custom">(17)</xref> are obtained. The exact substitutions which must be made in
@@ -360,7 +360,7 @@
             It might be supposed that each invariant of the <m>R_2^5</m> by means of the substitutions
             <xref ref="rowe-1913-equation-substitutions" text="custom">(27)</xref> transforms into a multiple of itself, but this is not. always<!-- As printed: a stray period after "not" (PDF 207, checked at full resolution). -->
             the case. Consider the set of five points cut out of the <m>R_2^5</m> by the covariant
-            line<!-- Original: footnote * --><fn>The equation of this line is <m>\lvert afx\rvert - 5\lvert bex\rvert + 10\lvert cdx\rvert = 0</m> and is obtained from the apolarity condition of two line sections by making <m>x_0</m>, <m>x_1</m>, <m>x_2</m> the coordinates of the point in which the two secant lines intersect.</fn><fn xml:id="rowe-1913-corrected-7">The original prints <m>cdx</m> without bars, an apparent misprint. The other terms have them.</fn> of the <m>R_2^5</m> whose parameters are given by
+            line<!-- Original: footnote * --><fn>The equation of this line is <m>\lvert afx\rvert - 5\lvert bex\rvert + 10\lvert cdx\rvert = 0</m> and is obtained from the apolarity condition of two line sections by making <m>x_0</m>, <m>x_1</m>, <m>x_2</m> the coordinates of the point in which the two secant lines intersect.</fn><fn xml:id="rowe-1913-corrected-7">The original prints <m>cdx</m> without bars, an apparent misprint for <m>\lvert cdx\rvert</m>. The other terms have them.</fn> of the <m>R_2^5</m> whose parameters are given by
             <!-- Original: (28) -->
             <md xml:id="rowe-1913-equation-covariant-line">
                 \begin{aligned}
@@ -419,7 +419,7 @@
                 \amp \quad + \lvert def\rvert = 0
                 \end{aligned} \tag{34}
             </md>
-            and<fn xml:id="rowe-1913-corrected-8">The original prints <m>ceg</m> without bars, an apparent misprint. The other terms have them.</fn><fn xml:id="rowe-1913-corrected-9">The original prints <m>abf</m>, without bars, an apparent misprint. The determinant <m>|abf|</m> belongs to the next power of <m>t</m>, where it stands too.</fn>
+            and<fn xml:id="rowe-1913-corrected-8">The original prints <m>ceg</m> without bars, an apparent misprint for <m>\lvert ceg\rvert</m>. The other terms have them.</fn><fn xml:id="rowe-1913-corrected-9">The original prints <m>abf</m>, without bars, an apparent misprint for <m>\lvert abe\rvert</m>. The determinant <m>|abf|</m> belongs to the next power of <m>t</m>, where it stands too.</fn>
             <!-- Original: (35) -->
             <md xml:id="rowe-1913-equation-second-nineic">
                 \begin{aligned}
@@ -453,7 +453,7 @@
         <p>
             We recall that every <m>R_d^n</m> is symmetrically<!-- Original: footnote * --><fn>Meyer, <pubtitle>Apolarität und rationale Curven</pubtitle>, p. 9.</fn> represented by <m>n - d</m> binary
             forms of order <m>n</m> and that combinants of these <m>n - d</m> binary forms are
-            invariants of the <m>R_d^n</m>. Hence in the plane the <m>R_2^n</m> is symmetrically<fn xml:id="rowe-1913-corrected-10">The original prints <q>symmetricaly</q>, an apparent typo.</fn> represented
+            invariants of the <m>R_d^n</m>. Hence in the plane the <m>R_2^n</m> is symmetrically<fn xml:id="rowe-1913-corrected-10">The original prints <q>symmetricaly</q>, an apparent typo for <q>symmetrically</q>.</fn> represented
             by <m>n - 2</m> binary forms of order <m>n</m>; i. e., the <m>R_2^3</m> is symmetrically represented
             by a binary cubic whose invariants are invariants of the <m>R_2^3</m> and since a
             binary cubic has only one invariant, its discriminant, the condition for
@@ -586,7 +586,7 @@
             to obtain the cusp condition of an <m>R_2^n</m> as the vanishing of a determinant of
             order <m>2(n - 1)</m> whose constituents are the three-rowed determinants of
             the type <m>\lvert abc\rvert</m>. If we understand that in both matrices binomial coefficients
-            have been ignored the invariant obtained in the above manner<fn xml:id="rowe-1913-corrected-11">The original prints <q>maner</q>, an apparent typo.</fn> would be that
+            have been ignored the invariant obtained in the above manner<fn xml:id="rowe-1913-corrected-11">The original prints <q>maner</q>, an apparent typo for <q>manner</q>.</fn> would be that
             invariant for the <m>R_2^n</m> whose parametric equations do not contain binomial
             coefficients; hence allowance must be made for these in every case if we
             wish to find the cusp invariant for the <m>R_2^n</m> as written in <xref ref="rowe-1913-equation-parametric"/>. In the case
